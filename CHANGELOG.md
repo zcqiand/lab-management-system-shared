@@ -4,6 +4,14 @@
 
 ## [Unreleased]
 
+- fix(seeds): **氯离子限值回填两行（2026-11-23 人批，nextjs 三修复批配套）**——
+  `inspection_technical_requirements.json` in-place 两行：GB 175-2023 / IP-0004
+  （sort_order 4）max_value null→0.06 + expression「≤0.06」+ unit「%」；GB/T 14684-2022
+  / IP-0004 Ⅰ类（sort_order 112）null→0.01 +「≤0.01」+「%」。欠账根因=legacy DDL
+  integer 存不下小数置 null（V014 升 numeric 后新行直灌、旧两行未回填，行内 remark
+  在案），回填后 remark 记人批依据。lab_dev 重浇验证：两行 Decimal 落库正确 +
+  seed:check（7 处漂移均为 CT 仓 11-21/22 跑测 `ct-*` 残留行，先于本批，清理另批）。
+  ⇒ nextjs 同批段（guardrail 四处随批 + req_select 标准号注记）。
 - feat(tsp): **calc 段纯增（R2/REQ-2026-043，2026-11-22「两点处理」人批）**——
   `tsp/routes/calc.tsp` 新增：`POST /api/calc/evaluate`（CalcEvaluateRequest
   formula+contexts+techReq 可选 → CalcEvaluationResult strengths/mean/errors/
