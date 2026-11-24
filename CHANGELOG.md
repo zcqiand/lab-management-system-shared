@@ -4,6 +4,19 @@
 
 ## [Unreleased]
 
+- feat(tsp+seeds): **calc 负值物理有效性守卫（2026-11-24 人批「② +① 执行」，spec
+  docs/superpowers/specs/2026-11-24-calc-negative-guard-design.md）**——
+  ① tsp 加宽两处：`CalcError.code` 枚举 += `NEGATIVE_RESULT`；`CalcEvaluateRequest`
+  += `resultNonNegative?: boolean`（request-only，响应形状除枚举加宽外不变）。
+  ② seeds 11 行 formula 行 conditions 翻面 `'{"resultNonNegative":true}'`
+  （GB/T 176-2025 化学分析 10 + GB/T 1596-2017 汇总 1；旗标落既有 conditions
+  text 列，零 schema/DTO 波纹）。**① eq 行销案**：68 条 eq 行全 string 型、无
+  numeric 等值消费对象——弯曲 D=d 族/外观「合格」族=观察直映（弯卡观察列产
+  verdict，eq 行只作试验条件描述），「判定恒空」对它们是正确语义；IP-0001 复合行
+  遵 remark 钉的既有计划归 JC/T 600 迁移批（IP-0550/0551，挂账不顺手做）。本批
+  不动判定内核语义、不动 eq 行种子。
+  同步：rules（evaluate+records 守卫）/ nextjs（旗标下传+守卫测试）/ CT（负值
+  断言）三仓同批段。
 - fix(seeds): **氯离子限值回填两行（2026-11-23 人批，nextjs 三修复批配套）**——
   `inspection_technical_requirements.json` in-place 两行：GB 175-2023 / IP-0004
   （sort_order 4）max_value null→0.06 + expression「≤0.06」+ unit「%」；GB/T 14684-2022
