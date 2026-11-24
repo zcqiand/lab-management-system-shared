@@ -4463,12 +4463,16 @@ components:
     CalcEvaluateRequest:
       type: object
       required:
-        - formula
+        - parameterCode
+        - testingStandardCode
         - contexts
       properties:
-        formula:
+        parameterCode:
           type: string
-          description: calc 表 formula 列原文
+          description: 检测参数码（calc_methods.inspection_parameter_code，服务端选行键之一）
+        testingStandardCode:
+          type: string
+          description: 检测依据标准码（calc_methods.testing_standard_code，服务端选行键之二）
         contexts:
           type: array
           items:
@@ -4476,17 +4480,11 @@ components:
             additionalProperties:
               type: number
               format: double
-          description: 每组试件一个上下文（装配器产物）
-        techReq:
+          description: 每组试件一个上下文（实测值键值集）
+        sample:
           allOf:
-            - $ref: '#/components/schemas/CalcTechReqRef'
-          description: 判定参照；缺省 = 不产 verdict（返回 ""）
-        resultNonNegative:
-          type: boolean
-          description: |-
-            计算方法行 conditions 携带的物理非负旗标（2026-11-24 spec 裁定 3：true 时
-            mean<0 ⇒ errors 追加 NEGATIVE_RESULT 且 verdict=""——物理有效性守卫；
-            缺省/false 不守卫，禁兜底只认 === true）
+            - $ref: '#/components/schemas/CalcSampleContext'
+          description: 样品属性上下文（裁定 3：techReq 行属性过滤）；缺省=零过滤
     CalcEvaluationResult:
       type: object
       required:
@@ -4514,32 +4512,18 @@ components:
         verdict:
           type: string
           description: '"合格" | "不合格" | ""（mean null / techReq 缺失 / comparison 不命中 → ""）'
-    CalcTechReqRef:
+    CalcSampleContext:
       type: object
-      required:
-        - comparison
       properties:
-        comparison:
+        brand:
           type: string
-          enum:
-            - ≥
-            - ≤
-            - range
-        minValue:
-          type: number
-          format: decimal
-        maxValue:
-          type: number
-          format: decimal
-        valueType:
+        grade:
           type: string
-          enum:
-            - numeric
-            - string
-            - range
-            - formula
-            - manual
-      description: 求值时的判定参照（technical-requirements 行的判定子集）
+        spec:
+          type: string
+        model:
+          type: string
+      description: 样品属性上下文（techReq 过滤维度；键缺失/空=该维度不过滤）
     CalculationAlgorithmType:
       type: string
       enum:
@@ -4565,8 +4549,6 @@ components:
         inspectionParameterCode:
           type: string
         testingStandardCode:
-          type: string
-        reportNameCode:
           type: string
         algorithmType:
           $ref: '#/components/schemas/CalculationAlgorithmType'
@@ -4658,8 +4640,6 @@ components:
         inspectionParameterCode:
           type: string
         testingStandardCode:
-          type: string
-        reportNameCode:
           type: string
         algorithmType:
           $ref: '#/components/schemas/CalculationAlgorithmType'
@@ -6293,8 +6273,6 @@ components:
       type: object
       properties:
         testingStandardCode:
-          type: string
-        reportNameCode:
           type: string
         algorithmType:
           $ref: '#/components/schemas/CalculationAlgorithmType'

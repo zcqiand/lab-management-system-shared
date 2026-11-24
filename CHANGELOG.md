@@ -4,6 +4,18 @@
 
 ## [Unreleased]
 
+- feat(tsp+schema+seeds): **calc/evaluate 业务查找式改形 + report_name_code 列退役
+  （2026-11-24 人批，spec docs/superpowers/specs/2026-11-24-calc-evaluate-lookup-design.md）**——
+  ① `CalcEvaluateRequest` 改形：`formula`/`techReq`/`resultNonNegative` 三请求键退役，
+  改 `parameterCode`+`testingStandardCode`+`contexts`+可选 `sample`
+  （CalcSampleContext brand/grade/spec/model，techReq 行属性过滤维度；`"model"`
+  引号转义——tsp 保留字）。formula/守卫旗标/techReq 全服务端读（单一真源）。
+  ② `CalculationMethod`/`Create`/`Update` 三 model 删 `reportNameCode`；drizzle
+  0012（drop FK calc_rule_report_fk + drop column）；种子 84 行全行清键（2 行
+  RN-102-2 绑定为纯归属注记死机制，零行为消费方）；新护栏
+  tests/seeds/calc-method-keys.test.ts（84 行+键集不变式）。
+  同步清单：rules（路由重写）/ nextjs（调用方改形+下拉退役）/ CT（断言重写）/
+  springboot+aspnetcore（实体同步）/ react+vue（DTO 刷新）。
 - feat(tsp+seeds): **calc 负值物理有效性守卫（2026-11-24 人批「② +① 执行」，spec
   docs/superpowers/specs/2026-11-24-calc-negative-guard-design.md）**——
   ① tsp 加宽两处：`CalcError.code` 枚举 += `NEGATIVE_RESULT`；`CalcEvaluateRequest`

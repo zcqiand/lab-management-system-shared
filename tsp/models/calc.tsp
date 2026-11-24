@@ -1,6 +1,8 @@
 using TypeSpec.Http;
 
 // R2 纯增 calc 段模型（2026-11-22 人批「两点处理」）——公式求值 + 记录复现。
+// 2026-11-24 evaluate 查找式改形（spec 2026-11-24-calc-evaluate-lookup-design）：
+// 请求只带 param+std+contexts(+sample)，formula/守卫旗标/techReq 全服务端读。
 // 引擎内核语义镜像 rules 仓 src/lib/calc-engine/types.ts（CalcInput/CalcOutput），
 // verdict 语义镜像 nextjs autoVerdict（cement-strength.ts:90-105）。
 
@@ -22,16 +24,22 @@ model CalcTechReqRef {
 }
 
 model CalcEvaluateRequest {
-  /** calc 表 formula 列原文 */
-  formula: string;
-  /** 每组试件一个上下文（装配器产物） */
+  /** 检测参数码（calc_methods.inspection_parameter_code，服务端选行键之一） */
+  parameterCode: string;
+  /** 检测依据标准码（calc_methods.testing_standard_code，服务端选行键之二） */
+  testingStandardCode: string;
+  /** 每组试件一个上下文（实测值键值集） */
   contexts: Record<float64>[];
-  /** 判定参照；缺省 = 不产 verdict（返回 ""） */
-  techReq?: CalcTechReqRef;
-  /** 计算方法行 conditions 携带的物理非负旗标（2026-11-24 spec 裁定 3：true 时
-   * mean<0 ⇒ errors 追加 NEGATIVE_RESULT 且 verdict=""——物理有效性守卫；
-   * 缺省/false 不守卫，禁兜底只认 === true） */
-  resultNonNegative?: boolean;
+  /** 样品属性上下文（裁定 3：techReq 行属性过滤）；缺省=零过滤 */
+  sample?: CalcSampleContext;
+}
+
+/** 样品属性上下文（techReq 过滤维度；键缺失/空=该维度不过滤） */
+model CalcSampleContext {
+  brand?: string;
+  grade?: string;
+  spec?: string;
+  "model"?: string;
 }
 
 model CalcEvaluationResult {

@@ -17,7 +17,6 @@ model CalculationMethod {
   inspectionObjectCode: string;
   inspectionParameterCode: string;
   testingStandardCode?: string;
-  reportNameCode?: string;
   algorithmType: CalculationAlgorithmType;
   formula?: string;
   conditions?: string;
@@ -32,7 +31,6 @@ model CreateCalculationMethodRequest {
   inspectionObjectCode: string;
   inspectionParameterCode: string;
   testingStandardCode?: string;
-  reportNameCode?: string;
   algorithmType?: CalculationAlgorithmType;
   formula?: string;
   conditions?: string;
@@ -43,7 +41,6 @@ model CreateCalculationMethodRequest {
 
 model UpdateCalculationMethodRequest {
   testingStandardCode?: string;
-  reportNameCode?: string;
   algorithmType?: CalculationAlgorithmType;
   formula?: string;
   conditions?: string;
