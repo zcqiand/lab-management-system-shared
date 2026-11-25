@@ -18,7 +18,9 @@ describe("inspection_calculation_methods 列退役不变式（report_name_code�
     const rows = load<Record<string, unknown>>(
       "seeds/inspection_calculation_methods.json",
     );
-    expect(rows.length).toBe(84);
+    // 2026-11-25 A 批（直录参数判定缺口，人批）：IP-0550/0551/0552（GB/T 1346-2024）
+    // + IP-0549（GB/T 1345-2026）manual 四行 → 84→88
+    expect(rows.length).toBe(88);
     expect(rows.filter((r) => "report_name_code" in r)).toEqual([]);
   });
 });

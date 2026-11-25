@@ -4,6 +4,15 @@
 
 ## [Unreleased]
 
+- feat(seeds): **calc_methods manual 直录四行（2026-11-25 人裁 A 批：直录参数
+  判定缺口——用户报「输入46，单项评定没有反应」）**——IP-0550 初凝（GB/T
+  1346-2024 10.3 条）/IP-0551 终凝（10.4 条）/IP-0552 安定性（第 11 条沸煮法）/
+  IP-0549 45μm 负压筛析（GB/T 1345-2026）四行 manual（algorithm_type=manual，
+  formula/conditions/rounding_rule 全 null，remark 记条款锚）→ 84→88。
+  消费面同批：rules evaluate/records replay manual 分支 + nextjs 直录卡判定。
+  seed:db 重浇 + seed:check（漂移=在册 5+3 基线未动）+ DB 探针 4 行确认
+  （calc 总数 86）。护栏 tests/seeds/calc-method-keys.test.ts 行数 84→88。
+
 - fix(seeds): **水泥试样补品种 model=P·O（2026-11-25 人裁 B+C 组合的 C 侧；
   三氧化硫「技术要求 — 但评定不合格」事故收口）**——GB 175-2023 下三氧化硫
   （IP-0008）等参数参照行按水泥品种门控（model=P·I~P·S·B），水泥试样
