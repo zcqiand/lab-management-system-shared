@@ -4,6 +4,19 @@
 
 ## [Unreleased]
 
+- fix(seeds): **水泥试样补品种 model=P·O（2026-11-25 人裁 B+C 组合的 C 侧；
+  三氧化硫「技术要求 — 但评定不合格」事故收口）**——GB 175-2023 下三氧化硫
+  （IP-0008）等参数参照行按水泥品种门控（model=P·I~P·S·B），水泥试样
+  SAMPLE-FM-0001~0007 model 为空 ⇒ 配合 rules 严格样品过滤（B 侧，同批
+  d320875）后这些卡「—⇒——」不评定；种子补 `P·O`（GB 175 品种代号精确形，
+  非「P·O 42.5」——tech_req 门控值无等级后缀）让过滤按设计工作。7 行同批
+  改齐，seed:db 重浇 + DB 核对落地（含 sso 镜像 14 行）。live 验收：重开
+  三氧化硫卡 `≤ 3.5000 %（P·O）` + 不合格（34.3>3.5 真值）。seed:check 余
+  5+3 陈旧行为 CT/live 探针测试残留（库有种子无，本批之前已在），未 --reset
+  （保用户实测存档行）。
+  同步清单：rules（passesSampleFilter 严格化，同批 d320875）/ CT 零改动 /
+  nextjs 零改动（种子经 seed:db 重浇消费，无代码面）。
+
 - feat(tsp): **calc/evaluate 双标准解耦（2026-11-25 人裁，氯离子公式卡
   「检测结果 -」事故收口）**——`CalcEvaluateRequest` 拆双标准键：
   `judgmentStandardCode`（判定依据，tech_req.judgment_standard_code 选行键）
