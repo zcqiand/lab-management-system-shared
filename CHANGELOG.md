@@ -4,6 +4,26 @@
 
 ## [Unreleased]
 
+- feat(seeds): **MgO 氧化镁三参数三卡批（2026-11-25 人批「② 三参数三卡」：
+  用户报「氧化镁含量界面与计算方法不匹配」——default 直录卡无计算）**——
+  GB/T 176-2025 三法拆三参数：IP-0006 改名「氧化镁含量（EDTA差减法）」保
+  alias「氧化镁含量」+ calc 翻型 formula `T_MgO * ((V37 - V037) - (V38 - V038))
+  * 10 / (m23 * 1000) * 100`（式61，conditions `{"resultNonNegative":true}`
+  字符串形）；新立 IP-0678「氧化镁含量（原子吸收基准法）」formula
+  `c5 * 100 * n2 / (m27 * 1000000) * 100`（式39）/ IP-0679「氧化镁含量（锰
+  校正EDTA差减法）」formula 同 IP-0006 ` - 0.57 * wMnO`（式62）。镜像面全批
+  +2 立码：standard_parameters 552→558 / object_parameters 923→929 /
+  report_name_parameters 256→260 / technical_requirements 612→632（IP-0006
+  十行 ×2 镜像，remark 记同限值镜像依据）；calculation_methods 88→90；
+  param_interfaces 40→43（cement-chem-mgo-edta/aas/mn 三卡 v2 形，fcao
+  蓝本：req(req_select)→input 列→computed formula 列，中间量卡字段键
+  MgO-* 十键不入字典）；param_interface_links 56→58（IP-0006 default 重指
+  mgo-edta，同批 F2 五参数先例）。护栏 calc-method-keys 88→90。seed:db
+  --reset 重浇（link 翻型键变，upsert 不删旧行）+ seed:check clean + DB 探针
+  七表全中。
+  同步清单：nextjs（解析器多参回退 + 模板源串多参形，同批）；rules 零改动
+  （formula 行既有引擎覆盖）；CT 零改动（formula 行行为既有 pin 覆盖）。
+
 - feat(seeds): **calc_methods manual 直录四行（2026-11-25 人裁 A 批：直录参数
   判定缺口——用户报「输入46，单项评定没有反应」）**——IP-0550 初凝（GB/T
   1346-2024 10.3 条）/IP-0551 终凝（10.4 条）/IP-0552 安定性（第 11 条沸煮法）/

@@ -257,11 +257,11 @@
   },
   {
     "inspection_parameter_code": "IP-0006",
-    "param_interface_code": "default",
+    "param_interface_code": "cement-chem-mgo-edta",
     "report_name_code": null,
     "inspection_standard_code": null,
     "created_at": "2026-11-19T00:00:00Z",
-    "updated_at": "2026-11-19T00:00:00Z"
+    "updated_at": "2026-11-25T00:00:00Z"
   },
   {
     "inspection_parameter_code": "IP-0548",
@@ -446,5 +446,21 @@
     "inspection_standard_code": null,
     "created_at": "2026-11-21T00:00:00Z",
     "updated_at": "2026-11-21T00:00:00Z"
+  },
+  {
+    "inspection_parameter_code": "IP-0678",
+    "param_interface_code": "cement-chem-mgo-aas",
+    "report_name_code": null,
+    "inspection_standard_code": null,
+    "created_at": "2026-11-25T00:00:00Z",
+    "updated_at": "2026-11-25T00:00:00Z"
+  },
+  {
+    "inspection_parameter_code": "IP-0679",
+    "param_interface_code": "cement-chem-mgo-mn",
+    "report_name_code": null,
+    "inspection_standard_code": null,
+    "created_at": "2026-11-25T00:00:00Z",
+    "updated_at": "2026-11-25T00:00:00Z"
   }
 ]

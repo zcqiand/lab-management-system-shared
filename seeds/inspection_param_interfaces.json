@@ -2136,5 +2136,227 @@
     },
     "created_at": "2026-11-21T00:00:00Z",
     "updated_at": "2026-11-21T00:00:00Z"
+  },
+  {
+    "code": "cement-chem-mgo-edta",
+    "name": "氧化镁含量（EDTA差减法）",
+    "description": "氧化镁计算卡 v2（MgO 三参数三卡批 2026-11-25 人批：GB/T 176-2025 式(61) EDTA 滴定差减法 formula 翻型，IP-0006 专用卡，default 旧 link 随批重指） mgo-three-param",
+    "version": 2,
+    "config": {
+      "fields": [
+        {
+          "field": "totalTable",
+          "type": "table",
+          "label": "氧化镁含量（EDTA差减法）",
+          "rows": 1,
+          "columns": [
+            {
+              "field": "req",
+              "label": "技术要求",
+              "mode": "req_select"
+            },
+            {
+              "field": "T_MgO",
+              "label": "EDTA对氧化镁滴定度 (mg/mL)",
+              "mode": "input"
+            },
+            {
+              "field": "V37",
+              "label": "钙镁合量滴定消耗体积（试样） (mL)",
+              "mode": "input"
+            },
+            {
+              "field": "V037",
+              "label": "钙镁合量滴定消耗体积（空白） (mL)",
+              "mode": "input"
+            },
+            {
+              "field": "V38",
+              "label": "滴钙消耗体积（试样） (mL)",
+              "mode": "input"
+            },
+            {
+              "field": "V038",
+              "label": "滴钙消耗体积（空白） (mL)",
+              "mode": "input"
+            },
+            {
+              "field": "m23",
+              "label": "试料质量（氧化镁） (g)",
+              "mode": "input"
+            },
+            {
+              "field": "total",
+              "label": "检测结果",
+              "mode": "computed",
+              "algorithm": "formula"
+            }
+          ],
+          "showLabel": false
+        }
+      ],
+      "computed": [
+        {
+          "field": "total",
+          "algorithm": "formula",
+          "from": [
+            "T_MgO",
+            "V37",
+            "V037",
+            "V38",
+            "V038",
+            "m23"
+          ],
+          "label": "氧化镁合成 (%)"
+        }
+      ],
+      "params": {}
+    },
+    "created_at": "2026-11-25T00:00:00Z",
+    "updated_at": "2026-11-25T00:00:00Z"
+  },
+  {
+    "code": "cement-chem-mgo-aas",
+    "name": "氧化镁含量（原子吸收基准法）",
+    "description": "氧化镁计算卡 v2（MgO 三参数三卡批 2026-11-25 人批：GB/T 176-2025 式(39) 原子吸收基准法 formula，IP-0678 专用卡） mgo-three-param",
+    "version": 2,
+    "config": {
+      "fields": [
+        {
+          "field": "totalTable",
+          "type": "table",
+          "label": "氧化镁含量（原子吸收基准法）",
+          "rows": 1,
+          "columns": [
+            {
+              "field": "req",
+              "label": "技术要求",
+              "mode": "req_select"
+            },
+            {
+              "field": "c5",
+              "label": "工作曲线查得氧化镁浓度 (mg/L)",
+              "mode": "input"
+            },
+            {
+              "field": "n2",
+              "label": "分取倍数",
+              "mode": "input"
+            },
+            {
+              "field": "m27",
+              "label": "试料质量（原子吸收） (g)",
+              "mode": "input"
+            },
+            {
+              "field": "total",
+              "label": "检测结果",
+              "mode": "computed",
+              "algorithm": "formula"
+            }
+          ],
+          "showLabel": false
+        }
+      ],
+      "computed": [
+        {
+          "field": "total",
+          "algorithm": "formula",
+          "from": [
+            "c5",
+            "n2",
+            "m27"
+          ],
+          "label": "氧化镁合成 (%)"
+        }
+      ],
+      "params": {}
+    },
+    "created_at": "2026-11-25T00:00:00Z",
+    "updated_at": "2026-11-25T00:00:00Z"
+  },
+  {
+    "code": "cement-chem-mgo-mn",
+    "name": "氧化镁含量（锰校正EDTA差减法）",
+    "description": "氧化镁计算卡 v2（MgO 三参数三卡批 2026-11-25 人批：GB/T 176-2025 式(62) 锰校正 EDTA 差减法 formula（式(61) − 0.57×w(MnO)），IP-0679 专用卡） mgo-three-param",
+    "version": 2,
+    "config": {
+      "fields": [
+        {
+          "field": "totalTable",
+          "type": "table",
+          "label": "氧化镁含量（锰校正EDTA差减法）",
+          "rows": 1,
+          "columns": [
+            {
+              "field": "req",
+              "label": "技术要求",
+              "mode": "req_select"
+            },
+            {
+              "field": "T_MgO",
+              "label": "EDTA对氧化镁滴定度 (mg/mL)",
+              "mode": "input"
+            },
+            {
+              "field": "V37",
+              "label": "钙镁合量滴定消耗体积（试样） (mL)",
+              "mode": "input"
+            },
+            {
+              "field": "V037",
+              "label": "钙镁合量滴定消耗体积（空白） (mL)",
+              "mode": "input"
+            },
+            {
+              "field": "V38",
+              "label": "滴钙消耗体积（试样） (mL)",
+              "mode": "input"
+            },
+            {
+              "field": "V038",
+              "label": "滴钙消耗体积（空白） (mL)",
+              "mode": "input"
+            },
+            {
+              "field": "m23",
+              "label": "试料质量（氧化镁） (g)",
+              "mode": "input"
+            },
+            {
+              "field": "wMnO",
+              "label": "氧化锰含量 w(MnO) (%)",
+              "mode": "input"
+            },
+            {
+              "field": "total",
+              "label": "检测结果",
+              "mode": "computed",
+              "algorithm": "formula"
+            }
+          ],
+          "showLabel": false
+        }
+      ],
+      "computed": [
+        {
+          "field": "total",
+          "algorithm": "formula",
+          "from": [
+            "T_MgO",
+            "V37",
+            "V037",
+            "V38",
+            "V038",
+            "m23",
+            "wMnO"
+          ],
+          "label": "氧化镁合成 (%)"
+        }
+      ],
+      "params": {}
+    },
+    "created_at": "2026-11-25T00:00:00Z",
+    "updated_at": "2026-11-25T00:00:00Z"
   }
 ]
