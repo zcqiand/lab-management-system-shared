@@ -2052,8 +2052,8 @@
   {
     "code": "cement-chem-alkali",
     "name": "碱含量",
-    "description": "碱含量计算卡 v1（批F2 2026-11-21：GB/T 176-2025 式(44) w(R2O)=w(Na2O)+0.658×w(K2O) formula 翻型——跨 IP 算术引用 IP-0627/0626 零新采集值，合成格只读自动算）",
-    "version": 2,
+    "description": "碱含量计算卡 v3（碱含量直录批 2026-11-26 人批指令：GB/T 176-2025 式(42)/(43)/(44) 直录型——r1/r2/m30 卡局部采集列，式(44) 合成格只读自动算；撤批F2 跨 IP 引用面，IP-0626/0627 独立参数不受影响） alkali-direct-input",
+    "version": 3,
     "config": {
       "fields": [
         {
@@ -2066,6 +2066,21 @@
               "field": "req",
               "label": "技术要求",
               "mode": "req_select"
+            },
+            {
+              "field": "r2",
+              "label": "工作曲线查得氧化钠浓度 ρ2 (μg/mL)",
+              "mode": "input"
+            },
+            {
+              "field": "m30",
+              "label": "试料质量（碱含量） (g)",
+              "mode": "input"
+            },
+            {
+              "field": "r1",
+              "label": "工作曲线查得氧化钾浓度 ρ1 (μg/mL)",
+              "mode": "input"
             },
             {
               "field": "total",
@@ -2082,8 +2097,9 @@
           "field": "total",
           "algorithm": "formula",
           "from": [
-            "IP-0627",
-            "IP-0626"
+            "r2",
+            "m30",
+            "r1"
           ],
           "label": "碱含量合成 (%)"
         }
@@ -2091,7 +2107,7 @@
       "params": {}
     },
     "created_at": "2026-11-21T00:00:00Z",
-    "updated_at": "2026-11-21T00:00:00Z"
+    "updated_at": "2026-11-26T00:00:00Z"
   },
   {
     "code": "cement-chem-water-alkali",

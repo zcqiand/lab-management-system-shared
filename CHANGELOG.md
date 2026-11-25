@@ -4,6 +4,22 @@
 
 ## [Unreleased]
 
+- feat(seeds): **碱含量直录批（2026-11-26 人批指令：用户报「碱含量调整：不使用
+  formula 串=IP-0627 + 0.658 * IP-0626；不使用新增 IP-0627 与 IP-0626 的方式，
+  而是直接在当前碱含量进行输入」）**——IP-0007 calc 行（OBJ-SP01-P1×
+  GB/T 176-2025）formula 翻卡局部采集键直录型
+  `r2 * 100 / (m30 * 1000000) * 100 + 0.658 * r1 * 100 / (m30 * 1000000) * 100`
+  （式(42)/(43)/(44)，ρ1/ρ2=工作曲线 K₂O/Na₂O 浓度 μg/mL、m30=试料质量 g；
+  remark 保 6.14.3 锚文，批F2 句退役换直录批句）；cement-chem-alkali 卡
+  v2→v3 真实换版（req→r2→m30→r1 三 input 列→computed formula 列，
+  computed.from=[r2,m30,r1]=formulaIdents 序）。**不触碰面（git 考古实证）**：
+  IP-0626/0627 为批CE5/CE8 人批语料面原住参数（parameters/junction/std-bind/
+  calc manual/CE5 CE8 锚全不动），junction 929 / std-bind 558 / params 649 /
+  calc 90 行计数零变；calc-method-non-negative conditions 字符串形保。
+  同步：nextjs（护栏改钉 + 测试钉随批，见其 CHANGELOG）；rules/CT/react/vue
+  零改动（rules 无 IP-0007 钉、模板 param: 源串零触碰）。挂账候选：IP-0636
+  膨胀剂碱含量同构直录翻型（`IP-0635 + 0.658 * IP-0634`，用户未点名禁顺手做）。
+
 - feat(seeds): **MgO 氧化镁三参数三卡批（2026-11-25 人批「② 三参数三卡」：
   用户报「氧化镁含量界面与计算方法不匹配」——default 直录卡无计算）**——
   GB/T 176-2025 三法拆三参数：IP-0006 改名「氧化镁含量（EDTA差减法）」保

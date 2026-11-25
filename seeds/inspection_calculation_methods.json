@@ -276,13 +276,13 @@
     "inspection_object_code": "OBJ-SP01-P1",
     "testing_standard_code": "GB/T 176-2025",
     "algorithm_type": "formula",
-    "formula": "IP-0627 + 0.658 * IP-0626",
+    "formula": "r2 * 100 / (m30 * 1000000) * 100 + 0.658 * r1 * 100 / (m30 * 1000000) * 100",
     "conditions": "{\"resultNonNegative\":true}",
     "rounding_rule": null,
-    "remark": "按 GB/T 176-2025 第 6.14.3 条式(42)/(43)/(44)（火焰光度法，基准法）：$w(\\mathrm{K_2O})=\\dfrac{\\rho_1\\times100}{m_{30}\\times10^6}\\times100\\%$、$w(\\mathrm{Na_2O})=\\dfrac{\\rho_2\\times100}{m_{30}\\times10^6}\\times100\\%$，$\\rho_1/\\rho_2$ 为扣除空白后由工作曲线查得的 $\\mathrm{K_2O}$/$\\mathrm{Na_2O}$ 浓度（μg/mL）、$m_{30}$ 为试料质量（g）；碱含量 $w(\\mathrm{R_2O})=w(\\mathrm{Na_2O})+0.658\\times w(\\mathrm{K_2O})$（式 44）。；批F2（2026-11-21 人批三答）：翻 formula 型，formula 串=IP-0627 + 0.658 * IP-0626；式(44) w(R2O)=w(Na2O)+0.658×w(K2O)（方向以 remark 为准），跨 IP 算术零新采集值；输入=码面路立码（junction/std-bind 随批，卡模板 cement-chem-* computed formula 列只读自动算），采集值卡片=通用采集卡（落卡=字典行+接样勾选）",
+    "remark": "按 GB/T 176-2025 第 6.14.3 条式(42)/(43)/(44)（火焰光度法，基准法）：$w(\\mathrm{K_2O})=\\dfrac{\\rho_1\\times100}{m_{30}\\times10^6}\\times100\\%$、$w(\\mathrm{Na_2O})=\\dfrac{\\rho_2\\times100}{m_{30}\\times10^6}\\times100\\%$，$\\rho_1/\\rho_2$ 为扣除空白后由工作曲线查得的 $\\mathrm{K_2O}$/$\\mathrm{Na_2O}$ 浓度（μg/mL）、$m_{30}$ 为试料质量（g）；碱含量 $w(\\mathrm{R_2O})=w(\\mathrm{Na_2O})+0.658\\times w(\\mathrm{K_2O})$（式 44）。；碱含量直录批（2026-11-26 人批指令）：formula 翻卡局部采集键直录型——r1(ρ1)/r2(ρ2)/m30 三采集列直录，撤批F2 跨 IP 引用面（IP-0627 + 0.658 * IP-0626 退役）；IP-0626/0627 保持批CE5/CE8 语料面独立参数（工作曲线法 manual）不动 alkali-direct-input",
     "sort_order": 42,
     "created_at": "2026-11-13T16:17:02.045Z",
-    "updated_at": "2026-11-21T00:00:00Z",
+    "updated_at": "2026-11-26T00:00:00Z",
     "inspection_parameter_code": "IP-0007"
   },
   {
