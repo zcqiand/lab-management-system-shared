@@ -4464,15 +4464,18 @@ components:
       type: object
       required:
         - parameterCode
-        - testingStandardCode
+        - judgmentStandardCode
         - contexts
       properties:
         parameterCode:
           type: string
           description: 检测参数码（calc_methods.inspection_parameter_code，服务端选行键之一）
+        judgmentStandardCode:
+          type: string
+          description: 判定依据标准码（tech_req.judgment_standard_code 选行键；2026-11-25 人裁：判定依据必填，缺省 400）
         testingStandardCode:
           type: string
-          description: 检测依据标准码（calc_methods.testing_standard_code，服务端选行键之二）
+          description: 检测依据标准码（calc_methods.testing_standard_code 选行键；2026-11-25 人裁：可空——空时服务端按参数选行，obj 升序首个）
         contexts:
           type: array
           items:

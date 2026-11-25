@@ -4,6 +4,19 @@
 
 ## [Unreleased]
 
+- feat(tsp): **calc/evaluate 双标准解耦（2026-11-25 人裁，氯离子公式卡
+  「检测结果 -」事故收口）**——`CalcEvaluateRequest` 拆双标准键：
+  `judgmentStandardCode`（判定依据，tech_req.judgment_standard_code 选行键）
+  **必填**，缺省 rules 400 VALIDATION_ERROR；`testingStandardCode`（检测依据，
+  calc_methods.testing_standard_code 选行键）改**可选**，空时服务端按参数
+  兜底选行（obj 升序首个）。业务依据：判定依据≠检测依据——限值挂产品标准
+  （GB 175-2023 等）名下，方法标准（GB/T 176-2025 等）名下通常零限值行，
+  旧 wire 把两者硬绑一键是公式卡判定面塌缩的层 2 根因。emit openapi 已重出
+  （required 含 judgmentStandardCode）。
+  同步清单：rules（evaluate/records 双键改形+接样单 judgment_basis join）/
+  nextjs（builder+hook+renderer+DataEntryPage 装配）/ contract-test
+  （请求体补键 + judgment 缺省 400 pin + 检测依据缺省参数兜底 pin）同批回放。
+
 - feat(seeds): **批R15 GB 13788-2024 tech-req 面导入 31 行（挂账 33 RA-13788-1 收口，
   2026-11-25）**——① tech-req +31：IP-0086/0087/0559 各 5（HIGH）+
   IP-0150/0151 各 5（MED 列解码）+ IP-0100/0677 各 3（MED web 独证），grade
