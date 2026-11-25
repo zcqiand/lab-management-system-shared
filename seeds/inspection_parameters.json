@@ -8396,5 +8396,18 @@
     "sort_order": 647,
     "created_at": "2026-11-21T00:00:00Z",
     "updated_at": "2026-11-21T00:00:00Z"
+  },
+  {
+    "code": "IP-0677",
+    "name": "反复弯曲次数",
+    "raw_name": "反复弯曲次数",
+    "canonical_name": "反复弯曲次数",
+    "method_text": "见对应标准条款",
+    "aliases": [],
+    "unit": "次",
+    "source_type": "official",
+    "sort_order": 677,
+    "created_at": "2026-11-25T00:00:00Z",
+    "updated_at": "2026-11-25T00:00:00Z"
   }
 ]

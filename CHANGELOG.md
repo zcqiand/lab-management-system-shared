@@ -4,6 +4,23 @@
 
 ## [Unreleased]
 
+- feat(seeds): **批R15 GB 13788-2024 tech-req 面导入 31 行（挂账 33 RA-13788-1 收口，
+  2026-11-25）**——① tech-req +31：IP-0086/0087/0559 各 5（HIGH）+
+  IP-0150/0151 各 5（MED 列解码）+ IP-0100/0677 各 3（MED web 独证），grade
+  五牌号 CRB550/600H/650/800/800H，clause=表2。表2 力学矩阵 OCR 列错位互吞
+  （挂账 33）以 crb600h.com 表2 图片 + 3x 放大复核解码（语料五行交叉断言 +
+  图片逐格 + 前言变更清单三重验证）；松弛 ≤8/8/5（1000h，0.7Rm）与反复弯曲
+  ≥3/3/4（表头无量限词惯例归一，remark 明示）为语料零值面 web 独证人看闸。
+  ② 字典 +1：IP-0677 反复弯曲次数（次）——**初立 IP-0648 撞批F3（2026-11-21）
+  退役中间量码段 0648~0676（原义「空白滴定消耗体积」），人裁改号**；junction
+  +2（OBJ-SP01-P2×IP-0100 QUALIFIED、P2×IP-0677 QUALIFIED，remark 记批R15 人批）。
+  std-bind 零新增（20065 先例）；obj-std 零新增（13788 P2 挂链已在）。
+  ③ 灌库后 DB 探针抓出 IP-0100 三行 comparison 方向错（基座 ≥ 未覆盖，家族
+  245 条 ≤ 行先例全 ≤），种子修正 ≤ 并重浇。免批既裁：弯曲 180° D=3d 定性面
+  不导挂账续记（安定性合格型先例）。
+  同步清单：无（shared 单仓种子批，消费仓 seed 消费面随下次 gen-shared 自然刷新，
+  tech-req 行只增不改既有行——nextjs 护栏已随批更新 647/923/612 三钉）。
+
 - feat(tsp+schema+seeds): **calc/evaluate 业务查找式改形 + report_name_code 列退役
   （2026-11-24 人批，spec docs/superpowers/specs/2026-11-24-calc-evaluate-lookup-design.md）**——
   ① `CalcEvaluateRequest` 改形：`formula`/`techReq`/`resultNonNegative` 三请求键退役，
