@@ -566,5 +566,45 @@
     "inspection_standard_code": null,
     "created_at": "2026-11-26T00:00:00Z",
     "updated_at": "2026-11-26T00:00:00Z"
+  },
+  {
+    "inspection_parameter_code": "IP-0173",
+    "param_interface_code": "default",
+    "report_name_code": null,
+    "inspection_standard_code": null,
+    "created_at": "2026-11-26T00:00:00Z",
+    "updated_at": "2026-11-26T00:00:00Z"
+  },
+  {
+    "inspection_parameter_code": "IP-0174",
+    "param_interface_code": "default",
+    "report_name_code": null,
+    "inspection_standard_code": null,
+    "created_at": "2026-11-26T00:00:00Z",
+    "updated_at": "2026-11-26T00:00:00Z"
+  },
+  {
+    "inspection_parameter_code": "IP-0176",
+    "param_interface_code": "default",
+    "report_name_code": null,
+    "inspection_standard_code": null,
+    "created_at": "2026-11-26T00:00:00Z",
+    "updated_at": "2026-11-26T00:00:00Z"
+  },
+  {
+    "inspection_parameter_code": "IP-0442",
+    "param_interface_code": "default",
+    "report_name_code": null,
+    "inspection_standard_code": null,
+    "created_at": "2026-11-26T00:00:00Z",
+    "updated_at": "2026-11-26T00:00:00Z"
+  },
+  {
+    "inspection_parameter_code": "IP-0561",
+    "param_interface_code": "default",
+    "report_name_code": null,
+    "inspection_standard_code": null,
+    "created_at": "2026-11-26T00:00:00Z",
+    "updated_at": "2026-11-26T00:00:00Z"
   }
 ]

@@ -4,6 +4,16 @@
 
 ## [Unreleased]
 
+- fix(seeds): **批R22b 建设用砂报告参数面 4 参数 + JGJ 52 junction 1 参数挂卡
+  （2026-11-26 用户二报「余 4 参数未配置参数界面」；消费仓 nextjs 同批回放）**——
+  根因=报告名称预览取数走 report_name_parameters（≠ junction），批R22 只修了
+  14684 junction 面，RN-103-1 的 15 参数引用中 IP-0173 压碎值指标 / IP-0174
+  针片状颗粒含量 / IP-0442 亚甲蓝值 / IP-0561 石粉含量 无 link；IP-0176 碱活性
+  为 JGJ 52-2006 junction 同类缺口（预览不显），随批补齐。修复同形状零新卡：
+  5 参数→全局 default link，links 71→76。生成器幂等
+  （`_work/import-batch22b-links.py`，nextjs 仓）；DB 探针 76/15-15/17-17
+  全过（`_work/probe-batch22b.py`）。同步：nextjs（守卫扩面 + 红窗重取真断言红）。
+
 - fix(seeds): **批R22 建设用砂 13 参数挂卡 link（2026-11-26 用户报告 RN-103-1 13 参数缺参数界面；消费仓 lab-management-system-nextjs 同批回放）**——GB/T 14684-2022 junction 13 参数与 param_interface_links 完全脱节；修复走 2026-11-20 收敛批设计**零新卡**：12 单值参数→全局 default link + IP-0170 颗粒级配→复用现役 particle-gradation 卡（RN-103-1 作用域，IP-0577 同款），links 58→71。生成器幂等 append（`_work/import-batch22-links.py`，nextjs 仓），junction 护栏 `tests/seeds/sand-14684-interface-links.test.ts`（nextjs 仓）。
 
 - chore(seeds): **批R19 废止标准种子退役（2026-11-26 人裁指令：语料缺口 16 部中 8 部
