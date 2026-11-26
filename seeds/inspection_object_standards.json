@@ -248,14 +248,6 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
-    "inspection_standard_code": "JC/T 690-2008",
-    "role": "JUDGMENT",
-    "remark": null,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
     "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
     "inspection_standard_code": "GB 18173.4-2010",
     "role": "JUDGMENT",
@@ -304,25 +296,9 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
-    "inspection_standard_code": "GB/T 531.1-2008",
-    "role": "TESTING",
-    "remark": null,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
     "inspection_object_code": "OBJ-SP01-P10-防水涂料",
     "inspection_standard_code": "GB/T 16777-2008",
     "role": "TESTING",
-    "remark": null,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
-    "inspection_standard_code": "JC/T 2428-2017",
-    "role": "JUDGMENT",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
@@ -506,22 +482,6 @@
   {
     "inspection_object_code": "OBJ-SP01-P2",
     "inspection_standard_code": "JG/T 163-2013",
-    "role": "JUDGMENT",
-    "remark": null,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "inspection_object_code": "OBJ-SP01-P2",
-    "inspection_standard_code": "Q/ZTG 001-2025",
-    "role": "JUDGMENT",
-    "remark": null,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "inspection_object_code": "OBJ-SP01-P2",
-    "inspection_standard_code": "T/ZBTA 02-2024",
     "role": "JUDGMENT",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
@@ -753,14 +713,6 @@
   },
   {
     "inspection_object_code": "OBJ-SP01-P4",
-    "inspection_standard_code": "JC 943-2004",
-    "role": "JUDGMENT",
-    "remark": null,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "inspection_object_code": "OBJ-SP01-P4",
     "inspection_standard_code": "NY/T 671-2025",
     "role": "JUDGMENT",
     "remark": null,
@@ -771,14 +723,6 @@
     "inspection_object_code": "OBJ-SP01-P5",
     "inspection_standard_code": "GB 50119-2013",
     "role": "JUDGMENT",
-    "remark": null,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "inspection_object_code": "OBJ-SP01-P5",
-    "inspection_standard_code": "GBJ 82-85",
-    "role": "TESTING",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
@@ -970,14 +914,6 @@
   {
     "inspection_object_code": "OBJ-SP01-P7",
     "inspection_standard_code": "TB∕T 3275-2018",
-    "role": "JUDGMENT",
-    "remark": null,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "inspection_object_code": "OBJ-SP01-P8",
-    "inspection_standard_code": "DB33/T 1095 -2013",
     "role": "JUDGMENT",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",

@@ -696,14 +696,6 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "report_name_code": "RN-110-2",
-    "inspection_standard_code": "GB/T 531.1-2008",
-    "role": "TESTING",
-    "remark": null,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
     "report_name_code": "RN-110-3",
     "inspection_standard_code": "GB 50208-2011",
     "role": "JUDGMENT",
@@ -723,14 +715,6 @@
     "report_name_code": "RN-110-4",
     "inspection_standard_code": "GB/T 16777-2008",
     "role": "TESTING",
-    "remark": null,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "report_name_code": "RN-110-4",
-    "inspection_standard_code": "JC/T 2428-2017",
-    "role": "JUDGMENT",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"

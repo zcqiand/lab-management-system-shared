@@ -4,6 +4,21 @@
 
 ## [Unreleased]
 
+- chore(seeds): **批R19 废止标准种子退役（2026-11-26 人裁指令：语料缺口 16 部中 8 部
+  用户补给「重新导入」，其余 8 部废止「删除种子」）**——废止集 = DB33/T 1095-2013 /
+  GB/T 531.1-2008 / GBJ 82-85 / JC 943-2004 / JC/T 2428-2017 / JC/T 690-2008 /
+  Q/ZTG 001-2025 / T/ZBTA 02-2024，七表级联删除：inspection_standards 104→96、
+  inspection_object_standards 200→192（8 挂链行，含 GBJ 82-85@P5 TESTING 翻转链）、
+  inspection_standard_parameters 558→532（26 junction 行）、
+  inspection_report_name_standards 92→90、sample_receipts 210→175（35 演示行，嵌套
+  judgment_basis/testing_basis 深扫命中）、samples 210→175、test_records 150→120。
+  tech-req 643 / calc 90 / 参数字典 649 不动（IP 码共享字典，junction 删行不动字典）。
+  删除后审计：全种子面废止码残留 deep-scan=NONE + samples/test_records FK=NONE。
+  补给 8 部 master 行幸存；JG/T 494-2016 实测语料未落库（Weaviate 双集合零命中）
+  仍留缺口，其余 7 部语料实证在库（variants 单形）。
+  同步：nextjs（护栏改钉 ×4 + 快照重生成 + lab_dev/lab_test 重浇见其 CHANGELOG）；
+  contract-test 零改动（端点/DTO 零触碰）。
+
 - feat(seeds): **批R16 tech-req 11 行（GB/T 13545 - 2014 烧结多孔砖 ×4 + GB/T 26538-2011
   烧结保温砖 ×7；范围人裁 2026-11-26「11 行全导」）**——强度 9 行（IP-0055，
   grade=MU 键，comparison=≥ 平均值列，remark 携 fk/fmin 列挂账证据）+ 吸水率 2 行
