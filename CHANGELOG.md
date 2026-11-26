@@ -4,6 +4,16 @@
 
 ## [Unreleased]
 
+- feat(seeds): **批R16 tech-req 11 行（GB/T 13545 - 2014 烧结多孔砖 ×4 + GB/T 26538-2011
+  烧结保温砖 ×7；范围人裁 2026-11-26「11 行全导」）**——强度 9 行（IP-0055，
+  grade=MU 键，comparison=≥ 平均值列，remark 携 fk/fmin 列挂账证据）+ 吸水率 2 行
+  （IP-0059，spec=原料分类维 `NB,YB,MB` / `FB,YNB,QGB`，行2 原文 `<24.0` 归一 `≤`
+  + remark 记依据）。tech-req 632→643；在册码 spaced 形 `GB/T 13545 - 2014`
+  （inspection_standards 真源）。管线：nextjs 抽取端锚审计（表5 行锚含 markdown
+  管道符 det 框重建形）→ 机械门 dry-run 11 accepted / 0 rejected → `--write`。
+  同步：nextjs（护栏改钉随批 + lab_test 违纪律浇库清零见其 CHANGELOG）；
+  contract-test 零改动（端点/DTO 零触碰）。
+
 - feat(seeds): **碱含量直录批（2026-11-26 人批指令：用户报「碱含量调整：不使用
   formula 串=IP-0627 + 0.658 * IP-0626；不使用新增 IP-0627 与 IP-0626 的方式，
   而是直接在当前碱含量进行输入」）**——IP-0007 calc 行（OBJ-SP01-P1×
