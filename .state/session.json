@@ -1,14 +1,16 @@
 {
-  "current_task": "负值物理有效性守卫批收官（2026-11-24 人批② +①）",
+  "current_task": "B+C 批 C 侧收官（2026-11-25 人裁）：水泥试样补品种 model=P·O",
   "done": [
-    "tsp 契约加宽两处（CalcError.code += NEGATIVE_RESULT + CalcEvaluateRequest.resultNonNegative）commit 7046031",
-    "seeds 11 条 formula 行 conditions 翻面 cc052a5（探针 lab_test 11/11）",
-    "门 L0-L5 exit 0"
+    "seeds/samples.json 水泥试样 7 行 model P·O（GB 175 品种代号精确形）；commit 8453d7e 本地",
+    "seed:db 重浇落地（含 sso 镜像 14 行）；gate 全绿；live 验收三氧化硫卡 ≤3.5（P·O）+不合格真值"
   ],
-  "next": "无——批已收官；push 待用户指令",
-  "open_questions": [],
+  "next": "无——push 待用户指令",
+  "open_questions": [
+    "aspnetcore gen-shared 护栏拒刷面（R5 挂账延续）：patch-generated.py 人批后 marker 才能刷到 d3e9489"
+  ],
   "dont": [
-    "eq 行自动比对/expression 引擎（YAGNI 销案）",
-    "IP-0001 拆行归 JC/T 600 迁移批禁顺手做"
-  ]
+    "formula/techReq/resultNonNegative 三请求键已退役，勿在新代码引用",
+    "CalcSampleContext 第 4 键必须带引号 \"model\"（tsp 保留字），openapi 产物属性名仍是 model"
+  ],
+  "last_session_at": "2026-11-25"
 }

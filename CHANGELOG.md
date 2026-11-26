@@ -4,6 +4,8 @@
 
 ## [Unreleased]
 
+- fix(seeds): **批R22 建设用砂 13 参数挂卡 link（2026-11-26 用户报告 RN-103-1 13 参数缺参数界面；消费仓 lab-management-system-nextjs 同批回放）**——GB/T 14684-2022 junction 13 参数与 param_interface_links 完全脱节；修复走 2026-11-20 收敛批设计**零新卡**：12 单值参数→全局 default link + IP-0170 颗粒级配→复用现役 particle-gradation 卡（RN-103-1 作用域，IP-0577 同款），links 58→71。生成器幂等 append（`_work/import-batch22-links.py`，nextjs 仓），junction 护栏 `tests/seeds/sand-14684-interface-links.test.ts`（nextjs 仓）。
+
 - chore(seeds): **批R19 废止标准种子退役（2026-11-26 人裁指令：语料缺口 16 部中 8 部
   用户补给「重新导入」，其余 8 部废止「删除种子」）**——废止集 = DB33/T 1095-2013 /
   GB/T 531.1-2008 / GBJ 82-85 / JC 943-2004 / JC/T 2428-2017 / JC/T 690-2008 /
