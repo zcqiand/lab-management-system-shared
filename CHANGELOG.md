@@ -4,6 +4,17 @@
 
 ## [Unreleased]
 
+- fix(seeds): **批R24 全表面参数界面缺口 81 参数挂全局 default link（2026-11-26
+  用户三报「还有很多报告参数界面缺少，请补充」；消费仓 nextjs 同批回放）**——
+  缺口调研（预览归并口径逐 (rn,param) 对判定）：260 引用对中 111 对不可解析、
+  涉 81 参数（79 个完全无 link + IP-0577/IP-0226 仅有他报告 scoped link）。
+  修复同批R22/R22b 形状零新卡：81 参数→全局 default link（scoped 解析优先级
+  高，兜底不串卡），links 76→157，全表面 260/260 可解析。IP-0577 石子专用
+  筛孔级配卡（14685 筛孔矩阵按公称粒级分档）=新卡设计人批面，挂账另批——
+  现走 default 保录入可用。生成器幂等
+  （`_work/import-batch24-links.py`，nextjs 仓；clean 只清全局行防误清 scoped）；
+  DB 探针 157/260-260/81×default 全过（`_work/probe-batch24.py`）。
+  同步：nextjs（全表面护栏+连带测试三处修+徽标 UI 见其 CHANGELOG）。
 - fix(seeds): **批R22b 建设用砂报告参数面 4 参数 + JGJ 52 junction 1 参数挂卡
   （2026-11-26 用户二报「余 4 参数未配置参数界面」；消费仓 nextjs 同批回放）**——
   根因=报告名称预览取数走 report_name_parameters（≠ junction），批R22 只修了
