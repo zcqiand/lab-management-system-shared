@@ -4,6 +4,17 @@
 
 ## [Unreleased]
 
+- feat(seeds): **批R26 JGJ 107-2016 钢筋机械连接 tech-req 导面（批2 清单方式
+  现役首例 live 实跑）**——tech-req +6（IP-0154 残余变形 ×OBJ-SP01-P2 ×
+  Ⅰ/Ⅱ/Ⅲ级 × d≤32/d>32，表3.0.7：≤0.10/0.14/0.14 | 0.14/0.16/0.16 mm，
+  source_page 13）。OCR 表头粘连「IⅡ级|HI 级」按等级单调性（Ⅰ 最严）解码列序，
+  Ⅲ 列独立串自证与 Ⅱ 同值；锚唯一性借管道符绕表格行/注脚回显互重；
+  normalize「OCR 缺符归一 ≤」前 5 行（Ⅲ d>32 行原文显式 u)≤0.16 免）。Agt/
+  高应力/大变形/表3.0.5 四面定性不导（挂账 62/RA-107-1 续）。清单方式全程：
+  tech-req:extract→guard 生成→--write；护栏 R26-107-techreq.test.ts 9/9（rules
+  仓），counts 677→683。
+  同步清单：rules（管线修复+护栏+counts+CHANGELOG，同批）/ suite（HISTORY+gitlink）。
+
 - feat(seeds): **批R25 JG/T 494-2016 净化海砂 tech-req 导面（挂账 89 收口）**——
   tech-req +34（IP-0577 级配区间行 18 + 5.1 prose Ⅱ类 4.75mm≤0 + 表2 含泥量
   Ⅰ/Ⅱ+泥块Ⅰ + 表3 有机物 eq「合格」/云母 Ⅰ/Ⅱ/轻物质/硫化物/氯化物 Ⅰ/Ⅱ/
