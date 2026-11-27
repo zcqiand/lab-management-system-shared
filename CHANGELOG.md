@@ -4,6 +4,18 @@
 
 ## [Unreleased]
 
+- feat(seeds): **批R29 GB 8076-2008《混凝土外加剂》表2 匀质性指标 tech-req 导面
+  （挂账 90 半收口；表1 主限值矩阵人裁「语料补给重跑」挂账续）**——tech-req +8
+  （8×27=+216 行自洽）：IP-0004 氯离子/IP-0544 总碱量/IP-0563 含固量/IP-0156
+  含水率/IP-0074 密度/IP-0217 细度/IP-0562 pH值/IP-0215 硫酸钠 × OBJ-SP01-P6，
+  全部 value_type string + comparison eq + target 生产厂控制值相对段/范围语
+  （人工判面，1499.2/55030 文本 eq 先例族）。junction +5（P6×IP-0563/0156/0074/
+  0217/0562 手补，943→948）。表1 整面不导（13 列矩阵 OCR 列错散重超可证边界，
+  excluded 留痕挂账待人侧语料重入库）。OCR 归一：生产广→厂/士、土→±，依据入
+  normalize/remark。护栏 R29-8076-techreq.test.ts 11/11（rules 仓）先红 9 目击
+  后绿；counts 761/654/948。同步清单：rules（护栏+counts+rebar surface 钉数+
+  CHANGELOG，同批）/ suite（HISTORY 批R29 段 + gitlink）。
+
 - feat(seeds): **批R28 GB/T 51003-2014《矿物掺合料应用技术规范》掺合料族
   表4.1.1~4.1.8 八表 tech-req 导面（挂账 91 收口，2026-11-27 人批「8 表全导」）**——
   tech-req +61（61×27=+1647 行自洽）：粉煤灰（IP-0403 F/C 类 2 行）+ 粒化高炉
