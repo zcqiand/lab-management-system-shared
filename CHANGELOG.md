@@ -4,6 +4,18 @@
 
 ## [Unreleased]
 
+- feat(seeds): **批R32 JGJ 107-2016 表3.0.7 Agt/高应力/大变形导面批（批R26 翻案
+  三面；人批两答：表3.0.7 导面 + spec 维度堆叠全导）**——inspection_technical_
+  requirements +11（OBJ-SP01-P2：Agt IP-0151×3 Ⅰ/Ⅱ ≥6.0%、Ⅲ ≥3.0%；高应力
+  IP-0154×3 全等级 ≤0.3mm；大变形 IP-0154×5 u₄ 0.3/0.3/0.6 + u₈ 0.6/0.6，Ⅲ 级
+  无 u₈ 行；spec 维承载加载制度轴与批R26 d 档轴并存，用户明批）。值面真源=原版
+  PDF（rules `_work/r32-jgj107-2016.pdf` 印刷页5 视读快照）+语料碎片互证三重验证。
+  tech_req 总面 771→**782**（JGJ 107-2016 6→**17**）。验证链：rules seeds 459/459
+  → seed:db --reset 双库 + seed:check clean → DB 探针双库 17 行逐值全对 → 三门
+  exit 0。同步清单：rules（护栏 R32 生成件 + rebar 钉改 + counts 快照 + CHANGELOG）；
+  nextjs（counts 快照同步 + CHANGELOG）；suite（HISTORY 批R32 段 + 账 24/62/82 +
+  gitlink）。
+
 - feat(seeds): **批R31b JG/T 494-2016 检测依据面 10 参数卡面补卡（批R31 裁③挂账
   收口；人批两答：10 张全补 + IP-0179 本卡直采两密度）**——inspection_param_interfaces
   +10（sand-fines/clay-lump/soundness/apparent-density/bulk-density/void-ratio/
