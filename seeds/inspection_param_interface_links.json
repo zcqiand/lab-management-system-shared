@@ -1254,5 +1254,13 @@
     "inspection_standard_code": null,
     "created_at": "2026-11-26T00:00:00Z",
     "updated_at": "2026-11-26T00:00:00Z"
+  },
+  {
+    "inspection_parameter_code": "IP-0004",
+    "param_interface_code": "sea-sand-chloride",
+    "report_name_code": "RN-103-1",
+    "inspection_standard_code": null,
+    "created_at": "2026-11-27T00:00:00Z",
+    "updated_at": "2026-11-27T00:00:00Z"
   }
 ]

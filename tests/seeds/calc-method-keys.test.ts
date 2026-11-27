@@ -22,7 +22,8 @@ describe("inspection_calculation_methods 列退役不变式（report_name_code�
     // + IP-0549（GB/T 1345-2026）manual 四行 → 84→88
     // 2026-11-25 MgO 三参数三卡批（人批）：IP-0006 翻型 + IP-0678/0679 新行
     // → 88→90
-    expect(rows.length).toBe(90);
+    // 2026-11-27 批R31（JG/T 494-2016 引用展开 12 行，P3 细骨料，人批四答）→ 90→102
+    expect(rows.length).toBe(102);
     expect(rows.filter((r) => "report_name_code" in r)).toEqual([]);
   });
 });

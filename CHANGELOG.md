@@ -4,6 +4,23 @@
 
 ## [Unreleased]
 
+- feat(seeds): **批R31 JG/T 494-2016 检测依据面引用展开（账 96 收口批，人批
+  四答①②③④）**——inspection_calculation_methods +12 行（90→**102**，十二参数
+  formula 落 `testing_standard_code="JG/T 494-2016"` 名下，runtime selectCalcMethod
+  字面匹配命中；公式真源=GB/T 14684-2011 注日期冻结）；十二式含三处 OCR 缺体修补
+  （贝壳式(11)/表观密度式(15)/空隙率式(17)，人批「修补落行+remark 记依据」）+
+  坚固性 max(四粒级) 翻向（7.13.1.4.3 判定=max，式(13) 报告面进 remark）+
+  堆积密度 g/L≡kg/m³ 单位裁定（2022 现行式(18) 同形）；全行带
+  `{"resultNonNegative":true}` 旗标（非负不变式 calc-method-non-negative 兜）。
+  inspection_param_interfaces +1（sea-sand-chloride 卡 v1：式(1) computed 五采集
+  键 n/aVolume/bVolume/volumeRatio/g0）；inspection_param_interface_links +1
+  （IP-0004→sea-sand-chloride @ RN-103-1，IP-0577 双 link 先例）。护栏随批：
+  shared calc-method-keys.test.ts 90→102（红先目击）；rules R31-494-ref-expansion
+  五用例 + calc-method-formula/snapshot/flat-card 钉面 + nextjs 引擎镜像 max。
+  验证链：seed:db --reset 双库 + seed:check clean → DB 探针 12 行全对 → live
+  evaluate 探针 12/12 → 双门 exit 0。同步清单：rules（引擎 max + 护栏 + CHANGELOG）、
+  nextjs（引擎镜像 + 钉面）、suite（HISTORY + 双 gitlink）。
+
 - feat(seeds): **批R30 GB/T 51003-2014 遗留小项三项清偿（R28 挂账续；清单方式
   首次增量批实跑）**——tech-req +10（表4.1.7 沸石粉 8 + 表4.1.4 亚甲蓝值 1 +
   表4.1.5 碱度系数 1）：①沸石粉 4 参数×Ⅰ级/Ⅱ级 8 行（IP-0684 28天活性指数
