@@ -4,6 +4,17 @@
 
 ## [Unreleased]
 
+- feat(seeds): **批R33 calc 回补批·桶A 16 行（B1 审计收官前半；人批四裁）**——
+  inspection_calculation_methods 102→**118**：GB 1499.2-2024 ×6（P2 钢筋：重量
+  偏差/碳当量/相对肋面积/维氏硬度差/内径/肋间距）+ GB/T 51003-2014 ×8（P7 掺合料：
+  筛余×2/需水比 225 基准/亚甲蓝/含水率/碱含量 1.785 系数/碱硅比/铵值）+
+  GB/T 1596-2017 ×1（需水比 125 基准，与 51003 双行并存=IP-0004 先例）+
+  GB/T 18242-2025 ×1（P10 涂层厚度 avg 三试件）。姿态=手写种子+护栏（批R31 先例）；
+  formula 行 14 行带 resultNonNegative、差值 2 行人批豁免（NEGATIVE_FLAG_EXEMPT）。
+  随批：tests/seeds/calc-method-keys.test.ts 绝对计数 102→118。验证链：shared
+  种子组全绿 → 三门 exit 0。同步清单：rules（R33 护栏+随批改钉+CHANGELOG）；
+  nextjs（引擎 avg+counts 快照+CHANGELOG）；suite（HISTORY 批R33 段+gitlink）。
+
 - feat(seeds): **批R32 JGJ 107-2016 表3.0.7 Agt/高应力/大变形导面批（批R26 翻案
   三面；人批两答：表3.0.7 导面 + spec 维度堆叠全导）**——inspection_technical_
   requirements +11（OBJ-SP01-P2：Agt IP-0151×3 Ⅰ/Ⅱ ≥6.0%、Ⅲ ≥3.0%；高应力
