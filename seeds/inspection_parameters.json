@@ -8502,5 +8502,18 @@
     "sort_order": 684,
     "created_at": "2026-11-27T00:00:00Z",
     "updated_at": "2026-11-27T00:00:00Z"
+  },
+  {
+    "code": "IP-0685",
+    "name": "吸铵值",
+    "raw_name": "吸铵值",
+    "canonical_name": "吸铵值",
+    "method_text": "见对应标准条款",
+    "aliases": [],
+    "unit": "mmol/100g",
+    "source_type": "official",
+    "sort_order": 685,
+    "created_at": "2026-11-27T00:00:00Z",
+    "updated_at": "2026-11-27T00:00:00Z"
   }
 ]
