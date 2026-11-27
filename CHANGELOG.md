@@ -4,6 +4,23 @@
 
 ## [Unreleased]
 
+- feat(seeds): **批R27 GB 55030-2022 表4.2.3 明挖法防水混凝土最低抗渗等级
+  tech-req 导面（挂账 93 收口，2026-11-27 人批「导一行族」）**——tech-req +9
+  （IP-0190 抗渗性能 ×OBJ-SP01-P5 ×一级/二级/三级 ×市政工程现浇混凝土结构/
+  建筑工程现浇混凝土结构/装配式衬砌，P8/P8/P10 | P6/P8/P10 | P6/P6/P8，
+  clause 表4.2.3 source_page 20；value_type string + comparison eq + target P
+  级——「最低抗渗等级 P8」等级值本身为要求，GB 1499.2「D=5d」文本 eq 先例族；
+  禁 P→MPa 换算建模，本标原文无 MPa 值）。同格多列值拆行共享行锚（三行锚
+  全语料 grep=1），列归属由列头原读「市政|建筑|装配式」进 remark；
+  「实测须不低于表中 P 级，GB/T 50082 逐级加压法判定」逐行记 remark。
+  表4.2.4 设防措施/表4.3.1 防水做法两类矩阵面维持批R21 定性不导。
+  junction +1（OBJ-SP01-P5×IP-0190，50082 P 级 grade 键先例，历史缺挂随批补）
+  + JUDGMENT link +1（OBJ-SP01-P5×GB 55030-2022，判读链随批补）= 行数自洽
+  +243（9×27）。护栏 R27-55030-techreq.test.ts 12/12（rules 仓）先红后绿；
+  judgment-link-snapshot 锚 102→103 对 + total 192→193；counts 683→692/
+  930→931。同步清单：rules（护栏+锚面+counts+两 surface 钉数+CHANGELOG，
+  同批）/ suite（HISTORY 批R27 段 + gitlink）。
+
 - feat(seeds): **批R26 JGJ 107-2016 钢筋机械连接 tech-req 导面（批2 清单方式
   现役首例 live 实跑）**——tech-req +6（IP-0154 残余变形 ×OBJ-SP01-P2 ×
   Ⅰ/Ⅱ/Ⅲ级 × d≤32/d>32，表3.0.7：≤0.10/0.14/0.14 | 0.14/0.16/0.16 mm，
