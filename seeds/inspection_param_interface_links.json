@@ -1262,5 +1262,85 @@
     "inspection_standard_code": null,
     "created_at": "2026-11-27T00:00:00Z",
     "updated_at": "2026-11-27T00:00:00Z"
+  },
+  {
+    "inspection_parameter_code": "IP-0171",
+    "param_interface_code": "sand-fines",
+    "report_name_code": "RN-103-1",
+    "inspection_standard_code": null,
+    "created_at": "2026-11-27T00:00:00Z",
+    "updated_at": "2026-11-27T00:00:00Z"
+  },
+  {
+    "inspection_parameter_code": "IP-0172",
+    "param_interface_code": "sand-clay-lump",
+    "report_name_code": "RN-103-1",
+    "inspection_standard_code": null,
+    "created_at": "2026-11-27T00:00:00Z",
+    "updated_at": "2026-11-27T00:00:00Z"
+  },
+  {
+    "inspection_parameter_code": "IP-0175",
+    "param_interface_code": "sand-soundness",
+    "report_name_code": "RN-103-1",
+    "inspection_standard_code": null,
+    "created_at": "2026-11-27T00:00:00Z",
+    "updated_at": "2026-11-27T00:00:00Z"
+  },
+  {
+    "inspection_parameter_code": "IP-0177",
+    "param_interface_code": "sand-apparent-density",
+    "report_name_code": "RN-103-1",
+    "inspection_standard_code": null,
+    "created_at": "2026-11-27T00:00:00Z",
+    "updated_at": "2026-11-27T00:00:00Z"
+  },
+  {
+    "inspection_parameter_code": "IP-0178",
+    "param_interface_code": "sand-bulk-density",
+    "report_name_code": "RN-103-1",
+    "inspection_standard_code": null,
+    "created_at": "2026-11-27T00:00:00Z",
+    "updated_at": "2026-11-27T00:00:00Z"
+  },
+  {
+    "inspection_parameter_code": "IP-0179",
+    "param_interface_code": "sand-void-ratio",
+    "report_name_code": "RN-103-1",
+    "inspection_standard_code": null,
+    "created_at": "2026-11-27T00:00:00Z",
+    "updated_at": "2026-11-27T00:00:00Z"
+  },
+  {
+    "inspection_parameter_code": "IP-0182",
+    "param_interface_code": "sand-sulfate",
+    "report_name_code": "RN-103-1",
+    "inspection_standard_code": null,
+    "created_at": "2026-11-27T00:00:00Z",
+    "updated_at": "2026-11-27T00:00:00Z"
+  },
+  {
+    "inspection_parameter_code": "IP-0183",
+    "param_interface_code": "sand-light-matter",
+    "report_name_code": "RN-103-1",
+    "inspection_standard_code": null,
+    "created_at": "2026-11-27T00:00:00Z",
+    "updated_at": "2026-11-27T00:00:00Z"
+  },
+  {
+    "inspection_parameter_code": "IP-0185",
+    "param_interface_code": "sand-shell",
+    "report_name_code": "RN-103-1",
+    "inspection_standard_code": null,
+    "created_at": "2026-11-27T00:00:00Z",
+    "updated_at": "2026-11-27T00:00:00Z"
+  },
+  {
+    "inspection_parameter_code": "IP-0680",
+    "param_interface_code": "sand-mica",
+    "report_name_code": "RN-103-1",
+    "inspection_standard_code": null,
+    "created_at": "2026-11-27T00:00:00Z",
+    "updated_at": "2026-11-27T00:00:00Z"
   }
 ]

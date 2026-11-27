@@ -4,6 +4,22 @@
 
 ## [Unreleased]
 
+- feat(seeds): **批R31b JG/T 494-2016 检测依据面 10 参数卡面补卡（批R31 裁③挂账
+  收口；人批两答：10 张全补 + IP-0179 本卡直采两密度）**——inspection_param_interfaces
+  +10（sand-fines/clay-lump/soundness/apparent-density/bulk-density/void-ratio/
+  sulfate/light-matter/shell/mica 卡 v1，F3 形状=单 table + computed total，采集
+  列=公式键集，sea-sand-chloride R31 先例；IP-0179 两输入=堆积/表观密度直采，人批
+  裁②）；inspection_param_interface_links +10（RN-103-1 作用域）。44→**54** 卡、
+  158→**168** link。**Ruling（裁④翻案，已记录）**：default link 保留不摘——现行
+  resolver scoped-priority 三层（std→report→generic，ADR-0056）下专属 link 恒优先
+  （F2 pool[0] 遮蔽机理已不存在），摘除=批R22「报告参数面兜底缺口」回归
+  （RN-103-2/3/4/5/108-1 五报告失去 default 卡）；落盘前 coverage 护栏 25 命中
+  全红目击后裁定。护栏随批：rules sand-494-card-batch 五用例（新）+
+  sand-14684-interface-links 12 单值钉面翻 8 参数双条 + report-name-interface-
+  coverage 恢复绿。验证链：三仓测试全绿 → seed:db --reset 双库 + seed:check clean
+  → DB 探针 10 卡/10 link/8 参数双条全对 → live evaluate 12/12 → 三门 exit 0。
+  同步清单：rules（护栏 + CHANGELOG）、suite（HISTORY 批R31b 段）。
+
 - feat(seeds): **批R31 JG/T 494-2016 检测依据面引用展开（账 96 收口批，人批
   四答①②③④）**——inspection_calculation_methods +12 行（90→**102**，十二参数
   formula 落 `testing_standard_code="JG/T 494-2016"` 名下，runtime selectCalcMethod

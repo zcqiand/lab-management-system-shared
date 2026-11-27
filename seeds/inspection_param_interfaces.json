@@ -2446,5 +2446,599 @@
     },
     "created_at": "2026-11-27T00:00:00Z",
     "updated_at": "2026-11-27T00:00:00Z"
+  },
+  {
+    "code": "sand-fines",
+    "name": "砂含泥量计算卡",
+    "description": "砂含泥量计算卡 v1（批R31b 2026-11-27）——JG/T 494-2016 6.4 式(2) formula 面型。采集 input + 结果列 computed formula（只读自动算），link 作用域 RN-103-1（海砂检测报告）；公式数值面归批R31 护栏分管。",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "sand-finesTable",
+          "type": "table",
+          "label": "砂含泥量测定",
+          "rows": 1,
+          "columns": [
+            {
+              "field": "req",
+              "label": "技术要求",
+              "mode": "req_select"
+            },
+            {
+              "field": "gBefore",
+              "label": "试验前烘干试样质量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "gAfter",
+              "label": "试验后烘干试样质量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "total",
+              "label": "结果值",
+              "mode": "computed",
+              "algorithm": "formula"
+            }
+          ],
+          "showLabel": false
+        }
+      ],
+      "computed": [
+        {
+          "field": "total",
+          "algorithm": "formula",
+          "from": [
+            "gBefore",
+            "gAfter"
+          ],
+          "label": "含泥量 ωc (%)"
+        }
+      ],
+      "params": {}
+    },
+    "created_at": "2026-11-27T00:00:00Z",
+    "updated_at": "2026-11-27T00:00:00Z"
+  },
+  {
+    "code": "sand-clay-lump",
+    "name": "砂泥块含量计算卡",
+    "description": "砂泥块含量计算卡 v1（批R31b 2026-11-27）——JG/T 494-2016 6.5 式(3) formula 面型。采集 input + 结果列 computed formula（只读自动算），link 作用域 RN-103-1（海砂检测报告）；公式数值面归批R31 护栏分管。",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "sand-clay-lumpTable",
+          "type": "table",
+          "label": "砂泥块含量测定",
+          "rows": 1,
+          "columns": [
+            {
+              "field": "req",
+              "label": "技术要求",
+              "mode": "req_select"
+            },
+            {
+              "field": "sieveRetainMass",
+              "label": "1.18mm 筛筛余试样质量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "gAfter",
+              "label": "试验后烘干试样质量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "total",
+              "label": "结果值",
+              "mode": "computed",
+              "algorithm": "formula"
+            }
+          ],
+          "showLabel": false
+        }
+      ],
+      "computed": [
+        {
+          "field": "total",
+          "algorithm": "formula",
+          "from": [
+            "sieveRetainMass",
+            "gAfter"
+          ],
+          "label": "泥块含量 ωc,L (%)"
+        }
+      ],
+      "params": {}
+    },
+    "created_at": "2026-11-27T00:00:00Z",
+    "updated_at": "2026-11-27T00:00:00Z"
+  },
+  {
+    "code": "sand-soundness",
+    "name": "砂坚固性计算卡",
+    "description": "砂坚固性计算卡 v1（批R31b 2026-11-27）——JG/T 494-2016 7.13 式(12)(13) formula 面型（max 翻向+g/L≡kg/m³ 单位裁定）。采集 input + 结果列 computed formula（只读自动算），link 作用域 RN-103-1（海砂检测报告）；公式数值面归批R31 护栏分管。",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "sand-soundnessTable",
+          "type": "table",
+          "label": "砂坚固性测定",
+          "rows": 1,
+          "columns": [
+            {
+              "field": "req",
+              "label": "技术要求",
+              "mode": "req_select"
+            },
+            {
+              "field": "g1",
+              "label": "粒级1 试验前试样质量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "g2",
+              "label": "粒级2 试验前试样质量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "g3",
+              "label": "粒级3 试验前试样质量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "g4",
+              "label": "粒级4 试验前试样质量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "g1s",
+              "label": "粒级1 试验后筛余量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "g2s",
+              "label": "粒级2 试验后筛余量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "g3s",
+              "label": "粒级3 试验后筛余量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "g4s",
+              "label": "粒级4 试验后筛余量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "total",
+              "label": "结果值",
+              "mode": "computed",
+              "algorithm": "formula"
+            }
+          ],
+          "showLabel": false
+        }
+      ],
+      "computed": [
+        {
+          "field": "total",
+          "algorithm": "formula",
+          "from": [
+            "g1",
+            "g2",
+            "g3",
+            "g4",
+            "g1s",
+            "g2s",
+            "g3s",
+            "g4s"
+          ],
+          "label": "坚固性指标 δf (%)"
+        }
+      ],
+      "params": {}
+    },
+    "created_at": "2026-11-27T00:00:00Z",
+    "updated_at": "2026-11-27T00:00:00Z"
+  },
+  {
+    "code": "sand-apparent-density",
+    "name": "砂表观密度计算卡",
+    "description": "砂表观密度计算卡 v1（批R31b 2026-11-27）——JG/T 494-2016 6.11 式(5) formula 面型。采集 input + 结果列 computed formula（只读自动算），link 作用域 RN-103-1（海砂检测报告）；公式数值面归批R31 护栏分管。",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "sand-apparent-densityTable",
+          "type": "table",
+          "label": "砂表观密度测定",
+          "rows": 1,
+          "columns": [
+            {
+              "field": "req",
+              "label": "技术要求",
+              "mode": "req_select"
+            },
+            {
+              "field": "m0",
+              "label": "烘干试样质量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "m1",
+              "label": "试样+水+容量瓶总质量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "m2",
+              "label": "水+容量瓶总质量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "total",
+              "label": "结果值",
+              "mode": "computed",
+              "algorithm": "formula"
+            }
+          ],
+          "showLabel": false
+        }
+      ],
+      "computed": [
+        {
+          "field": "total",
+          "algorithm": "formula",
+          "from": [
+            "m0",
+            "m1",
+            "m2"
+          ],
+          "label": "表观密度 ρ0 (kg/m³)"
+        }
+      ],
+      "params": {}
+    },
+    "created_at": "2026-11-27T00:00:00Z",
+    "updated_at": "2026-11-27T00:00:00Z"
+  },
+  {
+    "code": "sand-bulk-density",
+    "name": "砂堆积密度计算卡",
+    "description": "砂堆积密度计算卡 v1（批R31b 2026-11-27）——JG/T 494-2016 6.12 式(6) formula 面型。采集 input + 结果列 computed formula（只读自动算），link 作用域 RN-103-1（海砂检测报告）；公式数值面归批R31 护栏分管。",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "sand-bulk-densityTable",
+          "type": "table",
+          "label": "砂堆积密度测定",
+          "rows": 1,
+          "columns": [
+            {
+              "field": "req",
+              "label": "技术要求",
+              "mode": "req_select"
+            },
+            {
+              "field": "totalMass",
+              "label": "容量筒和试样总质量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "cylinderMass",
+              "label": "容量筒质量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "cylinderVolume",
+              "label": "容量筒容积 (L)",
+              "mode": "input"
+            },
+            {
+              "field": "total",
+              "label": "结果值",
+              "mode": "computed",
+              "algorithm": "formula"
+            }
+          ],
+          "showLabel": false
+        }
+      ],
+      "computed": [
+        {
+          "field": "total",
+          "algorithm": "formula",
+          "from": [
+            "totalMass",
+            "cylinderMass",
+            "cylinderVolume"
+          ],
+          "label": "堆积密度 ρ1 (kg/m³)"
+        }
+      ],
+      "params": {}
+    },
+    "created_at": "2026-11-27T00:00:00Z",
+    "updated_at": "2026-11-27T00:00:00Z"
+  },
+  {
+    "code": "sand-void-ratio",
+    "name": "砂空隙率计算卡",
+    "description": "砂空隙率计算卡 v1（批R31b 2026-11-27）——JG/T 494-2016 6.13 式(7) formula 面型；人批裁②：两密度本卡直采（两次平均后值）。采集 input + 结果列 computed formula（只读自动算），link 作用域 RN-103-1（海砂检测报告）；公式数值面归批R31 护栏分管。人批裁②：堆积/表观密度本卡直采（两次平均后值人工录入）。",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "sand-void-ratioTable",
+          "type": "table",
+          "label": "砂空隙率测定",
+          "rows": 1,
+          "columns": [
+            {
+              "field": "req",
+              "label": "技术要求",
+              "mode": "req_select"
+            },
+            {
+              "field": "bulkDensity",
+              "label": "堆积密度 (kg/m³)",
+              "mode": "input"
+            },
+            {
+              "field": "apparentDensity",
+              "label": "表观密度 (kg/m³)",
+              "mode": "input"
+            },
+            {
+              "field": "total",
+              "label": "结果值",
+              "mode": "computed",
+              "algorithm": "formula"
+            }
+          ],
+          "showLabel": false
+        }
+      ],
+      "computed": [
+        {
+          "field": "total",
+          "algorithm": "formula",
+          "from": [
+            "bulkDensity",
+            "apparentDensity"
+          ],
+          "label": "空隙率 ν (%)"
+        }
+      ],
+      "params": {}
+    },
+    "created_at": "2026-11-27T00:00:00Z",
+    "updated_at": "2026-11-27T00:00:00Z"
+  },
+  {
+    "code": "sand-sulfate",
+    "name": "砂硫酸盐硫化物计算卡",
+    "description": "砂硫酸盐硫化物计算卡 v1（批R31b 2026-11-27）——JG/T 494-2016 6.18 式(9) formula 面型（0.343=SO3 换算系数）。采集 input + 结果列 computed formula（只读自动算），link 作用域 RN-103-1（海砂检测报告）；公式数值面归批R31 护栏分管。",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "sand-sulfateTable",
+          "type": "table",
+          "label": "砂硫酸盐硫化物测定",
+          "rows": 1,
+          "columns": [
+            {
+              "field": "req",
+              "label": "技术要求",
+              "mode": "req_select"
+            },
+            {
+              "field": "precipMass",
+              "label": "灼烧后沉淀物质量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "powderMass",
+              "label": "粉磨试样质量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "total",
+              "label": "结果值",
+              "mode": "computed",
+              "algorithm": "formula"
+            }
+          ],
+          "showLabel": false
+        }
+      ],
+      "computed": [
+        {
+          "field": "total",
+          "algorithm": "formula",
+          "from": [
+            "precipMass",
+            "powderMass"
+          ],
+          "label": "硫酸盐硫化物含量 ωso3 (%)"
+        }
+      ],
+      "params": {}
+    },
+    "created_at": "2026-11-27T00:00:00Z",
+    "updated_at": "2026-11-27T00:00:00Z"
+  },
+  {
+    "code": "sand-light-matter",
+    "name": "砂轻物质计算卡",
+    "description": "砂轻物质计算卡 v1（批R31b 2026-11-27）——JG/T 494-2016 6.17 式(8) formula 面型。采集 input + 结果列 computed formula（只读自动算），link 作用域 RN-103-1（海砂检测报告）；公式数值面归批R31 护栏分管。",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "sand-light-matterTable",
+          "type": "table",
+          "label": "砂轻物质测定",
+          "rows": 1,
+          "columns": [
+            {
+              "field": "req",
+              "label": "技术要求",
+              "mode": "req_select"
+            },
+            {
+              "field": "sampleMass",
+              "label": "300μm~4.75mm 颗粒质量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "beakerWithLight",
+              "label": "轻物质+烧杯总质量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "beakerTare",
+              "label": "烧杯质量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "total",
+              "label": "结果值",
+              "mode": "computed",
+              "algorithm": "formula"
+            }
+          ],
+          "showLabel": false
+        }
+      ],
+      "computed": [
+        {
+          "field": "total",
+          "algorithm": "formula",
+          "from": [
+            "sampleMass",
+            "beakerWithLight",
+            "beakerTare"
+          ],
+          "label": "轻物质含量 ωql (%)"
+        }
+      ],
+      "params": {}
+    },
+    "created_at": "2026-11-27T00:00:00Z",
+    "updated_at": "2026-11-27T00:00:00Z"
+  },
+  {
+    "code": "sand-shell",
+    "name": "砂贝壳含量计算卡",
+    "description": "砂贝壳含量计算卡 v1（批R31b 2026-11-27）——JG/T 494-2016 6.22 式(11) formula 面型。采集 input + 结果列 computed formula（只读自动算），link 作用域 RN-103-1（海砂检测报告）；公式数值面归批R31 护栏分管。",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "sand-shellTable",
+          "type": "table",
+          "label": "砂贝壳含量测定",
+          "rows": 1,
+          "columns": [
+            {
+              "field": "req",
+              "label": "技术要求",
+              "mode": "req_select"
+            },
+            {
+              "field": "shellMass",
+              "label": "贝壳质量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "sampleMass",
+              "label": "试样质量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "total",
+              "label": "结果值",
+              "mode": "computed",
+              "algorithm": "formula"
+            }
+          ],
+          "showLabel": false
+        }
+      ],
+      "computed": [
+        {
+          "field": "total",
+          "algorithm": "formula",
+          "from": [
+            "shellMass",
+            "sampleMass"
+          ],
+          "label": "贝壳含量 ωb (%)"
+        }
+      ],
+      "params": {}
+    },
+    "created_at": "2026-11-27T00:00:00Z",
+    "updated_at": "2026-11-27T00:00:00Z"
+  },
+  {
+    "code": "sand-mica",
+    "name": "砂云母含量计算卡",
+    "description": "砂云母含量计算卡 v1（批R31b 2026-11-27）——JG/T 494-2016 6.16 式 formula 面型。采集 input + 结果列 computed formula（只读自动算），link 作用域 RN-103-1（海砂检测报告）；公式数值面归批R31 护栏分管。",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "sand-micaTable",
+          "type": "table",
+          "label": "砂云母含量测定",
+          "rows": 1,
+          "columns": [
+            {
+              "field": "req",
+              "label": "技术要求",
+              "mode": "req_select"
+            },
+            {
+              "field": "micaMass",
+              "label": "云母质量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "sampleMass",
+              "label": "300μm~4.75mm 颗粒质量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "total",
+              "label": "结果值",
+              "mode": "computed",
+              "algorithm": "formula"
+            }
+          ],
+          "showLabel": false
+        }
+      ],
+      "computed": [
+        {
+          "field": "total",
+          "algorithm": "formula",
+          "from": [
+            "micaMass",
+            "sampleMass"
+          ],
+          "label": "云母含量 ωm (%)"
+        }
+      ],
+      "params": {}
+    },
+    "created_at": "2026-11-27T00:00:00Z",
+    "updated_at": "2026-11-27T00:00:00Z"
   }
 ]
