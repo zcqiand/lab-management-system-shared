@@ -1087,5 +1087,16 @@
     "sort_order": 150,
     "created_at": "2026-11-28T00:00:00Z",
     "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "code": "GB/T 19250-2013",
+    "name": "聚氨酯防水涂料",
+    "version": "2013",
+    "status": "active",
+    "source_document_id": null,
+    "source_hash": null,
+    "sort_order": 151,
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
   }
 ]

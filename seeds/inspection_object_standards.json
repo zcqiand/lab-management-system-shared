@@ -1574,5 +1574,13 @@
     "remark": "批R34 批3 2026-11-28 人裁①：防水剂（代号 A）绑「防水密封材料及其他防水材料」（「其他」兜底，零树变更）",
     "created_at": "2026-11-28T00:00:00Z",
     "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_standard_code": "GB/T 19250-2013",
+    "role": "JUDGMENT",
+    "remark": "批R34 批4 2026-11-28 人裁①：聚氨酯防水涂料绑防水涂料对象（零树变更）",
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
   }
 ]

@@ -4,6 +4,27 @@
 
 ## [Unreleased]
 
+- feat(seeds): **批R34 防水族批4 GB/T 19250-2013（聚氨酯防水涂料）种子五件**——
+  inspection_standards 99→**100**（GB/T 19250-2013 聚氨酯防水涂料
+  sort_order=151）/ inspection_object_standards 197→**198**（JUDGMENT ×1：
+  防水涂料 × 19250，人裁①零树变更）/ inspection_parameters 675→**687**
+  （新码 IP-0706 实干时间 h、IP-0707 流平性、IP-0708 加热伸缩率 %、IP-0709
+  酸处理拉伸强度保持率 %、IP-0710 挥发性有机化合物（VOC）含量 g/L、IP-0711
+  甲苯+乙苯+二甲苯含量 g/kg、IP-0712 苯酚 mg/kg、IP-0713 蒽 mg/kg、IP-0714
+  萘 mg/kg、IP-0715 可溶性重金属 mg/kg、IP-0716 耐冲击性 kg·m、IP-0717 接缝
+  动态变形能力，表行名原文命名）/ inspection_object_parameters 985→**1007**
+  （P10 junction +22：REBIND 15+NEW 12，skip 5 已绑 → 涂料 23→45，QUALIFIED）/
+  inspection_technical_requirements 882→**940**（58 行：表1 基本性能 19+处理轴
+  四组 20+燃烧性能 1+表2 可选性能 3+表3 有害物质限量 15，A类/B类→grade 轴，
+  真源=rules 仓 tech-req:extract manifest，详见 rules CHANGELOG 批R34批4 段）。
+  手写种子面 append-only（`_work/r34b4-seed-faces.py`，幂等跑两遍验证）；人裁
+  四答在案（对象映射零树变更/表1+2+3 一起/三值塌缩行判读全导/A/B类 grade 轴）；
+  挂账：硬度行/游离 TDI 值缺失/「无裂纹及变形」×2 三义歧/拉伸强度Ⅱ型 2.00 疑位
+  等原版 PDF。验证链：rules seeds 636/636 → seed:db --reset + seed:check clean
+  → DB 探针 58 行逐值全对 → 三门 exit 0。同步清单：rules（manifest/护栏
+  +随批改钉六钉+CHANGELOG）；nextjs（counts 快照字节拷贝+cement-176 687
+  +CHANGELOG）；suite（HISTORY 批R34 段补批4+gitlink）。
+
 - feat(seeds): **批R34 防水族批3 GB 18445-2012（水泥基渗透结晶型防水材料）种子五件**——
   inspection_standards 98→**99**（GB 18445-2012 sort_order=150）/ inspection_
   object_standards 195→**197**（JUDGMENT ×2：涂料 × 18445 + 密封材料「其他」兜底
