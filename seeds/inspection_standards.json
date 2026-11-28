@@ -1076,5 +1076,16 @@
     "sort_order": 149,
     "created_at": "2026-11-28T00:00:00Z",
     "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "code": "GB 18445-2012",
+    "name": "水泥基渗透结晶型防水材料",
+    "version": "2012",
+    "status": "active",
+    "source_document_id": null,
+    "source_hash": null,
+    "sort_order": 150,
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
   }
 ]

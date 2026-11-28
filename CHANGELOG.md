@@ -4,6 +4,26 @@
 
 ## [Unreleased]
 
+- feat(seeds): **批R34 防水族批3 GB 18445-2012（水泥基渗透结晶型防水材料）种子五件**——
+  inspection_standards 98→**99**（GB 18445-2012 sort_order=150）/ inspection_
+  object_standards 195→**197**（JUDGMENT ×2：涂料 × 18445 + 密封材料「其他」兜底
+  × 18445，2026-11-28 人裁①零树变更）/ inspection_parameters 668→**675**
+  （新码 IP-0699 湿基面粘结强度 MPa、IP-0700 抗渗压力比 %、IP-0701 第二次抗渗
+  压力 MPa、IP-0702 第二次抗渗压力比 %、IP-0703 施工性、IP-0704 7d 抗压强度比 %、
+  IP-0705 28d 抗压强度比 %，表行名原文命名；IP-0704/0705 两码制=2026-11-15 龄期
+  规则，IP-0209 age-neutral 留用）/ inspection_object_parameters 966→**985**
+  （P10 junction +19：涂料 14→23（在册补绑 5+新码 4）+ 密封材料 34→44（在册补绑
+  6+新码 4），QUALIFIED，source_page=5/6）/ inspection_technical_requirements
+  859→**882**（23 行：表1 涂料 13 + 表2 防水剂 10，真源=rules 仓 tech-req:extract
+  双 manifest，详见 rules CHANGELOG 批R34批3 段）。手写种子面 append-only
+  （`_work/r34b3-seed-faces.py`，幂等 skip）；人裁四答在案（对象映射/表1+表2
+  一起/实测值×7 不导+「—」不考核/五码全立）；挂账：表1 细度值缺失/表2 细度·
+  减水率「—」/终凝差缺失/总碱量+实测值×7 等原版 PDF。验证链：rules seeds
+  575/575 → seed:db --reset + seed:check clean → DB 探针 23 行逐值全对 →
+  三门 exit 0。同步清单：rules（manifest/护栏+随批改钉五钉+CHANGELOG）；
+  nextjs（counts 快照字节拷贝+cement-176 675+CHANGELOG）；suite（HISTORY
+  批R34 段补批3+gitlink）。
+
 - feat(seeds): **批R34 防水族批2 GB 18173.1-2012（高分子防水材料 第1部分：片材）种子五件**——
   inspection_standards 97→**98**（GB 18173.1-2012 sort_order=149）/ inspection_
   object_standards 194→**195**（OBJ-SP01-P10-防水卷材 × GB 18173.1-2012

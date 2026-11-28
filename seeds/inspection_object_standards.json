@@ -1558,5 +1558,21 @@
     "remark": "批R34 批2 2026-11-28 人裁：片材（复合片/自粘片等）绑卷材对象，片材形态入行 remark",
     "created_at": "2026-11-28T00:00:00Z",
     "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_standard_code": "GB 18445-2012",
+    "role": "JUDGMENT",
+    "remark": "批R34 批3 2026-11-28 人裁①：防水涂料（代号 C）绑涂料对象",
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_standard_code": "GB 18445-2012",
+    "role": "JUDGMENT",
+    "remark": "批R34 批3 2026-11-28 人裁①：防水剂（代号 A）绑「防水密封材料及其他防水材料」（「其他」兜底，零树变更）",
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
   }
 ]

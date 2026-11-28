@@ -8692,5 +8692,176 @@
     "remark": "批R34 批2 2026-11-28 立码+绑定：GB 18173.1-2012 表5/表6（浸水168h 后的剥离强度保持率）",
     "created_at": "2026-11-28T00:00:00Z",
     "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_parameter_code": "IP-0004",
+    "qualification_level": "QUALIFIED",
+    "source_page": 5,
+    "remark": "批R34 批3 2026-11-28 绑定：GB 18445-2012（氯离子含量）",
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_parameter_code": "IP-0065",
+    "qualification_level": "QUALIFIED",
+    "source_page": 5,
+    "remark": "批R34 批3 2026-11-28 绑定：GB 18445-2012（外观质量）",
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_parameter_code": "IP-0156",
+    "qualification_level": "QUALIFIED",
+    "source_page": 5,
+    "remark": "批R34 批3 2026-11-28 绑定：GB 18445-2012（含水率）",
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_parameter_code": "IP-0557",
+    "qualification_level": "QUALIFIED",
+    "source_page": 5,
+    "remark": "批R34 批3 2026-11-28 绑定：GB 18445-2012（28 天抗折强度）",
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_parameter_code": "IP-0558",
+    "qualification_level": "QUALIFIED",
+    "source_page": 5,
+    "remark": "批R34 批3 2026-11-28 绑定：GB 18445-2012（28 天抗压强度）",
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_parameter_code": "IP-0699",
+    "qualification_level": "QUALIFIED",
+    "source_page": 5,
+    "remark": "批R34 批3 2026-11-28 绑定：GB 18445-2012（湿基面粘结强度）",
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_parameter_code": "IP-0700",
+    "qualification_level": "QUALIFIED",
+    "source_page": 5,
+    "remark": "批R34 批3 2026-11-28 绑定：GB 18445-2012（抗渗压力比）",
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_parameter_code": "IP-0701",
+    "qualification_level": "QUALIFIED",
+    "source_page": 5,
+    "remark": "批R34 批3 2026-11-28 绑定：GB 18445-2012（第二次抗渗压力）",
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_parameter_code": "IP-0703",
+    "qualification_level": "QUALIFIED",
+    "source_page": 5,
+    "remark": "批R34 批3 2026-11-28 绑定：GB 18445-2012（施工性）",
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_parameter_code": "IP-0004",
+    "qualification_level": "QUALIFIED",
+    "source_page": 5,
+    "remark": "批R34 批3 2026-11-28 绑定：GB 18445-2012（氯离子含量）",
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_parameter_code": "IP-0065",
+    "qualification_level": "QUALIFIED",
+    "source_page": 5,
+    "remark": "批R34 批3 2026-11-28 绑定：GB 18445-2012（外观质量）",
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_parameter_code": "IP-0156",
+    "qualification_level": "QUALIFIED",
+    "source_page": 5,
+    "remark": "批R34 批3 2026-11-28 绑定：GB 18445-2012（含水率）",
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_parameter_code": "IP-0200",
+    "qualification_level": "QUALIFIED",
+    "source_page": 5,
+    "remark": "批R34 批3 2026-11-28 绑定：GB 18445-2012（含气量）",
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_parameter_code": "IP-0216",
+    "qualification_level": "QUALIFIED",
+    "source_page": 6,
+    "remark": "批R34 批3 2026-11-28 绑定：GB 18445-2012（收缩率比）",
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_parameter_code": "IP-0386",
+    "qualification_level": "QUALIFIED",
+    "source_page": 5,
+    "remark": "批R34 批3 2026-11-28 绑定：GB 18445-2012（凝结时间差）",
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_parameter_code": "IP-0700",
+    "qualification_level": "QUALIFIED",
+    "source_page": 6,
+    "remark": "批R34 批3 2026-11-28 绑定：GB 18445-2012（抗渗压力比）",
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_parameter_code": "IP-0702",
+    "qualification_level": "QUALIFIED",
+    "source_page": 6,
+    "remark": "批R34 批3 2026-11-28 绑定：GB 18445-2012（第二次抗渗压力比）",
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_parameter_code": "IP-0704",
+    "qualification_level": "QUALIFIED",
+    "source_page": 6,
+    "remark": "批R34 批3 2026-11-28 绑定：GB 18445-2012（7d 抗压强度比）",
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_parameter_code": "IP-0705",
+    "qualification_level": "QUALIFIED",
+    "source_page": 6,
+    "remark": "批R34 批3 2026-11-28 绑定：GB 18445-2012（28d 抗压强度比）",
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
   }
 ]
