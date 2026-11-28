@@ -8539,5 +8539,41 @@
     "remark": null,
     "created_at": "2026-11-27T00:00:00Z",
     "updated_at": "2026-11-27T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_parameter_code": "IP-0686",
+    "qualification_level": "QUALIFIED",
+    "source_page": 5,
+    "remark": "批R34 2026-11-28 立码+绑定：GB 12952-2011 表2 材料性能指标（抗冲击性能）",
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_parameter_code": "IP-0687",
+    "qualification_level": "QUALIFIED",
+    "source_page": 5,
+    "remark": "批R34 2026-11-28 立码+绑定：GB 12952-2011 表2 材料性能指标（抗静态荷载）",
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_parameter_code": "IP-0688",
+    "qualification_level": "QUALIFIED",
+    "source_page": 5,
+    "remark": "批R34 2026-11-28 立码+绑定：GB 12952-2011 表2 材料性能指标（中间胎基上面树脂层厚度）",
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_parameter_code": "IP-0689",
+    "qualification_level": "QUALIFIED",
+    "source_page": 5,
+    "remark": "批R34 2026-11-28 立码+绑定：GB 12952-2011 表2 材料性能指标（抗风揭能力）",
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
   }
 ]

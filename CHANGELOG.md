@@ -4,6 +4,20 @@
 
 ## [Unreleased]
 
+- feat(seeds): **批R34 防水族批1 GB 12952-2011（聚氯乙烯防水卷材）种子五件**——
+  inspection_standards 96→**97**（GB 12952-2011 sort_order=148）/ inspection_
+  object_standards 193→**194**（OBJ-SP01-P10-防水卷材 × GB 12952-2011
+  JUDGMENT）/ inspection_parameters 655→**659**（新码 IP-0686 抗冲击性能 kg·m、
+  IP-0687 抗静态荷载 kg、IP-0688 中间胎基上面树脂层厚度 mm、IP-0689 抗风揭能力
+  kPa，表2 行名原文命名）/ inspection_object_parameters 949→**953**（P10 ×4
+  junction，QUALIFIED，source_page=5）/ inspection_technical_requirements
+  782→**791**（9 行，真源=rules 仓 tech-req:extract 引擎首航：manifest 7 +
+  hooks 2，详见 rules CHANGELOG 批R34 段）。手写种子面四件套 append-only
+  （`_work/r34-seed-faces.py`，幂等 skip）；LF 归一（python write_text CRLF
+  污染指纹）。验证链：shared seeds 组全绿 → 三门 exit 0。同步清单：rules
+  （R34 manifest/hooks/护栏+随批改钉+CHANGELOG）；nextjs（counts 快照字节
+  拷贝+cement-176 字典 659+CHANGELOG）；suite（HISTORY 批R34 段+gitlink）。
+
 - feat(seeds): **批R33 calc 回补批·桶A 16 行（B1 审计收官前半；人批四裁）**——
   inspection_calculation_methods 102→**118**：GB 1499.2-2024 ×6（P2 钢筋：重量
   偏差/碳当量/相对肋面积/维氏硬度差/内径/肋间距）+ GB/T 51003-2014 ×8（P7 掺合料：

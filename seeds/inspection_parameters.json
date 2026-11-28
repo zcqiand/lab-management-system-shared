@@ -8515,5 +8515,57 @@
     "sort_order": 685,
     "created_at": "2026-11-27T00:00:00Z",
     "updated_at": "2026-11-27T00:00:00Z"
+  },
+  {
+    "code": "IP-0686",
+    "name": "抗冲击性能",
+    "raw_name": "抗冲击性能",
+    "canonical_name": "抗冲击性能",
+    "method_text": "见对应标准条款",
+    "aliases": [],
+    "unit": "kg·m",
+    "source_type": "official",
+    "sort_order": 686,
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "code": "IP-0687",
+    "name": "抗静态荷载",
+    "raw_name": "抗静态荷载",
+    "canonical_name": "抗静态荷载",
+    "method_text": "见对应标准条款",
+    "aliases": [],
+    "unit": "kg",
+    "source_type": "official",
+    "sort_order": 687,
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "code": "IP-0688",
+    "name": "中间胎基上面树脂层厚度",
+    "raw_name": "中间胎基上面树脂层厚度",
+    "canonical_name": "中间胎基上面树脂层厚度",
+    "method_text": "见对应标准条款",
+    "aliases": [],
+    "unit": "mm",
+    "source_type": "official",
+    "sort_order": 688,
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "code": "IP-0689",
+    "name": "抗风揭能力",
+    "raw_name": "抗风揭能力",
+    "canonical_name": "抗风揭能力",
+    "method_text": "见对应标准条款",
+    "aliases": [],
+    "unit": "kPa",
+    "source_type": "official",
+    "sort_order": 689,
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
   }
 ]
