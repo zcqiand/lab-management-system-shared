@@ -4,6 +4,26 @@
 
 ## [Unreleased]
 
+- feat(seeds): **批R34 防水族批2 GB 18173.1-2012（高分子防水材料 第1部分：片材）种子五件**——
+  inspection_standards 97→**98**（GB 18173.1-2012 sort_order=149）/ inspection_
+  object_standards 194→**195**（OBJ-SP01-P10-防水卷材 × GB 18173.1-2012
+  JUDGMENT，片材绑卷材 2026-11-28 人裁①）/ inspection_parameters 659→**668**
+  （新码 IP-0690 复合强度 MPa、IP-0691 热空气老化拉伸强度保持率 %、IP-0692 热空气
+  老化拉断伸长率保持率 %、IP-0693 耐碱拉伸强度保持率 %、IP-0694 耐碱拉断伸长率
+  保持率 %、IP-0695 臭氧老化、IP-0696 人工气候老化拉伸强度保持率 %、IP-0697 人工
+  气候老化拉断伸长率保持率 %、IP-0698 持粘性 min，表行名原文命名）/ inspection_
+  object_parameters 953→**966**（P10 ×13 junction：新码 9 + 在册补绑 4
+  IP-0034/0041/0042/0043，QUALIFIED，source_page=8/9）/ inspection_technical_
+  requirements 791→**859**（68 行：表5 复合片 60 + 表6 自粘层 8，真源=rules 仓
+  tech-req:extract manifest 68 rows，详见 rules CHANGELOG 批R34批2 段）。手写
+  种子面四件套 append-only（`_work/r34b2-seed-faces.py`，幂等 skip）；人裁三答
+  在案（对象映射/表5+表6 一起/「—」格按不考核采信）；表4 塌缩/表7 推读/表8 半缺/
+  规格允差破损 四面 excluded 挂账等原版 PDF（批R26 先例）。验证链：rules seeds 组
+  546/546 + nextjs 25/25 → seed:db --reset + seed:check clean → DB 探针 68 行
+  逐值全对 → 三门 exit 0。同步清单：rules（manifest/护栏+随批改钉四钉+CHANGELOG）；
+  nextjs（counts 快照字节拷贝+cement-176 668+CHANGELOG）；suite（HISTORY 批R34
+  段补批2+gitlink）。
+
 - feat(seeds): **批R34 防水族批1 GB 12952-2011（聚氯乙烯防水卷材）种子五件**——
   inspection_standards 96→**97**（GB 12952-2011 sort_order=148）/ inspection_
   object_standards 193→**194**（OBJ-SP01-P10-防水卷材 × GB 12952-2011

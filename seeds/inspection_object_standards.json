@@ -1550,5 +1550,13 @@
     "remark": null,
     "created_at": "2026-11-28T00:00:00Z",
     "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_standard_code": "GB 18173.1-2012",
+    "role": "JUDGMENT",
+    "remark": "批R34 批2 2026-11-28 人裁：片材（复合片/自粘片等）绑卷材对象，片材形态入行 remark",
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
   }
 ]

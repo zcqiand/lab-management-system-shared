@@ -1065,5 +1065,16 @@
     "sort_order": 148,
     "created_at": "2026-11-28T00:00:00Z",
     "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "code": "GB 18173.1-2012",
+    "name": "高分子防水材料 第1部分：片材",
+    "version": "2012",
+    "status": "active",
+    "source_document_id": null,
+    "source_hash": null,
+    "sort_order": 149,
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
   }
 ]

@@ -8575,5 +8575,122 @@
     "remark": "批R34 2026-11-28 立码+绑定：GB 12952-2011 表2 材料性能指标（抗风揭能力）",
     "created_at": "2026-11-28T00:00:00Z",
     "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_parameter_code": "IP-0690",
+    "qualification_level": "QUALIFIED",
+    "source_page": 8,
+    "remark": "批R34 批2 2026-11-28 立码+绑定：GB 18173.1-2012 表5/表6（复合强度）",
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_parameter_code": "IP-0691",
+    "qualification_level": "QUALIFIED",
+    "source_page": 8,
+    "remark": "批R34 批2 2026-11-28 立码+绑定：GB 18173.1-2012 表5/表6（热空气老化拉伸强度保持率）",
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_parameter_code": "IP-0692",
+    "qualification_level": "QUALIFIED",
+    "source_page": 8,
+    "remark": "批R34 批2 2026-11-28 立码+绑定：GB 18173.1-2012 表5/表6（热空气老化拉断伸长率保持率）",
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_parameter_code": "IP-0693",
+    "qualification_level": "QUALIFIED",
+    "source_page": 8,
+    "remark": "批R34 批2 2026-11-28 立码+绑定：GB 18173.1-2012 表5/表6（耐碱拉伸强度保持率）",
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_parameter_code": "IP-0694",
+    "qualification_level": "QUALIFIED",
+    "source_page": 8,
+    "remark": "批R34 批2 2026-11-28 立码+绑定：GB 18173.1-2012 表5/表6（耐碱拉断伸长率保持率）",
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_parameter_code": "IP-0695",
+    "qualification_level": "QUALIFIED",
+    "source_page": 8,
+    "remark": "批R34 批2 2026-11-28 立码+绑定：GB 18173.1-2012 表5/表6（臭氧老化）",
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_parameter_code": "IP-0696",
+    "qualification_level": "QUALIFIED",
+    "source_page": 8,
+    "remark": "批R34 批2 2026-11-28 立码+绑定：GB 18173.1-2012 表5/表6（人工气候老化拉伸强度保持率）",
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_parameter_code": "IP-0697",
+    "qualification_level": "QUALIFIED",
+    "source_page": 8,
+    "remark": "批R34 批2 2026-11-28 立码+绑定：GB 18173.1-2012 表5/表6（人工气候老化拉断伸长率保持率）",
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_parameter_code": "IP-0698",
+    "qualification_level": "QUALIFIED",
+    "source_page": 9,
+    "remark": "批R34 批2 2026-11-28 立码+绑定：GB 18173.1-2012 表6 自粘层（持粘性）",
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_parameter_code": "IP-0034",
+    "qualification_level": "QUALIFIED",
+    "source_page": 8,
+    "remark": "批R34 批2 2026-11-28 立码+绑定：GB 18173.1-2012 表5/表6（拉伸强度）",
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_parameter_code": "IP-0041",
+    "qualification_level": "QUALIFIED",
+    "source_page": 8,
+    "remark": "批R34 批2 2026-11-28 立码+绑定：GB 18173.1-2012 表5/表6（低温弯折）",
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_parameter_code": "IP-0042",
+    "qualification_level": "QUALIFIED",
+    "source_page": 8,
+    "remark": "批R34 批2 2026-11-28 立码+绑定：GB 18173.1-2012 表5/表6（剥离强度）",
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_parameter_code": "IP-0043",
+    "qualification_level": "QUALIFIED",
+    "source_page": 8,
+    "remark": "批R34 批2 2026-11-28 立码+绑定：GB 18173.1-2012 表5/表6（浸水168h 后的剥离强度保持率）",
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
   }
 ]
