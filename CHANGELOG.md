@@ -4,6 +4,27 @@
 
 ## [Unreleased]
 
+- feat(seeds): **批R34 防水族批5 GB/T 23445-2009（聚合物水泥防水涂料）种子五件**——
+  inspection_standards 100→**101**（GB/T 23445-2009 聚合物水泥防水涂料
+  sort_order=152）/ inspection_object_standards 198→**199**（JUDGMENT ×1：
+  防水涂料 × 23445，人裁①零树变更）/ inspection_parameters 687→**688**
+  （新码 IP-0718 浸水处理拉伸强度保持率 %，sort_order=718）/ inspection_
+  object_parameters 1007→**1008**（P10 junction 45→46，QUALIFIED）/
+  inspection_technical_requirements 940→**983**（43 行：表1 全可判读面——
+  固含3+拉伸3+热保3+碱保3+浸保3+伸长率四组12+低温柔性1+不透水1+抗渗2+
+  粘结强度四组12，eq 定性行显式 valueType:string，真源=rules 仓
+  tech-req:extract manifest，详见 rules CHANGELOG 批R34批5 段）。
+  人裁四答在案（2026-11-28 全推荐项：对象映射零树变更/表1 全可判读面一起
+  表2+自闭性不导/不透水·抗渗采信 8.1.1 互证判读/紫外线两行挂账等原版
+  PDF）。含一轮值修正：builder 组循环硬编码 min 致 12 行Ⅱ/Ⅲ型吃Ⅰ型值
+  （CROSS_SOURCE_MISMATCH 机械门拦下修正候选→删错行→补写闭环，指纹
+  入册）。验证链：extract 43/43 HIGH 零旗标 → import 全收 linkAdd=0
+  → rules seeds 683/683 → nextjs 25/25 → seed:db --reset + seed:check
+  clean → DB 探针 43 行逐值 ALL GREEN → 三门 exit 0。同步清单：rules
+  （manifest/引擎词表修复/护栏+随批改钉六钉+CHANGELOG）；nextjs（counts
+  快照字节拷贝+cement-176 688+CHANGELOG）；suite（HISTORY 批R34 段补
+  批5+gitlink）。
+
 - feat(seeds): **批R34 防水族批4 GB/T 19250-2013（聚氨酯防水涂料）种子五件**——
   inspection_standards 99→**100**（GB/T 19250-2013 聚氨酯防水涂料
   sort_order=151）/ inspection_object_standards 197→**198**（JUDGMENT ×1：

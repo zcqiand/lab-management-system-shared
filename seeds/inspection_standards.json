@@ -1098,5 +1098,16 @@
     "sort_order": 151,
     "created_at": "2026-11-28T00:00:00Z",
     "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "code": "GB/T 23445-2009",
+    "name": "聚合物水泥防水涂料",
+    "version": "2009",
+    "status": "active",
+    "source_document_id": null,
+    "source_hash": null,
+    "sort_order": 152,
+    "created_at": "2026-11-28T00:00:00Z",
+    "updated_at": "2026-11-28T00:00:00Z"
   }
 ]
