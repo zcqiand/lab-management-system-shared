@@ -4,6 +4,8 @@
 
 ## [Unreleased]
 
+- feat(seeds): **批R34批13——GB/T 18046-2017《用于水泥、砂浆和混凝土中的粒化高炉矿渣粉》表1 可判面 11 行（报告名审计战役批5）**：inspection_technical_requirements 1202→**1213**（IP-0074 密度 ≥2.8 g/cm³ 全级别统一；IP-0220 比表面积 S95/S105/S75 ≥400/≥500/≥300 m²/kg；IP-0221 活性指数 7d ≥70/95/55 %+28d ≥95/105/75 %——龄期进 spec 维度 8-key 区分首用；IP-0567 玻璃体含量 ≥85 %）/ inspection_standard_parameters 540→**541**（bind 18046×IP-0567 补绑）。列位判读法：表头「S95 S105 S75」×三组值行同列序单调互证。零新码零树变更（junction 四码×掺合料均预置在册）。护栏=rules 仓 批R34-批13-18046-techreq.test.ts 14 断言（stash 红目击 12F|2P→14/14）；详见 rules CHANGELOG 批R34批13 段。
+
 - feat(seeds): **批R34批12——GB/T 14685-2022《建设用卵石、碎石》表8/表9 可判面 6 行（报告名审计战役批2）**：inspection_technical_requirements 1196→**1202**（IP-0179 空隙率 Ⅰ/Ⅱ/Ⅲ类 ≤43/≤45/≤47 %——表8「<43」显式符归一 ≤+缺符单调 43<45<47 邻接归一；IP-0059 吸水率 Ⅰ/Ⅱ/Ⅲ类 ≤1/≤2/≤2.5 %——表9 全缺符上限语义归一 ≤（族内 9 行全 ≤ 互证），Ⅱ/Ⅲ列 OCR 合并印「2.02.5」拆分算术唯一（1.0<2.0<2.5 单调自洽，Ⅲ类表头丢列由值拆分补位，用户复核点在案等原版 PDF 终核））/ inspection_object_parameters 1050→**1051**（junction 粗骨料×IP-0059 补绑——原仅细骨料/轻集料在册，粗骨料吸水率=表9 标准检测项；IP-0179×粗骨料与 std-bind 14685×两码均预置在册零新码零树变更）。护栏=rules 仓 批R34-批12-14685-techreq.test.ts 9 断言（stash 红目击 7F|2P→9/9）；详见 rules CHANGELOG 批R34批12 段。
 
 - feat(seeds): **批R34批11——GB 175-2023 §7.4.4 细度面 2 行（报告名审计战役首批）**：inspection_technical_requirements 1194→1196（IP-0548 细度（比表面积）硅酸盐水泥 range 300~400 m²/kg——2023 版新增上限；IP-0549 细度（45μm 筛孔筛余）普通/矿渣/粉煤灰/火山灰质/复合硅酸盐水泥 ≥5 %——2023 版更改后行文，用户复核点在案）；零新码零树变更（junction/std-bind 均预置在册）；IP-0007 碱含量=协商项不导；护栏=rules 批R34-批11-175-fineness-techreq.test.ts 5 断言（stash 红目击 2F|3P→5/5）；详见 rules CHANGELOG 批R34批11 段。
