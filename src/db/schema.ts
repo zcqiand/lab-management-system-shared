@@ -68,6 +68,7 @@ import {
   timestamp,
   index,
   uniqueIndex,
+  unique,
   primaryKey,
   foreignKey,
   check,
@@ -821,10 +822,18 @@ export const inspectionParamInterfaceLinks = pgTable(
     updatedAt: timestamp("updated_at", { withTimezone: true, mode: "string" }).defaultNow().notNull(),
   },
   (t) => [
-    primaryKey({
-      columns: [t.inspectionParameterCode, t.paramInterfaceCode],
-      name: "param_interface_links_pkey",
-    }),
+    // 2026-11-30 人批（RN-103/107 缺专属卡修复批）：原双列 PK (参数,卡) 塌缩——
+    // 同参数同卡无法绑第二份报告（RN-103-3 七卡镜像塌缩 / RN-109-3 换绑环刀卡
+    // 均为此病）。改四列作用域唯一（参数,卡,报告,标准）NULLS NOT DISTINCT——
+    // 全局行（报告/标准皆 NULL）仍互相唯一，报告作用域行可按报告各挂一行。
+    unique("pil_scope_unique")
+      .on(
+        t.inspectionParameterCode,
+        t.paramInterfaceCode,
+        t.reportNameCode,
+        t.inspectionStandardCode,
+      )
+      .nullsNotDistinct(),
     index("idx_pil_param").on(t.inspectionParameterCode),
     foreignKey({
       columns: [t.inspectionParameterCode],

@@ -124,6 +124,40 @@ async function main() {
     pkByTable.get(r.table_name).push(r.column_name);
   }
 
+  // UNIQUE 回退（2026-11-30 pil_links 作用域唯一批，seed-db.mjs 同款）：无 PK 表
+  // 用 UNIQUE 约束列作去重键；多 UNIQUE 候选即歧义报漂移。
+  const noPkTables = Object.keys(seeds).filter((t) => !pkByTable.has(t));
+  if (noPkTables.length > 0) {
+    const uqRes = await client.query(
+      `SELECT tc.table_name, tc.constraint_name, kcu.column_name
+         FROM information_schema.table_constraints tc
+         JOIN information_schema.key_column_usage kcu
+           ON tc.constraint_name = kcu.constraint_name
+          AND tc.table_schema = kcu.table_schema
+        WHERE tc.constraint_type = 'UNIQUE'
+          AND tc.table_schema = 'public'
+          AND tc.table_name = ANY($1)
+        ORDER BY tc.table_name, tc.constraint_name, kcu.ordinal_position`,
+      [noPkTables],
+    );
+    const uqNames = new Map();
+    const uqCols = new Map();
+    for (const r of uqRes.rows) {
+      if (!uqNames.has(r.table_name)) uqNames.set(r.table_name, new Set());
+      uqNames.get(r.table_name).add(r.constraint_name);
+      if (!uqCols.has(r.table_name)) uqCols.set(r.table_name, []);
+      uqCols.get(r.table_name).push(r.column_name);
+    }
+    for (const t of noPkTables) {
+      const names = uqNames.get(t);
+      if (!names || names.size !== 1) {
+        drifts.push(`${t}: 库无此表或无 PK/唯一 UNIQUE（种子有 ${seeds[t].length} 行）`);
+        continue;
+      }
+      pkByTable.set(t, uqCols.get(t));
+    }
+  }
+
   const drifts = [];
   const tableNames = Object.keys(seeds);
   for (const table of tableNames) {

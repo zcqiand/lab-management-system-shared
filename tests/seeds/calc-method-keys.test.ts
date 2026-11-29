@@ -10,7 +10,7 @@ import { dirname, resolve } from "node:path";
 const HERE = dirname(fileURLToPath(import.meta.url));
 const here = (rel: string) => resolve(HERE, "../..", rel);
 
-const load = <T,>(file: string): T[] =>
+const load = <T>(file: string): T[] =>
   JSON.parse(readFileSync(here(file), "utf-8")) as T[];
 
 describe("inspection_calculation_methods 列退役不变式（report_name_code）", () => {
@@ -24,7 +24,9 @@ describe("inspection_calculation_methods 列退役不变式（report_name_code�
     // → 88→90
     // 2026-11-27 批R31（JG/T 494-2016 引用展开 12 行，P3 细骨料，人批四答）→ 90→102
     // 2026-11-28 批R33（calc 回补批桶A 16 行，P2/P7/P10，人批四裁）→ 102→118
-    expect(rows.length).toBe(118);
+    // 2026-11-30 缺专属卡修复批（人批扩 PK 连新卡批）：IP-0059@494 + IP-0549@1596
+    // formula 两行 → 118→120
+    expect(rows.length).toBe(120);
     expect(rows.filter((r) => "report_name_code" in r)).toEqual([]);
   });
 });

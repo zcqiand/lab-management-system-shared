@@ -99,6 +99,13 @@
       "when": 1795959954627,
       "tag": "0013_powerful_blazing_skull",
       "breakpoints": true
+    },
+    {
+      "idx": 14,
+      "version": "7",
+      "when": 1795995184183,
+      "tag": "0014_legal_shaman",
+      "breakpoints": true
     }
   ]
 }

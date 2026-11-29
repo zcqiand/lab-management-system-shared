@@ -3040,5 +3040,707 @@
     },
     "created_at": "2026-11-27T00:00:00Z",
     "updated_at": "2026-11-27T00:00:00Z"
+  },
+  {
+    "code": "aggregate-water-absorption",
+    "name": "骨料吸水率计算卡",
+    "description": "骨料吸水率计算卡 v1（2026-11-30 缺专属卡修复批）——吸水率 W=(m_饱和−m_干)/m_干×100 面型，四份砂石报告共用。",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "aggregate-water-absorptionTable",
+          "type": "table",
+          "label": "骨料吸水率测定",
+          "rows": 1,
+          "columns": [
+            {
+              "field": "req",
+              "label": "技术要求",
+              "mode": "req_select"
+            },
+            {
+              "field": "saturatedMass",
+              "label": "饱和面干试样质量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "dryMass",
+              "label": "烘干试样质量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "total",
+              "label": "结果值",
+              "mode": "computed",
+              "algorithm": "formula"
+            }
+          ],
+          "showLabel": false
+        }
+      ],
+      "computed": [
+        {
+          "field": "total",
+          "algorithm": "formula",
+          "from": [
+            "saturatedMass",
+            "dryMass"
+          ],
+          "label": "吸水率 W (%)"
+        }
+      ],
+      "params": {}
+    },
+    "created_at": "2026-11-30T00:00:00Z",
+    "updated_at": "2026-11-30T00:00:00Z"
+  },
+  {
+    "code": "sand-methylene-blue",
+    "name": "砂亚甲蓝值计算卡",
+    "description": "砂亚甲蓝值计算卡 v1（2026-11-30 缺专属卡修复批）——MB=V×10/m 面型。",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "sand-methylene-blueTable",
+          "type": "table",
+          "label": "砂亚甲蓝值测定",
+          "rows": 1,
+          "columns": [
+            {
+              "field": "req",
+              "label": "技术要求",
+              "mode": "req_select"
+            },
+            {
+              "field": "mbSolutionVolume",
+              "label": "亚甲蓝溶液消耗量 (mL)",
+              "mode": "input"
+            },
+            {
+              "field": "sampleMass",
+              "label": "试样质量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "total",
+              "label": "结果值",
+              "mode": "computed",
+              "algorithm": "formula"
+            }
+          ],
+          "showLabel": false
+        }
+      ],
+      "computed": [
+        {
+          "field": "total",
+          "algorithm": "formula",
+          "from": [
+            "mbSolutionVolume",
+            "sampleMass"
+          ],
+          "label": "亚甲蓝值 MB (g/kg)"
+        }
+      ],
+      "params": {}
+    },
+    "created_at": "2026-11-30T00:00:00Z",
+    "updated_at": "2026-11-30T00:00:00Z"
+  },
+  {
+    "code": "gravel-clay",
+    "name": "石子含泥量计算卡",
+    "description": "石子含泥量计算卡 v1（2026-11-30 缺专属卡修复批）——(gBefore−gAfter)/gBefore×100 面型（GB/T 14685）。",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "gravel-clayTable",
+          "type": "table",
+          "label": "石子含泥量测定",
+          "rows": 1,
+          "columns": [
+            {
+              "field": "req",
+              "label": "技术要求",
+              "mode": "req_select"
+            },
+            {
+              "field": "gBefore",
+              "label": "试验前烘干试样质量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "gAfter",
+              "label": "试验后烘干试样质量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "total",
+              "label": "结果值",
+              "mode": "computed",
+              "algorithm": "formula"
+            }
+          ],
+          "showLabel": false
+        }
+      ],
+      "computed": [
+        {
+          "field": "total",
+          "algorithm": "formula",
+          "from": [
+            "gBefore",
+            "gAfter"
+          ],
+          "label": "含泥量 ωc (%)"
+        }
+      ],
+      "params": {}
+    },
+    "created_at": "2026-11-30T00:00:00Z",
+    "updated_at": "2026-11-30T00:00:00Z"
+  },
+  {
+    "code": "gravel-clay-lump",
+    "name": "石子泥块含量计算卡",
+    "description": "石子泥块含量计算卡 v1（2026-11-30 缺专属卡修复批）——(m_筛上−m_后)/m_筛上×100 面型（GB/T 14685 4.75mm 筛上）。",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "gravel-clay-lumpTable",
+          "type": "table",
+          "label": "石子泥块含量测定",
+          "rows": 1,
+          "columns": [
+            {
+              "field": "req",
+              "label": "技术要求",
+              "mode": "req_select"
+            },
+            {
+              "field": "sieveRetainMass",
+              "label": "4.75mm 筛筛余试样质量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "gAfter",
+              "label": "试验后烘干试样质量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "total",
+              "label": "结果值",
+              "mode": "computed",
+              "algorithm": "formula"
+            }
+          ],
+          "showLabel": false
+        }
+      ],
+      "computed": [
+        {
+          "field": "total",
+          "algorithm": "formula",
+          "from": [
+            "sieveRetainMass",
+            "gAfter"
+          ],
+          "label": "泥块含量 ωc,L (%)"
+        }
+      ],
+      "params": {}
+    },
+    "created_at": "2026-11-30T00:00:00Z",
+    "updated_at": "2026-11-30T00:00:00Z"
+  },
+  {
+    "code": "gravel-soundness",
+    "name": "石子坚固性计算卡",
+    "description": "石子坚固性计算卡 v1（2026-11-30 缺专属卡修复批）——max(粒级损失率) 面型（calc 行 4 粒级式；采集粒级按试验实际分档填入）。",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "gravel-soundnessTable",
+          "type": "table",
+          "label": "石子坚固性测定",
+          "rows": 1,
+          "columns": [
+            {
+              "field": "req",
+              "label": "技术要求",
+              "mode": "req_select"
+            },
+            {
+              "field": "g1",
+              "label": "粒级1 试验前试样质量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "g2",
+              "label": "粒级2 试验前试样质量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "g3",
+              "label": "粒级3 试验前试样质量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "g4",
+              "label": "粒级4 试验前试样质量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "g1s",
+              "label": "粒级1 试验后筛余量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "g2s",
+              "label": "粒级2 试验后筛余量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "g3s",
+              "label": "粒级3 试验后筛余量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "g4s",
+              "label": "粒级4 试验后筛余量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "total",
+              "label": "结果值",
+              "mode": "computed",
+              "algorithm": "formula"
+            }
+          ],
+          "showLabel": false
+        }
+      ],
+      "computed": [
+        {
+          "field": "total",
+          "algorithm": "formula",
+          "from": [
+            "g1",
+            "g2",
+            "g3",
+            "g4",
+            "g1s",
+            "g2s",
+            "g3s",
+            "g4s"
+          ],
+          "label": "坚固性指标 δf (%)"
+        }
+      ],
+      "params": {}
+    },
+    "created_at": "2026-11-30T00:00:00Z",
+    "updated_at": "2026-11-30T00:00:00Z"
+  },
+  {
+    "code": "gravel-apparent-density",
+    "name": "石子表观密度计算卡",
+    "description": "石子表观密度计算卡 v1（2026-11-30 缺专属卡修复批）——广口瓶法 ρ=m/(m+m2−m1)×1000 面型（GB/T 14685）。",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "gravel-apparent-densityTable",
+          "type": "table",
+          "label": "石子表观密度测定",
+          "rows": 1,
+          "columns": [
+            {
+              "field": "req",
+              "label": "技术要求",
+              "mode": "req_select"
+            },
+            {
+              "field": "m0",
+              "label": "烘干试样质量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "m1",
+              "label": "试样+水+广口瓶总质量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "m2",
+              "label": "水+广口瓶总质量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "total",
+              "label": "结果值",
+              "mode": "computed",
+              "algorithm": "formula"
+            }
+          ],
+          "showLabel": false
+        }
+      ],
+      "computed": [
+        {
+          "field": "total",
+          "algorithm": "formula",
+          "from": [
+            "m0",
+            "m1",
+            "m2"
+          ],
+          "label": "表观密度 ρ0 (kg/m³)"
+        }
+      ],
+      "params": {}
+    },
+    "created_at": "2026-11-30T00:00:00Z",
+    "updated_at": "2026-11-30T00:00:00Z"
+  },
+  {
+    "code": "gravel-bulk-density",
+    "name": "石子堆积密度计算卡",
+    "description": "石子堆积密度计算卡 v1（2026-11-30 缺专属卡修复批）——(m_筒样−m_筒)/V×1000 面型（GB/T 14685）。",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "gravel-bulk-densityTable",
+          "type": "table",
+          "label": "石子堆积密度测定",
+          "rows": 1,
+          "columns": [
+            {
+              "field": "req",
+              "label": "技术要求",
+              "mode": "req_select"
+            },
+            {
+              "field": "totalMass",
+              "label": "容量筒和试样总质量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "cylinderMass",
+              "label": "容量筒质量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "cylinderVolume",
+              "label": "容量筒容积 (L)",
+              "mode": "input"
+            },
+            {
+              "field": "total",
+              "label": "结果值",
+              "mode": "computed",
+              "algorithm": "formula"
+            }
+          ],
+          "showLabel": false
+        }
+      ],
+      "computed": [
+        {
+          "field": "total",
+          "algorithm": "formula",
+          "from": [
+            "totalMass",
+            "cylinderMass",
+            "cylinderVolume"
+          ],
+          "label": "堆积密度 ρ1 (kg/m³)"
+        }
+      ],
+      "params": {}
+    },
+    "created_at": "2026-11-30T00:00:00Z",
+    "updated_at": "2026-11-30T00:00:00Z"
+  },
+  {
+    "code": "gravel-void-ratio",
+    "name": "石子空隙率计算卡",
+    "description": "石子空隙率计算卡 v1（2026-11-30 缺专属卡修复批）——(1−ρ1/ρ0)×100 面型，堆积/表观密度本卡直采（批R31b IP-0179 同款）。",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "gravel-void-ratioTable",
+          "type": "table",
+          "label": "石子空隙率测定",
+          "rows": 1,
+          "columns": [
+            {
+              "field": "req",
+              "label": "技术要求",
+              "mode": "req_select"
+            },
+            {
+              "field": "bulkDensity",
+              "label": "堆积密度 (kg/m³)",
+              "mode": "input"
+            },
+            {
+              "field": "apparentDensity",
+              "label": "表观密度 (kg/m³)",
+              "mode": "input"
+            },
+            {
+              "field": "total",
+              "label": "结果值",
+              "mode": "computed",
+              "algorithm": "formula"
+            }
+          ],
+          "showLabel": false
+        }
+      ],
+      "computed": [
+        {
+          "field": "total",
+          "algorithm": "formula",
+          "from": [
+            "bulkDensity",
+            "apparentDensity"
+          ],
+          "label": "空隙率 ν (%)"
+        }
+      ],
+      "params": {}
+    },
+    "created_at": "2026-11-30T00:00:00Z",
+    "updated_at": "2026-11-30T00:00:00Z"
+  },
+  {
+    "code": "flyash-water-demand-ratio",
+    "name": "掺合料需水量比计算卡",
+    "description": "掺合料需水量比计算卡 v1（2026-11-30 缺专属卡修复批）——需水量比=用水量/基准×100 面型（125 基准=GB/T 1596-2017；225 基准=GB/T 51003，由 calc 行按检测依据分管）。",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "flyash-water-demand-ratioTable",
+          "type": "table",
+          "label": "掺合料需水量比测定",
+          "rows": 1,
+          "columns": [
+            {
+              "field": "req",
+              "label": "技术要求",
+              "mode": "req_select"
+            },
+            {
+              "field": "waterDemand",
+              "label": "流动度达标时掺合料砂浆用水量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "total",
+              "label": "结果值",
+              "mode": "computed",
+              "algorithm": "formula"
+            }
+          ],
+          "showLabel": false
+        }
+      ],
+      "computed": [
+        {
+          "field": "total",
+          "algorithm": "formula",
+          "from": [
+            "waterDemand"
+          ],
+          "label": "需水量比 (%)"
+        }
+      ],
+      "params": {}
+    },
+    "created_at": "2026-11-30T00:00:00Z",
+    "updated_at": "2026-11-30T00:00:00Z"
+  },
+  {
+    "code": "flyash-oven-moisture",
+    "name": "掺合料含水量计算卡",
+    "description": "掺合料含水量计算卡 v1（2026-11-30 缺专属卡修复批）——(m_前−m_后)/m_前×100 面型。",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "flyash-moisture-contentTable",
+          "type": "table",
+          "label": "掺合料含水量测定",
+          "rows": 1,
+          "columns": [
+            {
+              "field": "req",
+              "label": "技术要求",
+              "mode": "req_select"
+            },
+            {
+              "field": "massBeforeDrying",
+              "label": "烘干前试样质量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "massAfterDrying",
+              "label": "烘干后试样质量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "total",
+              "label": "结果值",
+              "mode": "computed",
+              "algorithm": "formula"
+            }
+          ],
+          "showLabel": false
+        }
+      ],
+      "computed": [
+        {
+          "field": "total",
+          "algorithm": "formula",
+          "from": [
+            "massBeforeDrying",
+            "massAfterDrying"
+          ],
+          "label": "含水量 ω (%)"
+        }
+      ],
+      "params": {}
+    },
+    "created_at": "2026-11-30T00:00:00Z",
+    "updated_at": "2026-11-30T00:00:00Z"
+  },
+  {
+    "code": "flyash-sieve-fineness",
+    "name": "粉煤灰细度计算卡",
+    "description": "粉煤灰细度计算卡 v1（2026-11-30 缺专属卡修复批）——45μm 负压筛析 F=R×K×100 面型（GB/T 1596-2017）。",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "flyash-finenessTable",
+          "type": "table",
+          "label": "粉煤灰细度测定",
+          "rows": 1,
+          "columns": [
+            {
+              "field": "req",
+              "label": "技术要求",
+              "mode": "req_select"
+            },
+            {
+              "field": "sieveRetainMass",
+              "label": "45μm 筛筛余质量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "sampleMass",
+              "label": "试样质量 (g)",
+              "mode": "input"
+            },
+            {
+              "field": "screenCorrectionFactor",
+              "label": "试验筛校正系数",
+              "mode": "input"
+            },
+            {
+              "field": "total",
+              "label": "结果值",
+              "mode": "computed",
+              "algorithm": "formula"
+            }
+          ],
+          "showLabel": false
+        }
+      ],
+      "computed": [
+        {
+          "field": "total",
+          "algorithm": "formula",
+          "from": [
+            "sieveRetainMass",
+            "sampleMass",
+            "screenCorrectionFactor"
+          ],
+          "label": "细度 F (%)"
+        }
+      ],
+      "params": {}
+    },
+    "created_at": "2026-11-30T00:00:00Z",
+    "updated_at": "2026-11-30T00:00:00Z"
+  },
+  {
+    "code": "gravel-particle-gradation",
+    "name": "石子颗粒级配筛析卡",
+    "description": "石子颗粒级配筛析卡 v1（2026-11-30 缺专属卡修复批，挂账③收口）——14685 筛孔矩阵 12 档（90~2.36mm），particle-gradation 镜像形状 gravel=true。",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "sieveRetains",
+          "type": "table",
+          "label": "筛孔分计筛余 (%)",
+          "required": true,
+          "rows": 2,
+          "columns": 12,
+          "columnLabel": "筛孔",
+          "cellType": "number",
+          "rowExtras": [
+            {
+              "field": "totalBefore",
+              "label": "分筛前总量 (g)"
+            },
+            {
+              "field": "totalAfter",
+              "label": "分筛后总量 (g)"
+            }
+          ]
+        }
+      ],
+      "computed": [
+        {
+          "field": "cumulativeRetains",
+          "algorithm": "formula",
+          "variant": "gradation",
+          "from": [
+            "sieveRetains"
+          ],
+          "label": "累计筛余"
+        }
+      ],
+      "params": {
+        "gravel": true,
+        "columnOptionsGravel": [
+          "90mm",
+          "75mm",
+          "63mm",
+          "53mm",
+          "37.5mm",
+          "31.5mm",
+          "26.5mm",
+          "19mm",
+          "16mm",
+          "9.5mm",
+          "4.75mm",
+          "2.36mm"
+        ]
+      }
+    },
+    "created_at": "2026-11-30T00:00:00Z",
+    "updated_at": "2026-11-30T00:00:00Z"
   }
 ]

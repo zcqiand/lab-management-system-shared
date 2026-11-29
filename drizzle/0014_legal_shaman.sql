@@ -1,0 +1,2 @@
+ALTER TABLE "inspection_param_interface_links" DROP CONSTRAINT "param_interface_links_pkey";--> statement-breakpoint
+ALTER TABLE "inspection_param_interface_links" ADD CONSTRAINT "pil_scope_unique" UNIQUE NULLS NOT DISTINCT("inspection_parameter_code","param_interface_code","report_name_code","inspection_standard_code");

@@ -8,7 +8,9 @@
 //   - SEEDS_DIR = <shared>/seeds（不再读 nextjs src/seeds）
 //   - 默认 upsert ON CONFLICT (<PK>) DO UPDATE（可重跑、不动目标库其他行）；
 //     冲突列运行时从 information_schema introspect PK 得出——24 表里 20 张
-//     inspection_* 的 PK 是 code / 复合列，禁硬编码 (id)；无 PK 的表报错拒灌
+//     inspection_* 的 PK 是 code / 复合列，禁硬编码 (id)；无 PK 的表报错拒灌；
+//     2026-11-30 起无 PK 表回退 UNIQUE 约束列（pil_links 作用域唯一批，多 UNIQUE
+//     候选即歧义拒灌）
 //   - --reset 才 TRUNCATE ... RESTART IDENTITY CASCADE（破坏性，需显式要求）
 //   - DATABASE_URL 缺失 fail-fast（禁兜底，ADR-0019）
 //   - 摘要输出只含表名+行数（确定性，重跑两次输出逐字节一致，供幂等断言）
@@ -187,7 +189,44 @@ async function main() {
   }
   const noPk = tableNames.filter((t) => !pkByTable.has(t));
   if (noPk.length > 0) {
-    throw new Error(`tables without PRIMARY KEY, refuse to seed: ${noPk.join(", ")}`);
+    // PK 回退 UNIQUE（2026-11-30 pil_links 作用域唯一批）：无 PK 表改用
+    // UNIQUE 约束列作冲突锚（NULLS NOT DISTINCT 使全局 NULL 行也可 ON CONFLICT）。
+    // 同表多 UNIQUE 候选即歧义，报错拒灌（冲突锚必须唯一确定）。
+    const uqRes = await client.query(
+      `SELECT tc.table_name, kcu.column_name
+         FROM information_schema.table_constraints tc
+         JOIN information_schema.key_column_usage kcu
+           ON tc.constraint_name = kcu.constraint_name
+          AND tc.table_schema = kcu.table_schema
+        WHERE tc.constraint_type = 'UNIQUE'
+          AND tc.table_schema = 'public'
+          AND tc.table_name = ANY($1)
+        ORDER BY tc.table_name, tc.constraint_name, kcu.ordinal_position`,
+      [noPk],
+    );
+    const uqByTable = new Map();
+    for (const r of uqRes.rows) {
+      if (!uqByTable.has(r.table_name)) uqByTable.set(r.table_name, []);
+      uqByTable.get(r.table_name).push(r.column_name);
+    }
+    const ambiguous = [];
+    for (const t of noPk) {
+      const cols = uqByTable.get(t);
+      if (!cols) {
+        throw new Error(
+          `tables without PRIMARY KEY, refuse to seed: ${noPk.join(", ")}`,
+        );
+      }
+      if (new Set(uqRes.rows.filter((r) => r.table_name === t).map((r) => r.constraint_name)).size > 1) {
+        ambiguous.push(t);
+      }
+      pkByTable.set(t, cols);
+    }
+    if (ambiguous.length > 0) {
+      throw new Error(
+        `tables with multiple UNIQUE constraints, conflict target ambiguous: ${ambiguous.join(", ")}`,
+      );
+    }
   }
 
   // 拓扑排序：parents 先于 children。introspect pg_constraint 找「本表 → 引用的表」
