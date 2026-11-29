@@ -4,6 +4,21 @@
 
 ## [Unreleased]
 
+- feat(seeds): **批R34 防水族批8 GB 18242-2008（弹性体改性沥青防水卷材）种子五件**——
+  inspection_standards 104→**105**（GB 18242-2008 带空格码形 sort_order=156 active；
+  **双码形并存人裁 A**（2026-11-29）：legacy GB18242-2008 无空格壳行 superseded 不动
+  保 FK（R14「历史面不动」照守），2008 判定面由带空格码承载，legacy os 行 remark 互注）/
+  inspection_object_standards 202→**203**（JUDGMENT ×1：卷材 × GB 18242-2008，人裁①
+  零树变更）/ inspection_parameters 705→**714**（新码 IP-0736~0744 wp 域 9 参：最大峰
+  拉力/次高峰拉力/第二峰时延伸率/浸水后质量增加/延伸率保持率/热老化后低温柔性/人工
+  气候老化拉力保持率/人工气候老化低温柔性/人工气候老化外观，sort_order=码号；复用 11
+  码在册免动）/ inspection_object_parameters 1035→**1044**（卷材 junction 58→67：9 立码
+  补绑）/ inspection_technical_requirements 1140→**1173**（33 行：表2 材料性能全可判读
+  面，真源=rules 仓 tech-req:extract manifest，详见 rules CHANGELOG 批R34批8 段）。人裁
+  三答在案（①卷材对象零树变更 ②表2 全可判读面一起、表1 规格面+表3 试件面不导 ③互证
+  判读）。挂账等原版 PDF（禁本机扫盘）：最大峰时延伸率「40」列归属不明/最大峰拉力 II=800
+  未见实印（单调链互证定案复核点）/渗油性值面缺失/胎基不燃双渲染矛盾。
+
 - feat(seeds): **批R34 防水族批7 JC/T 984-2011（聚合物水泥防水砂浆）种子五件**——
   inspection_standards 103→**104**（JC/T 984-2011 sort_order=155）/
   inspection_object_standards 201→**202**（JUDGMENT ×1：兜底对象

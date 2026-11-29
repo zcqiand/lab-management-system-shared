@@ -9313,5 +9313,86 @@
     "remark": "批R34-批7 2026-11-29 复用码补绑：JC/T 984-2011 表1（聚合物水泥防水砂浆）",
     "created_at": "2026-11-29T00:00:00Z",
     "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_parameter_code": "IP-0736",
+    "qualification_level": "QUALIFIED",
+    "source_page": 5,
+    "remark": "批R34-批8 2026-11-29 立码+绑定：GB 18242-2008 表2（SBS 防水卷材材料性能）",
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_parameter_code": "IP-0737",
+    "qualification_level": "QUALIFIED",
+    "source_page": 5,
+    "remark": "批R34-批8 2026-11-29 立码+绑定：GB 18242-2008 表2（SBS 防水卷材材料性能）",
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_parameter_code": "IP-0738",
+    "qualification_level": "QUALIFIED",
+    "source_page": 5,
+    "remark": "批R34-批8 2026-11-29 立码+绑定：GB 18242-2008 表2（SBS 防水卷材材料性能）",
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_parameter_code": "IP-0739",
+    "qualification_level": "QUALIFIED",
+    "source_page": 5,
+    "remark": "批R34-批8 2026-11-29 立码+绑定：GB 18242-2008 表2（SBS 防水卷材材料性能）",
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_parameter_code": "IP-0740",
+    "qualification_level": "QUALIFIED",
+    "source_page": 5,
+    "remark": "批R34-批8 2026-11-29 立码+绑定：GB 18242-2008 表2（SBS 防水卷材材料性能）",
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_parameter_code": "IP-0741",
+    "qualification_level": "QUALIFIED",
+    "source_page": 5,
+    "remark": "批R34-批8 2026-11-29 立码+绑定：GB 18242-2008 表2（SBS 防水卷材材料性能）",
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_parameter_code": "IP-0742",
+    "qualification_level": "QUALIFIED",
+    "source_page": 5,
+    "remark": "批R34-批8 2026-11-29 立码+绑定：GB 18242-2008 表2（SBS 防水卷材材料性能）",
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_parameter_code": "IP-0743",
+    "qualification_level": "QUALIFIED",
+    "source_page": 5,
+    "remark": "批R34-批8 2026-11-29 立码+绑定：GB 18242-2008 表2（SBS 防水卷材材料性能）",
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_parameter_code": "IP-0744",
+    "qualification_level": "QUALIFIED",
+    "source_page": 5,
+    "remark": "批R34-批8 2026-11-29 立码+绑定：GB 18242-2008 表2（人工气候加速老化外观，string 现象面）",
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
   }
 ]

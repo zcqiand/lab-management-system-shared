@@ -1142,5 +1142,16 @@
     "sort_order": 155,
     "created_at": "2026-11-29T00:00:00Z",
     "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "code": "GB 18242-2008",
+    "name": "弹性体改性沥青防水卷材",
+    "version": "2008",
+    "status": "active",
+    "source_document_id": null,
+    "source_hash": null,
+    "sort_order": 156,
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
   }
 ]
