@@ -9308,5 +9308,31 @@
     "sort_order": 746,
     "created_at": "2026-11-29T00:00:00Z",
     "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "code": "IP-0747",
+    "name": "高温流淌性",
+    "raw_name": "高温流淌性",
+    "canonical_name": "高温流淌性",
+    "method_text": "见对应标准条款",
+    "aliases": [],
+    "unit": null,
+    "source_type": "official",
+    "sort_order": 747,
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "code": "IP-0748",
+    "name": "低温试验",
+    "raw_name": "低温试验",
+    "canonical_name": "低温试验",
+    "method_text": "见对应标准条款",
+    "aliases": [],
+    "unit": null,
+    "source_type": "official",
+    "sort_order": 748,
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
   }
 ]
