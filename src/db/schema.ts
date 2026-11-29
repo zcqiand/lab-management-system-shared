@@ -429,10 +429,6 @@ export const inspectionGrades = pgTable(
 export const inspectionParameters = pgTable("inspection_parameters", {
   code: text("code").primaryKey(),
   name: text("name").notNull(),
-  rawName: text("raw_name").notNull(),
-  canonicalName: text("canonical_name").notNull(),
-  methodText: text("method_text"),
-  aliases: jsonb("aliases").default([]).notNull(),
   unit: text("unit"),
   sourceType: text("source_type").default("official").notNull(),
   sortOrder: integer("sort_order").default(0).notNull(),

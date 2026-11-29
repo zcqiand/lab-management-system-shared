@@ -273,8 +273,8 @@ describe("target DDL schema replay", () => {
     );
     // parameter_code 有真 FK（testrec_param_fk → inspection_parameters.code），先造父行
     await client.query(
-      `INSERT INTO inspection_parameters (code, name, raw_name, canonical_name, created_at, updated_at)
-       VALUES ('req','replay-param','replay-param','replay-param',$1,$1)`,
+      `INSERT INTO inspection_parameters (code, name, created_at, updated_at)
+       VALUES ('req','replay-param',$1,$1)`,
       [ts],
     );
     await client.query(

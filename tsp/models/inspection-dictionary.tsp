@@ -95,10 +95,6 @@ model UpdateInspectionObjectRequest {
 model InspectionParameter {
   code: string;
   name: string;
-  rawName: string;
-  canonicalName: string;
-  methodText?: string;
-  aliases: string[];
   unit?: string;
   sourceType: InspectionParameterSourceType;
   sortOrder: int32;
@@ -109,10 +105,6 @@ model InspectionParameter {
 model CreateInspectionParameterRequest {
   code: string;
   name: string;
-  rawName: string;
-  canonicalName: string;
-  methodText?: string;
-  aliases?: string[];
   unit?: string;
   sourceType?: InspectionParameterSourceType;
   sortOrder?: int32;
@@ -120,10 +112,6 @@ model CreateInspectionParameterRequest {
 
 model UpdateInspectionParameterRequest {
   name?: string;
-  rawName?: string;
-  canonicalName?: string;
-  methodText?: string;
-  aliases?: string[];
   unit?: string;
   sourceType?: InspectionParameterSourceType;
   sortOrder?: int32;
