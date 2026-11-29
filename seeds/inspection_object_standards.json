@@ -1590,5 +1590,21 @@
     "remark": "批R34 批5 2026-11-28 人裁①：聚合物水泥防水涂料绑防水涂料对象（零树变更）",
     "created_at": "2026-11-28T00:00:00Z",
     "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_standard_code": "GB/T 23457-2017",
+    "role": "JUDGMENT",
+    "remark": "批R34-批6 2026-11-29 人裁①③：预铺防水卷材绑防水卷材对象（零树变更），表2 全可判读面判定源",
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_standard_code": "GB/T 23457-2025",
+    "role": "JUDGMENT",
+    "remark": "批R34-批6 2026-11-29 人裁①③：预铺防水卷材绑防水卷材对象（零树变更），表2 全可判读面判定源",
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
   }
 ]

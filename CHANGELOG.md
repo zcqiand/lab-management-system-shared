@@ -4,6 +4,22 @@
 
 ## [Unreleased]
 
+- feat(seeds): **批R34 防水族批6 GB/T 23457 双版（预铺防水卷材）种子五件**——
+  inspection_standards 101→**103**（GB/T 23457-2017 sort 153 先于 -2025 sort
+  154，人裁③两版都导）/ inspection_object_standards 199→**201**（JUDGMENT ×2：
+  防水卷材 × 23457 双版，人裁①零树变更）/ inspection_parameters 688→**700**
+  （新码 IP-0719~0730 wp 域 12 参：最大拉力时伸长率/膜断裂伸长率/撕裂力/拉断
+  永久变形/拉伸时现象/抗窜水性/与后浇混凝土剥离强度/粘结后浸水剥离/防粘部位
+  剥离/背胶铝板剥离/热空气老化拉力保持率/抗穿刺强度，sort_order=码号）/
+  inspection_object_parameters 1008→**1022**（卷材 junction 44→58：12 立码
+  + IP-0035/IP-0027 复用补绑）/ inspection_technical_requirements 983→**1110**
+  （127 行：2025 表2 面×73 + 2017 表2 面×54，真源=rules 仓 tech-req:extract
+  双 manifest，详见 rules CHANGELOG 批R34批6 段）。人裁四答在案（①卷材对象
+  零树变更 ②表2 全可判读面一起 ③两版都导 ④塌缩行互证判读+不可判挂账）；
+  2017 浸水后剥离行数翻案 53→54（值行实印三值，语料实印>设计算术）。挂账等
+  原版 PDF（禁本机扫盘）：2025 抗穿刺四值/渗油/尺寸冲突/吸水率/拉力 PE·TPO
+  列+表1 厚度面；2017 钉杆撕裂/渗油/尺寸/保持率×2。
+
 - feat(seeds): **批R34 防水族批5 GB/T 23445-2009（聚合物水泥防水涂料）种子五件**——
   inspection_standards 100→**101**（GB/T 23445-2009 聚合物水泥防水涂料
   sort_order=152）/ inspection_object_standards 198→**199**（JUDGMENT ×1：

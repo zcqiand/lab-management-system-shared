@@ -1109,5 +1109,27 @@
     "sort_order": 152,
     "created_at": "2026-11-28T00:00:00Z",
     "updated_at": "2026-11-28T00:00:00Z"
+  },
+  {
+    "code": "GB/T 23457-2017",
+    "name": "预铺防水卷材",
+    "version": "2017",
+    "status": "active",
+    "source_document_id": null,
+    "source_hash": null,
+    "sort_order": 153,
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "code": "GB/T 23457-2025",
+    "name": "预铺防水卷材",
+    "version": "2025",
+    "status": "active",
+    "source_document_id": null,
+    "source_hash": null,
+    "sort_order": 154,
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
   }
 ]
