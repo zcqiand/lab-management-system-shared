@@ -152,14 +152,6 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_parameter_code": "IP-0097",
-    "param_interface_code": "rebar-mech-agt",
-    "report_name_code": null,
-    "inspection_standard_code": null,
-    "created_at": "2026-11-10T00:00:00Z",
-    "updated_at": "2026-11-10T00:00:00Z"
-  },
-  {
     "inspection_parameter_code": "IP-0560",
     "param_interface_code": "rebar-mech-super-ratio",
     "report_name_code": null,
@@ -1120,14 +1112,6 @@
     "updated_at": "2026-11-26T00:00:00Z"
   },
   {
-    "inspection_parameter_code": "IP-0564",
-    "param_interface_code": "default",
-    "report_name_code": null,
-    "inspection_standard_code": null,
-    "created_at": "2026-11-26T00:00:00Z",
-    "updated_at": "2026-11-26T00:00:00Z"
-  },
-  {
     "inspection_parameter_code": "IP-0566",
     "param_interface_code": "default",
     "report_name_code": null,
@@ -1342,5 +1326,45 @@
     "inspection_standard_code": null,
     "created_at": "2026-11-27T00:00:00Z",
     "updated_at": "2026-11-27T00:00:00Z"
+  },
+  {
+    "inspection_parameter_code": "IP-0749",
+    "param_interface_code": "default",
+    "report_name_code": null,
+    "inspection_standard_code": null,
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "inspection_parameter_code": "IP-0750",
+    "param_interface_code": "default",
+    "report_name_code": null,
+    "inspection_standard_code": null,
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "inspection_parameter_code": "IP-0751",
+    "param_interface_code": "default",
+    "report_name_code": null,
+    "inspection_standard_code": null,
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "inspection_parameter_code": "IP-0752",
+    "param_interface_code": "default",
+    "report_name_code": null,
+    "inspection_standard_code": null,
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "inspection_parameter_code": "IP-0151",
+    "param_interface_code": "rebar-mech-agt",
+    "report_name_code": "RN-102-1",
+    "inspection_standard_code": null,
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
   }
 ]

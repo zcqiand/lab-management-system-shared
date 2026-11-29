@@ -361,19 +361,19 @@
   },
   {
     "report_name_code": "RN-105-2",
-    "inspection_standard_code": "GB/T 50081-2019",
+    "inspection_standard_code": "GB/T 50082-2009",
     "role": "JUDGMENT",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
+    "updated_at": "2026-11-29T00:00:00Z"
   },
   {
     "report_name_code": "RN-105-3",
-    "inspection_standard_code": "GB 55008-2021",
+    "inspection_standard_code": "JGJ 63-2006",
     "role": "JUDGMENT",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
+    "updated_at": "2026-11-29T00:00:00Z"
   },
   {
     "report_name_code": "RN-105-3",
@@ -697,11 +697,11 @@
   },
   {
     "report_name_code": "RN-110-3",
-    "inspection_standard_code": "GB 50208-2011",
+    "inspection_standard_code": "GB/T 18173.3-2014",
     "role": "JUDGMENT",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
+    "updated_at": "2026-11-29T00:00:00Z"
   },
   {
     "report_name_code": "RN-110-3",
@@ -718,5 +718,29 @@
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-103-5",
+    "inspection_standard_code": "GB/T 17431.1-2010",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-3",
+    "inspection_standard_code": "GB/T 21149-2019",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-4",
+    "inspection_standard_code": "GB/T 18173.2-2014",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
   }
 ]

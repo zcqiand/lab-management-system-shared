@@ -649,9 +649,9 @@
   },
   {
     "inspection_standard_code": "GB 55008-2021",
-    "inspection_parameter_code": "IP-0097",
+    "inspection_parameter_code": "IP-0151",
     "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
+    "updated_at": "2026-11-29T00:00:00Z"
   },
   {
     "inspection_standard_code": "GB 55008-2021",
@@ -1501,9 +1501,9 @@
   },
   {
     "inspection_standard_code": "GB/T 228.1-2021",
-    "inspection_parameter_code": "IP-0097",
+    "inspection_parameter_code": "IP-0151",
     "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
+    "updated_at": "2026-11-29T00:00:00Z"
   },
   {
     "inspection_standard_code": "GB/T 228.1-2021",
@@ -3248,6 +3248,18 @@
   {
     "inspection_standard_code": "GB/T 21144-2023",
     "inspection_parameter_code": "IP-0059",
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "inspection_standard_code": "GB/T 14684-2022",
+    "inspection_parameter_code": "IP-0749",
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "inspection_standard_code": "GB/T 14685-2022",
+    "inspection_parameter_code": "IP-0750",
     "created_at": "2026-11-29T00:00:00Z",
     "updated_at": "2026-11-29T00:00:00Z"
   }
