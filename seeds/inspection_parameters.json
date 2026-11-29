@@ -9282,5 +9282,31 @@
     "sort_order": 744,
     "created_at": "2026-11-29T00:00:00Z",
     "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "code": "IP-0745",
+    "name": "脆性温度",
+    "raw_name": "脆性温度",
+    "canonical_name": "脆性温度",
+    "method_text": "见对应标准条款",
+    "aliases": [],
+    "unit": "℃",
+    "source_type": "official",
+    "sort_order": 745,
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "code": "IP-0746",
+    "name": "橡胶与金属粘合",
+    "raw_name": "橡胶与金属粘合",
+    "canonical_name": "橡胶与金属粘合",
+    "method_text": "见对应标准条款",
+    "aliases": [],
+    "unit": null,
+    "source_type": "official",
+    "sort_order": 746,
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
   }
 ]

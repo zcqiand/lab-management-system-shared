@@ -4,6 +4,8 @@
 
 ## [Unreleased]
 
+- feat(seeds): **批R34批9——防水族 GB/T 18173.2-2014《高分子防水材料 第2部分：止水带》种子四件**：params 714→716（IP-0745 脆性温度 ℃ / IP-0746 橡胶与金属粘合 string 面）/junction 1044→1048（密封材料 57→61：新码 2+复用补绑 IP-0352 邵氏硬度·IP-0695 臭氧老化）/std-bind 532→536（GB/T 18173.2-2014 3→7，预置挂链 linkAdd=0；现有 3 bind=IP-0016/0018/0040 恰为挂账三参数）/TR 1173→1183（表3 可自洽面 10 行：硬度 B/S/JX=55~65·JY=40~70 推荐值/脆性温度 ≤−40/−45/−50 单调降链/臭氧老化 eq 无裂纹·grade 空合并印制行/橡胶与金属粘合 eq 橡胶间破坏·grade 空）。standards/os 不动（std 在册 sort 122、密封材料 JUDGMENT 在册——人裁①零树变更）。判读：列位判读法批9 新立（行首值=B、S 列位同构互证，grade 串=标准自用 designation 表1 标题实印）；B、S 同列拆两行（8-key per-grade）。管线归一指纹：± 实印（60±5）expression 归一 min~max 形（55~65），± 实印存 remark。挂账等原版 PDF（禁本机扫盘）：拉伸强度/拉断伸长率/压缩永久变形/热老化三行/撕裂强度/帘布粘合（JY 缺印或归属不明）；臭氢单值行合并印制复核点。护栏=rules 仓 批R34-批9-18173-techreq.test.ts 13 断言；详见 rules CHANGELOG 批R34批9 段。
+
 - feat(seeds): **批R34 防水族批8 GB 18242-2008（弹性体改性沥青防水卷材）种子五件**——
   inspection_standards 104→**105**（GB 18242-2008 带空格码形 sort_order=156 active；
   **双码形并存人裁 A**（2026-11-29）：legacy GB18242-2008 无空格壳行 superseded 不动
