@@ -1401,13 +1401,6 @@
   },
   {
     "report_name_code": "RN-109-1",
-    "inspection_parameter_code": "IP-0189",
-    "remark": null,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "report_name_code": "RN-109-1",
     "inspection_parameter_code": "IP-0226",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
@@ -1429,13 +1422,6 @@
   },
   {
     "report_name_code": "RN-109-2",
-    "inspection_parameter_code": "IP-0189",
-    "remark": null,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "report_name_code": "RN-109-2",
     "inspection_parameter_code": "IP-0456",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
@@ -1444,13 +1430,6 @@
   {
     "report_name_code": "RN-109-3",
     "inspection_parameter_code": "IP-0156",
-    "remark": null,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "report_name_code": "RN-109-3",
-    "inspection_parameter_code": "IP-0189",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
