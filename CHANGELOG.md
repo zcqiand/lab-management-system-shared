@@ -4,6 +4,21 @@
 
 ## [Unreleased]
 
+- feat(seeds): **批R34 防水族批7 JC/T 984-2011（聚合物水泥防水砂浆）种子五件**——
+  inspection_standards 103→**104**（JC/T 984-2011 sort_order=155）/
+  inspection_object_standards 201→**202**（JUDGMENT ×1：兜底对象
+  OBJ-SP01-P10-防水密封材料及其他防水材料 × JC/T 984-2011，人裁①零树变更）/
+  inspection_parameters 700→**705**（新码 IP-0731~0735 wp 域 5 参：涂层试件
+  抗渗压力（7d）/砂浆试件抗渗压力（7d）/砂浆试件抗渗压力（28d）/28d 粘结强度/
+  耐碱性，sort_order=码号）——龄期规则落地：标准固定龄期→进参数名（IP-0046
+  「7d 粘结强度」复用+IP-0734 新立两码制；抗渗形态×龄期三组合三新码；单龄期
+  收缩率 28d 记 remark 不码化）/ inspection_object_parameters 1022→**1035**
+  （兜底对象 junction 44→57：5 立码+IP-0550/0551/0557/0558/0107/0570/0059/
+  0452 复用补绑）/ inspection_technical_requirements 1110→**1140**（30 行：
+  表1 全可判读面，真源=rules 仓 tech-req:extract manifest，详见 rules
+  CHANGELOG 批R34批7 段）。人裁三答在案（①「其他」兜底零树变更 ②表1 全可
+  判读面一起、本批零挂账面 ③前半 OCR 塌缩单列值两型同值采信）。
+
 - feat(seeds): **批R34 防水族批6 GB/T 23457 双版（预铺防水卷材）种子五件**——
   inspection_standards 101→**103**（GB/T 23457-2017 sort 153 先于 -2025 sort
   154，人裁③两版都导）/ inspection_object_standards 199→**201**（JUDGMENT ×2：

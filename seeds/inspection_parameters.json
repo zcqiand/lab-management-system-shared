@@ -9100,5 +9100,70 @@
     "sort_order": 730,
     "created_at": "2026-11-29T00:00:00Z",
     "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "code": "IP-0731",
+    "name": "涂层试件抗渗压力（7d）",
+    "raw_name": "涂层试件抗渗压力（7d）",
+    "canonical_name": "涂层试件抗渗压力（7d）",
+    "method_text": "见对应标准条款",
+    "aliases": [],
+    "unit": "MPa",
+    "source_type": "official",
+    "sort_order": 731,
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "code": "IP-0732",
+    "name": "砂浆试件抗渗压力（7d）",
+    "raw_name": "砂浆试件抗渗压力（7d）",
+    "canonical_name": "砂浆试件抗渗压力（7d）",
+    "method_text": "见对应标准条款",
+    "aliases": [],
+    "unit": "MPa",
+    "source_type": "official",
+    "sort_order": 732,
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "code": "IP-0733",
+    "name": "砂浆试件抗渗压力（28d）",
+    "raw_name": "砂浆试件抗渗压力（28d）",
+    "canonical_name": "砂浆试件抗渗压力（28d）",
+    "method_text": "见对应标准条款",
+    "aliases": [],
+    "unit": "MPa",
+    "source_type": "official",
+    "sort_order": 733,
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "code": "IP-0734",
+    "name": "28d 粘结强度",
+    "raw_name": "28d 粘结强度",
+    "canonical_name": "28d 粘结强度",
+    "method_text": "见对应标准条款",
+    "aliases": [],
+    "unit": "MPa",
+    "source_type": "official",
+    "sort_order": 734,
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "code": "IP-0735",
+    "name": "耐碱性",
+    "raw_name": "耐碱性",
+    "canonical_name": "耐碱性",
+    "method_text": "见对应标准条款",
+    "aliases": [],
+    "unit": null,
+    "source_type": "official",
+    "sort_order": 735,
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
   }
 ]
