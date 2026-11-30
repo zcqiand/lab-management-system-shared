@@ -10682,10 +10682,10 @@
     "original_record_no": "",
     "remark": "刚接样,未提交",
     "judgment_basis": [
-      "GB 23439-2009"
+      "GB/T 23439-2017"
     ],
     "testing_basis": [
-      "GB 23439-2009",
+      "GB/T 23439-2017",
       "GB/T 3183-2025"
     ],
     "test_parameters": [
@@ -11333,10 +11333,10 @@
     "original_record_no": "",
     "remark": "待分配检测人员",
     "judgment_basis": [
-      "GB 23439-2009"
+      "GB/T 23439-2017"
     ],
     "testing_basis": [
-      "GB 23439-2009",
+      "GB/T 23439-2017",
       "GB/T 3183-2025"
     ],
     "test_parameters": [
@@ -11404,10 +11404,10 @@
     "original_record_no": "JL-2026-F0129",
     "remark": "数据录入中",
     "judgment_basis": [
-      "GB 23439-2009"
+      "GB/T 23439-2017"
     ],
     "testing_basis": [
-      "GB 23439-2009",
+      "GB/T 23439-2017",
       "GB/T 3183-2025"
     ],
     "test_parameters": [
@@ -11482,10 +11482,10 @@
     "original_record_no": "JL-2026-F0130",
     "remark": "待审核",
     "judgment_basis": [
-      "GB 23439-2009"
+      "GB/T 23439-2017"
     ],
     "testing_basis": [
-      "GB 23439-2009",
+      "GB/T 23439-2017",
       "GB/T 3183-2025"
     ],
     "test_parameters": [
@@ -11567,10 +11567,10 @@
     "original_record_no": "JL-2026-F0131",
     "remark": "待批准",
     "judgment_basis": [
-      "GB 23439-2009"
+      "GB/T 23439-2017"
     ],
     "testing_basis": [
-      "GB 23439-2009",
+      "GB/T 23439-2017",
       "GB/T 3183-2025"
     ],
     "test_parameters": [
@@ -11659,10 +11659,10 @@
     "original_record_no": "JL-2026-F0132",
     "remark": "已批准,待发放",
     "judgment_basis": [
-      "GB 23439-2009"
+      "GB/T 23439-2017"
     ],
     "testing_basis": [
-      "GB 23439-2009",
+      "GB/T 23439-2017",
       "GB/T 3183-2025"
     ],
     "test_parameters": [
@@ -11758,10 +11758,10 @@
     "original_record_no": "JL-2026-F0133",
     "remark": "已发放,待归档",
     "judgment_basis": [
-      "GB 23439-2009"
+      "GB/T 23439-2017"
     ],
     "testing_basis": [
-      "GB 23439-2009",
+      "GB/T 23439-2017",
       "GB/T 3183-2025"
     ],
     "test_parameters": [
