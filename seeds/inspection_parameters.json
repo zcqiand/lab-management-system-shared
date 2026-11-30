@@ -6478,5 +6478,23 @@
     "sort_order": 752,
     "created_at": "2026-11-29T00:00:00Z",
     "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "code": "IP-0753",
+    "name": "pH值（拌合用水）",
+    "unit": "pH",
+    "source_type": "official",
+    "sort_order": 753,
+    "created_at": "2026-11-30T00:00:00Z",
+    "updated_at": "2026-11-30T00:00:00Z"
+  },
+  {
+    "code": "IP-0754",
+    "name": "可溶物含量（拌合用水）",
+    "unit": "mg/L",
+    "source_type": "official",
+    "sort_order": 754,
+    "created_at": "2026-11-30T00:00:00Z",
+    "updated_at": "2026-11-30T00:00:00Z"
   }
 ]
