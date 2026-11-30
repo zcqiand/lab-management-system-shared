@@ -9574,5 +9574,68 @@
     "remark": "批R36 绑定补行（批R35 导入面落库后翻出的对象树注册缺口）",
     "created_at": "2026-11-30T00:00:00Z",
     "updated_at": "2026-11-30T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P6",
+    "inspection_parameter_code": "IP-0220",
+    "qualification_level": "QUALIFIED",
+    "source_page": null,
+    "remark": null,
+    "created_at": "2026-11-30T00:00:00Z",
+    "updated_at": "2026-11-30T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P6",
+    "inspection_parameter_code": "IP-0550",
+    "qualification_level": "QUALIFIED",
+    "source_page": null,
+    "remark": null,
+    "created_at": "2026-11-30T00:00:00Z",
+    "updated_at": "2026-11-30T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P6",
+    "inspection_parameter_code": "IP-0589",
+    "qualification_level": "QUALIFIED",
+    "source_page": null,
+    "remark": null,
+    "created_at": "2026-11-30T00:00:00Z",
+    "updated_at": "2026-11-30T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P6",
+    "inspection_parameter_code": "IP-0558",
+    "qualification_level": "QUALIFIED",
+    "source_page": null,
+    "remark": null,
+    "created_at": "2026-11-30T00:00:00Z",
+    "updated_at": "2026-11-30T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P6",
+    "inspection_parameter_code": "IP-0006",
+    "qualification_level": "QUALIFIED",
+    "source_page": null,
+    "remark": null,
+    "created_at": "2026-11-30T00:00:00Z",
+    "updated_at": "2026-11-30T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P6",
+    "inspection_parameter_code": "IP-0755",
+    "qualification_level": "QUALIFIED",
+    "source_page": null,
+    "remark": null,
+    "created_at": "2026-11-30T00:00:00Z",
+    "updated_at": "2026-11-30T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P6",
+    "inspection_parameter_code": "IP-0756",
+    "qualification_level": "QUALIFIED",
+    "source_page": null,
+    "remark": null,
+    "created_at": "2026-11-30T00:00:00Z",
+    "updated_at": "2026-11-30T00:00:00Z"
   }
 ]
