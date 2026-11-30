@@ -3850,5 +3850,133 @@
     },
     "created_at": "2026-11-30T00:00:00Z",
     "updated_at": "2026-11-30T00:00:00Z"
+  },
+  {
+    "code": "tensile-force",
+    "name": "拉力",
+    "description": "直录卡 v1（批R42b 2026-11-30）——拉力单值直录（恰 1 input 列，manual calc 行驱动空公式直录）；通用行挂真卡摘 default（r39/r41 先例）。引用面 RN-110-1 防水卷材（GB/T 328.8-2007 第 9.1 条，修约到 5N，N/50mm）。",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "tensile-forceTable",
+          "type": "table",
+          "label": "拉力测定",
+          "rows": 1,
+          "columns": [
+            {
+              "field": "req",
+              "label": "技术要求",
+              "mode": "req_select"
+            },
+            {
+              "field": "tensileForce",
+              "label": "拉力 (N/50mm)",
+              "mode": "input"
+            }
+          ],
+          "showLabel": false
+        }
+      ],
+      "params": {}
+    },
+    "created_at": "2026-11-30T00:00:00Z",
+    "updated_at": "2026-11-30T00:00:00Z"
+  },
+  {
+    "code": "tensile-elongation",
+    "name": "延伸率",
+    "description": "直录卡 v1（批R42b 2026-11-30）——延伸率（或最大力时延伸率）单值直录（恰 1 input 列）；通用行挂真卡摘 default。引用面 RN-110-1 防水卷材（GB/T 328.8-2007 第 9.1 条，修约到 1%）。",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "tensile-elongationTable",
+          "type": "table",
+          "label": "延伸率测定",
+          "rows": 1,
+          "columns": [
+            {
+              "field": "req",
+              "label": "技术要求",
+              "mode": "req_select"
+            },
+            {
+              "field": "elongation",
+              "label": "延伸率 (%)",
+              "mode": "input"
+            }
+          ],
+          "showLabel": false
+        }
+      ],
+      "params": {}
+    },
+    "created_at": "2026-11-30T00:00:00Z",
+    "updated_at": "2026-11-30T00:00:00Z"
+  },
+  {
+    "code": "tensile-strength",
+    "name": "拉伸强度",
+    "description": "直录卡 v1（批R42b 2026-11-30）——拉伸强度单值直录（恰 1 input列）",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "tensile-strengthTable",
+          "type": "table",
+          "label": "拉伸强度测定",
+          "rows": 1,
+          "columns": [
+            {
+              "field": "req",
+              "label": "技术要求",
+              "mode": "req_select"
+            },
+            {
+              "field": "tensileStrength",
+              "label": "拉伸强度 (MPa)",
+              "mode": "input"
+            }
+          ],
+          "showLabel": false
+        }
+      ],
+      "params": {}
+    },
+    "created_at": "2026-11-30T00:00:00Z",
+    "updated_at": "2026-11-30T00:00:00Z"
+  },
+  {
+    "code": "solid-content",
+    "name": "固体含量",
+    "description": "直录卡 v1（批R42b 2026-11-30）——固体含量单值直录（恰 1 input列）",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "solid-contentTable",
+          "type": "table",
+          "label": "固体含量测定",
+          "rows": 1,
+          "columns": [
+            {
+              "field": "req",
+              "label": "技术要求",
+              "mode": "req_select"
+            },
+            {
+              "field": "solidContent",
+              "label": "固体含量 (%)",
+              "mode": "input"
+            }
+          ],
+          "showLabel": false
+        }
+      ],
+      "params": {}
+    },
+    "created_at": "2026-11-30T00:00:00Z",
+    "updated_at": "2026-11-30T00:00:00Z"
   }
 ]
