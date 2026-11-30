@@ -1,0 +1,2 @@
+ALTER TABLE "inspection_technical_requirements" ALTER COLUMN "min_value" SET DATA TYPE numeric(24, 12);--> statement-breakpoint
+ALTER TABLE "inspection_technical_requirements" ALTER COLUMN "max_value" SET DATA TYPE numeric(24, 12);

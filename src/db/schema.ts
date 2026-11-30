@@ -592,8 +592,10 @@ export const inspectionTechnicalRequirements = pgTable(
     judgmentStandardCode: text("judgment_standard_code").notNull(),
     conditions: text("conditions"),
     valueType: text("value_type").default("numeric").notNull(),
-    minValue: numeric("min_value", { precision: 12, scale: 4 }),
-    maxValue: numeric("max_value", { precision: 12, scale: 4 }),
+    // 批R45 扩宽 numeric(12,4)→(24,12)：GB 50208-2011 表A.4.3 渗透系数 5e-11~1e-12 m/s
+    // 量级 4 位小数存不下（灌库归零 → verdict ≤0 全判不合格），migration 0015
+    minValue: numeric("min_value", { precision: 24, scale: 12 }),
+    maxValue: numeric("max_value", { precision: 24, scale: 12 }),
     targetValue: text("target_value"),
     expression: text("expression"),
     unit: text("unit"),
