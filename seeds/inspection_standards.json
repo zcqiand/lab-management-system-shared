@@ -451,9 +451,9 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "GB/T 21839-2008",
+    "code": "GB/T 21839-2019",
     "name": "预应力混凝土用钢材试验方法",
-    "version": "2008",
+    "version": "2019",
     "status": "active",
     "source_document_id": null,
     "source_hash": null,
@@ -550,9 +550,9 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "GB/T 2653-2008",
+    "code": "GB/T 2653-2026",
     "name": "焊接接头弯曲试验方法",
-    "version": "2008",
+    "version": "2026",
     "status": "active",
     "source_document_id": null,
     "source_hash": null,
