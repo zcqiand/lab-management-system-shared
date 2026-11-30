@@ -9646,5 +9646,23 @@
     "remark": null,
     "created_at": "2026-11-30T00:00:00Z",
     "updated_at": "2026-11-30T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P3-轻集料",
+    "inspection_parameter_code": "IP-0578",
+    "qualification_level": "QUALIFIED",
+    "source_page": null,
+    "remark": null,
+    "created_at": "2026-11-30T00:00:00Z",
+    "updated_at": "2026-11-30T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P3-轻集料",
+    "inspection_parameter_code": "IP-0579",
+    "qualification_level": "QUALIFIED",
+    "source_page": null,
+    "remark": null,
+    "created_at": "2026-11-30T00:00:00Z",
+    "updated_at": "2026-11-30T00:00:00Z"
   }
 ]

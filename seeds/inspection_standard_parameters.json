@@ -3310,5 +3310,29 @@
     "inspection_parameter_code": "IP-0551",
     "created_at": "2026-11-30T00:00:00Z",
     "updated_at": "2026-11-30T00:00:00Z"
+  },
+  {
+    "inspection_standard_code": "GB/T 17431.1-2010",
+    "inspection_parameter_code": "IP-0187",
+    "created_at": "2026-11-30T00:00:00Z",
+    "updated_at": "2026-11-30T00:00:00Z"
+  },
+  {
+    "inspection_standard_code": "GB/T 17431.1-2010",
+    "inspection_parameter_code": "IP-0578",
+    "created_at": "2026-11-30T00:00:00Z",
+    "updated_at": "2026-11-30T00:00:00Z"
+  },
+  {
+    "inspection_standard_code": "GB/T 17431.1-2010",
+    "inspection_parameter_code": "IP-0579",
+    "created_at": "2026-11-30T00:00:00Z",
+    "updated_at": "2026-11-30T00:00:00Z"
+  },
+  {
+    "inspection_standard_code": "GB/T 21149-2019",
+    "inspection_parameter_code": "IP-0191",
+    "created_at": "2026-11-30T00:00:00Z",
+    "updated_at": "2026-11-30T00:00:00Z"
   }
 ]
