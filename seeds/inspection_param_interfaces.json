@@ -3742,5 +3742,113 @@
     },
     "created_at": "2026-11-30T00:00:00Z",
     "updated_at": "2026-11-30T00:00:00Z"
+  },
+  {
+    "code": "flexural-strength",
+    "name": "抗折强度",
+    "description": "直录卡 v1（批R41 2026-11-30）——抗折强度单值直录（恰 1 input 列，manual calc 行驱动空公式直录）；通用行挂真卡摘 default（r39 先例）。引用面 RN-104-4 砖 / RN-104-5 蒸压加气混凝土砌块 / RN-105-3 混凝土拌合用水。",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "flexural-strengthTable",
+          "type": "table",
+          "label": "抗折强度测定",
+          "rows": 1,
+          "columns": [
+            {
+              "field": "req",
+              "label": "技术要求",
+              "mode": "req_select"
+            },
+            {
+              "field": "flexuralStrength",
+              "label": "抗折强度 (MPa)",
+              "mode": "input"
+            }
+          ],
+          "showLabel": false
+        }
+      ],
+      "params": {}
+    },
+    "created_at": "2026-11-30T00:00:00Z",
+    "updated_at": "2026-11-30T00:00:00Z"
+  },
+  {
+    "code": "dry-density",
+    "name": "干密度",
+    "description": "直录卡 v1（批R41 2026-11-30）——干密度单值直录（恰 1 input 列）；通用行挂真卡摘 default。引用面 RN-104-4 砖 / RN-104-5 蒸压加气混凝土砌块（IP-0456 degreeTable.dryDensity 压实度取数不受影响）。",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "dry-densityTable",
+          "type": "table",
+          "label": "干密度测定",
+          "rows": 1,
+          "columns": [
+            {
+              "field": "req",
+              "label": "技术要求",
+              "mode": "req_select"
+            },
+            {
+              "field": "dryDensity",
+              "label": "干密度 (kg/m³)",
+              "mode": "input"
+            }
+          ],
+          "showLabel": false
+        }
+      ],
+      "params": {}
+    },
+    "created_at": "2026-11-30T00:00:00Z",
+    "updated_at": "2026-11-30T00:00:00Z"
+  },
+  {
+    "code": "frost-resistance",
+    "name": "抗冻性能",
+    "description": "直录卡 v1（批R41 2026-11-30）——冻后外观（select 不计入直录列）+ 质量损失率单值直录（恰 1 input 列）；GB/T 11968 表5 ≤5.0 automatic 由运行时 autoVerdict 消费，21149 描述行 manual 不消费。引用面 RN-104-4/RN-104-5/RN-105-3。",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "frost-resistanceTable",
+          "type": "table",
+          "label": "抗冻性能测定",
+          "rows": 1,
+          "columns": [
+            {
+              "field": "req",
+              "label": "技术要求",
+              "mode": "req_select"
+            },
+            {
+              "field": "postFreezeAppearance",
+              "label": "冻后外观",
+              "mode": "select",
+              "options": [
+                "完好",
+                "剥落",
+                "掉角",
+                "掉棱",
+                "裂纹增加"
+              ]
+            },
+            {
+              "field": "massLossRate",
+              "label": "质量损失率 (%)",
+              "mode": "input"
+            }
+          ],
+          "showLabel": false
+        }
+      ],
+      "params": {}
+    },
+    "created_at": "2026-11-30T00:00:00Z",
+    "updated_at": "2026-11-30T00:00:00Z"
   }
 ]
