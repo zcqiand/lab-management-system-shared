@@ -5203,7 +5203,7 @@
   },
   {
     "code": "IP-0582",
-    "name": "氧离子含量",
+    "name": "氯离子含量",
     "unit": "%",
     "source_type": "official",
     "sort_order": 582,
