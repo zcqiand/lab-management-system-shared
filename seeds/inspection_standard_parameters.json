@@ -3304,5 +3304,11 @@
     "inspection_parameter_code": "IP-0756",
     "created_at": "2026-11-30T00:00:00Z",
     "updated_at": "2026-11-30T00:00:00Z"
+  },
+  {
+    "inspection_standard_code": "GB/T 23439-2017",
+    "inspection_parameter_code": "IP-0551",
+    "created_at": "2026-11-30T00:00:00Z",
+    "updated_at": "2026-11-30T00:00:00Z"
   }
 ]

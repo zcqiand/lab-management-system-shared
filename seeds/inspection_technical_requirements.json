@@ -34720,5 +34720,32 @@
     "sort_order": 12190,
     "created_at": "2026-11-30T06:30:01.532Z",
     "updated_at": "2026-11-30T06:30:01.532Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P6",
+    "inspection_parameter_code": "IP-0551",
+    "judgment_standard_code": "GB/T 23439-2017",
+    "conditions": "",
+    "value_type": "numeric",
+    "min_value": null,
+    "max_value": 600,
+    "target_value": "",
+    "expression": "≤600",
+    "unit": "min",
+    "comparison": "≤",
+    "judgment_mode": "automatic",
+    "verification_status": "verified",
+    "clause": "表1",
+    "source_page": 4,
+    "source_hash": "221e89c54f2cd0cc",
+    "brand": "",
+    "model": "",
+    "grade": "",
+    "spec": "",
+    "sieve": "",
+    "remark": "凝结时间（终凝）≤600 min（批R37c 补导——语料非缺，OCR 孤行块错挂 clause_id=1.18（bt=clause pg4），批R37b 误判挂账翻转；I/II 跨列同值采信 grade 留空，批7 塌缩行先例）",
+    "sort_order": 12200,
+    "created_at": "2026-11-30T07:00:28.917Z",
+    "updated_at": "2026-11-30T07:00:28.917Z"
   }
 ]
