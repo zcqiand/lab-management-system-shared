@@ -34936,5 +34936,32 @@
     "sort_order": 12270,
     "created_at": "2026-11-30T08:44:09.824Z",
     "updated_at": "2026-11-30T08:44:09.824Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P4",
+    "inspection_parameter_code": "IP-0587",
+    "judgment_standard_code": "GB/T 11968-2020",
+    "conditions": "",
+    "value_type": "numeric",
+    "min_value": null,
+    "max_value": 20,
+    "target_value": "",
+    "expression": "≤20",
+    "unit": "%",
+    "comparison": "≤",
+    "judgment_mode": "automatic",
+    "verification_status": "verified",
+    "clause": "表5",
+    "source_page": 7,
+    "source_hash": "4c624c72863164d9",
+    "brand": "",
+    "model": "",
+    "grade": "",
+    "spec": "",
+    "sieve": "",
+    "remark": "冻后强度平均值损失 ≤20%（批R39 跨标委托导面——RN-104-1 墙板缺导入面：委托依据 GB/T 15762-2020 语料 6.5/8.2.3.3 判定按 11968 执行，人裁 2026-11-30 拍板）；表5 原文「\\20」=OCR 丢 ≤ 符，按上限值语义归一 ≤（损失率单证旗标）；跨强度级别同值（A2.5/A3.5/A5.0 矩阵列塌缩不分级）→ grade 留空塌缩行先例",
+    "sort_order": 12280,
+    "created_at": "2026-11-30T09:16:26.779Z",
+    "updated_at": "2026-11-30T09:16:26.779Z"
   }
 ]
