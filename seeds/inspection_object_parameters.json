@@ -9682,5 +9682,14 @@
     "remark": "批R44 对象树注册补行（18046 表1 氯离子导入面落库前翻出的 junction 缺口，批R36 同款）",
     "created_at": "2026-11-30T00:00:00Z",
     "updated_at": "2026-11-30T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_parameter_code": "IP-0571",
+    "qualification_level": "RESTRICTED",
+    "source_page": null,
+    "remark": "批R50 对象树注册补行（50208 表A.3.2 下垂度导入面落库前翻出的 junction 缺口，批R36/R44 同款）",
+    "created_at": "2026-12-01T00:00:00Z",
+    "updated_at": "2026-12-01T00:00:00Z"
   }
 ]
