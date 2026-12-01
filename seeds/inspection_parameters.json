@@ -99,15 +99,6 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "IP-0012",
-    "name": "低温柔度",
-    "unit": null,
-    "source_type": "official",
-    "sort_order": 12,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
     "code": "IP-0013",
     "name": "热老化后低温柔度",
     "unit": null,

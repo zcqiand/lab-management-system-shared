@@ -1113,13 +1113,6 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "report_name_code": "RN-106-2",
-    "inspection_parameter_code": "IP-0387",
-    "remark": null,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
     "report_name_code": "RN-107-1",
     "inspection_parameter_code": "IP-0004",
     "remark": null,
@@ -1633,13 +1626,6 @@
   {
     "report_name_code": "RN-110-3",
     "inspection_parameter_code": "IP-0397",
-    "remark": null,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "report_name_code": "RN-110-4",
-    "inspection_parameter_code": "IP-0012",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
