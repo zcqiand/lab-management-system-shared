@@ -1197,5 +1197,16 @@
     "sort_order": 82,
     "created_at": "2026-12-01T00:00:00Z",
     "updated_at": "2026-12-01T00:00:00Z"
+  },
+  {
+    "code": "JC/T 483-2022",
+    "name": "聚硫建筑密封胶",
+    "version": "2022",
+    "status": "active",
+    "source_document_id": null,
+    "source_hash": null,
+    "sort_order": 124,
+    "created_at": "2026-12-01T00:00:00Z",
+    "updated_at": "2026-12-01T00:00:00Z"
   }
 ]

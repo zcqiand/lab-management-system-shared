@@ -1686,5 +1686,13 @@
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_standard_code": "JC/T 483-2022",
+    "role": "JUDGMENT",
+    "remark": "批R54 对象树判定标准注册（聚硫建筑密封胶表3 应用性能导入面，GB 50208-2011 同款形状）",
+    "created_at": "2026-12-01T00:00:00Z",
+    "updated_at": "2026-12-01T00:00:00Z"
   }
 ]
