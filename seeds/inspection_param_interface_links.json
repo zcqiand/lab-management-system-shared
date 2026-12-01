@@ -1080,14 +1080,6 @@
     "updated_at": "2026-11-26T00:00:00Z"
   },
   {
-    "inspection_parameter_code": "IP-0584",
-    "param_interface_code": "default",
-    "report_name_code": null,
-    "inspection_standard_code": null,
-    "created_at": "2026-11-26T00:00:00Z",
-    "updated_at": "2026-11-26T00:00:00Z"
-  },
-  {
     "inspection_parameter_code": "IP-0585",
     "param_interface_code": "default",
     "report_name_code": null,

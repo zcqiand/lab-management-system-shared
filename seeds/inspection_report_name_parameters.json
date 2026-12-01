@@ -652,13 +652,6 @@
   },
   {
     "report_name_code": "RN-104-1",
-    "inspection_parameter_code": "IP-0584",
-    "remark": null,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "report_name_code": "RN-104-1",
     "inspection_parameter_code": "IP-0585",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
