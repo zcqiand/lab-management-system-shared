@@ -18,6 +18,7 @@ tags:
   - name: param-interfaces
   - name: report-name-interfaces
   - name: calc
+  - name: print
 paths:
   /api/_frontend-bind/snapshot:
     get:
@@ -2445,6 +2446,113 @@ paths:
                 $ref: '#/components/schemas/ErrorResponse'
       tags:
         - param-interfaces
+  /api/print/render:
+    post:
+      operationId: Print_renderPrint
+      parameters: []
+      responses:
+        '200':
+          description: render 成功响应：application/pdf 二进制（拍平成品 PDF 字节流）。
+          content:
+            application/pdf:
+              schema:
+                type: string
+                format: binary
+        '400':
+          description: 字段键对账失败（缺键/多键对称差；400 锁形，附缺失键清单）。
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PrintFieldSchemaMismatchError'
+        '401':
+          description: Bearer 缺失/无效/不可解析（resource server entry point；401 锁形）。
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PrintUnauthorizedError'
+        '403':
+          description: token 有效但缺 tenant_id claim（requireTenant 短路；403 锁形）。
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PrintForbiddenError'
+        '404':
+          description: 未知模板码（render/schema 共用；404 锁形）。
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PrintTemplateNotFoundError'
+      tags:
+        - print
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PrintRenderRequest'
+  /api/print/templates:
+    get:
+      operationId: Print_listPrintTemplates
+      parameters: []
+      responses:
+        '200':
+          description: The request has succeeded.
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/PrintTemplateManifestItem'
+        '401':
+          description: Bearer 缺失/无效/不可解析（resource server entry point；401 锁形）。
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PrintUnauthorizedError'
+        '403':
+          description: token 有效但缺 tenant_id claim（requireTenant 短路；403 锁形）。
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PrintForbiddenError'
+      tags:
+        - print
+  /api/print/templates/{code}/schema:
+    get:
+      operationId: Print_getPrintTemplateSchema
+      parameters:
+        - name: code
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: The request has succeeded.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PrintTemplateSchema'
+        '401':
+          description: Bearer 缺失/无效/不可解析（resource server entry point；401 锁形）。
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PrintUnauthorizedError'
+        '403':
+          description: token 有效但缺 tenant_id claim（requireTenant 短路；403 锁形）。
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PrintForbiddenError'
+        '404':
+          description: 未知模板码（render/schema 共用；404 锁形）。
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PrintTemplateNotFoundError'
+      tags:
+        - print
   /api/receipts:
     get:
       operationId: Receipts_listReceipts
@@ -5742,6 +5850,123 @@ components:
           type: array
           items:
             type: string
+    PrintFieldSchemaMismatchError:
+      type: object
+      required:
+        - code
+        - message
+        - missingKeys
+      properties:
+        code:
+          type: string
+          enum:
+            - FIELD_SCHEMA_MISMATCH
+        message:
+          type: string
+        missingKeys:
+          type: array
+          items:
+            type: string
+          description: 缺失键全量清单（fail-fast 先于渲染给全量对账）
+      description: 字段键对账失败（缺键/多键对称差；400 锁形，附缺失键清单）。
+    PrintForbiddenError:
+      type: object
+      required:
+        - code
+        - message
+      properties:
+        code:
+          type: string
+          enum:
+            - FORBIDDEN
+        message:
+          type: string
+      description: token 有效但缺 tenant_id claim（requireTenant 短路；403 锁形）。
+    PrintRenderRequest:
+      type: object
+      required:
+        - templateCode
+        - fields
+      properties:
+        templateCode:
+          type: string
+          description: 模板码（= 模板 PDF 文件名词干，如 "105"；未知 → 404 TEMPLATE_NOT_FOUND）
+        fields:
+          type: object
+          additionalProperties:
+            anyOf:
+              - type: string
+              - type: number
+                format: double
+              - type: array
+                items:
+                  anyOf:
+                    - type: string
+                    - type: number
+                      format: double
+          description: 字段键值表：值 = string | number | (string|number)[]（值类型 A 案；boolean/null/object → 400）
+      description: render 请求体（A 案：fields 是不透明 map，键对账归服务端 400 对称差 fail-fast）。
+    PrintTemplateManifestItem:
+      type: object
+      required:
+        - code
+        - fileName
+        - name
+        - version
+      properties:
+        code:
+          type: string
+          description: 模板码（渲染面唯一键）
+        fileName:
+          type: string
+          description: 模板 PDF 文件名（RN templatePath 反查键）
+        name:
+          type: string
+          description: 模板显示名
+        version:
+          type: integer
+          format: int32
+          description: 模板版本（manifest 声明，≥1）
+      description: 模板清单单条（manifest 四字段；version ≥1）。
+    PrintTemplateNotFoundError:
+      type: object
+      required:
+        - code
+        - message
+      properties:
+        code:
+          type: string
+          enum:
+            - TEMPLATE_NOT_FOUND
+        message:
+          type: string
+      description: 未知模板码（render/schema 共用；404 锁形）。
+    PrintTemplateSchema:
+      type: object
+      required:
+        - code
+        - fieldKeys
+      properties:
+        code:
+          type: string
+        fieldKeys:
+          type: array
+          items:
+            type: string
+      description: 模板字段键面（schema 端点响应；fieldKeys 启动期从 PDF AcroForm text 域派生，升序）。
+    PrintUnauthorizedError:
+      type: object
+      required:
+        - code
+        - message
+      properties:
+        code:
+          type: string
+          enum:
+            - UNAUTHORIZED
+        message:
+          type: string
+      description: Bearer 缺失/无效/不可解析（resource server entry point；401 锁形）。
     QualificationLevel:
       type: string
       enum:

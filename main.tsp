@@ -15,6 +15,7 @@ import "./tsp/models/report-name.tsp";
 import "./tsp/models/calculation-method.tsp";
 import "./tsp/models/param-interface.tsp";
 import "./tsp/models/calc.tsp";
+import "./tsp/models/print.tsp";
 
 // --- Frontend Bind Contracts (Sprint 1) ---
 import "./tsp/contracts/frontend-bind.tsp";
@@ -34,6 +35,7 @@ import "./tsp/routes/calculation-methods.tsp";
 import "./tsp/routes/param-interfaces.tsp";
 import "./tsp/routes/report-name-interfaces.tsp";
 import "./tsp/routes/calc.tsp";
+import "./tsp/routes/print.tsp";
 
 using TypeSpec.Http;
 

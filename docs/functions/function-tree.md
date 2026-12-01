@@ -327,6 +327,7 @@ M97/M98/M99/M96（infra/契约专属段）不进 BASE，由各消费仓自管。
 | M06.F08 | 参数界面 | ParamInterface 维护 + 参数↔界面 link | 已上线 |
 | M06.F09 | 报告名称扩展属性界面 | InspectionReportNameInterface 维护 + 报告名称↔界面 link（样品信息扩展属性，2026-11-10 接替 ext_fields） | 已上线 |
 | M06.F10 | 公式求值与记录复现 | /api/calc/evaluate（保存前预览+verdict）+ /api/calc/records/{recordId}（读库复算只读不落库；R2 纯增 2026-11-22 人批） | 开发中 |
+| M06.F11 | 报告打印渲染 | print 服务三端点（:5215 独立 Java 渲染服务；2026-12-01 人批三端点提案，print 立项批次 Task 9） | 开发中 |
 
 ### M06.F01 检测专项
 
@@ -452,3 +453,13 @@ M97/M98/M99/M96（infra/契约专属段）不进 BASE，由各消费仓自管。
 |---|---|---|---|---|---|
 | M06.F10.I01 | 公式求值 | 接口 | 前端+后端 | POST /api/calc/evaluate：formula+contexts(+techReq) → CalcEvaluationResult（strengths/mean/errors/verdict），保存前预览 | 开发中 |
 | M06.F10.I02 | 检测记录复现 | 接口 | 前端+后端 | GET /api/calc/records/{recordId}：读 test_records + calc_methods 复算，只读不落库 | 开发中 |
+
+### M06.F11 报告打印渲染
+
+| 子项 ID | 名称 | 类型 | 交付 | 说明 | 状态 |
+|---|---|---|---|---|---|
+| M06.F11.I01 | 打印渲染 | 接口 | 前端+后端 | POST /api/print/render：{templateCode, fields} → 200 application/pdf 二进制（拍平成品）；400 FIELD_SCHEMA_MISMATCH {code,message,missingKeys[]} / 404 TEMPLATE_NOT_FOUND（契约 A 案：fields 不透明 map，值=string/number/array） | 开发中 |
+| M06.F11.I02 | 模板清单 | 接口 | 前端+后端 | GET /api/print/templates → TemplateManifestItem[]（code/fileName/name/version 四字段，装载序） | 开发中 |
+| M06.F11.I03 | 模板字段键面 | 接口 | 前端+后端 | GET /api/print/templates/{code}/schema → {code, fieldKeys[]}（启动期从 PDF AcroForm text 域派生，升序）；404 TEMPLATE_NOT_FOUND | 开发中 |
+
+（鉴权：三端点全 requireTenant——Bearer JWT，401 UNAUTHORIZED / 403 FORBIDDEN 按 print 语义锁形，R16 人裁；print 仓 token 面归其后续接线批）

@@ -55,6 +55,10 @@ describe("OpenAPI snapshot", () => {
       // R2 纯增 calc 段（2026-11-22 人批「两点处理」）：evaluate / records 复现
       "/api/calc/evaluate",
       "/api/calc/records/{recordId}",
+      // print 三端点（2026-12-01 人批；M06.F11，独立 Java 渲染服务 :5215）
+      "/api/print/render",
+      "/api/print/templates",
+      "/api/print/templates/{code}/schema",
     ]) {
       expect(content, `missing path: ${path}`).toContain(path);
     }
