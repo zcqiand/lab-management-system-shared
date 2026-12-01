@@ -1188,14 +1188,14 @@
     "updated_at": "2026-11-29T00:00:00Z"
   },
   {
-    "code": "JC/T 746-2007",
+    "code": "JC/T 746-2023",
     "name": "混凝土瓦",
-    "version": "2007",
+    "version": "2023",
     "status": "active",
     "source_document_id": null,
     "source_hash": null,
     "sort_order": 82,
-    "created_at": "2026-11-30T00:00:00Z",
-    "updated_at": "2026-11-30T00:00:00Z"
+    "created_at": "2026-12-01T00:00:00Z",
+    "updated_at": "2026-12-01T00:00:00Z"
   }
 ]
