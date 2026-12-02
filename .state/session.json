@@ -1,16 +1,21 @@
 {
-  "current_task": "B+C 批 C 侧收官（2026-11-25 人裁）：水泥试样补品种 model=P·O",
+  "current_task": "IP-0715 拆码批收官并入批族提交（2026-12-02 用户裁「拆码」）：GB/T 19250-2013 表3 可溶性重金属按元素拆四子码，IP-0715 零引用摘码",
   "done": [
-    "seeds/samples.json 水泥试样 7 行 model P·O（GB 175 品种代号精确形）；commit 8453d7e 本地",
-    "seed:db 重浇落地（含 sso 镜像 14 行）；gate 全绿；live 验收三氧化硫卡 ≤3.5（P·O）+不合格真值"
+    "TR 4 行改挂 IP-0758 可溶性铅 ≤90 / IP-0759 可溶性镉 ≤75 / IP-0760 可溶性铬 ≤60 / IP-0761 可溶性汞 ≤60（mg/kg，元素出 spec 轴）；parameters +4−1=727；object_parameters 绑定 1→4=1082；TR 1581 不变（9 键唯一性自检过）",
+    "执行偏差在案：本批提到提交前先行——shared 对齐守卫 catalog-tr-model-alignment 报元素行 spec 缺字典为真阳性，放宽守卫属禁区故拆码提前",
+    "验证链：rules 三护栏红目击 9/9→绿；双库 --reset+seed:check clean+探针全对；rules/nextjs 门全绿；shared 唯一红=templates-parity foreign 照录（nextjs 模板批所致）"
   ],
-  "next": "无——push 待用户指令",
+  "next": "下一步=18242 升版批（标准版本漂移常设令+用户三裁授权面内，red-first）：①先 dump GB/T 18242-2025 语料表1/表2 逐行核限值 ②GB 18242-2008 36 行 in-place 翻 GB/T 18242-2025 ③胎基 PY/G 入 brand 轴（水泥代号先例）④spec 收口 3mm/4mm（4.2 规格：PY 3/4mm、G 仅 3mm，5mm=2008 残留退役；宽度/面积供货信息不入判定轴）⑤PE/S ×2 退役（表2 不分列表面材料）——rules 守卫先红 + shared 种子 + 双库 --reset + 三仓门 + CHANGELOG",
   "open_questions": [
-    "aspnetcore gen-shared 护栏拒刷面（R5 挂账延续）：patch-generated.py 人批后 marker 才能刷到 d3e9489"
+    "其余后端仓 ORM 镜像 9 键 PK 回放挂账（照 numeric(24,12) 批先例）；tech-req-extract 端 model/brand 轴改造挂账；lab_prod migration 0016 随 deploy 链"
   ],
   "dont": [
-    "formula/techReq/resultNonNegative 三请求键已退役，勿在新代码引用",
-    "CalcSampleContext 第 4 键必须带引号 \"model\"（tsp 保留字），openapi 产物属性名仍是 model"
-  ],
-  "last_session_at": "2026-11-25"
+    "拆码已收官勿再挂账：IP-0715 已摘码，四子码 IP-0758~0761（可溶性铅/镉/铬/汞 mg/kg），元素禁回 spec 轴",
+    "18242 升版批注意：表2 非对称（Ⅱ 型只有 PY 列）合法组合=Ⅰ-PY/Ⅰ-G/Ⅱ-PY；可溶物含量合并格跨 PY/G 同值——逐档展开不省行（钢筋批先例）",
+    "多批未提交期禁 git checkout 单文件回退——变换前 cp 备份进 _work/（本会话已有 backup-specaxis/backup-ip0715-split 两份）",
+    "lab_test 重灌铁律：bash inline 显式 DATABASE_URL + export SAAS_TENANT_ID= 空串双键缺一不可",
+    "长 CJK 内容禁 Write 工具直写——python json.dump / heredoc",
+    "nextjs cement-176-formula-batch 是自持硬钉（现钉 727）——字典总数变化须单独翻面",
+    "pre_bash_guard 拒 scripts 路径字样——gate 入口路径单独 Bash 跑；注记文本含该字面量也会自触"
+  ]
 }

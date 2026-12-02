@@ -590,7 +590,10 @@ export const inspectionTechnicalRequirements = pgTable(
     inspectionObjectCode: text("inspection_object_code").notNull(),
     inspectionParameterCode: text("inspection_parameter_code").notNull(),
     judgmentStandardCode: text("judgment_standard_code").notNull(),
-    conditions: text("conditions"),
+    // 2026-12-02 规格轴批：conditions 进 PK（'' 哨兵=无条件，同 V020 变体列形状）——
+    // IP-0428 定尺/倍尺、IP-0154 高应力/大变形条件行自 spec 轴迁入后，同 8 键
+    // 下按 conditions 分行（spec 轴回归纯公称直径语义），9 键防互吞。
+    conditions: text("conditions").default("").notNull(),
     valueType: text("value_type").default("numeric").notNull(),
     // 批R45 扩宽 numeric(12,4)→(24,12)：GB 50208-2011 表A.4.3 渗透系数 5e-11~1e-12 m/s
     // 量级 4 位小数存不下（灌库归零 → verdict ≤0 全判不合格），migration 0015
@@ -624,6 +627,7 @@ export const inspectionTechnicalRequirements = pgTable(
         t.inspectionObjectCode,
         t.inspectionParameterCode,
         t.judgmentStandardCode,
+        t.conditions,
         t.brand,
         t.model,
         t.spec,

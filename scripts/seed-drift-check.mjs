@@ -51,7 +51,15 @@ const canon = (v) => {
 };
 const normRow = (r) => {
   const o = {};
-  for (const k of Object.keys(r).sort()) o[k] = canon(r[k]);
+  for (const k of Object.keys(r).sort()) {
+    const v = canon(r[k]);
+    // 键缺席 ≈ NULL（2026-12-02 值级清理批修正）：种子文件对可空列允许省键，
+    // 库侧 SELECT * 恒含该列且值为 NULL——两侧同归一后比较，否则全表
+    // 可空省键行假红。NOT NULL 无默认列种子缺键由下方列漂移门单独把关，
+    // 此处归一不弱化。
+    if (v === null) continue;
+    o[k] = v;
+  }
   return JSON.stringify(o);
 };
 
