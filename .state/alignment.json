@@ -3,10 +3,10 @@
   "project": "lab-management-system-shared",
   "functions": {
     "modules": 7,
-    "features": 28,
-    "items": 169
+    "features": 29,
+    "items": 172
   },
-  "warnings_total": 336,
+  "warnings_total": 339,
   "warnings": {
     "已上线但无设计映射": [
       "M00.F01.I01",
@@ -342,7 +342,10 @@
       "M06.F02.I10",
       "M06.F03.I08",
       "M06.F10.I01",
-      "M06.F10.I02"
+      "M06.F10.I02",
+      "M06.F11.I01",
+      "M06.F11.I02",
+      "M06.F11.I03"
     ],
     "开发中但代码里无 UI 入口(用户还点不到)": [
       "M01.F04.I03",
@@ -686,7 +689,7 @@
       "entry": []
     },
     "M03.F01.I07": {
-      "name": "接样单 ext 字段补录",
+      "name": "接样单 ext 字段维护",
       "status": "已上线",
       "type": "接口",
       "requirements": [],
@@ -2276,6 +2279,42 @@
       "designs": [],
       "tests": [
         "output\\lab-management-system-contract-test\\tests\\calc.test.ts:5783 (annot)"
+      ],
+      "entry": []
+    },
+    "M06.F11.I01": {
+      "name": "打印渲染",
+      "status": "开发中",
+      "type": "接口",
+      "requirements": [],
+      "flows": [],
+      "designs": [],
+      "tests": [
+        "output\\lab-management-system-contract-test\\tests\\print.test.ts:1539 (annot)"
+      ],
+      "entry": []
+    },
+    "M06.F11.I02": {
+      "name": "模板清单",
+      "status": "开发中",
+      "type": "接口",
+      "requirements": [],
+      "flows": [],
+      "designs": [],
+      "tests": [
+        "output\\lab-management-system-contract-test\\tests\\print.test.ts:5528 (annot)"
+      ],
+      "entry": []
+    },
+    "M06.F11.I03": {
+      "name": "模板字段键面",
+      "status": "开发中",
+      "type": "接口",
+      "requirements": [],
+      "flows": [],
+      "designs": [],
+      "tests": [
+        "output\\lab-management-system-contract-test\\tests\\print.test.ts:6565 (annot)"
       ],
       "entry": []
     }

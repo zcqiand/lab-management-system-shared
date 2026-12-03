@@ -1,37 +1,16 @@
 {
   "schema": 1,
   "approved": false,
-  "base_sha": "55ef92614fd2f916",
-  "summary": "print 三端点登记补段：M06.F11 F 行已随前令牌入树（一次一焚），本提案补 ### M06.F11 接口子项段（I01-I03）",
+  "base_sha": "ef1a45e3f5e01bc1",
+  "summary": "M03.F01.I07 措辞改述：ext 补录弹窗已退役（2026-12-01 用户裁定），录入面=样品维护 extDefs 表单；PUT ext API 与 ext:<key> 取数链语义不变，行不废弃只改述",
   "changes": [
     {
-      "id": "M06.F11",
+      "id": "M03.F01.I07",
       "action": "变更",
-      "name": "报告打印渲染",
-      "reason": "2026-12-01 用户批 print 三端点提案（print 立项批次 Task 9）——前提案令牌单次焚尽，段编辑拆两笔走正规通道补批"
-    },
-    {
-      "id": "M06.F11.I01",
-      "action": "新增",
-      "name": "打印渲染",
-      "delivery": "前端+后端",
-      "reason": "2026-12-01 用户批：POST /api/print/render {templateCode, fields} → application/pdf；400 FIELD_SCHEMA_MISMATCH / 404 TEMPLATE_NOT_FOUND"
-    },
-    {
-      "id": "M06.F11.I02",
-      "action": "新增",
-      "name": "模板清单",
-      "delivery": "前端+后端",
-      "reason": "2026-12-01 用户批：GET /api/print/templates → TemplateManifestItem[]（code/fileName/name/version 四字段）"
-    },
-    {
-      "id": "M06.F11.I03",
-      "action": "新增",
-      "name": "模板字段键面",
-      "delivery": "前端+后端",
-      "reason": "2026-12-01 用户批：GET /api/print/templates/{code}/schema → {code, fieldKeys[]}；404 TEMPLATE_NOT_FOUND"
+      "name": "接样单 ext 字段维护",
+      "reason": "ReportPreviewModal 预览前补录弹窗 SampleExtFieldsModal 已退役（nextjs 2026-12-01 批）；行语义仍成立（PUT /api/samples/{id}/ext + ext:<key> 取数链在消费），仅「补录」措辞过时——名称改「接样单 ext 字段维护」，描述去「补录」改「持久化到 Sample.ext（录入面=样品维护 extDefs 表单）」"
     }
   ],
   "sync_files": [],
-  "applied_at": "2026-12-01T21:00:59+0800"
+  "applied_at": "2026-12-03T13:24:04+0800"
 }
