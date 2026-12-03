@@ -1,8 +1,12 @@
-// scripts/sync-templates.mjs — 把 assets/templates 拷到四个消费位；
+// scripts/sync-templates.mjs — 把 assets/templates 拷到消费位；
 // --check 只比对不写（哈希级），差异退出码 1。
 // 拷贝用 read+write 而非 fs.cpSync：Node 24 Windows 下 cpSync 遇中文文件名
 // 直接 exit 9（Invalid Argument）进程崩、无报错输出——2026-09-18 模板漂移
 // 「跑同步不生效」的根因。
+// 消费位收缩（2026-12-03 docx 兜底退役批，人裁「模板交给 print」）：
+// nextjs 两消费位（src/public）随 docx×30+public/templates 整目录退役摘除——
+// nextjs 模板渲染面唯一路径=print，inject.json/manifests.ts 为本地自治
+// （grid manifest 真源，print 链消费）。react/vue 位待其镜像退役批同摘。
 import { createHash } from "node:crypto";
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { resolve, dirname } from "node:path";
@@ -14,8 +18,6 @@ const SRC = resolve(__dirname, "../assets/templates");
 const CONSUMERS = [
   "../../lab-management-system-react/src/data/templates",
   "../../lab-management-system-vue/src/data/templates",
-  "../../lab-management-system-nextjs/src/data/templates",
-  "../../lab-management-system-nextjs/public/templates",
   // react/vue 的运行时 docx 服务位（ReportPreviewModal fetch /templates/*），spec §3.1 补锁
   "../../lab-management-system-react/public/templates",
   "../../lab-management-system-vue/public/templates",
@@ -26,8 +28,6 @@ const CONSUMERS = [
 const ALLOWED_EXTRA = {
   "../../lab-management-system-react/src/data/templates": ["manifests.ts"],
   "../../lab-management-system-vue/src/data/templates": ["manifests.ts"],
-  "../../lab-management-system-nextjs/src/data/templates": ["manifests.ts"],
-  "../../lab-management-system-nextjs/public/templates": [],
   "../../lab-management-system-react/public/templates": [],
   "../../lab-management-system-vue/public/templates": [],
 };
