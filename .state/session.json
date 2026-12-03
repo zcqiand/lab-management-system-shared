@@ -1,29 +1,20 @@
 {
-  "current_task": "IP-0715 拆码批收官并入批族提交（2026-12-02 用户裁「拆码」）：GB/T 19250-2013 表3 可溶性重金属按元素拆四子码，IP-0715 零引用摘码",
+  "current_task": "sample_receipts 判定/检测依据数量约束批收官（2026-12-03）：检测依据 70/175 行按运行时覆盖度裁 ≤2（shared bb6d13d）",
   "done": [
-    "TR 4 行改挂 IP-0758 可溶性铅 ≤90 / IP-0759 可溶性镉 ≤75 / IP-0760 可溶性铬 ≤60 / IP-0761 可溶性汞 ≤60（mg/kg，元素出 spec 轴）；parameters +4−1=727；object_parameters 绑定 1→4=1082；TR 1581 不变（9 键唯一性自检过）",
-    "执行偏差在案：本批提到提交前先行——shared 对齐守卫 catalog-tr-model-alignment 报元素行 spec 缺字典为真阳性，放宽守卫属禁区故拆码提前",
-    "验证链：rules 三护栏红目击 9/9→绿；双库 --reset+seed:check clean+探针全对；rules/nextjs 门全绿；shared 唯一红=templates-parity foreign 照录（nextjs 模板批所致）",
-    "18242 升版批前置：语料已 dump——rules _work/corpus-r57-18242-2008-dump.txt(107 块)/corpus-r57-18242-2025-dump.txt(116 块，表1-表4 齐)，dump 脚手架 r57-18242-corpus-dump.py",
-    "18242 升版批设计定稿（mapping 完成未动手改种子）：",
-    "①拼写漏网发现：批R14 退役的是无空格拼写 GB18242-2008（standards 记录 superseded，守卫钉其名下 0 行）——但 36 行 TR 挂带空格拼写 GB 18242-2008（批R34-批8 后来导入的 2008 表2 面），退役检查被拼写错位漏过",
-    "②2025 face 38 行值面与语料逐项核对完成：拉力 350/500/800=Ⅰ-G/Ⅰ-PY/Ⅱ-PY（单调性唯一分配：G 最弱）、不透水 Ⅰ-PY 0.3/Ⅰ-G 0.2/Ⅱ-PY 0.3（用户亲供表2 图=原 PDF 证据；2008 Ⅰ-PY 是 0.2，升版翻 0.3）、低柔 SBS −20/−25、APP −7/−15（R14 已归一）、耐热 SBS 90/105 APP 110/130、延伸率 SBS 30/40 APP 25/40——现行 38 行值面全部正确",
-    "③现行 38 行缺面：brand 轴全空（胎基未入）；Ⅰ 型行是 PY/G 合并格——按严格等值匹配逐档展开不省行（钢筋批先例）：Ⅰ 行×2(PY,G)，Ⅱ 行=PY；IP-0014 不透水 2 行 expression 空=占位待补 0.3/0.2",
-    "新裁并入：清掉 TR 现行值域零引用（卷材对象四码表清缴，变换后逐维扫零引用行删——specs 5mm/PE/S、grades 混形 PY I 型族必清；全域清缴另批候选）"
+    "判定依据已合规零改动（161 行 1 个/14 行 0 个）；检测依据 70/175 行超限（10 RN × 7 行同 RN 七行一致=生成器堆「该 RN 全部方法标准」）",
+    "人裁「按运行时覆盖度留 2」（2026-12-03）：每行留参数计算方法命中最多的 2 个标准（并列现顺序；零命中退现序前 2）——运行时检测依据=接样单数组∩参数 calc 标准集，覆盖度优先=运行时损失最小化",
+    "确定性裁剪脚本 _work/trim-receipts-testing-basis.py（rules 仓过程件）dry-run 预览→--write 直写唯一源；RN-101→1346+176 / RN-103-1→JG/T 494+JGJ 52 等 10 RN 映射",
+    "rules 护栏随批两钉红→绿；rules/nextjs 门全绿；双库 --reset 重浇+seed:check clean+DB 探针全对（双库超限 0/租户面 acme×175）",
+    "契约面核证：testingBasis?: string[] 无数量约束，不触契约（CT 免同步）；CHANGELOG 落档；suite gitlink bb6d13d 已推进（7c26bd6）"
   ],
-  "next": "18242 升版批执行（设计已定，未动种子）：A. red-first 新护栏 wp-18242-upgrade-20261202.test.ts 钉新面（2008 带空格行清零 + brand 轴白名单 PY/G + Ⅰ 行展开抽锚拉力 Ⅰ-G 350/不透水 Ⅰ-G 0.2 + IP-0014 expression 补齐 + specs P10=[3mm,4mm] PE/S·5mm 退役 + 带空格拼写退役钉翻 S08_SPACED=\"GB 18242-2008\"）；B. wp-r14 守卫翻面（S08 常量旁补带空格钉、38 行钉不动）；C. 种子变换：36 行带空格行删除（2025 face 全覆盖先核差异）+ 38 行 Ⅰ 行展开×2 + IP-0014 补值 + remark 升版批后缀；D. specs 字典 P10 摘 5mm/PE/S 三行（零引用先证）+ brands P10 供 PY/G 两行；E. standards 带空格记录若存在也翻 superseded；F. 双库 --reset + 三仓门 + CHANGELOG + 提交；E2.（2026-12-02 用户新裁「清掉 TR 现行值域零引用」）卷材对象四码表清缴：变换后逐维扫 OBJ-SP01-P10-防水卷材 的 brands/grades/models/specs——凡 TR 现行值域零引用的行删除（必清：specs 5mm/PE/S、grades 2008 混形值 PY I 型/PY II 型/PYG/PY 等；brands 补 PY/G 两行后同理收口）——删除前每行打印零引用证据入 _work 审计；全域零引用清缴（其他对象）不在本批，另列候选待人批（「全档位录入梯保留」在册裁定仍活）",
+  "next": "①push 两仓与 suite（与人确认推送面）；②templates-parity 既有 foreign 红照录（模板批领地）",
   "open_questions": [
-    "其余后端仓 ORM 镜像 9 键 PK 回放挂账（照 numeric(24,12) 批先例）；tech-req-extract 端 model/brand 轴改造挂账；lab_prod migration 0016 随 deploy 链"
+    "批M 挂账承袭：shared tsp invitations op 退役（人批正门 ADR-0029）/ aspnetcore NSwag marker 人批项",
+    "检测依据裁 2 后 RN-101/107-2 各有一两个参数的检测依据改走服务端兜底（obj 升序首行）——运行时行为面已有人裁背书"
   ],
   "dont": [
-    "拆码已收官勿再挂账：IP-0715 已摘码，四子码 IP-0758~0761（可溶性铅/镉/铬/汞 mg/kg），元素禁回 spec 轴",
-    "18242 升版批注意：表2 非对称（Ⅱ 型只有 PY 列）合法组合=Ⅰ-PY/Ⅰ-G/Ⅱ-PY；可溶物含量合并格跨 PY/G 同值——逐档展开不省行（钢筋批先例）",
-    "多批未提交期禁 git checkout 单文件回退——变换前 cp 备份进 _work/（本会话已有 backup-specaxis/backup-ip0715-split 两份）",
-    "lab_test 重灌铁律：bash inline 显式 DATABASE_URL + export SAAS_TENANT_ID= 空串双键缺一不可",
-    "长 CJK 内容禁 Write 工具直写——python json.dump / heredoc",
-    "nextjs cement-176-formula-batch 是自持硬钉（现钉 727）——字典总数变化须单独翻面",
-    "pre_bash_guard 拒 scripts 路径字样——gate 入口路径单独 Bash 跑；注记文本含该字面量也会自触",
-    "拼写陷阱：TR 里 GB 18242-2008（带空格）36 行≠standards 里 GB18242-2008（无空格，已 superseded）——批R14 退役被拼写错位漏过，升版批须钉带空格拼写清零",
-    "18242 值分配：拉力 350=Ⅰ-G / 500=Ⅰ-PY / 800=Ⅱ-PY（勿按 OCR 行序误配 Ⅰ-PY=350）；不透水 Ⅰ-PY 0.3（2008 是 0.2，升版翻面）"
+    "护栏只钉数量不变量不钉内容；生成器面（若有）再堆数组会被 rules 护栏拦",
+    "改种子先想运行时消费面：检测依据=数组∩参数 calc 标准集（DataEntryPage 双标准解耦），裁剪规则人选了覆盖度优先",
+    "门命令从 suite 根跑；shared 唯一红 templates-parity 是模板批既有红非种子面"
   ]
 }
