@@ -96,7 +96,7 @@ flowchart LR
 
 - **对外产出（被依赖）**：`generated/openapi/openapi.yaml`（npm exports 唯一暴露面）被 react/vue/nextjs（orval）、springboot（openapi-generator-java）、aspnetcore（NSwag）、msw（handlers 镜像）、contract-test（黑盒基准）消费；消费仓 CI fresh clone 不 install——`emit-openapi.ts` 内置自举逻辑（本地缺 `tsp` 二进制则先 `npm install`），防 npx 拉到 npm 上的 `tsp@0.0.1` 老 Microsoft 包。
 - **code 路径借用**：`tests/drizzle.replay.test.ts` 通过 `createRequire` 借 sibling `lab-management-system-nextjs` 的 `pg`（sibling 源码 import 需要 sibling node_modules 的家族已知约束）。
-- **对家族其他仓**：种子双源共存——`seeds/` 改动必须同 commit 同步 `lab-management-system-msw` 的 seeds/fixtures（语义对齐，形状不同：本仓 DB 列形状 / msw API 形状）；模板同步目标为 react 等 4 个消费位（`scripts/sync-templates.mjs` CONSUMERS 列表）。
+- **对家族其他仓**：种子双源共存——`seeds/` 改动必须同 commit 同步 `lab-management-system-msw` 的 seeds/fixtures（语义对齐，形状不同：本仓 DB 列形状 / msw API 形状）；模板同步消费位已全空（2026-12-03 docx 兜底退役批：nextjs/react/vue 模板面退役或转 print 直连，`scripts/sync-templates.mjs` CONSUMERS 空集，assets/templates docx 单源零消费待整体退役人裁）。
 - **外部依赖**：PostgreSQL（lab_dev / lab_test，家族三库分层约定）；无 IdP / 第三方服务依赖（本仓不跑服务、不持久化运行时状态）。
 
 ## 6. 配置与部署

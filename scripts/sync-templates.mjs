@@ -6,7 +6,9 @@
 // 消费位收缩（2026-12-03 docx 兜底退役批，人裁「模板交给 print」）：
 // nextjs 两消费位（src/public）随 docx×30+public/templates 整目录退役摘除——
 // nextjs 模板渲染面唯一路径=print，inject.json/manifests.ts 为本地自治
-// （grid manifest 真源，print 链消费）。react/vue 位待其镜像退役批同摘。
+// （grid manifest 真源，print 链消费）。react（print SPA 直连，manifests/inject
+// 本地自治同 nextjs）与 vue（模板资产整体退役，预览 stub）随镜像批同摘——
+// 四位全空，assets/templates docx 单源零消费，parity 门整体退役待人裁另批。
 import { createHash } from "node:crypto";
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { resolve, dirname } from "node:path";
@@ -15,22 +17,11 @@ import { fileURLToPath } from "node:url";
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const SRC = resolve(__dirname, "../assets/templates");
 // __dirname = shared/scripts，消费仓是 output/ 下的 sibling → 相对前缀 ../../
-const CONSUMERS = [
-  "../../lab-management-system-react/src/data/templates",
-  "../../lab-management-system-vue/src/data/templates",
-  // react/vue 的运行时 docx 服务位（ReportPreviewModal fetch /templates/*），spec §3.1 补锁
-  "../../lab-management-system-react/public/templates",
-  "../../lab-management-system-vue/public/templates",
-].map((p) => ({ rel: p, abs: resolve(__dirname, p) }));
+const CONSUMERS = [].map((p) => ({ rel: p, abs: resolve(__dirname, p) }));
 
 // 副本私有文件白名单：消费位本地生成物（各自 scripts/gen-template-index.mjs 产物），
 // 不是 shared 资产、不参与 sync，也不算 drift。新增消费位私有文件时在此登记并注明原因。
-const ALLOWED_EXTRA = {
-  "../../lab-management-system-react/src/data/templates": ["manifests.ts"],
-  "../../lab-management-system-vue/src/data/templates": ["manifests.ts"],
-  "../../lab-management-system-react/public/templates": [],
-  "../../lab-management-system-vue/public/templates": [],
-};
+const ALLOWED_EXTRA = {};
 
 const CHECK = process.argv.includes("--check");
 const hash = (f) => createHash("sha256").update(readFileSync(f)).digest("hex");
