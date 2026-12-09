@@ -1,5 +1,7 @@
 # 建筑工程实验室管理系统 · 契约仓
 
+简体中文 | [繁體中文](README.zh-TW.md) | [English](README.en.md) | [日本語](README.ja.md)
+
 建筑工程实验室管理系统全家族的契约源头 —— TypeSpec 真源，产出 OpenAPI 3.1 与 SQL DDL（家族唯一真源）。
 
 本仓为《（书稿信息待补）》案例（待补）的可运行配套工程，是书稿代码块的 **source of truth**。
