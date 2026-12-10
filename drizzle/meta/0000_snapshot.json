@@ -1,5 +1,5 @@
 {
-  "id": "66813551-60aa-4296-8fdf-07eac896e1d3",
+  "id": "43be5aa2-2884-4d33-82d2-e01477666b45",
   "prevId": "00000000-0000-0000-0000-000000000000",
   "version": "7",
   "dialect": "postgresql",
@@ -310,13 +310,7 @@
           "name": "testing_standard_code",
           "type": "text",
           "primaryKey": false,
-          "notNull": false
-        },
-        "report_name_code": {
-          "name": "report_name_code",
-          "type": "text",
-          "primaryKey": false,
-          "notNull": false
+          "notNull": true
         },
         "algorithm_type": {
           "name": "algorithm_type",
@@ -324,13 +318,6 @@
           "primaryKey": false,
           "notNull": true,
           "default": "'manual'"
-        },
-        "specimen_count": {
-          "name": "specimen_count",
-          "type": "integer",
-          "primaryKey": false,
-          "notNull": true,
-          "default": 1
         },
         "formula": {
           "name": "formula",
@@ -432,20 +419,7 @@
           "columnsTo": [
             "code"
           ],
-          "onDelete": "set null",
-          "onUpdate": "no action"
-        },
-        "calc_rule_report_fk": {
-          "name": "calc_rule_report_fk",
-          "tableFrom": "inspection_calculation_methods",
-          "tableTo": "inspection_report_names",
-          "columnsFrom": [
-            "report_name_code"
-          ],
-          "columnsTo": [
-            "code"
-          ],
-          "onDelete": "set null",
+          "onDelete": "no action",
           "onUpdate": "no action"
         }
       },
@@ -454,7 +428,8 @@
           "name": "inspection_calculation_rules_pkey",
           "columns": [
             "inspection_object_code",
-            "inspection_parameter_code"
+            "inspection_parameter_code",
+            "testing_standard_code"
           ]
         }
       },
@@ -1078,9 +1053,9 @@
           "primaryKey": false,
           "notNull": false
         },
-        "config": {
-          "name": "config",
-          "type": "jsonb",
+        "inspection_standard_code": {
+          "name": "inspection_standard_code",
+          "type": "text",
           "primaryKey": false,
           "notNull": false
         },
@@ -1155,18 +1130,34 @@
           ],
           "onDelete": "set null",
           "onUpdate": "no action"
+        },
+        "pil_standard_fk": {
+          "name": "pil_standard_fk",
+          "tableFrom": "inspection_param_interface_links",
+          "tableTo": "inspection_standards",
+          "columnsFrom": [
+            "inspection_standard_code"
+          ],
+          "columnsTo": [
+            "code"
+          ],
+          "onDelete": "set null",
+          "onUpdate": "no action"
         }
       },
-      "compositePrimaryKeys": {
-        "param_interface_links_pkey": {
-          "name": "param_interface_links_pkey",
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {
+        "pil_scope_unique": {
+          "name": "pil_scope_unique",
+          "nullsNotDistinct": true,
           "columns": [
             "inspection_parameter_code",
-            "param_interface_code"
+            "param_interface_code",
+            "report_name_code",
+            "inspection_standard_code"
           ]
         }
       },
-      "uniqueConstraints": {},
       "policies": {},
       "checkConstraints": {},
       "isRLSEnabled": false
@@ -1187,30 +1178,18 @@
           "primaryKey": false,
           "notNull": false
         },
-        "component_path": {
-          "name": "component_path",
-          "type": "text",
-          "primaryKey": false,
-          "notNull": true
-        },
         "description": {
           "name": "description",
           "type": "text",
           "primaryKey": false,
           "notNull": false
         },
-        "is_official": {
-          "name": "is_official",
-          "type": "boolean",
-          "primaryKey": false,
-          "notNull": false
-        },
-        "sort_order": {
-          "name": "sort_order",
+        "version": {
+          "name": "version",
           "type": "integer",
           "primaryKey": false,
           "notNull": true,
-          "default": 0
+          "default": 1
         },
         "config": {
           "name": "config",
@@ -1264,31 +1243,6 @@
           "primaryKey": false,
           "notNull": true
         },
-        "raw_name": {
-          "name": "raw_name",
-          "type": "text",
-          "primaryKey": false,
-          "notNull": true
-        },
-        "canonical_name": {
-          "name": "canonical_name",
-          "type": "text",
-          "primaryKey": false,
-          "notNull": true
-        },
-        "method_text": {
-          "name": "method_text",
-          "type": "text",
-          "primaryKey": false,
-          "notNull": false
-        },
-        "aliases": {
-          "name": "aliases",
-          "type": "jsonb",
-          "primaryKey": false,
-          "notNull": true,
-          "default": "'[]'::jsonb"
-        },
         "unit": {
           "name": "unit",
           "type": "text",
@@ -1335,6 +1289,161 @@
           "value": "\"inspection_parameters\".\"source_type\" in ('official', 'custom')"
         }
       },
+      "isRLSEnabled": false
+    },
+    "public.inspection_report_name_interface_links": {
+      "name": "inspection_report_name_interface_links",
+      "schema": "",
+      "columns": {
+        "report_name_code": {
+          "name": "report_name_code",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "report_name_interface_code": {
+          "name": "report_name_interface_code",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        },
+        "updated_at": {
+          "name": "updated_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        }
+      },
+      "indexes": {
+        "idx_rnil_report": {
+          "name": "idx_rnil_report",
+          "columns": [
+            {
+              "expression": "report_name_code",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {
+        "rnil_report_fk": {
+          "name": "rnil_report_fk",
+          "tableFrom": "inspection_report_name_interface_links",
+          "tableTo": "inspection_report_names",
+          "columnsFrom": [
+            "report_name_code"
+          ],
+          "columnsTo": [
+            "code"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "no action"
+        },
+        "rnil_interface_fk": {
+          "name": "rnil_interface_fk",
+          "tableFrom": "inspection_report_name_interface_links",
+          "tableTo": "inspection_report_name_interfaces",
+          "columnsFrom": [
+            "report_name_interface_code"
+          ],
+          "columnsTo": [
+            "code"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "report_name_interface_links_pkey": {
+          "name": "report_name_interface_links_pkey",
+          "columns": [
+            "report_name_code",
+            "report_name_interface_code"
+          ]
+        }
+      },
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
+    "public.inspection_report_name_interfaces": {
+      "name": "inspection_report_name_interfaces",
+      "schema": "",
+      "columns": {
+        "code": {
+          "name": "code",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "name": {
+          "name": "name",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "description": {
+          "name": "description",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "version": {
+          "name": "version",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 1
+        },
+        "config": {
+          "name": "config",
+          "type": "jsonb",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        },
+        "updated_at": {
+          "name": "updated_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {},
+      "compositePrimaryKeys": {
+        "report_name_interfaces_pkey": {
+          "name": "report_name_interfaces_pkey",
+          "columns": [
+            "code"
+          ]
+        }
+      },
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
       "isRLSEnabled": false
     },
     "public.inspection_report_name_parameters": {
@@ -1572,12 +1681,6 @@
         "summary_name": {
           "name": "summary_name",
           "type": "text",
-          "primaryKey": false,
-          "notNull": false
-        },
-        "ext_fields": {
-          "name": "ext_fields",
-          "type": "jsonb",
           "primaryKey": false,
           "notNull": false
         },
@@ -2043,7 +2146,8 @@
           "name": "conditions",
           "type": "text",
           "primaryKey": false,
-          "notNull": false
+          "notNull": true,
+          "default": "''"
         },
         "value_type": {
           "name": "value_type",
@@ -2054,13 +2158,13 @@
         },
         "min_value": {
           "name": "min_value",
-          "type": "numeric(12, 4)",
+          "type": "numeric(24, 12)",
           "primaryKey": false,
           "notNull": false
         },
         "max_value": {
           "name": "max_value",
-          "type": "numeric(12, 4)",
+          "type": "numeric(24, 12)",
           "primaryKey": false,
           "notNull": false
         },
@@ -2124,31 +2228,36 @@
           "name": "brand",
           "type": "text",
           "primaryKey": false,
-          "notNull": false
+          "notNull": true,
+          "default": "''"
         },
         "model": {
           "name": "model",
           "type": "text",
           "primaryKey": false,
-          "notNull": false
+          "notNull": true,
+          "default": "''"
         },
         "grade": {
           "name": "grade",
           "type": "text",
           "primaryKey": false,
-          "notNull": false
+          "notNull": true,
+          "default": "''"
         },
         "spec": {
           "name": "spec",
           "type": "text",
           "primaryKey": false,
-          "notNull": false
+          "notNull": true,
+          "default": "''"
         },
         "sieve": {
           "name": "sieve",
           "type": "text",
           "primaryKey": false,
-          "notNull": false
+          "notNull": true,
+          "default": "''"
         },
         "remark": {
           "name": "remark",
@@ -2249,58 +2358,6 @@
           ],
           "onDelete": "restrict",
           "onUpdate": "no action"
-        },
-        "tech_req_brand_fk": {
-          "name": "tech_req_brand_fk",
-          "tableFrom": "inspection_technical_requirements",
-          "tableTo": "inspection_brands",
-          "columnsFrom": [
-            "brand"
-          ],
-          "columnsTo": [
-            "code"
-          ],
-          "onDelete": "set null",
-          "onUpdate": "no action"
-        },
-        "tech_req_model_fk": {
-          "name": "tech_req_model_fk",
-          "tableFrom": "inspection_technical_requirements",
-          "tableTo": "inspection_models",
-          "columnsFrom": [
-            "model"
-          ],
-          "columnsTo": [
-            "code"
-          ],
-          "onDelete": "set null",
-          "onUpdate": "no action"
-        },
-        "tech_req_grade_fk": {
-          "name": "tech_req_grade_fk",
-          "tableFrom": "inspection_technical_requirements",
-          "tableTo": "inspection_grades",
-          "columnsFrom": [
-            "grade"
-          ],
-          "columnsTo": [
-            "code"
-          ],
-          "onDelete": "set null",
-          "onUpdate": "no action"
-        },
-        "tech_req_spec_fk": {
-          "name": "tech_req_spec_fk",
-          "tableFrom": "inspection_technical_requirements",
-          "tableTo": "inspection_specs",
-          "columnsFrom": [
-            "spec"
-          ],
-          "columnsTo": [
-            "code"
-          ],
-          "onDelete": "set null",
-          "onUpdate": "no action"
         }
       },
       "compositePrimaryKeys": {
@@ -2309,7 +2366,13 @@
           "columns": [
             "inspection_object_code",
             "inspection_parameter_code",
-            "judgment_standard_code"
+            "judgment_standard_code",
+            "conditions",
+            "brand",
+            "model",
+            "spec",
+            "grade",
+            "sieve"
           ]
         }
       },
@@ -2500,6 +2563,13 @@
           "type": "text",
           "primaryKey": false,
           "notNull": false
+        },
+        "retest_mode": {
+          "name": "retest_mode",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'none'"
         },
         "remark": {
           "name": "remark",
@@ -2739,6 +2809,10 @@
         "ck_receipts_flow_status": {
           "name": "ck_receipts_flow_status",
           "value": "\"sample_receipts\".\"flow_status\" in ('receiving', 'task_assignment', 'data_entry', 'review', 'approval', 'issuance', 'archived', 'completed')"
+        },
+        "ck_receipts_retest_mode": {
+          "name": "ck_receipts_retest_mode",
+          "value": "\"sample_receipts\".\"retest_mode\" in ('none', 'double', 'original')"
         }
       },
       "isRLSEnabled": false
@@ -2839,18 +2913,6 @@
         },
         "sampling_date": {
           "name": "sampling_date",
-          "type": "text",
-          "primaryKey": false,
-          "notNull": false
-        },
-        "curing_condition": {
-          "name": "curing_condition",
-          "type": "text",
-          "primaryKey": false,
-          "notNull": false
-        },
-        "age": {
-          "name": "age",
           "type": "text",
           "primaryKey": false,
           "notNull": false
@@ -2976,11 +3038,12 @@
           "primaryKey": false,
           "notNull": false
         },
-        "requirement_code": {
-          "name": "requirement_code",
-          "type": "text",
+        "ext": {
+          "name": "ext",
+          "type": "jsonb",
           "primaryKey": false,
-          "notNull": false
+          "notNull": true,
+          "default": "'{}'::jsonb"
         },
         "requirement": {
           "name": "requirement",

@@ -36,10 +36,8 @@ CREATE TABLE IF NOT EXISTS "inspection_brands" (
 CREATE TABLE IF NOT EXISTS "inspection_calculation_methods" (
 	"inspection_object_code" text NOT NULL,
 	"inspection_parameter_code" text NOT NULL,
-	"testing_standard_code" text,
-	"report_name_code" text,
+	"testing_standard_code" text NOT NULL,
 	"algorithm_type" text DEFAULT 'manual' NOT NULL,
-	"specimen_count" integer DEFAULT 1 NOT NULL,
 	"formula" text,
 	"conditions" text,
 	"rounding_rule" text,
@@ -47,7 +45,7 @@ CREATE TABLE IF NOT EXISTS "inspection_calculation_methods" (
 	"sort_order" integer DEFAULT 0 NOT NULL,
 	"created_at" timestamp with time zone DEFAULT now() NOT NULL,
 	"updated_at" timestamp with time zone DEFAULT now() NOT NULL,
-	CONSTRAINT "inspection_calculation_rules_pkey" PRIMARY KEY("inspection_object_code","inspection_parameter_code"),
+	CONSTRAINT "inspection_calculation_rules_pkey" PRIMARY KEY("inspection_object_code","inspection_parameter_code","testing_standard_code"),
 	CONSTRAINT "ck_calc_algorithm_type" CHECK ("inspection_calculation_methods"."algorithm_type" in ('simple_avg', 'compressive_strength', 'flexural_strength', 'steel_tensile', 'formula', 'manual', 'auto_calc_ratio'))
 );
 --> statement-breakpoint
@@ -120,19 +118,17 @@ CREATE TABLE IF NOT EXISTS "inspection_param_interface_links" (
 	"inspection_parameter_code" text NOT NULL,
 	"param_interface_code" text NOT NULL,
 	"report_name_code" text,
-	"config" jsonb,
+	"inspection_standard_code" text,
 	"created_at" timestamp with time zone DEFAULT now() NOT NULL,
 	"updated_at" timestamp with time zone DEFAULT now() NOT NULL,
-	CONSTRAINT "param_interface_links_pkey" PRIMARY KEY("inspection_parameter_code","param_interface_code")
+	CONSTRAINT "pil_scope_unique" UNIQUE NULLS NOT DISTINCT("inspection_parameter_code","param_interface_code","report_name_code","inspection_standard_code")
 );
 --> statement-breakpoint
 CREATE TABLE IF NOT EXISTS "inspection_param_interfaces" (
 	"code" text NOT NULL,
 	"name" text,
-	"component_path" text NOT NULL,
 	"description" text,
-	"is_official" boolean,
-	"sort_order" integer DEFAULT 0 NOT NULL,
+	"version" integer DEFAULT 1 NOT NULL,
 	"config" jsonb,
 	"created_at" timestamp with time zone DEFAULT now() NOT NULL,
 	"updated_at" timestamp with time zone DEFAULT now() NOT NULL,
@@ -142,16 +138,31 @@ CREATE TABLE IF NOT EXISTS "inspection_param_interfaces" (
 CREATE TABLE IF NOT EXISTS "inspection_parameters" (
 	"code" text PRIMARY KEY NOT NULL,
 	"name" text NOT NULL,
-	"raw_name" text NOT NULL,
-	"canonical_name" text NOT NULL,
-	"method_text" text,
-	"aliases" jsonb DEFAULT '[]'::jsonb NOT NULL,
 	"unit" text,
 	"source_type" text DEFAULT 'official' NOT NULL,
 	"sort_order" integer DEFAULT 0 NOT NULL,
 	"created_at" timestamp with time zone DEFAULT now() NOT NULL,
 	"updated_at" timestamp with time zone DEFAULT now() NOT NULL,
 	CONSTRAINT "ck_params_source_type" CHECK ("inspection_parameters"."source_type" in ('official', 'custom'))
+);
+--> statement-breakpoint
+CREATE TABLE IF NOT EXISTS "inspection_report_name_interface_links" (
+	"report_name_code" text NOT NULL,
+	"report_name_interface_code" text NOT NULL,
+	"created_at" timestamp with time zone DEFAULT now() NOT NULL,
+	"updated_at" timestamp with time zone DEFAULT now() NOT NULL,
+	CONSTRAINT "report_name_interface_links_pkey" PRIMARY KEY("report_name_code","report_name_interface_code")
+);
+--> statement-breakpoint
+CREATE TABLE IF NOT EXISTS "inspection_report_name_interfaces" (
+	"code" text NOT NULL,
+	"name" text,
+	"description" text,
+	"version" integer DEFAULT 1 NOT NULL,
+	"config" jsonb,
+	"created_at" timestamp with time zone DEFAULT now() NOT NULL,
+	"updated_at" timestamp with time zone DEFAULT now() NOT NULL,
+	CONSTRAINT "report_name_interfaces_pkey" PRIMARY KEY("code")
 );
 --> statement-breakpoint
 CREATE TABLE IF NOT EXISTS "inspection_report_name_parameters" (
@@ -180,7 +191,6 @@ CREATE TABLE IF NOT EXISTS "inspection_report_names" (
 	"full_name" text,
 	"template_path" text,
 	"summary_name" text,
-	"ext_fields" jsonb,
 	"description" text,
 	"sort_order" integer DEFAULT 0 NOT NULL,
 	"created_at" timestamp with time zone DEFAULT now() NOT NULL,
@@ -242,10 +252,10 @@ CREATE TABLE IF NOT EXISTS "inspection_technical_requirements" (
 	"inspection_object_code" text NOT NULL,
 	"inspection_parameter_code" text NOT NULL,
 	"judgment_standard_code" text NOT NULL,
-	"conditions" text,
+	"conditions" text DEFAULT '' NOT NULL,
 	"value_type" text DEFAULT 'numeric' NOT NULL,
-	"min_value" numeric(12, 4),
-	"max_value" numeric(12, 4),
+	"min_value" numeric(24, 12),
+	"max_value" numeric(24, 12),
 	"target_value" text,
 	"expression" text,
 	"unit" text,
@@ -255,16 +265,16 @@ CREATE TABLE IF NOT EXISTS "inspection_technical_requirements" (
 	"clause" text,
 	"source_page" integer,
 	"source_hash" text,
-	"brand" text,
-	"model" text,
-	"grade" text,
-	"spec" text,
-	"sieve" text,
+	"brand" text DEFAULT '' NOT NULL,
+	"model" text DEFAULT '' NOT NULL,
+	"grade" text DEFAULT '' NOT NULL,
+	"spec" text DEFAULT '' NOT NULL,
+	"sieve" text DEFAULT '' NOT NULL,
 	"remark" text,
 	"sort_order" integer DEFAULT 0 NOT NULL,
 	"created_at" timestamp with time zone DEFAULT now() NOT NULL,
 	"updated_at" timestamp with time zone DEFAULT now() NOT NULL,
-	CONSTRAINT "inspection_technical_requirements_pkey" PRIMARY KEY("inspection_object_code","inspection_parameter_code","judgment_standard_code"),
+	CONSTRAINT "inspection_technical_requirements_pkey" PRIMARY KEY("inspection_object_code","inspection_parameter_code","judgment_standard_code","conditions","brand","model","spec","grade","sieve"),
 	CONSTRAINT "ck_tech_req_value_type" CHECK ("inspection_technical_requirements"."value_type" in ('numeric', 'string', 'range', 'formula', 'manual')),
 	CONSTRAINT "ck_tech_req_comparison" CHECK ("inspection_technical_requirements"."comparison" in ('≥', '≤', '=', 'range', 'eq')),
 	CONSTRAINT "ck_tech_req_judgment_mode" CHECK ("inspection_technical_requirements"."judgment_mode" in ('automatic', 'manual')),
@@ -299,6 +309,7 @@ CREATE TABLE IF NOT EXISTS "sample_receipts" (
 	"test_start_date" text,
 	"test_end_date" text,
 	"original_record_no" text,
+	"retest_mode" text DEFAULT 'none' NOT NULL,
 	"remark" text,
 	"judgment_basis" jsonb,
 	"testing_basis" jsonb,
@@ -318,7 +329,8 @@ CREATE TABLE IF NOT EXISTS "sample_receipts" (
 	"created_at" timestamp with time zone DEFAULT now() NOT NULL,
 	"updated_at" timestamp with time zone DEFAULT now() NOT NULL,
 	"tenant_id" text NOT NULL,
-	CONSTRAINT "ck_receipts_flow_status" CHECK ("sample_receipts"."flow_status" in ('receiving', 'task_assignment', 'data_entry', 'review', 'approval', 'issuance', 'archived', 'completed'))
+	CONSTRAINT "ck_receipts_flow_status" CHECK ("sample_receipts"."flow_status" in ('receiving', 'task_assignment', 'data_entry', 'review', 'approval', 'issuance', 'archived', 'completed')),
+	CONSTRAINT "ck_receipts_retest_mode" CHECK ("sample_receipts"."retest_mode" in ('none', 'double', 'original'))
 );
 --> statement-breakpoint
 CREATE TABLE IF NOT EXISTS "samples" (
@@ -338,8 +350,6 @@ CREATE TABLE IF NOT EXISTS "samples" (
 	"supply_unit" text,
 	"arrival_date" text,
 	"sampling_date" text,
-	"curing_condition" text,
-	"age" text,
 	"ext" jsonb DEFAULT '{}'::jsonb NOT NULL,
 	"remark" text,
 	"created_at" timestamp with time zone DEFAULT now() NOT NULL,
@@ -352,7 +362,7 @@ CREATE TABLE IF NOT EXISTS "test_records" (
 	"sample_id" text NOT NULL,
 	"parameter_code" text NOT NULL,
 	"standard_code" text,
-	"requirement_code" text,
+	"ext" jsonb DEFAULT '{}'::jsonb NOT NULL,
 	"requirement" text NOT NULL,
 	"result" text NOT NULL,
 	"verdict" text,
@@ -386,13 +396,7 @@ EXCEPTION
 END $$;
 --> statement-breakpoint
 DO $$ BEGIN
- ALTER TABLE "inspection_calculation_methods" ADD CONSTRAINT "calc_rule_standard_fk" FOREIGN KEY ("testing_standard_code") REFERENCES "public"."inspection_standards"("code") ON DELETE set null ON UPDATE no action;
-EXCEPTION
- WHEN duplicate_object THEN null;
-END $$;
---> statement-breakpoint
-DO $$ BEGIN
- ALTER TABLE "inspection_calculation_methods" ADD CONSTRAINT "calc_rule_report_fk" FOREIGN KEY ("report_name_code") REFERENCES "public"."inspection_report_names"("code") ON DELETE set null ON UPDATE no action;
+ ALTER TABLE "inspection_calculation_methods" ADD CONSTRAINT "calc_rule_standard_fk" FOREIGN KEY ("testing_standard_code") REFERENCES "public"."inspection_standards"("code") ON DELETE no action ON UPDATE no action;
 EXCEPTION
  WHEN duplicate_object THEN null;
 END $$;
@@ -459,6 +463,24 @@ END $$;
 --> statement-breakpoint
 DO $$ BEGIN
  ALTER TABLE "inspection_param_interface_links" ADD CONSTRAINT "pil_report_fk" FOREIGN KEY ("report_name_code") REFERENCES "public"."inspection_report_names"("code") ON DELETE set null ON UPDATE no action;
+EXCEPTION
+ WHEN duplicate_object THEN null;
+END $$;
+--> statement-breakpoint
+DO $$ BEGIN
+ ALTER TABLE "inspection_param_interface_links" ADD CONSTRAINT "pil_standard_fk" FOREIGN KEY ("inspection_standard_code") REFERENCES "public"."inspection_standards"("code") ON DELETE set null ON UPDATE no action;
+EXCEPTION
+ WHEN duplicate_object THEN null;
+END $$;
+--> statement-breakpoint
+DO $$ BEGIN
+ ALTER TABLE "inspection_report_name_interface_links" ADD CONSTRAINT "rnil_report_fk" FOREIGN KEY ("report_name_code") REFERENCES "public"."inspection_report_names"("code") ON DELETE cascade ON UPDATE no action;
+EXCEPTION
+ WHEN duplicate_object THEN null;
+END $$;
+--> statement-breakpoint
+DO $$ BEGIN
+ ALTER TABLE "inspection_report_name_interface_links" ADD CONSTRAINT "rnil_interface_fk" FOREIGN KEY ("report_name_interface_code") REFERENCES "public"."inspection_report_name_interfaces"("code") ON DELETE cascade ON UPDATE no action;
 EXCEPTION
  WHEN duplicate_object THEN null;
 END $$;
@@ -536,30 +558,6 @@ EXCEPTION
 END $$;
 --> statement-breakpoint
 DO $$ BEGIN
- ALTER TABLE "inspection_technical_requirements" ADD CONSTRAINT "tech_req_brand_fk" FOREIGN KEY ("brand") REFERENCES "public"."inspection_brands"("code") ON DELETE set null ON UPDATE no action;
-EXCEPTION
- WHEN duplicate_object THEN null;
-END $$;
---> statement-breakpoint
-DO $$ BEGIN
- ALTER TABLE "inspection_technical_requirements" ADD CONSTRAINT "tech_req_model_fk" FOREIGN KEY ("model") REFERENCES "public"."inspection_models"("code") ON DELETE set null ON UPDATE no action;
-EXCEPTION
- WHEN duplicate_object THEN null;
-END $$;
---> statement-breakpoint
-DO $$ BEGIN
- ALTER TABLE "inspection_technical_requirements" ADD CONSTRAINT "tech_req_grade_fk" FOREIGN KEY ("grade") REFERENCES "public"."inspection_grades"("code") ON DELETE set null ON UPDATE no action;
-EXCEPTION
- WHEN duplicate_object THEN null;
-END $$;
---> statement-breakpoint
-DO $$ BEGIN
- ALTER TABLE "inspection_technical_requirements" ADD CONSTRAINT "tech_req_spec_fk" FOREIGN KEY ("spec") REFERENCES "public"."inspection_specs"("code") ON DELETE set null ON UPDATE no action;
-EXCEPTION
- WHEN duplicate_object THEN null;
-END $$;
---> statement-breakpoint
-DO $$ BEGIN
  ALTER TABLE "sample_receipts" ADD CONSTRAINT "sample_receipts_contract_fk" FOREIGN KEY ("contract_id") REFERENCES "public"."contracts"("id") ON DELETE restrict ON UPDATE no action;
 EXCEPTION
  WHEN duplicate_object THEN null;
@@ -606,6 +604,7 @@ CREATE INDEX IF NOT EXISTS "idx_obj_params_param" ON "inspection_object_paramete
 CREATE INDEX IF NOT EXISTS "idx_obj_rn_object" ON "inspection_object_report_names" USING btree ("inspection_object_code");--> statement-breakpoint
 CREATE INDEX IF NOT EXISTS "idx_obj_std_object" ON "inspection_object_standards" USING btree ("inspection_object_code");--> statement-breakpoint
 CREATE INDEX IF NOT EXISTS "idx_pil_param" ON "inspection_param_interface_links" USING btree ("inspection_parameter_code");--> statement-breakpoint
+CREATE INDEX IF NOT EXISTS "idx_rnil_report" ON "inspection_report_name_interface_links" USING btree ("report_name_code");--> statement-breakpoint
 CREATE INDEX IF NOT EXISTS "idx_rn_param_report" ON "inspection_report_name_parameters" USING btree ("report_name_code");--> statement-breakpoint
 CREATE INDEX IF NOT EXISTS "idx_rn_std_report" ON "inspection_report_name_standards" USING btree ("report_name_code");--> statement-breakpoint
 CREATE INDEX IF NOT EXISTS "idx_inspection_specs_object" ON "inspection_specs" USING btree ("inspection_object_code");--> statement-breakpoint

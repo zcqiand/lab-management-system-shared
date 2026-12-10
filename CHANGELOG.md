@@ -4,6 +4,19 @@
 
 ## [Unreleased]
 
+- chore(db): **drizzle 全量 re-baseline——0000_target_ddl.sql refresh（2026-12-10 人批
+  「两项待人裁 按推荐推进」，go CI 建库快照过旧挂账 #13 解挂批）**——`drizzle/` 全删重出
+  单件 `0000_target_ddl.sql`（621 行）+ 单 snapshot，journal 0000 恢复 `0000_target_ddl`
+  正典 tag（先例 2026-11-09 批 / ae121e7）。DB 真源 `src/db/schema.ts` 零改动——本批只让
+  0000 文件追上 0002-0016 已应用态（tech_req 九键 PK 含 conditions、0013 参数三键摘列、
+  0007 对象↔专项 junction、0008 样品摘列、0006 data→ext 改名、0002 摘列等全部烘进
+  CREATE TABLE 形状），无 TYPE churn 无破坏性迁移，本地双库与 prod 不需要 rebaseline。
+  验证链：再生后二次 `db:generate` 零 diff（"No schema changes"）+ 门 L0-L5 exit 0
+  （L4.db.idempotent "Drizzle schema is idempotent." PASS）。消费面影响：唯一 raw 消费者
+  lab-go ci.yml 只取 0000（其 0001_early_quasimodo.sql 引用在 master 已 404、curl -f
+  失败被 psql 管道尾吞掉=长期静默单件态，随批改 ci.yml 摘死行并注记）；rules ci.yml 按
+  `[0-9]*.sql` 顺序全链应用，单件形状天然兼容零改动。
+
 - chore(templates): **sync-templates CONSUMERS 摘 react/vue 四消费位（2026-12-03 docx 兜底退役镜像批随批，上批 1be8f22 预告位）**——react `src/data/templates`/`public/templates`（react 已转 print SPA 直连，manifests/inject 本地自治同 nextjs）与 vue 两消费位（vue 模板资产整体退役 36a3fc3）从 CONSUMERS/ALLOWED_EXTRA 摘除。**四位全空：assets/templates docx 单源零消费，parity 门与 docx 资产整体退役待人裁**（本批不动 assets，parity --check 空集 exit 0 实测）。ARCHITECTURE.md 模板同步行同步改述。
 - chore(templates): **sync-templates CONSUMERS 摘 nextjs 两消费位（2026-12-03 docx 兜底退役批随批，人裁「不要兜底了，模板交给 print」）**——nextjs `src/data/templates` 与 `public/templates` 两消费位从 CONSUMERS/ALLOWED_EXTRA 摘除：nextjs docx×30+public/templates 整目录已 git rm（模板渲染面唯一路径=print 渲染服务），inject.json×29+manifests.ts 为 nextjs 本地自治（grid manifest 真源，print 链取数源装配 SSOT 消费）。react/vue 四消费位暂留，待其镜像退役批同摘（届时评估 assets/templates docx 单源与 parity 门整体退役）。同步清单：nextjs 退役批同 commit；react/vue 挂镜像批。
 - feat(tree): **M03.F01.I07 措辞改述（2026-12-03，tree_change --approve 人批）**——「接样单 ext 字段补录」→「接样单 ext 字段维护」，描述去「补录」改「持久化到 Sample.ext（录入面=样品维护 extDefs 表单）」；PUT /api/samples/{id}/ext 与 ext:<key> 取数链语义不变，行不废弃只改述。令牌焚账 `.state/tree-change.applied.json`（applied_at 2026-12-03T13:24）。
