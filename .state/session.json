@@ -1,20 +1,17 @@
 {
-  "current_task": "sample_receipts 判定/检测依据数量约束批收官（2026-12-03）：检测依据 70/175 行按运行时覆盖度裁 ≤2（shared bb6d13d）",
+  "current_task": "drizzle 全量 re-baseline——0000_target_ddl refresh（2026-12-10 人批，go CI 建库快照过旧挂账 #13 解挂批）：drizzle/ 全删重出单件 4bd07fc 已推",
   "done": [
-    "判定依据已合规零改动（161 行 1 个/14 行 0 个）；检测依据 70/175 行超限（10 RN × 7 行同 RN 七行一致=生成器堆「该 RN 全部方法标准」）",
-    "人裁「按运行时覆盖度留 2」（2026-12-03）：每行留参数计算方法命中最多的 2 个标准（并列现顺序；零命中退现序前 2）——运行时检测依据=接样单数组∩参数 calc 标准集，覆盖度优先=运行时损失最小化",
-    "确定性裁剪脚本 _work/trim-receipts-testing-basis.py（rules 仓过程件）dry-run 预览→--write 直写唯一源；RN-101→1346+176 / RN-103-1→JG/T 494+JGJ 52 等 10 RN 映射",
-    "rules 护栏随批两钉红→绿；rules/nextjs 门全绿；双库 --reset 重浇+seed:check clean+DB 探针全对（双库超限 0/租户面 acme×175）",
-    "契约面核证：testingBasis?: string[] 无数量约束，不触契约（CT 免同步）；CHANGELOG 落档；suite gitlink bb6d13d 已推进（7c26bd6）"
+    "drizzle/ 全删重出单件 0000_target_ddl.sql（621 行）+ 单 snapshot，journal 恢复 0000_target_ddl 正典 tag（先例 ae121e7 / 11-09 批）",
+    "DB 真源 schema.ts 零改动——0000 追上 0002-0016 已应用态（tech_req 九键 PK 含 conditions / 0013 摘列 / 0007 junction / 0008 摘列 / 0006 data→ext 烘进 CREATE 形状），无 TYPE churn 无破坏性迁移",
+    "验证链：再生后二次 db:generate 零 diff + 门 L0-L5 exit 0（L4.db.idempotent 'Drizzle schema is idempotent.' PASS）",
+    "消费面影响核证：唯一 raw 消费者 lab-go ci.yml（随批摘 0001_early_quasimodo 死行 b6b2d7f，404 被 psql 管道尾吞=长期静默单件态）；rules ci.yml 按 [0-9]*.sql 全链应用天然兼容；nextjs 测试只读 0000 单件兼容；saas-go 取的是 saas-shared 不涉"
   ],
-  "next": "①push 两仓与 suite（与人确认推送面）；②templates-parity 既有 foreign 红照录（模板批领地）",
-  "open_questions": [
-    "批M 挂账承袭：shared tsp invitations op 退役（人批正门 ADR-0029）/ aspnetcore NSwag marker 人批项",
-    "检测依据裁 2 后 RN-101/107-2 各有一两个参数的检测依据改走服务端兜底（obj 升序首行）——运行时行为面已有人裁背书"
-  ],
+  "next": "无挂账。本地双库与 prod 不需要 rebaseline（无 TYPE churn）；后续 shared 树/契约变更照常人批正门",
+  "open_questions": [],
   "dont": [
-    "护栏只钉数量不变量不钉内容；生成器面（若有）再堆数组会被 rules 护栏拦",
-    "改种子先想运行时消费面：检测依据=数组∩参数 calc 标准集（DataEntryPage 双标准解耦），裁剪规则人选了覆盖度优先",
-    "门命令从 suite 根跑；shared 唯一红 templates-parity 是模板批既有红非种子面"
-  ]
+    "drizzle SQL 禁手改（schema-first：改 src/db/schema.ts → db:generate 物化）",
+    "db:generate 需 PG_* env（fail-fast）——PG_HOST=127.0.0.1 PG_PORT=54321 postgres/postgres lab_dev",
+    "0000 全删重出后 drizzle/ 仅单件：消费仓 ci.yml 引用 0001+ 编号文件即 404（curl -f 失败会被 psql 管道尾吞=静默缺件，先探活）"
+  ],
+  "last_gate_passed_at": "2026-12-10"
 }
