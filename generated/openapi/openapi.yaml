@@ -5106,11 +5106,11 @@ components:
         valueType:
           $ref: '#/components/schemas/RequirementValueType'
         minValue:
-          type: integer
-          format: int32
+          type: number
+          format: decimal
         maxValue:
-          type: integer
-          format: int32
+          type: number
+          format: decimal
         targetValue:
           type: string
         expression:
@@ -6363,11 +6363,11 @@ components:
         valueType:
           $ref: '#/components/schemas/RequirementValueType'
         minValue:
-          type: integer
-          format: int32
+          type: number
+          format: decimal
         maxValue:
-          type: integer
-          format: int32
+          type: number
+          format: decimal
         targetValue:
           type: string
         expression:
@@ -6770,11 +6770,11 @@ components:
         valueType:
           $ref: '#/components/schemas/RequirementValueType'
         minValue:
-          type: integer
-          format: int32
+          type: number
+          format: decimal
         maxValue:
-          type: integer
-          format: int32
+          type: number
+          format: decimal
         targetValue:
           type: string
         expression:
