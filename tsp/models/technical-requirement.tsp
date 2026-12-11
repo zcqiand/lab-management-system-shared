@@ -42,8 +42,8 @@ model TechnicalRequirement {
 
   conditions?: string;
   valueType: RequirementValueType;
-  minValue?: int32;
-  maxValue?: int32;
+  minValue?: decimal;
+  maxValue?: decimal;
   targetValue?: string;
   expression?: string;
   unit?: string;
@@ -74,8 +74,8 @@ model CreateTechnicalRequirementRequest {
   judgmentStandardCode: string;
   conditions?: string;
   valueType?: RequirementValueType;
-  minValue?: int32;
-  maxValue?: int32;
+  minValue?: decimal;
+  maxValue?: decimal;
   targetValue?: string;
   expression?: string;
   unit?: string;
@@ -97,8 +97,8 @@ model CreateTechnicalRequirementRequest {
 model UpdateTechnicalRequirementRequest {
   conditions?: string;
   valueType?: RequirementValueType;
-  minValue?: int32;
-  maxValue?: int32;
+  minValue?: decimal;
+  maxValue?: decimal;
   targetValue?: string;
   expression?: string;
   unit?: string;
