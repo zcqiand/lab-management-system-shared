@@ -1,6 +1,6 @@
 # 建築工程實驗室管理系統 · 契約倉
 
-[简体中文](README.md) | 繁體中文 | [English](README.en.md) | [日本語](README.ja.md)
+[English](README.md) | [简体中文](README.zh-CN.md) | 繁體中文 | [日本語](README.ja.md)
 
 建築工程實驗室管理系統全家族的契約源頭 —— TypeSpec 真源，產出 OpenAPI 3.1 與 SQL DDL（家族唯一真源）。
 
