@@ -4343,10 +4343,14 @@ components:
       properties:
         assigneeId:
           type: string
+          description: 负责人 ID
         assigneeName:
           type: string
+          description: 负责人姓名
         plannedTestDate:
           type: string
+          description: 计划检测日期
+      description: 任务分配请求（分配/改派检测负责人）
     AuthContext:
       type: object
       required:
@@ -4645,6 +4649,7 @@ components:
         - formula
         - manual
         - auto_calc_ratio
+      description: 计算算法类型
     CalculationMethod:
       type: object
       required:
@@ -4657,27 +4662,40 @@ components:
       properties:
         inspectionObjectCode:
           type: string
+          description: 检测对象 code（复合主键之一）
         inspectionParameterCode:
           type: string
+          description: 检测参数 code（复合主键之一）
         testingStandardCode:
           type: string
+          description: 检测依据标准 code（选行键之一，可空）
         algorithmType:
-          $ref: '#/components/schemas/CalculationAlgorithmType'
+          allOf:
+            - $ref: '#/components/schemas/CalculationAlgorithmType'
+          description: 算法类型
         formula:
           type: string
+          description: 公式表达式（algorithmType=formula 时使用）
         conditions:
           type: string
+          description: 适用条件（判定该计算方法是否命中的守卫表达式）
         roundingRule:
           type: string
+          description: 修约规则（展示/判定前的数值修约口径）
         remark:
           type: string
+          description: 备注
         sortOrder:
           type: integer
           format: int32
+          description: 排序号
         createdAt:
           type: string
+          description: 创建时间
         updatedAt:
           type: string
+          description: 更新时间
+      description: 检测对象 × 检测参数的计算方法（复合主键 inspectionObjectCode + inspectionParameterCode）
     Contract:
       type: object
       required:
@@ -4695,51 +4713,75 @@ components:
       properties:
         id:
           type: string
+          description: 合同 ID
         tenantId:
           type: string
+          description: 租户 ID
         contractCode:
           type: string
+          description: 合同编号
         clientUnit:
           type: string
+          description: 委托单位
         projectName:
           type: string
+          description: 工程名称
         projectLocation:
           type: string
+          description: 工程地点
         constructionUnit:
           type: string
+          description: 施工单位
         inspectionSpecialtyCode:
           type: string
+          description: 检测专项 code（逻辑引用 M06 检测专项，不强制）
         buildingUnit:
           type: string
+          description: 建设单位
         supervisorUnit:
           type: string
+          description: 监理单位
         inspectionPerson:
           type: string
+          description: 检测人员
         inspectionPhone:
           type: string
+          description: 检测人员电话
         witnessUnit:
           type: string
+          description: 见证单位
         witness:
           type: string
+          description: 见证人
         witnessPhone:
           type: string
+          description: 见证人电话
         contactPerson:
           type: string
+          description: 联系人
         contactPhone:
           type: string
+          description: 联系电话
         entrustedDate:
           type: string
+          description: 委托日期
         status:
-          $ref: '#/components/schemas/ContractStatus'
+          allOf:
+            - $ref: '#/components/schemas/ContractStatus'
+          description: 合同状态
         createdAt:
           type: string
+          description: 创建时间
         updatedAt:
           type: string
+          description: 更新时间
+      description: 检测委托合同（M02 委托登记主实体）
     ContractStatus:
       type: string
       enum:
         - active
         - archived
+      description: 合同状态
     CreateCalculationMethodRequest:
       type: object
       required:
@@ -4765,6 +4807,7 @@ components:
         sortOrder:
           type: integer
           format: int32
+      description: 创建计算方法请求（复合主键两键必填；algorithmType 缺省由服务端定）
     CreateCatalogEntryRequest:
       type: object
       required:
@@ -4782,6 +4825,7 @@ components:
         sortOrder:
           type: integer
           format: int32
+      description: 四码表通用创建请求（brand/model/spec/grade 四表同构复用）
     CreateContractRequest:
       type: object
       required:
@@ -4826,6 +4870,7 @@ components:
           type: string
         status:
           $ref: '#/components/schemas/ContractStatus'
+      description: 创建合同请求（字段语义同 Contract 实体）
     CreateInspectionObjectRequest:
       type: object
       required:
@@ -4854,6 +4899,7 @@ components:
         sortOrder:
           type: integer
           format: int32
+      description: 创建检测项目请求（字段语义同 InspectionObject 实体）
     CreateInspectionParameterRequest:
       type: object
       required:
@@ -4871,6 +4917,7 @@ components:
         sortOrder:
           type: integer
           format: int32
+      description: 创建检测参数请求（字段语义同 InspectionParameter 实体）
     CreateInspectionReportNameRequest:
       type: object
       required:
@@ -4892,6 +4939,7 @@ components:
         sortOrder:
           type: integer
           format: int32
+      description: 创建报告名称请求（字段语义同 InspectionReportName 实体）
     CreateInspectionSpecialtyRequest:
       type: object
       required:
@@ -4912,6 +4960,7 @@ components:
         sortOrder:
           type: integer
           format: int32
+      description: 创建检测专项请求（字段语义同 InspectionSpecialty 实体）
     CreateInspectionStandardRequest:
       type: object
       required:
@@ -4933,6 +4982,7 @@ components:
         sortOrder:
           type: integer
           format: int32
+      description: 创建检测标准请求（字段语义同 InspectionStandard 实体）
     CreateParamInterfaceRequest:
       type: object
       required:
@@ -4950,6 +5000,7 @@ components:
         config:
           type: object
           additionalProperties: {}
+      description: 创建参数界面请求（字段语义同 ParamInterface 实体）
     CreateReportNameInterfaceRequest:
       type: object
       required:
@@ -4967,6 +5018,7 @@ components:
         config:
           type: object
           additionalProperties: {}
+      description: 创建报告名称界面请求（字段语义同 ReportNameInterface 实体）
     CreateSampleReceiptRequest:
       type: object
       required:
@@ -5046,6 +5098,7 @@ components:
           type: array
           items:
             type: string
+      description: 创建接样单请求（字段语义同 SampleReceipt 实体；流程状态由服务端初始化）
     CreateSampleRequest:
       type: object
       required:
@@ -5088,6 +5141,7 @@ components:
             type: string
         remark:
           type: string
+      description: 创建样品请求（字段语义同 Sample 实体）
     CreateTechnicalRequirementRequest:
       type: object
       required:
@@ -5145,6 +5199,7 @@ components:
         sortOrder:
           type: integer
           format: int32
+      description: 创建技术要求请求（复合主键三键必填；字段语义同实体）
     CreateTestRecordRequest:
       type: object
       required:
@@ -5168,6 +5223,7 @@ components:
           type: string
         verdict:
           type: string
+      description: 创建检测记录请求（字段语义同 TestRecord 实体）
     CurrentUser:
       type: object
       required:
@@ -5317,6 +5373,7 @@ components:
         - submit
         - return
         - withdraw
+      description: 流程动作
     FlowActionRequest:
       type: object
       required:
@@ -5328,12 +5385,18 @@ components:
           type: array
           items:
             type: string
+          description: 接样单 ID 列表
         action:
-          $ref: '#/components/schemas/FlowAction'
+          allOf:
+            - $ref: '#/components/schemas/FlowAction'
+          description: 流程动作
         operator:
           type: string
+          description: 操作人（写入流程历史）
         reason:
           type: string
+          description: 退回/撤回原因
+      description: 流程批量动作请求（提交/退回/撤回，对 ids 逐单生效）
     FlowActionResult:
       type: object
       required:
@@ -5342,12 +5405,18 @@ components:
       properties:
         id:
           type: string
+          description: 接样单 ID
         ok:
           type: boolean
+          description: 本单动作是否成功
         message:
           type: string
+          description: 失败原因（ok=false 时给出）
         flowStatus:
-          $ref: '#/components/schemas/FlowStatus'
+          allOf:
+            - $ref: '#/components/schemas/FlowStatus'
+          description: 动作后的流程状态
+      description: 流程批量动作逐单结果
     FlowHistoryEntry:
       type: object
       required:
@@ -5358,17 +5427,27 @@ components:
         - at
       properties:
         action:
-          $ref: '#/components/schemas/FlowAction'
+          allOf:
+            - $ref: '#/components/schemas/FlowAction'
+          description: 动作类型
         from:
-          $ref: '#/components/schemas/FlowStatus'
+          allOf:
+            - $ref: '#/components/schemas/FlowStatus'
+          description: 动作前阶段
         to:
-          $ref: '#/components/schemas/FlowStatus'
+          allOf:
+            - $ref: '#/components/schemas/FlowStatus'
+          description: 动作后阶段
         operator:
           type: string
+          description: 操作人
         at:
           type: string
+          description: 动作时间
         reason:
           type: string
+          description: 退回/撤回原因
+      description: 流程历史条目（flow_history jsonb 数组元素，append-only）
     FlowStatus:
       type: string
       enum:
@@ -5380,6 +5459,7 @@ components:
         - issuance
         - archived
         - completed
+      description: 试验流程 8 阶段状态
     FrontendBindMeta.FrontendBindSnapshot:
       type: object
       required:
@@ -5407,21 +5487,30 @@ components:
       properties:
         code:
           type: string
+          description: 品牌 code（主键）
         tenantId:
           type: string
+          description: 租户 ID
         inspectionObjectCode:
           type: string
+          description: 归属检测对象 code（逻辑 FK → inspection_objects，不强制）
         name:
           type: string
+          description: 品牌名称
         remark:
           type: string
+          description: 备注
         sortOrder:
           type: integer
           format: int32
+          description: 排序号
         createdAt:
           type: string
+          description: 创建时间
         updatedAt:
           type: string
+          description: 更新时间
+      description: 品牌码表（M04 四码表之一）
     InspectionGrade:
       type: object
       required:
@@ -5434,21 +5523,30 @@ components:
       properties:
         code:
           type: string
+          description: 等级 code（主键）
         tenantId:
           type: string
+          description: 租户 ID
         inspectionObjectCode:
           type: string
+          description: 归属检测对象 code（逻辑 FK → inspection_objects，不强制）
         name:
           type: string
+          description: 等级名称
         remark:
           type: string
+          description: 备注
         sortOrder:
           type: integer
           format: int32
+          description: 排序号
         createdAt:
           type: string
+          description: 创建时间
         updatedAt:
           type: string
+          description: 更新时间
+      description: 等级码表（M04 四码表之一）
     InspectionModel:
       type: object
       required:
@@ -5461,21 +5559,30 @@ components:
       properties:
         code:
           type: string
+          description: 型号 code（主键）
         tenantId:
           type: string
+          description: 租户 ID
         inspectionObjectCode:
           type: string
+          description: 归属检测对象 code（逻辑 FK → inspection_objects，不强制）
         name:
           type: string
+          description: 型号名称
         remark:
           type: string
+          description: 备注
         sortOrder:
           type: integer
           format: int32
+          description: 排序号
         createdAt:
           type: string
+          description: 创建时间
         updatedAt:
           type: string
+          description: 更新时间
+      description: 型号码表（M04 四码表之一）
     InspectionObject:
       type: object
       required:
@@ -5493,27 +5600,39 @@ components:
       properties:
         code:
           type: string
+          description: 项目 code（主键）
         inspectionSpecialtyCode:
           type: string
+          description: 所属检测专项 code（逻辑 FK → inspection_specialties）
         sourceProjectNo:
           type: string
+          description: 来源项目编号（标准原文条目号）
         sourceProjectName:
           type: string
+          description: 来源项目名称（标准原文条目名）
         name:
           type: string
+          description: 项目名称
         isOptionalForQualification:
           type: boolean
+          description: 是否资质可选项目
         isOfficial:
           type: boolean
+          description: 是否官方项目
         enabled:
           type: boolean
+          description: 是否启用
         sortOrder:
           type: integer
           format: int32
+          description: 排序号
         createdAt:
           type: string
+          description: 创建时间
         updatedAt:
           type: string
+          description: 更新时间
+      description: 检测项目（挂在专项下，来源标准原文的项目条目）
     InspectionParameter:
       type: object
       required:
@@ -5526,24 +5645,34 @@ components:
       properties:
         code:
           type: string
+          description: 参数 code（主键）
         name:
           type: string
+          description: 参数名称
         unit:
           type: string
+          description: 计量单位
         sourceType:
-          $ref: '#/components/schemas/InspectionParameterSourceType'
+          allOf:
+            - $ref: '#/components/schemas/InspectionParameterSourceType'
+          description: 来源类型（官方/自建）
         sortOrder:
           type: integer
           format: int32
+          description: 排序号
         createdAt:
           type: string
+          description: 创建时间
         updatedAt:
           type: string
+          description: 更新时间
+      description: 检测参数（最小检测粒度，计算方法/技术要求/检测记录的挂靠点）
     InspectionParameterSourceType:
       type: string
       enum:
         - official
         - custom
+      description: 检测参数来源类型
     InspectionReportName:
       type: object
       required:
@@ -5555,23 +5684,33 @@ components:
       properties:
         code:
           type: string
+          description: 报告名称 code（主键）
         name:
           type: string
+          description: 报告名称简称
         fullName:
           type: string
+          description: 报告全称
         templatePath:
           type: string
+          description: 报告模板路径
         summaryName:
           type: string
+          description: 汇总表用名称
         description:
           type: string
+          description: 描述
         sortOrder:
           type: integer
           format: int32
+          description: 排序号
         createdAt:
           type: string
+          description: 创建时间
         updatedAt:
           type: string
+          description: 更新时间
+      description: 报告名称（检测报告模板的字典条目，接样单 categoryCode 引用）
     InspectionSpec:
       type: object
       required:
@@ -5584,21 +5723,30 @@ components:
       properties:
         code:
           type: string
+          description: 规格 code（主键）
         tenantId:
           type: string
+          description: 租户 ID
         inspectionObjectCode:
           type: string
+          description: 归属检测对象 code（逻辑 FK → inspection_objects，不强制）
         name:
           type: string
+          description: 规格名称
         remark:
           type: string
+          description: 备注
         sortOrder:
           type: integer
           format: int32
+          description: 排序号
         createdAt:
           type: string
+          description: 创建时间
         updatedAt:
           type: string
+          description: 更新时间
+      description: 规格码表（M04 四码表之一）
     InspectionSpecialty:
       type: object
       required:
@@ -5613,21 +5761,30 @@ components:
       properties:
         code:
           type: string
+          description: 专项 code（主键）
         officialNo:
           type: string
+          description: 官方编号（资质认定证书附表编号等）
         name:
           type: string
+          description: 专项名称
         isOfficial:
           type: boolean
+          description: 是否官方专项
         enabled:
           type: boolean
+          description: 是否启用
         sortOrder:
           type: integer
           format: int32
+          description: 排序号
         createdAt:
           type: string
+          description: 创建时间
         updatedAt:
           type: string
+          description: 更新时间
+      description: 检测专项（能力字典顶层分类）
     InspectionStandard:
       type: object
       required:
@@ -5640,34 +5797,47 @@ components:
       properties:
         code:
           type: string
+          description: 标准 code（主键）
         name:
           type: string
+          description: 标准名称（含编号，如 GB/T 50081-2019）
         version:
           type: string
+          description: 版本号
         status:
-          $ref: '#/components/schemas/InspectionStandardStatus'
+          allOf:
+            - $ref: '#/components/schemas/InspectionStandardStatus'
+          description: 标准状态
         sourceDocumentId:
           type: string
+          description: 来源语料文档 ID（语料导入溯源；手工建为空）
         sourceHash:
           type: string
+          description: 来源语料哈希（导入版本比对）
         sortOrder:
           type: integer
           format: int32
+          description: 排序号
         createdAt:
           type: string
+          description: 创建时间
         updatedAt:
           type: string
+          description: 更新时间
+      description: 检测标准（试验方法/判定依据的标准条目，语料导入与手工维护双入口）
     InspectionStandardRole:
       type: string
       enum:
         - TESTING
         - JUDGMENT
+      description: 检测标准角色（检测依据 / 判定依据）
     InspectionStandardStatus:
       type: string
       enum:
         - active
         - superseded
         - draft
+      description: 检测标准状态
     LoginRequest:
       type: object
       required:
@@ -5764,15 +5934,22 @@ components:
       properties:
         inspectionObjectCode:
           type: string
+          description: 检测项目 code
         inspectionParameterCode:
           type: string
+          description: 检测参数 code
         qualificationLevel:
-          $ref: '#/components/schemas/QualificationLevel'
+          allOf:
+            - $ref: '#/components/schemas/QualificationLevel'
+          description: 资质能力等级
         sourcePage:
           type: integer
           format: int32
+          description: 标准原文出处页码
         remark:
           type: string
+          description: 备注
+      description: 项目↔参数关联行（携带资质等级与出处页码）
     ObjectReportNameLink:
       type: object
       required:
@@ -5781,10 +5958,14 @@ components:
       properties:
         inspectionObjectCode:
           type: string
+          description: 检测项目 code
         reportNameCode:
           type: string
+          description: 报告名称 code
         remark:
           type: string
+          description: 备注
+      description: 项目↔报告名称关联行
     ObjectStandardLink:
       type: object
       required:
@@ -5794,12 +5975,18 @@ components:
       properties:
         inspectionObjectCode:
           type: string
+          description: 检测项目 code
         inspectionStandardCode:
           type: string
+          description: 检测标准 code
         role:
-          $ref: '#/components/schemas/InspectionStandardRole'
+          allOf:
+            - $ref: '#/components/schemas/InspectionStandardRole'
+          description: 标准角色
         remark:
           type: string
+          description: 备注
+      description: 项目↔标准关联行（role 区分检测/判定依据）
     ParamInterface:
       type: object
       required:
@@ -5810,10 +5997,13 @@ components:
       properties:
         code:
           type: string
+          description: 界面 code（主键）界面 code（主键）
         name:
           type: string
+          description: 界面名称
         description:
           type: string
+          description: 描述
         version:
           type: integer
           format: int32
@@ -5824,8 +6014,11 @@ components:
           description: 表单结构定义（Schema）：{ title?, fields[], computed?, params? }。
         createdAt:
           type: string
+          description: 创建时间
         updatedAt:
           type: string
+          description: 更新时间
+      description: 参数界面（检测参数的动态采集表单定义，schema 驱动）
     ParamInterfaceLink:
       type: object
       required:
@@ -5834,13 +6027,17 @@ components:
       properties:
         inspectionParameterCode:
           type: string
+          description: 检测参数 code
         paramInterfaceCode:
           type: string
+          description: 参数界面 code
         reportNameCode:
           type: string
+          description: 关联报告名称 code（可空）
         inspectionStandardCode:
           type: string
           description: 绑定的检测依据 code，可空=不限依据。
+      description: 参数↔界面关联行（可选挂报告名称与检测依据）
     PermissionSet:
       type: object
       required:
@@ -5972,12 +6169,14 @@ components:
       enum:
         - QUALIFIED
         - RESTRICTED
+      description: 资质能力等级（项目-参数关联上标注）
     ReceiptResult:
       type: string
       enum:
         - pass
         - fail
         - ''
+      description: 接样单检测结果
     RefreshTokenRequest:
       type: object
       required:
@@ -5995,10 +6194,13 @@ components:
       properties:
         code:
           type: string
+          description: 界面 code（主键）
         name:
           type: string
+          description: 界面名称
         description:
           type: string
+          description: 描述
         version:
           type: integer
           format: int32
@@ -6009,8 +6211,11 @@ components:
           description: 表单结构定义（Schema）：{ title?, fields[], computed?, params? }。
         createdAt:
           type: string
+          description: 创建时间
         updatedAt:
           type: string
+          description: 更新时间
+      description: 报告名称级样品扩展属性界面（schema 驱动动态表单，采集数据落 samples.ext）
     ReportNameInterfaceLink:
       type: object
       required:
@@ -6019,8 +6224,11 @@ components:
       properties:
         reportNameCode:
           type: string
+          description: 报告名称 code
         reportNameInterfaceCode:
           type: string
+          description: 报告名称界面 code
+      description: 报告名称↔界面关联行
     ReportNameParameterLink:
       type: object
       required:
@@ -6029,10 +6237,14 @@ components:
       properties:
         reportNameCode:
           type: string
+          description: 报告名称 code
         inspectionParameterCode:
           type: string
+          description: 检测参数 code
         remark:
           type: string
+          description: 备注
+      description: 报告名称↔参数关联行
     ReportNameStandardLink:
       type: object
       required:
@@ -6042,12 +6254,18 @@ components:
       properties:
         reportNameCode:
           type: string
+          description: 报告名称 code
         inspectionStandardCode:
           type: string
+          description: 检测标准 code
         role:
-          $ref: '#/components/schemas/InspectionStandardRole'
+          allOf:
+            - $ref: '#/components/schemas/InspectionStandardRole'
+          description: 标准角色
         remark:
           type: string
+          description: 备注
+      description: 报告名称↔标准关联行（role 区分检测/判定依据）
     RequirementComparison:
       type: string
       enum:
@@ -6056,11 +6274,13 @@ components:
         - =
         - range
         - eq
+      description: 判定比较符
     RequirementJudgmentMode:
       type: string
       enum:
         - automatic
         - manual
+      description: 判定模式
     RequirementValueType:
       type: string
       enum:
@@ -6069,6 +6289,7 @@ components:
         - range
         - formula
         - manual
+      description: 技术要求值类型
     RequirementVerificationStatus:
       type: string
       enum:
@@ -6076,12 +6297,14 @@ components:
         - reviewed
         - verified
         - rejected
+      description: 技术要求核验状态
     RetestMode:
       type: string
       enum:
         - none
         - double
         - original
+      description: 复验方式
     Sample:
       type: object
       required:
@@ -6095,48 +6318,70 @@ components:
       properties:
         id:
           type: string
+          description: 样品 ID
         tenantId:
           type: string
+          description: 租户 ID
         receiptId:
           type: string
+          description: 所属接样单 ID（逻辑 FK → sample_receipts）
         sampleCode:
           type: string
+          description: 样品编号（业务唯一标识，如 YP-2026-0001）
         sampleName:
           type: string
+          description: 样品名称
         model:
           type: string
+          description: 型号（逻辑引用 M04 检测字典型号码表，不强制）
         specification:
           type: string
+          description: 规格（逻辑引用 M04 规格码表）
         grade:
           type: string
+          description: 等级（逻辑引用 M04 等级码表）
         brand:
           type: string
+          description: 品牌（逻辑引用 M04 品牌码表）
         manufacturer:
           type: string
+          description: 生产单位
         structuralPart:
           type: string
+          description: 结构部位
         representQuantity:
           type: string
+          description: 代表数量（该样品代表的工程量，如 250 m³）
         sampleQuantity:
           type: string
+          description: 样品数量
         batchNumber:
           type: string
+          description: 批号
         supplyUnit:
           type: string
+          description: 供应单位
         arrivalDate:
           type: string
+          description: 进场日期
         samplingDate:
           type: string
+          description: 取样日期
         ext:
           type: object
           additionalProperties:
             type: string
+          description: 扩展属性（jsonb；报告名称级界面 ReportNameInterface 采集面落此）
         remark:
           type: string
+          description: 备注
         createdAt:
           type: string
+          description: 创建时间
         updatedAt:
           type: string
+          description: 更新时间
+      description: 样品（挂在接样单下，数据录入与检测记录的载体）
     SampleReceipt:
       type: object
       required:
@@ -6156,104 +6401,154 @@ components:
       properties:
         id:
           type: string
+          description: 接样单 ID
         tenantId:
           type: string
+          description: 租户 ID
         contractId:
           type: string
+          description: 所属合同 ID（逻辑 FK → contracts）
         commissionCode:
           type: string
+          description: 委托编号
         commissionDate:
           type: string
+          description: 委托日期
         commissionRegisterCode:
           type: string
+          description: 委托登记编号
         commissionRegisterDate:
           type: string
+          description: 委托登记日期
         categoryCode:
           type: string
+          description: 检测类别 code（逻辑引用 M06 报告名称，不强制）
         projectName:
           type: string
+          description: 工程名称
         clientUnit:
           type: string
+          description: 委托单位
         buildingUnit:
           type: string
+          description: 建设单位
         supervisorUnit:
           type: string
+          description: 监理单位
         constructionUnit:
           type: string
+          description: 施工单位
         witnessUnit:
           type: string
+          description: 见证单位
         samplingLocation:
           type: string
+          description: 取样地点
         witness:
           type: string
+          description: 见证人
         witnessPhone:
           type: string
+          description: 见证人电话
         inspector:
           type: string
+          description: 取样人
         inspectorPhone:
           type: string
+          description: 取样人电话
         receivedBy:
           type: string
+          description: 接样人
         sampleSource:
           type: string
+          description: 样品来源
         testCategory:
           type: string
+          description: 检测类别（业务分类文案）
         testEnvironment:
           type: string
+          description: 检测环境
         mainEquipment:
           type: string
+          description: 主要设备
         testOperator:
           type: string
+          description: 检测人员
         testStartDate:
           type: string
+          description: 检测开始日期
         testEndDate:
           type: string
+          description: 检测结束日期
         originalRecordNo:
           type: string
+          description: 原始记录编号
         retestMode:
-          $ref: '#/components/schemas/RetestMode'
+          allOf:
+            - $ref: '#/components/schemas/RetestMode'
+          description: 复验方式
         remark:
           type: string
+          description: 备注
         judgmentBasis:
           type: array
           items:
             type: string
+          description: 判定依据标准 code 数组
         testingBasis:
           type: array
           items:
             type: string
+          description: 检测依据标准 code 数组
         testParameters:
           type: array
           items:
             type: string
+          description: 检测参数 code 数组
         flowStatus:
-          $ref: '#/components/schemas/FlowStatus'
+          allOf:
+            - $ref: '#/components/schemas/FlowStatus'
+          description: 试验流程状态（8 阶段状态机）
         flowHistory:
           type: array
           items:
             $ref: '#/components/schemas/FlowHistoryEntry'
+          description: 流程历史（动作流水，append-only）
         lastSubmittedBy:
           type: string
+          description: 最近一次提交人
         assigneeId:
           type: string
+          description: 检测任务负责人 ID
         assigneeName:
           type: string
+          description: 检测任务负责人姓名
         plannedTestDate:
           type: string
+          description: 计划检测日期
         reportCode:
           type: string
+          description: 报告编号
         reportDate:
           type: string
+          description: 报告日期
         conclusion:
           type: string
+          description: 报告结论
         result:
-          $ref: '#/components/schemas/ReceiptResult'
+          allOf:
+            - $ref: '#/components/schemas/ReceiptResult'
+          description: 检测结果（通过/不通过/未评定）
         issuedAt:
           type: string
+          description: 报告签发时间
         createdAt:
           type: string
+          description: 创建时间
         updatedAt:
           type: string
+          description: 更新时间
+      description: 接样单（M03 流程主实体，试验流程 8 阶段状态机 + 报告字段并入）
     SpecialtyObjectLink:
       type: object
       required:
@@ -6262,10 +6557,14 @@ components:
       properties:
         inspectionSpecialtyCode:
           type: string
+          description: 检测专项 code
         inspectionObjectCode:
           type: string
+          description: 检测项目 code
         remark:
           type: string
+          description: 备注
+      description: 专项↔项目关联行
     SsoCallbackRequest:
       type: object
       required:
@@ -6300,8 +6599,11 @@ components:
       properties:
         inspectionStandardCode:
           type: string
+          description: 检测标准 code
         inspectionParameterCode:
           type: string
+          description: 检测参数 code
+      description: 标准↔参数关联行（该标准下定义的参数）
     SummaryColumn:
       type: object
       required:
@@ -6354,58 +6656,88 @@ components:
       properties:
         inspectionObjectCode:
           type: string
+          description: 检测对象 code（复合主键之一）
         inspectionParameterCode:
           type: string
+          description: 检测参数 code（复合主键之一）
         judgmentStandardCode:
           type: string
+          description: 判定依据标准 code（复合主键之一）
         conditions:
           type: string
+          description: 适用条件（条件表达式，命中才适用本要求）
         valueType:
-          $ref: '#/components/schemas/RequirementValueType'
+          allOf:
+            - $ref: '#/components/schemas/RequirementValueType'
+          description: 值类型
         minValue:
           type: number
           format: decimal
+          description: 限值下界（numeric/range 用；小数精度见 DB 列定义）
         maxValue:
           type: number
           format: decimal
+          description: 限值上界（numeric/range 用）
         targetValue:
           type: string
+          description: 目标值（string 型要求的目标文案）
         expression:
           type: string
+          description: 求值表达式（formula 型）
         unit:
           type: string
+          description: 计量单位
         comparison:
-          $ref: '#/components/schemas/RequirementComparison'
+          allOf:
+            - $ref: '#/components/schemas/RequirementComparison'
+          description: 判定比较符
         judgmentMode:
-          $ref: '#/components/schemas/RequirementJudgmentMode'
+          allOf:
+            - $ref: '#/components/schemas/RequirementJudgmentMode'
+          description: 判定模式
         verificationStatus:
-          $ref: '#/components/schemas/RequirementVerificationStatus'
+          allOf:
+            - $ref: '#/components/schemas/RequirementVerificationStatus'
+          description: 核验状态
         clause:
           type: string
+          description: 标准原文条款号（溯源）
         sourcePage:
           type: integer
           format: int32
+          description: 标准原文出处页码（溯源）
         sourceHash:
           type: string
+          description: 来源语料哈希（导入版本比对）
         brand:
           type: string
+          description: 适用品牌（逻辑引用 M04 品牌码表；空=不限）
         model:
           type: string
+          description: 适用型号（逻辑引用 M04 型号码表；空=不限）
         grade:
           type: string
+          description: 适用等级（逻辑引用 M04 等级码表；空=不限）
         spec:
           type: string
+          description: 适用规格（逻辑引用 M04 规格码表；空=不限）
         sieve:
           type: string
+          description: 筛孔/筛径等附加维度（如砂筛析）
         remark:
           type: string
+          description: 备注
         sortOrder:
           type: integer
           format: int32
+          description: 排序号
         createdAt:
           type: string
+          description: 创建时间
         updatedAt:
           type: string
+          description: 更新时间
+      description: 技术要求（检测对象×参数×判定标准三元组的限值定义，复合主键）
     TestRecord:
       type: object
       required:
@@ -6421,28 +6753,39 @@ components:
       properties:
         id:
           type: string
+          description: 记录 ID
         tenantId:
           type: string
+          description: 租户 ID
         sampleId:
           type: string
+          description: 所属样品 ID（逻辑 FK → samples）
         parameterCode:
           type: string
+          description: 检测参数 code（逻辑引用 M06，不强制）
         standardCode:
           type: string
+          description: 检测依据标准 code（逻辑引用 M06，不强制）
         ext:
           type: object
           additionalProperties: {}
           description: 动态表单采集数据（key-value 原值 + 计算产物快照），缺省 {}。
         requirement:
           type: string
+          description: 技术要求快照（录入时点的要求文案，报告/列表直读）
         result:
           type: string
+          description: 实测结果快照
         verdict:
           type: string
+          description: 判定结论快照（自动/人工判定产物）
         createdAt:
           type: string
+          description: 创建时间
         updatedAt:
           type: string
+          description: 更新时间
+      description: 检测记录（样品 × 检测参数一条实测记录，动态表单采集原值落 ext）
     TokenStorageKeys:
       type: object
       required:
@@ -6490,6 +6833,7 @@ components:
         sortOrder:
           type: integer
           format: int32
+      description: 更新计算方法请求（主键两键不可改；仅传字段更新）
     UpdateCatalogEntryRequest:
       type: object
       properties:
@@ -6502,6 +6846,7 @@ components:
         sortOrder:
           type: integer
           format: int32
+      description: 四码表通用更新请求（仅传字段更新；code 主键不可改）
     UpdateContractRequest:
       type: object
       properties:
@@ -6539,6 +6884,7 @@ components:
           type: string
         status:
           $ref: '#/components/schemas/ContractStatus'
+      description: 更新合同请求（仅传字段更新，未传字段保持不变）
     UpdateInspectionObjectRequest:
       type: object
       properties:
@@ -6559,6 +6905,7 @@ components:
         sortOrder:
           type: integer
           format: int32
+      description: 更新检测项目请求（仅传字段更新；code 主键不可改）
     UpdateInspectionParameterRequest:
       type: object
       properties:
@@ -6571,6 +6918,7 @@ components:
         sortOrder:
           type: integer
           format: int32
+      description: 更新检测参数请求（仅传字段更新；code 主键不可改）
     UpdateInspectionReportNameRequest:
       type: object
       properties:
@@ -6587,6 +6935,7 @@ components:
         sortOrder:
           type: integer
           format: int32
+      description: 更新报告名称请求（仅传字段更新；code 主键不可改）
     UpdateInspectionSpecialtyRequest:
       type: object
       properties:
@@ -6601,6 +6950,7 @@ components:
         sortOrder:
           type: integer
           format: int32
+      description: 更新检测专项请求（仅传字段更新；code 主键不可改）
     UpdateInspectionStandardRequest:
       type: object
       properties:
@@ -6617,6 +6967,7 @@ components:
         sortOrder:
           type: integer
           format: int32
+      description: 更新检测标准请求（仅传字段更新；code 主键不可改）
     UpdateParamInterfaceRequest:
       type: object
       properties:
@@ -6630,6 +6981,7 @@ components:
         config:
           type: object
           additionalProperties: {}
+      description: 更新参数界面请求（仅传字段更新；code 主键不可改）
     UpdateReportNameInterfaceRequest:
       type: object
       properties:
@@ -6643,6 +6995,7 @@ components:
         config:
           type: object
           additionalProperties: {}
+      description: 更新报告名称界面请求（仅传字段更新；code 主键不可改）
     UpdateSampleExtRequest:
       type: object
       required:
@@ -6652,6 +7005,7 @@ components:
           type: object
           additionalProperties:
             type: string
+      description: 样品扩展属性整体替换请求（PUT 语义：整体覆盖，非合并）
     UpdateSampleReceiptRequest:
       type: object
       properties:
@@ -6723,6 +7077,7 @@ components:
           type: array
           items:
             type: string
+      description: 更新接样单请求（仅传字段更新，未传字段保持不变）
     UpdateSampleRequest:
       type: object
       properties:
@@ -6762,6 +7117,7 @@ components:
             type: string
         remark:
           type: string
+      description: 更新样品请求（仅传字段更新，未传字段保持不变）
     UpdateTechnicalRequirementRequest:
       type: object
       properties:
@@ -6809,6 +7165,7 @@ components:
         sortOrder:
           type: integer
           format: int32
+      description: 更新技术要求请求（复合主键三键定位、不可改；仅传字段更新）
     UpdateTestRecordRequest:
       type: object
       properties:
@@ -6827,6 +7184,7 @@ components:
           type: string
         verdict:
           type: string
+      description: 更新检测记录请求（仅传字段更新，未传字段保持不变）
 servers:
   - url: https://api.example.com
     description: Production

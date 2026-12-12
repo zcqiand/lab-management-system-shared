@@ -4,51 +4,88 @@ using TypeSpec.Http;
 // code 主键；inspection_object_code 逻辑 FK 到 inspection_objects（M06，不强制）。
 namespace Lab.Management.Shared;
 
+/** 品牌码表（M04 四码表之一） */
 model InspectionBrand {
+  /** 品牌 code（主键） */
   code: string;
+  /** 租户 ID */
   tenantId: string;
+  /** 归属检测对象 code（逻辑 FK → inspection_objects，不强制） */
   inspectionObjectCode?: string;
+  /** 品牌名称 */
   name: string;
+  /** 备注 */
   remark?: string;
+  /** 排序号 */
   sortOrder: int32;
+  /** 创建时间 */
   createdAt: string;
+  /** 更新时间 */
   updatedAt: string;
 }
 
+/** 型号码表（M04 四码表之一） */
 model InspectionModel {
+  /** 型号 code（主键） */
   code: string;
+  /** 租户 ID */
   tenantId: string;
+  /** 归属检测对象 code（逻辑 FK → inspection_objects，不强制） */
   inspectionObjectCode?: string;
+  /** 型号名称 */
   name: string;
+  /** 备注 */
   remark?: string;
+  /** 排序号 */
   sortOrder: int32;
+  /** 创建时间 */
   createdAt: string;
+  /** 更新时间 */
   updatedAt: string;
 }
 
+/** 规格码表（M04 四码表之一） */
 model InspectionSpec {
+  /** 规格 code（主键） */
   code: string;
+  /** 租户 ID */
   tenantId: string;
+  /** 归属检测对象 code（逻辑 FK → inspection_objects，不强制） */
   inspectionObjectCode?: string;
+  /** 规格名称 */
   name: string;
+  /** 备注 */
   remark?: string;
+  /** 排序号 */
   sortOrder: int32;
+  /** 创建时间 */
   createdAt: string;
+  /** 更新时间 */
   updatedAt: string;
 }
 
+/** 等级码表（M04 四码表之一） */
 model InspectionGrade {
+  /** 等级 code（主键） */
   code: string;
+  /** 租户 ID */
   tenantId: string;
+  /** 归属检测对象 code（逻辑 FK → inspection_objects，不强制） */
   inspectionObjectCode?: string;
+  /** 等级名称 */
   name: string;
+  /** 备注 */
   remark?: string;
+  /** 排序号 */
   sortOrder: int32;
+  /** 创建时间 */
   createdAt: string;
+  /** 更新时间 */
   updatedAt: string;
 }
 
 // 四码表共用 CRUD request（字段同构，复用一份）
+/** 四码表通用创建请求（brand/model/spec/grade 四表同构复用） */
 model CreateCatalogEntryRequest {
   code: string;
   inspectionObjectCode?: string;
@@ -57,6 +94,7 @@ model CreateCatalogEntryRequest {
   sortOrder?: int32;
 }
 
+/** 四码表通用更新请求（仅传字段更新；code 主键不可改） */
 model UpdateCatalogEntryRequest {
   inspectionObjectCode?: string;
   name?: string;

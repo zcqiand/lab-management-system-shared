@@ -4,6 +4,17 @@
 
 ## [Unreleased]
 
+- docs(contract): **tsp/models 中文 @doc 全量补齐（2026-12-12 人裁 A 案「@doc 进契约 + 全家波浪」）**——
+  models 13 文件全量中文 doc：8 零注释文件（sample/contract/sample-receipt/calculation-method/
+  inspection-catalog/inspection-dictionary/technical-requirement/test-record）+ 5 部分缺口
+  （common/report-name/param-interface 补缺、calc/print 校对达标）。model 级全覆盖 + 字段级只写
+  「不写看不懂」的（逻辑 FK/jsonb/状态语义/选行键），request 模型一句模型级说明（仅传字段更新
+  等更新语义）；`//` meta/历史注记不动。编译验证零报错；openapi.yaml diff = +377/−19，减行
+  全部定性为「enum 增成员 doc 触发 emitter 标准 `$ref`→`allOf` 包裹」19 处 1:1（语义等价，
+  OpenAPI 组合正典形态），零意外变更。**同步清单（18 消费仓 regen 随批）**：nextjs/react/vue/
+  react-native/rules（gen:shared）+ springboot/aspnetcore/go/kotlin/django/laravel/flutter/
+  swift/rails/fastapi/android/harmonyos（gen-shared.sh）逐仓 regen→gate→commit。
+
 - chore(db): **drizzle 全量 re-baseline——0000_target_ddl.sql refresh（2026-12-10 人批
   「两项待人裁 按推荐推进」，go CI 建库快照过旧挂账 #13 解挂批）**——`drizzle/` 全删重出
   单件 `0000_target_ddl.sql`（621 行）+ 单 snapshot，journal 0000 恢复 `0000_target_ddl`
