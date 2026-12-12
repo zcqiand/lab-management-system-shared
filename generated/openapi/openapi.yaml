@@ -4743,10 +4743,10 @@ components:
           description: 监理单位
         inspectionPerson:
           type: string
-          description: 检测人员
+          description: 送样人员
         inspectionPhone:
           type: string
-          description: 检测人员电话
+          description: 送样人员电话
         witnessUnit:
           type: string
           description: 见证单位
@@ -4764,7 +4764,7 @@ components:
           description: 联系电话
         entrustedDate:
           type: string
-          description: 委托日期
+          description: 签订日期
         status:
           allOf:
             - $ref: '#/components/schemas/ContractStatus'

@@ -42,9 +42,9 @@ model Contract {
   buildingUnit?: string;
   /** 监理单位 */
   supervisorUnit?: string;
-  /** 检测人员 */
+  /** 送样人员 */
   inspectionPerson?: string;
-  /** 检测人员电话 */
+  /** 送样人员电话 */
   inspectionPhone?: string;
 
   /** 见证单位 */
@@ -59,7 +59,7 @@ model Contract {
   /** 联系电话 */
   contactPhone?: string;
 
-  /** 委托日期 */
+  /** 签订日期 */
   entrustedDate?: string;
 
   /** 合同状态 */

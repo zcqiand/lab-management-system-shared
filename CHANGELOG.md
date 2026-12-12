@@ -7,7 +7,9 @@
 - docs(contract): **tsp/models 中文 @doc 全量补齐（2026-12-12 人裁 A 案「@doc 进契约 + 全家波浪」）**——
   models 13 文件全量中文 doc：8 零注释文件（sample/contract/sample-receipt/calculation-method/
   inspection-catalog/inspection-dictionary/technical-requirement/test-record）+ 5 部分缺口
-  （common/report-name/param-interface 补缺、calc/print 校对达标）。model 级全覆盖 + 字段级只写
+  （common/report-name/param-interface 补缺、calc/print 校对达标）。**用户三处措辞修正随批**
+  （contract.tsp）：inspectionPerson/inspectionPhone 检测人员→**送样人员**（电话）、
+  entrustedDate 委托日期→**签订日期**。model 级全覆盖 + 字段级只写
   「不写看不懂」的（逻辑 FK/jsonb/状态语义/选行键），request 模型一句模型级说明（仅传字段更新
   等更新语义）；`//` meta/历史注记不动。编译验证零报错；openapi.yaml diff = +377/−19，减行
   全部定性为「enum 增成员 doc 触发 emitter 标准 `$ref`→`allOf` 包裹」19 处 1:1（语义等价，
