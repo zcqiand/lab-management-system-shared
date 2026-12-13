@@ -26,16 +26,12 @@ import "./tsp/routes/contracts.tsp";
 import "./tsp/routes/sample-receipts.tsp";
 import "./tsp/routes/samples.tsp";
 import "./tsp/routes/test-records.tsp";
-import "./tsp/routes/inspection-catalog.tsp";
-import "./tsp/routes/technical-requirements.tsp";
 import "./tsp/routes/summary.tsp";
-import "./tsp/routes/inspection-dictionary.tsp";
-import "./tsp/routes/report-names.tsp";
-import "./tsp/routes/calculation-methods.tsp";
-import "./tsp/routes/param-interfaces.tsp";
-import "./tsp/routes/report-name-interfaces.tsp";
-import "./tsp/routes/calc.tsp";
 import "./tsp/routes/print.tsp";
+// REQ-2026-044 批②（ADR-0061 人裁）：M06（F01-F10）+ M04（F06-F09）route 面
+// 已摘除，SSOT 迁入 lab-management-system-rules 仓本地 tsp（rules 27f0dcb）。
+// 本仓自此只承载 B3 流程域 + auth + summary + print。models/*.tsp 源文件保留
+// （emit omit-unreachable-types 自动剪不可达面）。
 
 using TypeSpec.Http;
 

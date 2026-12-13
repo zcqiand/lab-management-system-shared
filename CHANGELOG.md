@@ -4,6 +4,16 @@
 
 ## [Unreleased]
 
+- feat(contract)!: **REQ-2026-044 批② Task 2——M06/M04 route 面摘除（ADR-0061 人裁候选 a）**：
+  main.tsp 删 8 行 route import（inspection-dictionary/catalog/technical-requirements/
+  calculation-methods/report-names/param-interfaces/report-name-interfaces/calc），emit 后
+  摘面路径 0、B3 十路径 + print 三路径在位；models/*.tsp 源文件保留（omit-unreachable-types
+  自动剪）。契约快照测试同批重钉：M06/M04 面负断言（not.toContain + 哨兵面在位防误伤）+
+  B3/print 正断言。门 L0-L5 exit 0（L5 端点↔树 1:1 绑定 PASS）。**M06/M04 SSOT 自此迁
+  lab-management-system-rules 仓本地 tsp（rules 27f0dcb）**——M06/M04 演进只改 rules 仓。
+  兄弟仓同步清单：rules（Task 1 已落 27f0dcb）；全消费仓 regen+删除=本批 Task 3-17
+  （推送波次见 suite 计划 Task 18）。
+
 - docs(tree): **links 族 8 行「unlink 404」行文订正幂等 204（2026-12-13 用户批「待人批清单 1=4
   按推荐推进」）**——REQ-2026-044 批① 收官注记人裁项①落地：tree-change 正门（单令牌单写一焚，
   --status「无待处理提案」亲见），F01.I06/F02.I06/F02.I08（批①注记原点名 3 行）+ 同缺陷同批

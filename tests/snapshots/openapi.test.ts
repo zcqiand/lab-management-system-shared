@@ -13,7 +13,8 @@ describe("OpenAPI snapshot", () => {
     expect(content).toContain("/api/auth/login");
     expect(content).toContain("/api/contracts");
     expect(content).toContain("/api/receipts");
-    expect(content).toContain("/api/catalog/brands");
+    // REQ-2026-044 批②（ADR-0061）：M06/M04 面已摘——四码表自此不在 shared SSOT。
+    expect(content).not.toContain("/api/catalog/brands");
   });
 
   it("contains all route groups", () => {
@@ -35,13 +36,26 @@ describe("OpenAPI snapshot", () => {
       "/api/samples/{id}/ext",
       "/api/test-records",
       "/api/test-records/{id}/verdict",
+      "/api/summary",
+      "/api/summary/stats",
+      // print 三端点（2026-12-01 人批；M06.F11，独立 Java 渲染服务 :5215）
+      "/api/print/render",
+      "/api/print/templates",
+      "/api/print/templates/{code}/schema",
+    ]) {
+      expect(content, `missing path: ${path}`).toContain(path);
+    }
+  });
+
+  it("M06/M04 面已摘除（REQ-2026-044 批②，SSOT 迁 rules）", () => {
+    const content = readFileSync(OPENAPI_PATH, "utf-8");
+    for (const path of [
       "/api/catalog/brands",
       "/api/catalog/models",
       "/api/catalog/specs",
       "/api/catalog/grades",
       "/api/technical-requirements",
-      "/api/summary",
-      "/api/summary/stats",
+      "/api/summary/stats2", // 相邻前缀粘连哨兵：保证 not.toContain 无误伤
       "/api/inspection/specialties",
       "/api/inspection/objects",
       "/api/inspection/parameters",
@@ -52,15 +66,13 @@ describe("OpenAPI snapshot", () => {
       "/api/calculation-methods",
       "/api/param-interfaces",
       "/api/param-interfaces/links",
-      // R2 纯增 calc 段（2026-11-22 人批「两点处理」）：evaluate / records 复现
       "/api/calc/evaluate",
       "/api/calc/records/{recordId}",
-      // print 三端点（2026-12-01 人批；M06.F11，独立 Java 渲染服务 :5215）
-      "/api/print/render",
-      "/api/print/templates",
-      "/api/print/templates/{code}/schema",
     ]) {
-      expect(content, `missing path: ${path}`).toContain(path);
+      expect(content, `M06/M04 面应已摘除: ${path}`).not.toContain(path);
     }
+    // 哨兵面必须仍在（保证上面的 not.toContain 测的是这份文件而非读错）
+    expect(content).toContain("/api/print/render");
+    expect(content).toContain("/api/summary/stats");
   });
 });
