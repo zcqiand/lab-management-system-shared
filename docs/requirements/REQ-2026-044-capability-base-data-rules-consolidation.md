@@ -28,6 +28,17 @@
   治理候选同源，本批以 CT 仓内 target×domain 过滤最小实现，不动 stack.json）。
 - 树面：rules 树镜像登记承接的 F/I 行（免批类①）；shared BASE 树 F09 等行状态推进随验收走。
 
+> **批① 收官（2026-12-13）**：验收三项齐——rules 全门绿（vitest 1539/1539 + 门 L0-L5 exit 0）
+> + CT `CONTRACT_TARGETS=rules` live 全量 42 文件 246 tests 全绿 + rules 树镜像登记
+> M06.F01（I01-I07）/ M06.F02（I01-I10）19 行（免批类①正门两段提案）。实现批 commit：
+> rules 063da49..（specialties/objects/inspection-links 三 routes + 状态面 200/204 统一 +
+> catalog 三族测试）+ CT ace896d（断言面收窄）。rules 鉴权形状核对（批③前置）：rules
+> requireTenant 消费家族同款 HS256 家族 JWT（LAB_JWT_SECRET 同源 nextjs），批③直传 token
+> 可校验，无阻。**遗留人裁项**：shared 树 M06.F01.I06/F02.I06/I08 行文「unlink 404」与
+> REQ-2026-001 幂等 204 漂移（实现按 204，见 rules CHANGELOG 批①段注记）；ADR-0061/
+> REQ 措辞「品牌/型号/规格/等级」宜订正为「型号/规格/等级/牌号」（M04 F06 models/F07
+> specs/F08 grades/F09 brands——下次触及时订正）。
+
 ### 批② shared 契约摘面 regen + 各栈后端删除
 
 - shared 契约摘除 M06/M04 route 面（消费栈 tsp 生成面摘除；rules 的面**不摘**——rules
