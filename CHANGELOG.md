@@ -4,6 +4,15 @@
 
 ## [Unreleased]
 
+- docs(tree): **links 族 8 行「unlink 404」行文订正幂等 204（2026-12-13 用户批「待人批清单 1=4
+  按推荐推进」）**——REQ-2026-044 批① 收官注记人裁项①落地：tree-change 正门（单令牌单写一焚，
+  --status「无待处理提案」亲见），F01.I06/F02.I06/F02.I08（批①注记原点名 3 行）+ 同缺陷同批
+  扩入 F03.I06/F03.I07/F04.I05-I07 共 **8 行 links 族**；绑定权威=shared openapi 全 /links
+  DELETE responses=200/204 无 404（亲见），CT 正典「重复 unlink 未命中同样 204（REQ-2026-001
+  语义）」；资源 DELETE/GET/PUT「404 if 不存在」行文（M02.F01.I02/M04.F06.I03）是正典不动。
+  同批 REQ-2026-044 措辞订正「品牌/型号/规格/等级」→「型号/规格/等级/牌号」（人裁项②；M04
+  树行文本就作「牌号」无需动）+ 批① 收官注记补人裁处置记录。
+
 - docs(contract): **tsp/models 中文 @doc 全量补齐（2026-12-12 人裁 A 案「@doc 进契约 + 全家波浪」）**——
   models 13 文件全量中文 doc：8 零注释文件（sample/contract/sample-receipt/calculation-method/
   inspection-catalog/inspection-dictionary/technical-requirement/test-record）+ 5 部分缺口
@@ -54,7 +63,7 @@
 - fix(seeds): **四码表 seed-db 合成行清理批（2026-12-02 用户指令：「seed-db：tech-req/calc-rule FK 引用仍被 TR 引用的合成行原位换正经格式行保 FK」——用户指令原文「这种不是来自标准的4码表种子请清理」）**：四码表种子 10 行合成行（remark 含「灌库时合成」+sort_order=9999）处置分叉——**仍被 TR 引用的 9 值原位换正经格式行保 FK**（HRB400/HRB400E/HRBF400@P2 brands、Ⅰ类/Ⅱ类/Ⅰ区@P3-细骨料+高速/一级公路@P9 grades、Φ22@P2 specs；引用值本身是标准导出面真值——缺的从来只是码表行），码形=catalog-auto-register.ts 同款确定性 `<MO/GR/SP/BR>-<对象>-auto-<sha256(obj|value)[:8]>`（与导入链随批注册幂等闸同键，node crypto 交叉验证 85d2b55d 双侧一致→重跑导入零新增），remark 记清理裁定+引用面溯源（逐值引用标准+clause 清单+行数），sort_order 归各表正经 max+1（89/90/91、352~355、61，9999 退出）；**零引用合成行整行删除 ×2**（P·O 42.5@P1——TR model 改名批后 0 引用；一级@P2——引用面全在 P5/P7 非本对象）。现行 seed-db.mjs 无合成逻辑（合成属历史版本行为，有人回填过种子）——pour=种子直读，本次清理后 9999 面不再复生。验证链：引用面核查（TR 71 处引用逐值计数+calc_rule 零引用实证+同名正经行跨对象不互吞核查）→ `_work/clean-synthetic-catalog-rows.py` 确定性变换（REQ-2026-042 clean-catalog-seeds.py 先例同款）→ shared seeds 4/4（含 catalog-tr-model-alignment 全等守卫）→ **DB 双库 --reset 重浇**（删行/改码批 upsert 撞不上旧行）→ 探针 lab_dev+lab_test 四表 sort_order=9999 全零 / P1 型号 13→**12** / auto-码形行 brands 3+grades 4+specs 1 全在册。消费仓零触碰（rules 守卫夹具=unit fixture 不吃种子；nextjs 无码表计数快照）。
 - feat(seeds): **码表对齐补种批——型号码表水泥/防水面补种 + TR 导入端 model 同格式改名（2026-12-02 用户指令链：「四个码表是服务技术要求，导入端要与技术要求那边对齐」+「不是更新 guard test 的匹配规则，而是技术要求 models 也按这个要求填充」）**：①型号码表 `inspection_models` +15 行——水泥 OBJ-SP01-P1 十二行（GB 175-2023 表4 八品种「品种全名+代号」形：硅酸盐水泥 P·I/P·II、普通硅酸盐水泥 P·O、矿渣硅酸盐水泥 P·S·A/P·S·B、火山灰质硅酸盐水泥 P·P、粉煤灰硅酸盐水泥 P·F、复合硅酸盐水泥 P·C + 中热水泥/低热水泥/P·W-1/P·W-2 四行补挂——TR 值域在册而码表缺行即水泥仅 1 行事故本尊；**既有合成行 P·O 42.5 sort_order 9999 不动**〔本日后续批已清理，见上〕）+ 卷材 OBJ-SP01-P10-防水卷材 PY 一行（GB 18243-2008 表2）+ 涂料 OBJ-SP01-P10-防水涂料 G 型/T 型两行（JC/T 864-2023 表1）；卷材 SBS/APP 两行**改名**同格式（弹性体/塑性体改性沥青防水卷材 SBS/APP，非增行）。②等级码表 `inspection_grades` +2 行——砌筑水泥 GB/T 3183-2025 12.5/22.5（插 GR-OBJ-SP01-P1-62-5R 后）；GB 175-2023 强度等级 32.5~62.5R 八行早已在册。③**TR 导入端 model 值同格式改名 76 行**（`inspection_technical_requirements`：水泥 47 + 卷材 SBS×10/APP×10/PY×3 + 涂料 G×3/T×3；中热水泥/低热水泥/P·W/C30/C类/F类 两侧本已同字不动）——两侧逐字全等对齐，remark 溯源行文不动（标准原文代号仍见 remark）。④新守卫 `tests/seeds/catalog-tr-model-alignment.test.ts`：TR model 值域 ⊆ 型号码表对应项目行名，**全等匹配**（禁模糊——"P·O" 是合成行 "P·O 42.5" 子串，endsWith/includes 会掩盖缺行）；工程钉不挂 fn ID（calc-method-keys 同款纪律）。验证链：值域脚本复核 ALL-ALIGNED → shared seeds 4/4 → rules seeds 1119/1119（随批改钉九文件+零漂移滤出，见 rules 段）→ rules 门 exit 0 → nextjs 门 L0-L5 exit 0（nextjs 零文件改动——seed-counts 快照无 models/TR-model 维度、TR 行数不变）→ **DB 双库 --reset 重浇**（改键批常规浇必炸实锤：TR 表 PK 八列含 model，改值=改键 upsert 撞不上旧行，首浇成双份 1457；收口=--reset，db-seed 总账在册指纹）→ 双库探针 TR total 1381/旧值 0/新值 76/P1 型号 13。**挂账**：grade 108 值/13 项目、spec 156 值/11 项目、brand 6 值/1 项目全局对齐缺口（含 MED 人看闸面）待人批另批逐值补种，未对齐前守卫不扩维度（禁假绿 skip）。
 - chore(templates): **docx 源修复批——assets/templates docx 单源 30 件同步（2026-12-02，print/nextjs 同批重产）**：nextjs public/templates docx 正源批修（7 件空白页源修 + 28 件页边距上提 R24）后 print 全链重产，单源副本 30 docx 字节同步（md5 与 print/nextjs src-data/nextjs public 三处全等；空白页根因、上提机制、探针两门永久化与登记面详见 print 仓 CHANGELOG 同批段）。105 pdf 三副本漂移旗标随三副本 md5 收官门顺带收口。
-- feat(seeds): **批R55 墙板四参数导面批（JG/T 169-2016 表6，2026-12-01 用户确认语料收口后导入）**：TR 1362→**1381** +19 行——JG/T 169-2016 建筑隔墙用轻质条板 表6/表6续 @OBJ-SP01-P4（IP-0108 抗冲击 ≥5 次 全板厚通格塌缩单行 ×1；IP-0193 抗弯破坏荷载 板厚档轴 90~120/150/180~210 mm ≥1.5/≥1.5/≥2 ×3 + 脚注 a 展开「150 mm 复合条板 ≥2 板自重倍数」独立行 ×1；IP-0194 吊挂力 ≥1000 N 通格塌缩 ×1；IP-0585 面密度 grade 三品类×板厚档 ≤上限 ×13——水泥、石膏条板 3 行 ≤90/110/130（180/210 不适用不产行）、混凝土条板 5 行 ≤110/140/160/180/190、复合条板 5 行 ≤90/110/130/150/160，unit kg/m²）；随批手写注册三行：`inspection_standards` 110→**111**（JG/T 169-2016，sort_order 99）+ `inspection_object_standards` 212→**213**（P4 × JG/T 169-2016 JUDGMENT）+ `inspection_object_parameters` 1078→**1079**（IP-0585@P4 QUALIFIED，IP-0108/0193/0194 已在册随批免）。验证链：manifest 19 行 extract candidates=19 HIGH 零旗标 → dry-run acceptedNew=19 零拒收 → --write → guard 22/22（新件随 rules）→ seeds 全组 1119/1119（随批改钉四处+快照，见 rules 段）→ seed:db + seed:check clean → DB 探针（19 行实值抽锚+junction JUDGMENT 唯一+op 1+total 1381）ALL OK → v3 探针缺导入 **4→0**（with_gaps=0——15762 四参数出列，**全产品线缺导入清零**）→ rules 门 exit 0；共享门 L4 templates-parity foreign 红照录（PDF 批）。**面差挂账**：JG/T 169-2016 其余 7 参数（抗压强度/软化系数/含水率/干燥收缩值/空气声计权隔声量/耐火极限/传热系数）不在缺导入清单——禁顺手导，导面清单在 rules `_work/r55-169-manifest.json` reportMeta 待人裁。消费仓同步 rules（guard 新件+coverage 四钉）、nextjs（seed-counts 消费副本）。
+- feat(seeds): **批R55 墙板四参数导面批（JG/T 169-2016 表6，2026-12-01 用户确认语料收口后导入）**：TR 1362→**1381** +19 行——JG/T 169-2016 建筑隔墙用轻质条板 表6/表6续 @OBJ-SP01-P4（IP-0108 抗冲击 ≥5 次 全板厚通格塌缩单行 ×1；IP-0193 抗弯破坏荷载 板厚档轴 90~~120/150/180~~210 mm ≥1.5/≥1.5/≥2 ×3 + 脚注 a 展开「150 mm 复合条板 ≥2 板自重倍数」独立行 ×1；IP-0194 吊挂力 ≥1000 N 通格塌缩 ×1；IP-0585 面密度 grade 三品类×板厚档 ≤上限 ×13——水泥、石膏条板 3 行 ≤90/110/130（180/210 不适用不产行）、混凝土条板 5 行 ≤110/140/160/180/190、复合条板 5 行 ≤90/110/130/150/160，unit kg/m²）；随批手写注册三行：`inspection_standards` 110→**111**（JG/T 169-2016，sort_order 99）+ `inspection_object_standards` 212→**213**（P4 × JG/T 169-2016 JUDGMENT）+ `inspection_object_parameters` 1078→**1079**（IP-0585@P4 QUALIFIED，IP-0108/0193/0194 已在册随批免）。验证链：manifest 19 行 extract candidates=19 HIGH 零旗标 → dry-run acceptedNew=19 零拒收 → --write → guard 22/22（新件随 rules）→ seeds 全组 1119/1119（随批改钉四处+快照，见 rules 段）→ seed:db + seed:check clean → DB 探针（19 行实值抽锚+junction JUDGMENT 唯一+op 1+total 1381）ALL OK → v3 探针缺导入 **4→0**（with_gaps=0——15762 四参数出列，**全产品线缺导入清零**）→ rules 门 exit 0；共享门 L4 templates-parity foreign 红照录（PDF 批）。**面差挂账**：JG/T 169-2016 其余 7 参数（抗压强度/软化系数/含水率/干燥收缩值/空气声计权隔声量/耐火极限/传热系数）不在缺导入清单——禁顺手导，导面清单在 rules `_work/r55-169-manifest.json` reportMeta 待人裁。消费仓同步 rules（guard 新件+coverage 四钉）、nextjs（seed-counts 消费副本）。
 - feat(seeds): **批R54 密封胶拉伸粘结性导面批（2026-12-01 人裁「Q+G 全 6 行」）**：TR 1356→**1362** +6 行——JC/T 483-2022 聚硫建筑密封胶 表3 应用性能 IP-0023 拉伸粘结性 @OBJ-SP01-P10-防水密封材料及其他防水材料（grade 轴=应用类别 Q 渠道衬砌接缝用/G 管道接缝用，spec 轴=条件×子项四组：标准条件 最大拉伸强度 ≥0.3/≥0.8 MPa、标准条件 断裂伸长率 ≥300/≥100 %、28d浸水后 最大拉伸强度 ≥0.2 MPa、28d浸水后 断裂伸长率 ≥200 %——G 类 28d浸水后两格表原文『—』无指标不产行）；随批手写注册两行：`inspection_standards` 109→**110**（JC/T 483-2022，sort_order 124 防水族段内，tech-req 零悬挂引用纪律）+ `inspection_object_standards` 211→**212**（P10 密封材料 × JC/T 483-2022 JUDGMENT，extract 预检「JUDGMENT 唯一」）。定谳链：RN-110-2 缺导入 1（IP-0023）dump 复核——粘贴单三部标准（GB/T 18173.2-2014 止水带/GB/T 39693.4-2025 邵氏硬度法/GB/T 528-2009 拉伸法）均不承载拉伸粘结性限值，全库 BM25 唯一密封胶限值面=JC/T 483-2022 表3（JC/T 482/14683 定伸粘结性排除、JC/T 484 2006 版改名退役排除、JC/T 864 表1 无此项排除、50208 表A.3.2 定伸族排除）。验证链：manifest 6 行 extract candidates=6 HIGH 零旗标 → dry-run acceptedNew=6 零拒收 → --write → guard 9/9 → seeds 全组 1097/1097（随批改钉四处：judgment-link 锚 121 对+total 212 / rebar 负差 −949+零触碰面滤出+std 集补 JC/T 483 / cement total 828 / seed-counts 快照 1362）→ 双库面 seed:db + seed:check clean → DB 探针六行实值+junction+total 1362 → v3 探针缺导入 **5→4**（IP-0023 出列，RN-110-2 归零；余 15762 四参数等人侧补灌）→ rules 门 exit 0；共享门 L4 templates-parity foreign 红照录（PDF 批）。消费仓同步 rules（coverage 三钉+guard 新件，见其 CHANGELOG 段）。
 - feat(contract): **print 服务三端点契约登记（2026-12-01 人批三端点提案；print 立项批次 Task 9，契约 A 案逐字登记自 print PrintController）**：tsp 新增 `models/print.tsp` + `routes/print.tsp`（@tag print）——`POST /api/print/render`（PrintRenderRequest{templateCode, fields: Record<PrintFieldValueAny>} → 200 application/pdf 二进制；400 FIELD_SCHEMA_MISMATCH{code,message,missingKeys[]} / 404 TEMPLATE_NOT_FOUND，错误体锁 status+code 形状，message 文案不锁= R18）+ `GET /api/print/templates`（TemplateManifestItem 四字段）+ `GET /api/print/templates/{code}/schema`（{code, fieldKeys[]}）；401/403 按 print 语义登记（UNAUTHORIZED/FORBIDDEN，R16 人裁；nextjs auth 面本批不动）。TypeSpec 形状指纹：`Record<T>` 单模板参数（键恒 string），值 union 收拢单一 alias `PrintFieldValueAny`（`Record<string, string|number|...>` 双参数写法 invalid-template-args）。功能树 M06.F11 报告打印渲染 + I01-I03 三行（tree_change 正规通道两提案两令牌——令牌一次一焚，F 行与段编辑拆两笔补批）。验证链：tsp compile OK → openapi.yaml 三路径落盘（render 200 application/pdf + 锁形四错误码）→ snapshot 测试 route groups +3 → L5 inventory 127/127 单挂、0 挂 5 条全 ADR-0034 旧豁免（print 三端点全 1:1 命中）。消费仓同步：contract-test（三端点断言同 commit，见其 CHANGELOG 段）+ nextjs（orval 再生成）。
 - fix(seeds): **批R53 IP-0584 清显批（2026-12-01 用户裁「摘行清显」，批R49 IP-0012 同款形状）**：`inspection_report_name_parameters` 摘 RN-104-1×IP-0584 一行（249→**248**）+ `inspection_param_interface_links` 摘 IP-0584 default 一行（default 95→**94**）；**字典本体保留**（sample_receipts 7 处引用，FK 完整性）；junction 本不在册零动。UI RN-104-1 缺导入 **5→4** 不再常驻（2026-11-30 批R41 用户裁定放弃导入的常驻显示面收口）。验证链：rules seeds 1088/1088（coverage 三钉改 TDD 红目击 2F→5/5）→ seed:db --reset 双库 + seed:check clean → DB 探针（rnp/links/junction IP-0584 零残留 + 字典在册 + totals 248/94）→ v3 探针缺导入 **6→5** → rules 门 exit 0。消费仓同步：rules（coverage 改钉三处）。挂账照录：IP-0108/0193/0194/0585 四参数=15762 语料缺限值表等补灌（2026-12-01 dump 复核实锤：220 块全表块逐一看过，板材物理性能限值表整表未摄入库）。
@@ -86,7 +95,7 @@
 
 - fix(seeds): **批R36 治理批——种子手术四件（2026-11-30 人批「批准合并批」，合并四个人批面一次过闸）**：①T9 junction 改挂——`inspection_report_name_standards` RN-110-1 JUDGMENT GB18242-2008（no-space superseded 壳码）→**GB 18242-2008**（spaced active 33 行在册码），报告完成度探针方可翻面；no-space 壳行 standards/object_standards/standard_parameters 三码并存面不动（退役/升版评估另批，T9 2008→GB/T 18242-2025 走 2026-11-13 升版常设令单独排）。②R5 JGJ63 子项立码——`inspection_parameters` 720→**722**（IP-0753 pH值（拌合用水）unit=pH / IP-0754 可溶物含量（拌合用水）unit=mg/L，Cl→IP-0580/SO4→IP-0581 同族先例；8 键 PK 无子项维度根治）。③junction 缺行族补行——`inspection_object_parameters` 1053→**1064**（缺行族 9：P4×IP-0293/IP-0586、P5×IP-0580/IP-0581、P7×IP-0566、P8×IP-0293/IP-0322/IP-0583、P10-防水卷材×IP-0383；新码 2：P5×IP-0753/0754；qual level 跟镜像先行码 IP-0055/IP-0189/IP-0205/IP-0019）。④tech-req 导入面——`inspection_technical_requirements` 1266→**1275**：R5 六行（IP-0753 pH×3 ≥5.0/4.5/4.5 + IP-0754 可溶物×3 ≤2000/5000/10000，表3.1.1 pg6）+ T9 镜像三行 spaced 码重跑落库（IP-0011 Ⅰ/Ⅱ型 ≥30/40 %、IP-0383 PY ≥1.5 N/mm，表2；remark 记先行码 IP-0044/IP-0019 互证；批R35 retired 3 假象随 spaced 码改正=retired 0）。验证链：导入管线双门（dry-run→--write acceptedNew 合计 9=diff 行数自洽）+ rules 新护栏 stash 红目击（4F|2P→6/6）+ 批R14 护栏 junction 计数 67→68 随批改钉 + counts 快照重产（722/1064/544/1275，字节拷贝 nextjs）+ seed:db --reset 双库 + seed:check clean + DB 探针批R36 目标 4/4 OK（RN-110-1 缺行面 IP-0011/IP-0383 收敛，全库缺行 144→138）+ 三门 exit 0。消费仓同步：rules（新护栏+两件改钉，见其 CHANGELOG 段）、nextjs（快照字节拷贝+字典总数钉 720→722）。
 
-- feat(seeds): **批R35 缺导入修复批——五标准 34 行 tech-req 落库（2026-11-30 用户令「修复缺导入，不要人审，有问题挂账，等全部导入好统一处理」）**：v3⑤ 口径面 41 参数×16 报告，可导 34 参数全落库 inspection_technical_requirements 1232→**1266**——GB/T 5101-2017 IP-0293×5（表3 MU30~MU10，镜像先行 IP-0055 同表同值）+ GB/T 11968-2020 IP-0293×5/IP-0586×5（表4 A 级/B 级干密度，镜像 IP-0055/IP-0189；表4 主块+续块双锚）+ JGJ 63-2006 ×9（IP-0205 不溶物/IP-0580 氯离子/IP-0581 硫酸盐 ×3 用水档，表3.1.1）+ GB/T 18046-2017 IP-0566×1（初凝时间比 ≤200，OCR 裸值缺符邻接行符号模式+语义方向**单证归一旗标 remark**）+ GB/T 25181-2019 IP-0293×7（表6 M5~M30 镜像）+IP-0322×2（表5 湿拌普通/机喷抹灰 ≥0.20）。零新码零树零 junction 零 bind 变更。**挂账 13 项等统一处理**（缺语料 3 部 7 参数 17431.1/21149/23439、T1 墙板/T2 瓦/T10 密封涂料/T11 防水毯标准错配、T6 8076 表1 OCR 列坍缩、T7 IP-0582 氯离子碎符+IP-0566 单证归一复核、T8 IP-0583 表9 坍缩+表10 列位歧义、T9 18242 标准码空格变体三码并存+RN-110-1 junction 指 superseded 码、R5 JGJ63 pH+可溶物 6 行管线 8 键 PK 无子项维度局限、junction 缺行族）——台账 rules 仓 _work/r35-progress.md。验证链：管线双门（dry-run→WRITE acceptedNew 合计 34=diff 行数自洽）+ rules 新护栏 stash 红目击（4F|1P→5/5）+ 六件旧护栏随批改钉 + seed:db --reset 双库 + seed:check clean + DB 复扫本批目标 9/9 OK + 三门 exit 0。消费仓同步：rules（护栏七件改钉，见其 CHANGELOG 段）、nextjs（counts 快照字节拷贝+零代码改动确认）。
+- feat(seeds): **批R35 缺导入修复批——五标准 34 行 tech-req 落库（2026-11-30 用户令「修复缺导入，不要人审，有问题挂账，等全部导入好统一处理」）**：v3⑤ 口径面 41 参数×16 报告，可导 34 参数全落库 inspection_technical_requirements 1232→**1266**——GB/T 5101-2017 IP-0293×5（表3 MU30~~MU10，镜像先行 IP-0055 同表同值）+ GB/T 11968-2020 IP-0293×5/IP-0586×5（表4 A 级/B 级干密度，镜像 IP-0055/IP-0189；表4 主块+续块双锚）+ JGJ 63-2006 ×9（IP-0205 不溶物/IP-0580 氯离子/IP-0581 硫酸盐 ×3 用水档，表3.1.1）+ GB/T 18046-2017 IP-0566×1（初凝时间比 ≤200，OCR 裸值缺符邻接行符号模式+语义方向**单证归一旗标 remark**）+ GB/T 25181-2019 IP-0293×7（表6 M5~~M30 镜像）+IP-0322×2（表5 湿拌普通/机喷抹灰 ≥0.20）。零新码零树零 junction 零 bind 变更。**挂账 13 项等统一处理**（缺语料 3 部 7 参数 17431.1/21149/23439、T1 墙板/T2 瓦/T10 密封涂料/T11 防水毯标准错配、T6 8076 表1 OCR 列坍缩、T7 IP-0582 氯离子碎符+IP-0566 单证归一复核、T8 IP-0583 表9 坍缩+表10 列位歧义、T9 18242 标准码空格变体三码并存+RN-110-1 junction 指 superseded 码、R5 JGJ63 pH+可溶物 6 行管线 8 键 PK 无子项维度局限、junction 缺行族）——台账 rules 仓 _work/r35-progress.md。验证链：管线双门（dry-run→WRITE acceptedNew 合计 34=diff 行数自洽）+ rules 新护栏 stash 红目击（4F|1P→5/5）+ 六件旧护栏随批改钉 + seed:db --reset 双库 + seed:check clean + DB 复扫本批目标 9/9 OK + 三门 exit 0。消费仓同步：rules（护栏七件改钉，见其 CHANGELOG 段）、nextjs（counts 快照字节拷贝+零代码改动确认）。
 
 - fix(seeds+db): **RN-103/107 缺专属卡修复批（2026-11-30 用户五报 + 人批「批准扩 PK，连新卡批一起干」）**：RN-107-2/RN-103-2/RN-103-3/RN-103-4/RN-103-1 五份报告缺专属卡。**根因=pi_links PK 双列 (参数,卡) 塌缩**——同卡不能跨报告各绑一行（report_name_code 列在库有 FK 但不在 PK；三列 PK 不可行因全局 default 行 report_name_code=NULL 与 PG 主键隐式 NOT NULL 冲突）。**A 阶段扩键**：schema `pil_scope_unique` UNIQUE NULLS NOT DISTINCT(参数,卡,报告,标准) 四列作用域唯一（0014_legal_shaman 迁移，PG15+ 语义；NULL=NULL 视为冲突保全局行幂等 upsert）；seed-db.mjs/seed-drift-check.mjs PK introspect 补 UNIQUE 约束回退（同表多 UNIQUE 候选歧义即拒）。**B 阶段新卡批（12 卡+29 绑定+2 calc）**：砂石面 aggregate-water-absorption 吸水率卡四报告共用 + sand-methylene-blue 亚甲蓝卡 @RN-103-1；石子面 gravel-particle-gradation（12 档 90~2.36mm 筛孔表，rows=2+rowExtras）/gravel-clay/clay-lump/soundness/apparent-density/bulk-density/void-ratio 七张 @RN-103-2/4；掺合料面 flyash-water-demand-ratio（IP-0219）/flyash-sieve-fineness（IP-0549，45μm 筛析 F=K×R_s/m_s×100）/flyash-oven-moisture（IP-0565）@RN-107-2——**后三卡不复活收敛批已删码**（flyash-fineness/flyash-moisture-content 为 2026-11-20 收敛批删除名，批F2 cement-chem-* 先例另起新码）；RN-103-3（普通混凝土用砂 JGJ 52 域）复用批R31b sand-* 八卡（扩键后同卡跨报告各挂一行）。**calc +2 行**：IP-0059@JG/T 494-2016 P3 细骨料（obj-asc 选行面：P3 行须先于 P4 砌块 null 式行；粗/细骨料 obj 键序陷阱已避）+ IP-0549@GB/T 1596-2017 P7（无此行 1596 不入 calcStdCodes→obj-asc 落 P1/1345 null 式行→卡显示 -）。**default 兜底裁量**：IP-0549/IP-0219 引用面真卡齐 → default 摘除（批F2 无失卡面先例）；IP-0565 的 RN-107-1 面无卡 → default 保留；sand-*/吸水率/亚甲蓝 default 全保留。验证链：rules 四护栏 TDD 红→绿（coverage 五报告钉+sand-14684 行数形状+sand-494 行数映射+R31 面扩 IP-0059+calc-counts 118→120+收敛批三分支翻面）+ nextjs dom/entry-chain 15 绿 → 双库 --reset + seed:check clean → DB 探针五报告全「已完成」（RN-103-5 存量 缺专属卡6/缺导入4 不变）→ 三门 exit 0。消费仓同步：rules（四护栏改钉）、nextjs（dom 钉值+entry-chain 级配卡强断言）。
 
@@ -114,7 +123,7 @@
 
 - feat(seeds): **批R34批10——防水族 GB/T 18173.3-2014《高分子防水材料 第3部分：遇水膨胀橡胶》种子四件**：params 716→718（IP-0747 高温流淌性 / IP-0748 低温试验 string 面，字典全扫零候选随批立码）/junction 1048→1050（密封材料 61→63：新码 2，复用码 IP-0034 拉伸强度·IP-0041 低温弯折·IP-0352 邵氏硬度均在册零补绑）/std-bind 536→540（GB/T 18173.3-2014 2→6：人裁② 删 IP-0016 断裂拉伸强度行名不符 + 加 IP-0034/0041/0352/0747/0748；IP-0352=挂账面预置 bind 批9 同款，预置挂链 linkAdd=0）/TR 1183→1194（表2/表3 可自洽面 11 行：表2 体积膨胀倍率 PZ-150/250/400/600 ≥150/250/400/600 %（grade=PZ 等级 designation，4.2.2 标记示例互证）+低温弯折 eq 无裂纹+拉伸强度 ≥3.5 MPa；表3 体积膨胀倍率 PN-220/150/300 ≥220/150/300 %（quote 列名行实印序与值序逐位一致互证，非常规序照导列复核点）+高温流淌性 eq 无流淌+低温试验 eq 无脆裂）。standards/os 不动（std 在册 sort 123、密封材料 JUDGMENT 在册——人裁①零树变更）。判读：列位判读法批10 复用（表3 行首值 220=PN-220 列位）；quote 区矛盾行「150 250 300 500」裁 OCR 噪声不导（三互证采管道区）；「流尚」→流淌/负号缺印均条款正文互证。挂账等原版 PDF（禁本机扫盘）：硬度三值四列分组歧义（IP-0352 bind 预置）/拉断伸长率两值四列/反复浸水拉断伸长率+条件行；复核点：表3 列序/表2 注 80%·50% 折扣规则/「--20」双连字符。护栏=rules 仓 批R34-批10-18173-techreq.test.ts 14 断言；详见 rules CHANGELOG 批R34批10 段。
 
-- feat(seeds): **批R34批9——防水族 GB/T 18173.2-2014《高分子防水材料 第2部分：止水带》种子四件**：params 714→716（IP-0745 脆性温度 ℃ / IP-0746 橡胶与金属粘合 string 面）/junction 1044→1048（密封材料 57→61：新码 2+复用补绑 IP-0352 邵氏硬度·IP-0695 臭氧老化）/std-bind 532→536（GB/T 18173.2-2014 3→7，预置挂链 linkAdd=0；现有 3 bind=IP-0016/0018/0040 恰为挂账三参数）/TR 1173→1183（表3 可自洽面 10 行：硬度 B/S/JX=55~65·JY=40~70 推荐值/脆性温度 ≤−40/−45/−50 单调降链/臭氧老化 eq 无裂纹·grade 空合并印制行/橡胶与金属粘合 eq 橡胶间破坏·grade 空）。standards/os 不动（std 在册 sort 122、密封材料 JUDGMENT 在册——人裁①零树变更）。判读：列位判读法批9 新立（行首值=B、S 列位同构互证，grade 串=标准自用 designation 表1 标题实印）；B、S 同列拆两行（8-key per-grade）。管线归一指纹：± 实印（60±5）expression 归一 min~max 形（55~65），± 实印存 remark。挂账等原版 PDF（禁本机扫盘）：拉伸强度/拉断伸长率/压缩永久变形/热老化三行/撕裂强度/帘布粘合（JY 缺印或归属不明）；臭氢单值行合并印制复核点。护栏=rules 仓 批R34-批9-18173-techreq.test.ts 13 断言；详见 rules CHANGELOG 批R34批9 段。
+- feat(seeds): **批R34批9——防水族 GB/T 18173.2-2014《高分子防水材料 第2部分：止水带》种子四件**：params 714→716（IP-0745 脆性温度 ℃ / IP-0746 橡胶与金属粘合 string 面）/junction 1044→1048（密封材料 57→61：新码 2+复用补绑 IP-0352 邵氏硬度·IP-0695 臭氧老化）/std-bind 532→536（GB/T 18173.2-2014 3→7，预置挂链 linkAdd=0；现有 3 bind=IP-0016/0018/0040 恰为挂账三参数）/TR 1173→1183（表3 可自洽面 10 行：硬度 B/S/JX=55~~65·JY=40~~70 推荐值/脆性温度 ≤−40/−45/−50 单调降链/臭氧老化 eq 无裂纹·grade 空合并印制行/橡胶与金属粘合 eq 橡胶间破坏·grade 空）。standards/os 不动（std 在册 sort 122、密封材料 JUDGMENT 在册——人裁①零树变更）。判读：列位判读法批9 新立（行首值=B、S 列位同构互证，grade 串=标准自用 designation 表1 标题实印）；B、S 同列拆两行（8-key per-grade）。管线归一指纹：± 实印（60±5）expression 归一 min~~max 形（55~~65），± 实印存 remark。挂账等原版 PDF（禁本机扫盘）：拉伸强度/拉断伸长率/压缩永久变形/热老化三行/撕裂强度/帘布粘合（JY 缺印或归属不明）；臭氢单值行合并印制复核点。护栏=rules 仓 批R34-批9-18173-techreq.test.ts 13 断言；详见 rules CHANGELOG 批R34批9 段。
 
 - feat(seeds): **批R34 防水族批8 GB 18242-2008（弹性体改性沥青防水卷材）种子五件**——
   inspection_standards 104→**105**（GB 18242-2008 带空格码形 sort_order=156 active；
@@ -154,13 +163,13 @@
   永久变形/拉伸时现象/抗窜水性/与后浇混凝土剥离强度/粘结后浸水剥离/防粘部位
   剥离/背胶铝板剥离/热空气老化拉力保持率/抗穿刺强度，sort_order=码号）/
   inspection_object_parameters 1008→**1022**（卷材 junction 44→58：12 立码
-  + IP-0035/IP-0027 复用补绑）/ inspection_technical_requirements 983→**1110**
-  （127 行：2025 表2 面×73 + 2017 表2 面×54，真源=rules 仓 tech-req:extract
-  双 manifest，详见 rules CHANGELOG 批R34批6 段）。人裁四答在案（①卷材对象
-  零树变更 ②表2 全可判读面一起 ③两版都导 ④塌缩行互证判读+不可判挂账）；
-  2017 浸水后剥离行数翻案 53→54（值行实印三值，语料实印>设计算术）。挂账等
-  原版 PDF（禁本机扫盘）：2025 抗穿刺四值/渗油/尺寸冲突/吸水率/拉力 PE·TPO
-  列+表1 厚度面；2017 钉杆撕裂/渗油/尺寸/保持率×2。
+  - IP-0035/IP-0027 复用补绑）/ inspection_technical_requirements 983→**1110**
+    （127 行：2025 表2 面×73 + 2017 表2 面×54，真源=rules 仓 tech-req:extract
+    双 manifest，详见 rules CHANGELOG 批R34批6 段）。人裁四答在案（①卷材对象
+    零树变更 ②表2 全可判读面一起 ③两版都导 ④塌缩行互证判读+不可判挂账）；
+    2017 浸水后剥离行数翻案 53→54（值行实印三值，语料实印>设计算术）。挂账等
+    原版 PDF（禁本机扫盘）：2025 抗穿刺四值/渗油/尺寸冲突/吸水率/拉力 PE·TPO
+    列+表1 厚度面；2017 钉杆撕裂/渗油/尺寸/保持率×2。
 
 - feat(seeds): **批R34 防水族批5 GB/T 23445-2009（聚合物水泥防水涂料）种子五件**——
   inspection_standards 100→**101**（GB/T 23445-2009 聚合物水泥防水涂料
@@ -370,11 +379,11 @@
   「实测须不低于表中 P 级，GB/T 50082 逐级加压法判定」逐行记 remark。
   表4.2.4 设防措施/表4.3.1 防水做法两类矩阵面维持批R21 定性不导。
   junction +1（OBJ-SP01-P5×IP-0190，50082 P 级 grade 键先例，历史缺挂随批补）
-  + JUDGMENT link +1（OBJ-SP01-P5×GB 55030-2022，判读链随批补）= 行数自洽
-  +243（9×27）。护栏 R27-55030-techreq.test.ts 12/12（rules 仓）先红后绿；
-  judgment-link-snapshot 锚 102→103 对 + total 192→193；counts 683→692/
-  930→931。同步清单：rules（护栏+锚面+counts+两 surface 钉数+CHANGELOG，
-  同批）/ suite（HISTORY 批R27 段 + gitlink）。
+  - JUDGMENT link +1（OBJ-SP01-P5×GB 55030-2022，判读链随批补）= 行数自洽
+    +243（9×27）。护栏 R27-55030-techreq.test.ts 12/12（rules 仓）先红后绿；
+    judgment-link-snapshot 锚 102→103 对 + total 192→193；counts 683→692/
+    930→931。同步清单：rules（护栏+锚面+counts+两 surface 钉数+CHANGELOG，
+    同批）/ suite（HISTORY 批R27 段 + gitlink）。
 
 - feat(seeds): **批R26 JGJ 107-2016 钢筋机械连接 tech-req 导面（批2 清单方式
   现役首例 live 实跑）**——tech-req +6（IP-0154 残余变形 ×OBJ-SP01-P2 ×
@@ -444,11 +453,11 @@
   烧结保温砖 ×7；范围人裁 2026-11-26「11 行全导」）**——强度 9 行（IP-0055，
   grade=MU 键，comparison=≥ 平均值列，remark 携 fk/fmin 列挂账证据）+ 吸水率 2 行
   （IP-0059，spec=原料分类维 `NB,YB,MB` / `FB,YNB,QGB`，行2 原文 `<24.0` 归一 `≤`
-  + remark 记依据）。tech-req 632→643；在册码 spaced 形 `GB/T 13545 - 2014`
-  （inspection_standards 真源）。管线：nextjs 抽取端锚审计（表5 行锚含 markdown
-  管道符 det 框重建形）→ 机械门 dry-run 11 accepted / 0 rejected → `--write`。
-  同步：nextjs（护栏改钉随批 + lab_test 违纪律浇库清零见其 CHANGELOG）；
-  contract-test 零改动（端点/DTO 零触碰）。
+  - remark 记依据）。tech-req 632→643；在册码 spaced 形 `GB/T 13545 - 2014`
+    （inspection_standards 真源）。管线：nextjs 抽取端锚审计（表5 行锚含 markdown
+    管道符 det 框重建形）→ 机械门 dry-run 11 accepted / 0 rejected → `--write`。
+    同步：nextjs（护栏改钉随批 + lab_test 违纪律浇库清零见其 CHANGELOG）；
+    contract-test 零改动（端点/DTO 零触碰）。
 
 - feat(seeds): **碱含量直录批（2026-11-26 人批指令：用户报「碱含量调整：不使用
   formula 串=IP-0627 + 0.658 * IP-0626；不使用新增 IP-0627 与 IP-0626 的方式，
@@ -470,21 +479,19 @@
   用户报「氧化镁含量界面与计算方法不匹配」——default 直录卡无计算）**——
   GB/T 176-2025 三法拆三参数：IP-0006 改名「氧化镁含量（EDTA差减法）」保
   alias「氧化镁含量」+ calc 翻型 formula `T_MgO * ((V37 - V037) - (V38 - V038))
-  * 10 / (m23 * 1000) * 100`（式61，conditions `{"resultNonNegative":true}`
-  字符串形）；新立 IP-0678「氧化镁含量（原子吸收基准法）」formula
-  `c5 * 100 * n2 / (m27 * 1000000) * 100`（式39）/ IP-0679「氧化镁含量（锰
-  校正EDTA差减法）」formula 同 IP-0006 ` - 0.57 * wMnO`（式62）。镜像面全批
-  +2 立码：standard_parameters 552→558 / object_parameters 923→929 /
-  report_name_parameters 256→260 / technical_requirements 612→632（IP-0006
-  十行 ×2 镜像，remark 记同限值镜像依据）；calculation_methods 88→90；
-  param_interfaces 40→43（cement-chem-mgo-edta/aas/mn 三卡 v2 形，fcao
-  蓝本：req(req_select)→input 列→computed formula 列，中间量卡字段键
-  MgO-* 十键不入字典）；param_interface_links 56→58（IP-0006 default 重指
-  mgo-edta，同批 F2 五参数先例）。护栏 calc-method-keys 88→90。seed:db
-  --reset 重浇（link 翻型键变，upsert 不删旧行）+ seed:check clean + DB 探针
-  七表全中。
-  同步清单：nextjs（解析器多参回退 + 模板源串多参形，同批）；rules 零改动
-  （formula 行既有引擎覆盖）；CT 零改动（formula 行行为既有 pin 覆盖）。
+  - 10 / (m23 * 1000) * 100`（式61，conditions `{"resultNonNegative":true}`字符串形）；新立 IP-0678「氧化镁含量（原子吸收基准法）」formula`c5 * 100 * n2 / (m27 * 1000000) * 100`（式39）/ IP-0679「氧化镁含量（锰
+校正EDTA差减法）」formula 同 IP-0006 ` - 0.57 * wMnO`（式62）。镜像面全批
+    +2 立码：standard_parameters 552→558 / object_parameters 923→929 /
+    report_name_parameters 256→260 / technical_requirements 612→632（IP-0006
+    十行 ×2 镜像，remark 记同限值镜像依据）；calculation_methods 88→90；
+    param_interfaces 40→43（cement-chem-mgo-edta/aas/mn 三卡 v2 形，fcao
+    蓝本：req(req_select)→input 列→computed formula 列，中间量卡字段键
+    MgO-* 十键不入字典）；param_interface_links 56→58（IP-0006 default 重指
+    mgo-edta，同批 F2 五参数先例）。护栏 calc-method-keys 88→90。seed:db
+    --reset 重浇（link 翻型键变，upsert 不删旧行）+ seed:check clean + DB 探针
+    七表全中。
+    同步清单：nextjs（解析器多参回退 + 模板源串多参形，同批）；rules 零改动
+    （formula 行既有引擎覆盖）；CT 零改动（formula 行行为既有 pin 覆盖）。
 
 - feat(seeds): **calc_methods manual 直录四行（2026-11-25 人裁 A 批：直录参数
   判定缺口——用户报「输入46，单项评定没有反应」）**——IP-0550 初凝（GB/T
@@ -497,8 +504,8 @@
 
 - fix(seeds): **水泥试样补品种 model=P·O（2026-11-25 人裁 B+C 组合的 C 侧；
   三氧化硫「技术要求 — 但评定不合格」事故收口）**——GB 175-2023 下三氧化硫
-  （IP-0008）等参数参照行按水泥品种门控（model=P·I~P·S·B），水泥试样
-  SAMPLE-FM-0001~0007 model 为空 ⇒ 配合 rules 严格样品过滤（B 侧，同批
+  （IP-0008）等参数参照行按水泥品种门控（model=P·I~~P·S·B），水泥试样
+  SAMPLE-FM-0001~~0007 model 为空 ⇒ 配合 rules 严格样品过滤（B 侧，同批
   d320875）后这些卡「—⇒——」不评定；种子补 `P·O`（GB 175 品种代号精确形，
   非「P·O 42.5」——tech_req 门控值无等级后缀）让过滤按设计工作。7 行同批
   改齐，seed:db 重浇 + DB 核对落地（含 sso 镜像 14 行）。live 验收：重开
@@ -661,7 +668,7 @@
   滴落）+ 低温柔性×4（IP-0022 -20/-25/-7/-15℃ 无裂缝；APP 7℃→-7℃ OCR
   负温号损形归一 MED）+ 热老化后低柔×4（IP-0013 -18/-23/-5/-13℃）+ 燃烧
   ×1（IP-0297 不低于 GB 8624 B2 级）+ 搭接缝×1。**立码+绑定面**：
-  inspection_parameters.json +8（IP-0640~0647 sort_order 640~647，语义字典
+  inspection_parameters.json +8（IP-0640~~0647 sort_order 640~~647，语义字典
   wp terms 不动——forward 前瞻词禁倒挂，wp 零卡模板，R13 brick 先例同形）+
   inspection_object_parameters.json +15（P10 junction 12→27：8 立码+IP-0021/
   0022/0044/0396/0059/0421/0297 补绑 7）+ inspection_standard_parameters.json
@@ -678,14 +685,14 @@
   照单回放提交）。
 - feat(seeds): **批R13——GB/T 5101-2017 烧结普通砖 + GB/T 11968-2020 蒸压加气混凝土砌块 双标同批 tech-req 首入库（③语料产线第 13 部，brick 砖砌块域回归 R5 后首次）**——
   inspection_technical_requirements.json +21 行（522→543）：5101 表3 强度
-  等级×5——IP-0055 grade=MU30~MU10 平均值列 ≥30/25/20/15/10 MPa（fk 标准值
+  等级×5——IP-0055 grade=MU30~~MU10 平均值列 ≥30/25/20/15/10 MPa（fk 标准值
   列 22/18/14/10/6.5 单码双维挂账 13544 R5 先例同族；OCR 行无 ≥ 前缀由
-  7.3.2/8.4.3 评定 prose 归一）+ 11968 表4 A 级×5——IP-0055 grade=A1.5~A5.0
+  7.3.2/8.4.3 评定 prose 归一）+ 11968 表4 A 级×5——IP-0055 grade=A1.5~~A5.0
   平均值列 ≥1.5/2.0/2.5/3.5/5.0 MPa（最小值列 1.2/1.7/2.1/3.0/4.2 挂账同族；
   A2.0/A2.5 OCR「>」由 8.2.3.2 判定 prose 归一 ≥）+ 表4 B 级干密度×5——
-  IP-0189 grade=B03~B07 ≤350/450/550/650/750 kg/m³（OCR 符号损形：\350 缺符/
+  IP-0189 grade=B03~~B07 ≤350/450/550/650/750 kg/m³（OCR 符号损形：\350 缺符/
   《550 异形/750 缺符；B04/B05/B06 行内+独立行多重印证；B08 已随 2020 版删除
-  不入面）+ 表6 导热系数×5——IP-0327 grade=B03~B07 ≤0.10/0.12/0.14/0.16/0.18
+  不入面）+ 表6 导热系数×5——IP-0327 grade=B03~~B07 ≤0.10/0.12/0.14/0.16/0.18
   W/(m·K)（pipe 层头行+值行直锚 HIGH×5，R12 表6 同形；B 级键同表4 干密度
   复用不撞 8 键 PK）+ §6.4 干燥收缩×1——IP-0639 grade='' ≤0.50 mm/m（text
   层行串锚 MED R11 形）。**人批三答（2026-11-20）**：双标同批 20 行+立码 1/
@@ -953,13 +960,13 @@
   clean → DB 探针 → 双门全绿（shared L5 零挂）。
 
 - fix(seeds): **批60③——FM 粉煤灰样品三维修正（账 60③，2026-11-19 人批队列）**——
-  samples.json SAMPLE-FM-0141~0147（委托 RN-107-2 判定依据 GB/T 1596-2017）三维
+  samples.json SAMPLE-FM-0141~~0147（委托 RN-107-2 判定依据 GB/T 1596-2017）三维
   model/grade/specification 由空/「标准试样」对齐字典四码表与 1596 tech-req 实际
   组合面：表1 拌制用全矩阵 6 样品（F/C 类 × Ⅰ/Ⅱ/Ⅲ级）+ 表2 混合材用 1 样品
   （F类/grade 空通配）——EntryModal 技术要求维度过滤（行维度非空即须与样品一致）
   reqOptions 由空转可达，1596 录入即验收层3 端到端缺口关闭。验证链：守卫红
   （fm-sample-dimensions 2 it，红证据 19:40:25 levels=[L4]）→ 出红 → 种子改 7 行 →
-  seeds 组 107/107 → seed:db --reset + seed:check clean → DB 探针（141~147+sso
+  seeds 组 107/107 → seed:db --reset + seed:check clean → DB 探针（141~~147+sso
   镜像全带新三维）→ 双门全绿。
 
 - feat(seeds): **批60①——粉煤灰 8 + 水泥 7 参数界面补卡（账 60①，2026-11-19 人批队列）**——
@@ -1254,15 +1261,15 @@
   抗渗（permTable rows 6 渗水压力/渗水情况 select）、劈裂抗拉（splitTable
   rows 3 manual 面）、土工击实（compactionTable rows 5）、压实度环刀/灌砂
   （maxDryDensity 留表外 number + degreeTable rows 6 文本量 input_text 列
-  + showMaxDensityColumn params）、细度（finenessTable rows 2）、安定性
-  （soundnessTable rows 2 无 computed）。**config.computed 全部原样保留**
-  （引擎/verdict/record JSON 形状不变），列键=旧 series 键消费面零波及。
-  空 params {} 一律删键（parseFormSchema 缺省 {}）。模板消费 4 行（焊接×2
-  +水泥×2）与 card-templates 模板输出逐字节深等（护栏测试锚）。
-  _work/tableize-15-interfaces.py 过程件留档（确定性变换防长 CJK Write 退化）。
-  兄弟仓同步清单：nextjs（表格形模板/resolver/测试同批收官）；react/vue
-  镜像批挂账不变（镜像 renderer 尚不支持 input_text/列 defaultValue）；
-  angular 生成快照归 angular 镜像批。
+  - showMaxDensityColumn params）、细度（finenessTable rows 2）、安定性
+    （soundnessTable rows 2 无 computed）。**config.computed 全部原样保留**
+    （引擎/verdict/record JSON 形状不变），列键=旧 series 键消费面零波及。
+    空 params {} 一律删键（parseFormSchema 缺省 {}）。模板消费 4 行（焊接×2
+    +水泥×2）与 card-templates 模板输出逐字节深等（护栏测试锚）。
+    _work/tableize-15-interfaces.py 过程件留档（确定性变换防长 CJK Write 退化）。
+    兄弟仓同步清单：nextjs（表格形模板/resolver/测试同批收官）；react/vue
+    镜像批挂账不变（镜像 renderer 尚不支持 input_text/列 defaultValue）；
+    angular 生成快照归 angular 镜像批。
 
 - fix(seeds): **参数界面标题与内容一致化三行（2026-11-18 用户裁定）**——
   inspection_param_interfaces.json 三行换版：①rebar-mech-elongation v2→3
@@ -1336,12 +1343,12 @@
   参数链 IP-0177 声明 kg/m³）；seeds/inspection_object_standards.json +2
   JUDGMENT 补链（细骨料×JGJ 52 / P5×GB/T 50082-2009——既有缺链随批归一；新行
   挂链三键 粗骨料×14685 JUDGMENT 已在 → skip）。挂账：RA-AG 族（14684 表1/3/4/5/6/7/8
-  + 14685 表1/2/3/4/5/7/8/9 矩阵限值 OCR 塌缩不导，解锁=原版 PDF 锚定）+
-  RA-J52（JGJ 52-2006 语料碎片化灾难级——页面重复/语序打乱/条文说明混正文，整
-  标准不导，解锁=语料重灌或 PDF）；细骨料 prose 有值无参数四例不硬凑（细度模数
-  §6.1.2 / 机制砂片状 §6.7 / 堆积密度 ≥1400 §6.8 / 不规则颗粒·岩石抗压强度
-  粗骨料侧）。lab_dev 重浇 seed:check clean；DB 探针全对（406/194）；双门绿。
-  兄弟仓同步：react/vue 零改动（种子唯一源 shared，无镜像回写）。
+  - 14685 表1/2/3/4/5/7/8/9 矩阵限值 OCR 塌缩不导，解锁=原版 PDF 锚定）+
+    RA-J52（JGJ 52-2006 语料碎片化灾难级——页面重复/语序打乱/条文说明混正文，整
+    标准不导，解锁=语料重灌或 PDF）；细骨料 prose 有值无参数四例不硬凑（细度模数
+    §6.1.2 / 机制砂片状 §6.7 / 堆积密度 ≥1400 §6.8 / 不规则颗粒·岩石抗压强度
+    粗骨料侧）。lab_dev 重浇 seed:check clean；DB 探针全对（406/194）；双门绿。
+    兄弟仓同步：react/vue 零改动（种子唯一源 shared，无镜像回写）。
 
 - feat(seeds): **批R2 JGJ 107-2016 calc 三行导入（钢筋机械连接 prose 面）**——
   seeds/inspection_calculation_methods.json +3（OBJ-SP01-P2 × IP-0087
@@ -1397,7 +1404,7 @@
   改动）：seed:db --reset 重浇 lab_dev（92 行）→ seed:check clean → psycopg 探针
   15 断言全过 failures=0 → 全量 vitest 926 passed/1 skipped 与 REQ-040 基线全等 →
   双门 gate exit 0（报告 shared `.superpowers/sdd/2026-11-17-req041-rn-wash/
-  task-T3-report.md`）。
+task-T3-report.md`）。
   contract-test 硬约束 §2 核查无命中（read 面 items/total drop、写面自建
   per-target fixture，零种子行数/行内容钉死）。挂账：react/vue 等消费仓 junction
   消费面镜像另批（standard-gen HISTORY 账 23）；RN-105-3 归一随拌合用水域覆盖批
@@ -1409,7 +1416,7 @@
 - docs(req): **REQ-2026-040 加载态统一收官登记**——行为标准
   `docs/requirements/REQ-2026-040-loading-state.md`（§2 裁定 / §3 规约 / §4 面清单）
   本批落地 nextjs（T1-T7 收口，2026-11-17）：A 组 8 面 B6 翻转（`loading &&
-  list.length === 0` 保旧行为 → loading 真值门控）+ B 组 9 面补门控 + C 组锚性质
+list.length === 0` 保旧行为 → loading 真值门控）+ B 组 9 面补门控 + C 组锚性质
   校验 + 三 store（sample/receipt/contract）loading 初始值翻转 + 核对面清单收口
   （TechnicalRequirementList 下拉源 / CategoryDictList 树源 / FlowStagePage 可撤回
   子表 / contracts 在位恢复 / ReceiptFormModal 三来源错误条）。台账 README 状态行
@@ -1449,7 +1456,7 @@
   搭车删 8 后 180）/ **GB/T 20065-2016 +9**（终态 29=20 旧+9 新）；管线
   `tech-req:import --domain rebar --write` acceptedNew=129 / rejected=0 / medCount=87
   （flag 面 HIGH 42 / MED 87，旗标行 remark 留痕进人看闸）。
-  字典 +23（IP-0598~IP-0620，照批 200 形状；faf7a86 修正 23 新码 sort_order 对齐
+  字典 +23（IP-0598~~IP-0620，照批 200 形状；faf7a86 修正 23 新码 sort_order 对齐
   code 序号 IP-0598→598…IP-0620→620，纠正抽取端 per-std 尾段分配）。
   **管线 enrich 语义落库实证**：IP-0605 ≥0.055/≥0.060/≥0.065 → min_value 0.055/0.060/0.065
   （string 行同样回填，IP-0597 先例同款）。**三冲突+flag 行 remark 留痕**：Si 0.80 dump 为准
@@ -1457,7 +1464,7 @@
   20065 疲劳两行人裁形状：IP-0103 8.4.2 target=`2×10^6 次循环 0.7Fm～(0.7Fm+Fr) 不断裂`、
   value_type=string+judgment_mode=manual（字典单位 kN 不适用，选择性协商项入 remark）。
   **搭车修 HF-1~5**（人看闸 2026-11-16 过目；删 8/改 21）：HF-1 删 7 条 clause='' 草稿行
-  （IP-0086/0087/0150/0151/0559/0560，8 键判据）+删 IP-0153 clause=表4 Φ6~12 min/max 空值
+  （IP-0086/0087/0150/0151/0559/0560，8 键判据）+删 IP-0153 clause=表4 Φ6~~12 min/max 空值
   同键 dup 1；HF-2 IP-0151 1499.2 存活 9 行 min_value 回填（普通 5 行 7.5 / E 4 行 9.0，
   零 null）；HF-3 含于 HF-1 清单（IP-0559/0560 brand=HRB400 草稿 2 行随删）；HF-4
   IP-0559/0560 ×8 remark 逐字订正（实测强屈比 Rm/ReL ≥1.25 / 实测超强比 R°eL/ReL ≤1.30，
@@ -1467,17 +1474,17 @@
   的 curated 草稿行随 HF-1 删行出局、文档抽取行存活——全库 405 行 8 键唯一（护栏断言
   即收口证据）；⚠ 消费点注记：DataEntryPage specStandardYield IP-0086 唯一 verified 行
   随裁定翻转为文档抽取行（≥300 MPa HPB300）。
-  挂账 8 条（RA-D1~D8，逐条缺口+解锁条件见 nextjs `_work/surface/rebar-deferred.md`，
+  挂账 8 条（RA-D1~~D8，逐条缺口+解锁条件见 nextjs `_work/surface/rebar-deferred.md`，
   总账见 standard-gen HISTORY 账 19）：RA-D1 20065 表3 断后伸长率 A 五档 OCR 残缺 /
   RA-D2 20065 表2 外形尺寸逐档矩阵错序 / RA-D3 20065 松弛四行继承未逐格核（与 RA-D1
-  同次解锁）/ RA-D4 1499.1 5.4.2 盘条交货批量面不导（硬约束 4 裁定）/ RA-D5~D7 1499.2
-  表3 内径 11 档+横肋高 13 档+横肋间距 15 档 OCR 错位 / RA-D8 1499.1 表3 Φ28~40 档
+  同次解锁）/ RA-D4 1499.1 5.4.2 盘条交货批量面不导（硬约束 4 裁定）/ RA-D5~~D7 1499.2
+  表3 内径 11 档+横肋高 13 档+横肋间距 15 档 OCR 错位 / RA-D8 1499.1 表3 Φ28~~40 档
   dump 缺失（语料块截断，人裁不猜测）。
   DB 收口：seed:db **--reset 全量重浇**（本批含删行+改键搭车，常规浇必留旧键孤儿——
   批水泥/批 1 同款指纹：改键搭车唯一收口=--reset，dev 库专用）→ seed:check clean
   （calc 面 dropped 2 = PK 粒度常态）。lab_dev 探针 12 项（psycopg UTF-8 落盘）：
   tech_req 总面 405、三部 19/180/29、DB↔种子 23 字段多重集深等、IP-0151 9 行
-  7.5/9.0 零 null、IP-0152 表7/page 11/D=5d、IP-0153 Φ6~12 表4/page 9/-5.5/5.5 唯一行、
+  7.5/9.0 零 null、IP-0152 表7/page 11/D=5d、IP-0153 Φ6~~12 表4/page 9/-5.5/5.5 唯一行、
   搭车删行零残留（三部内 clause 空面清零）、HF-4/5 remark 逐字在册、疲劳 string/manual
   行+195 MPa remark 在册、IP-0605 enrich ×3、字典 619+23 新码在册、绑定面 511 零触碰
   （per-std 6/7/0）、8 键全库唯一。双门绿（shared+nextjs exit 0）。同步清单：
@@ -1491,25 +1498,25 @@
   shared 提交 fd71251 字典 / d3d39dd 技术要求）。
   三部明细（OBJ-SP01-P1，语料 dump `_work/surface/GB_175-2023.txt` 等三份为真源，禁再打 Weaviate）：
   **GB 175-2023 +53**（终态 58=5 旧+53 新：表 4 品种×限值矩阵 MED 双证面+表 5 强度 7 档
-  IP-0555~0558，含 62.5 档 3d 对与 52.5R 同值旗标 MED；另含水溶性铬挂账面相关行见挂账清单）、
+  IP-0555~~0558，含 62.5 档 3d 对与 52.5R 同值旗标 MED；另含水溶性铬挂账面相关行见挂账清单）、
   **GB/T 3183-2025 +12**（终态 20=8 旧+12 新：细度复用 IP-0217 记 sieve=80μm 方孔筛、
   放射性 IP-0062 单行 ≤1.0 合一照批 200 挂账先例）、**GB/T 2015-2017 +11**（终态 23=12 旧+11 新：
   白度 IP-0597 两行 model 挂等级 P·W-1/P·W-2、细度复用 IP-0549 45μm、碱含量选择性行
   照批 200 6.2 先例 remark 记条件）。
-  字典 +2（fd71251，照 IP-0590~0595 行形状）：IP-0596 水溶性铬（Ⅵ）unit=mg/kg（三部共用）/
+  字典 +2（fd71251，照 IP-0590~~0595 行形状）：IP-0596 水溶性铬（Ⅵ）unit=mg/kg（三部共用）/
   IP-0597 白度 unit=None（无量纲亨特白度，2015 独有）。
   **搭车 5 行**（人看闸 2026-11-16 过目；既有行改动仅此 5 行——4 行 42.5 补挂+氯离子
   旧键行删新键行插，其余既有行深等零漂移；种子文件既有 6 组 8 键全等重复对与账 9
   一致原样未动）：
   ①氯离子 IP-0004 model `P·O 42.5`→`''`（全品种适用，限值品种无关——**model 是 8 键 PK
   维度，改键=旧键行删+新键行插**，账 17 两列混用就此收口）+clause 7.1 表4/page 6+
-  remark 品种注记；②IP-0555~0558 42.5 四行 clause `7.4.3 表5`/page 7 补挂；
+  remark 品种注记；②IP-0555~~0558 42.5 四行 clause `7.4.3 表5`/page 7 补挂；
   ③其中 IP-0555 **D5 裁值 4.0**（人看闸 2026-11-16：语料 ≥4.0 为准，在库 remark 3.5 记废，
   min_value null→4.0+remark 改写）。
   **sort_order 偏差口径（ruling）**：candidates 抽取端 per-std 分配（各 std 现行 max+10）
   被管线全局 append 尾段 max+10 覆盖（批 200 同机制），终态 175=1424 起/3183=1954 起/
   2015=2074 起、步进 10，全库零撞——只记录不改码。
-  挂账 5 条（D1~D5，逐条缺口+解锁条件见 nextjs `_work/surface/cement-deferred.md`，
+  挂账 5 条（D1~~D5，逐条缺口+解锁条件见 nextjs `_work/surface/cement-deferred.md`，
   总账见 standard-gen HISTORY 账 18）：D1/D3 水溶性铬 ≤10 mg/kg 双证失败（GB 31893 原文
   锚定解锁，双标准一次受益）/ D2 175 细度 45μm 方向存疑（原版 PDF 锚定）/ D4 175 表5
   五档 28d 对 OCR 未读出（原版表5 锚定）/ D5 已裁值收口（见搭车③）。
@@ -1583,7 +1590,6 @@
   残留 0/7d 行 6 逐值过。护栏面：tests 无绝对计数断言零改动。双门绿（shared+nextjs exit 0）。
   同步清单：nextjs CHANGELOG 同批条（管线消费侧）；react/vue 不涉种子消费零改动。
 
-
 - feat(seeds): **批 C1 收官——ce 域三部水泥产品标准 tech_req +32 行**（2026-11-15，
   tech-req 管线 --write，OBJ-SP01-P1；种子 153→185 行、diff 864 insertions=32×27）——
   ① GB/T 2015-2017（白色硅酸盐水泥）+12：表1 双护栏选表（clause_id+caption）+ 邻接
@@ -1635,7 +1641,7 @@
   20065-tech-req-import-report.md）。同步清单：nextjs 同日条（fix 上述）。
 - feat(seeds): **批 R1 Task 2 首部标准入库——GB 1499.1-2024（热轧光圆钢筋）tech_req +8 行**
   （2026-11-15，tech-req 管线 --write，OBJ-SP01-P2）：表4 重量偏差 3 行（IP-0153 range
-  ±5.5/±4.5/±3.5，spec Φ6~12/Φ14~20/Φ22~25）+ 表6 力学性能 5 行（IP-0086 ≥300 MPa /
+  ±5.5/±4.5/±3.5，spec Φ6~~12/Φ14~~20/Φ22~25）+ 表6 力学性能 5 行（IP-0086 ≥300 MPa /
   IP-0087 ≥420 MPa / IP-0150 ≥25% / IP-0151 ≥10.0% / IP-0155 D=d eq，唯一牌号 HPB300，
   变体列 '' 哨兵、牌号进 remark）；全 HIGH 置信、dry-run 8/8 过门 0 拒收、无 superseded；
   lab_dev 重浇 127 行 upserted（seed JSON 133 行 − PK 粒度 dedupe dropped 6，6 组均为
@@ -1901,7 +1907,7 @@
 - 全库 created_at/updated_at：TEXT default '' → **timestamptz notNull defaultNow()**
   （mode:"string"）；业务时间字段（commission_date 等）仍 TEXT。
 - 4 业务表 tenant_id **去 default ''**（notNull 无默认，身份必须显式，ADR-0019 同精神）。
-- _*12 个 ck_* CHECK 约束_*（contracts.status / receipts.flow_status /
+- _\*12 个 ck_* CHECK 约束_*（contracts.status / receipts.flow_status /
   standards.status / params.source_type / obj_params.qualification_level /
   rn_std.role / obj_std.role / tech_req value_type·comparison·judgment_mode·
   verification_status / calc.algorithm_type）——值域与 TypeSpec enum 一字不差

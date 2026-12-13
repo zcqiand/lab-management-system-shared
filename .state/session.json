@@ -1,17 +1,23 @@
 {
-  "current_task": "drizzle 全量 re-baseline——0000_target_ddl refresh（2026-12-10 人批，go CI 建库快照过旧挂账 #13 解挂批）：drizzle/ 全删重出单件 4bd07fc 已推",
+  "current_task": "码表批② tenantId 摘键 regen 波收官（2026-12-13）——shared 4d42191 四码表摘键 + 18 消费仓随波落地全绿；fastapi 停手保全 wip/contract-catchup-20261213 挂件 1 专批",
   "done": [
-    "drizzle/ 全删重出单件 0000_target_ddl.sql（621 行）+ 单 snapshot，journal 恢复 0000_target_ddl 正典 tag（先例 ae121e7 / 11-09 批）",
-    "DB 真源 schema.ts 零改动——0000 追上 0002-0016 已应用态（tech_req 九键 PK 含 conditions / 0013 摘列 / 0007 junction / 0008 摘列 / 0006 data→ext 烘进 CREATE 形状），无 TYPE churn 无破坏性迁移",
-    "验证链：再生后二次 db:generate 零 diff + 门 L0-L5 exit 0（L4.db.idempotent 'Drizzle schema is idempotent.' PASS）",
-    "消费面影响核证：唯一 raw 消费者 lab-go ci.yml（随批摘 0001_early_quasimodo 死行 b6b2d7f，404 被 psql 管道尾吞=长期静默单件态）；rules ci.yml 按 [0-9]*.sql 全链应用天然兼容；nextjs 测试只读 0000 单件兼容；saas-go 取的是 saas-shared 不涉"
+    "四码表（InspectionBrand/Model/Spec/Grade）tenantId required 摘键（4d42191，裁令链=2026-11-09 DB 裁+tech_req 账 49 先例+2026-12-13 用户摘键令），openapi 重烘 16 行纯删除",
+    "消费仓 regen 波 18 仓落地全绿：nextjs/react/vue/rules/angular/react-native/springboot/aspnetcore/go/django/laravel/kotlin(+BigDecimal 支撑件三件套 cdd4b63)/android(+垫撤 002bfac)/flutter/harmonyos/rails(+13 op 501 stub)/swift",
+    "REQ-2026-043 记录面漏提交补账（dba70f6：tree-change.applied.json+alignment.json）",
+    "陈旧 descope 提案令焚账（approved 未 apply、base_sha 过期、与终裁零树操作一致）"
   ],
-  "next": "无挂账。本地双库与 prod 不需要 rebaseline（无 TYPE churn）；后续 shared 树/契约变更照常人批正门",
-  "open_questions": [],
+  "next": "等用户点头 push（shared 本波 commit 8546aa6..dba70f6 全链未 push）；fastapi 专批（件 1 扩容）排批；x-fuzz emit 注入幂等化根修挂账",
+  "open_questions": [
+    "fastapi 专批排期（6 周全窗脱节+L4 六周假绿，数个 REQ 切片当量）",
+    "contract-test L2 既有挂账：nextjs /api/print/{*} 私生端点须落 shared .tsp（人批正门）",
+    "angular src/data/generated/*.json 四码表死镜像退役候选",
+    "function-tree 六行措辞仍写已退役 tenantId 语义（改树 vs 契约回补）"
+  ],
   "dont": [
-    "drizzle SQL 禁手改（schema-first：改 src/db/schema.ts → db:generate 物化）",
-    "db:generate 需 PG_* env（fail-fast）——PG_HOST=127.0.0.1 PG_PORT=54321 postgres/postgres lab_dev",
-    "0000 全删重出后 drizzle/ 仅单件：消费仓 ci.yml 引用 0001+ 编号文件即 404（curl -f 失败会被 psql 管道尾吞=静默缺件，先探活）"
+    "四码表是平台级全局共享：DB 无 tenant_id 列、响应剥键——新码表模型勿再带 tenantId（账 49 先例同族）",
+    "gen-shared 首跑撞 x-fuzz Duplicate field=瞬态指纹，复跑即净；根修（emit 注入幂等化）未做，别当契约坏",
+    "drizzle SQL 禁手改（schema-first）；db:generate 需 PG_* env fail-fast",
+    "摘键类契约变更 diff 形状：每模型 −1 行×4 面（dart）/−7 行（swift），远超即停手"
   ],
-  "last_gate_passed_at": "2026-12-10"
+  "last_gate_passed_at": "2026-12-13"
 }

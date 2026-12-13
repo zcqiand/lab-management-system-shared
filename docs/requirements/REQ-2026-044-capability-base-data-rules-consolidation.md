@@ -5,7 +5,7 @@
 
 ## 1. 需求描述
 
-检测能力域（M06：专项/项目/参数/标准/计算方法/技术要求/报告名称/参数界面/报告名称界面）与基础数据域（M04 四码表：品牌/型号/规格/等级）当前在 7+ 后端栈重复实现，面漂移反复实证（5.138：2026-11-22 CT live 13 红 = aspnetcore+springboot 缺 F09 面）。
+检测能力域（M06：专项/项目/参数/标准/计算方法/技术要求/报告名称/参数界面/报告名称界面）与基础数据域（M04 四码表：型号/规格/等级/牌号）当前在 7+ 后端栈重复实现，面漂移反复实证（5.138：2026-11-22 CT live 13 红 = aspnetcore+springboot 缺 F09 面）。
 
 用户裁决（2026-12-13）：**这些域全部收敛 rules 服务**（X18 槽，2026-11-22 已上线 lab-rules.xiangru.uk），前端直连 rules，各栈后端不再保留这些端点及相关代码。B3 流程域（合同/接样/样品/检测记录）留各栈不动。
 
@@ -29,15 +29,23 @@
 - 树面：rules 树镜像登记承接的 F/I 行（免批类①）；shared BASE 树 F09 等行状态推进随验收走。
 
 > **批① 收官（2026-12-13）**：验收三项齐——rules 全门绿（vitest 1539/1539 + 门 L0-L5 exit 0）
-> + CT `CONTRACT_TARGETS=rules` live 全量 42 文件 246 tests 全绿 + rules 树镜像登记
-> M06.F01（I01-I07）/ M06.F02（I01-I10）19 行（免批类①正门两段提案）。实现批 commit：
-> rules 063da49..（specialties/objects/inspection-links 三 routes + 状态面 200/204 统一 +
-> catalog 三族测试）+ CT ace896d（断言面收窄）。rules 鉴权形状核对（批③前置）：rules
-> requireTenant 消费家族同款 HS256 家族 JWT（LAB_JWT_SECRET 同源 nextjs），批③直传 token
-> 可校验，无阻。**遗留人裁项**：shared 树 M06.F01.I06/F02.I06/I08 行文「unlink 404」与
-> REQ-2026-001 幂等 204 漂移（实现按 204，见 rules CHANGELOG 批①段注记）；ADR-0061/
-> REQ 措辞「品牌/型号/规格/等级」宜订正为「型号/规格/等级/牌号」（M04 F06 models/F07
-> specs/F08 grades/F09 brands——下次触及时订正）。
+>
+> - CT `CONTRACT_TARGETS=rules` live 全量 42 文件 246 tests 全绿 + rules 树镜像登记
+>   M06.F01（I01-I07）/ M06.F02（I01-I10）19 行（免批类①正门两段提案）。实现批 commit：
+>   rules 063da49..（specialties/objects/inspection-links 三 routes + 状态面 200/204 统一 +
+>   catalog 三族测试）+ CT ace896d（断言面收窄）。rules 鉴权形状核对（批③前置）：rules
+>   requireTenant 消费家族同款 HS256 家族 JWT（LAB_JWT_SECRET 同源 nextjs），批③直传 token
+>   可校验，无阻。**遗留人裁项**：shared 树 M06.F01.I06/F02.I06/I08 行文「unlink 404」与
+>   REQ-2026-001 幂等 204 漂移（实现按 204，见 rules CHANGELOG 批①段注记）；ADR-0061/
+>   REQ 措辞「品牌/型号/规格/等级」宜订正为「型号/规格/等级/牌号」（M04 F06 models/F07
+>   specs/F08 grades/F09 brands）。
+>
+> **遗留人裁项处置（2026-12-13 用户批「待人批清单 1=4 按推荐推进」）**：
+> ①shared 树 links 族「unlink 404」行文已订正幂等 204——同缺陷同批扩入全部 8 行
+> links 族（F01.I06/F02.I06/F02.I08/F03.I06/F03.I07/F04.I05-I07；绑定权威=openapi
+> 全 /links DELETE responses=200/204 无 404；资源 DELETE「404 if 不存在」行文是正典
+> 不动），tree-change 正门单令牌单写一焚；②措辞已订正「型号/规格/等级/牌号」（本段
+> 与 ADR-0061 两处；M04 树行文本就作「牌号」无需动）。
 
 ### 批② shared 契约摘面 regen + 各栈后端删除
 

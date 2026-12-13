@@ -1,22 +1,60 @@
 {
   "schema": 1,
   "approved": false,
-  "base_sha": "e0fef5c0eab95ae0",
-  "summary": "2026-12-05 人裁批（用户对四项挂账「按推荐修复」）：①M03.F01 新增 I11 接样三态过滤器——接样页 FlowStagePage 三态过滤器真实存在（nextjs/react），家族形状镜像 M03.F02.I04 / M03.F03.I15；②M03.F02.I03 任务取消（清空分配）废弃→回活——取消任务按钮 nextjs/react 消费面真实存在且挂本行，2026-09-17 废弃理由（无 entry/tests 挂载）已失效，废弃翻转属人裁项、本提案凭用户 2026-12-05 人裁指令落",
+  "base_sha": "0ef10ceb6f0715fe",
+  "summary": "REQ-2026-044 批① 收官人裁（2026-12-13 用户批：待人批清单 1=4 按推荐推进）：links 族 8 行说明「404 if 不存在」订正为幂等 204。绑定权威=shared openapi 全 /links DELETE responses=200/204 无 404（亲见）；CT 正典=「重复 unlink 未命中同样 204（REQ-2026-001 语义，契约 unlink=void）」；实现面 report-names/param-interfaces/inspection links 全族 miss→204。原批①注记只点名 3 行（rules 承接面），同缺陷同批扩入全部 8 行 links 族（F03.I06/F03.I07/F04.I05-I07 为其余栈实现面，同漂移）；资源 DELETE（404 if 不存在）是正典不动。",
   "changes": [
     {
-      "id": "M03.F01.I11",
-      "action": "新增",
-      "name": "接样三态过滤器",
-      "reason": "接样管理页三态过滤器（全部/未提交/已提交，前端过滤器，触发 GET /api/receipts?flowStatus=…）；家族形状镜像 M03.F02.I04（任务分配三态过滤器）/ M03.F03.I15（数据录入三态过滤器），2026-12-05 人裁批补登记"
+      "id": "M06.F01.I06",
+      "action": "变更",
+      "name": "项目↔标准 unlink",
+      "reason": "REQ-2026-044 批① 收官注记人裁：说明 404→幂等 204（openapi /api/inspection/links/object-standard DELETE responses=200/204 无 404）"
     },
     {
-      "id": "M03.F02.I03",
+      "id": "M06.F02.I06",
       "action": "变更",
-      "name": "任务取消（清空分配）",
-      "reason": "废弃→回活（人裁 2026-12-05）：取消任务按钮 nextjs/react 两仓真实存在（data-fn=M03.F02.I03 + 测试断言），2026-09-17 废弃理由『无 entry/tests 挂载』已失效；行语义不变（清空 assignee/assigneeId/plannedTestDate，调 PUT /api/receipts/{id}/task 共 I01 端点），状态回 已上线"
+      "name": "专项↔项目 unlink",
+      "reason": "REQ-2026-044 批① 收官注记人裁：说明 404→幂等 204（openapi /api/inspection/links/specialty-object DELETE 同上）"
+    },
+    {
+      "id": "M06.F02.I08",
+      "action": "变更",
+      "name": "项目↔参数 unlink",
+      "reason": "REQ-2026-044 批① 收官注记人裁：说明 404→幂等 204（openapi /api/inspection/links/object-parameter DELETE 同上）"
+    },
+    {
+      "id": "M06.F03.I06",
+      "action": "变更",
+      "name": "标准↔参数 unlink",
+      "reason": "REQ-2026-044 批① 同缺陷同批扩入：说明 404→幂等 204（openapi /api/inspection/links/standard-parameter DELETE 同上）"
+    },
+    {
+      "id": "M06.F03.I07",
+      "action": "变更",
+      "name": "参数↔界面 unlink",
+      "reason": "REQ-2026-044 批① 同缺陷同批扩入：说明 404→幂等 204（openapi /api/param-interfaces/links DELETE 同上）"
+    },
+    {
+      "id": "M06.F04.I05",
+      "action": "变更",
+      "name": "项目↔报告名称 unlink",
+      "reason": "REQ-2026-044 批① 同缺陷同批扩入：说明 404→幂等 204（openapi /api/report-names/links/object DELETE 同上）"
+    },
+    {
+      "id": "M06.F04.I06",
+      "action": "变更",
+      "name": "报告名称↔参数 unlink",
+      "reason": "REQ-2026-044 批① 同缺陷同批扩入：说明 404→幂等 204（openapi /api/report-names/links/parameter DELETE 同上）"
+    },
+    {
+      "id": "M06.F04.I07",
+      "action": "变更",
+      "name": "报告名称↔标准 unlink",
+      "reason": "REQ-2026-044 批① 同缺陷同批扩入：说明 404→幂等 204（openapi /api/report-names/links/standard DELETE 同上）"
     }
   ],
-  "sync_files": [],
-  "applied_at": "2026-12-05T14:50:01+0800"
+  "sync_files": [
+    "docs/requirements/REQ-2026-044-capability-base-data-rules-consolidation.md"
+  ],
+  "applied_at": "2026-12-13T20:30:42+0800"
 }
