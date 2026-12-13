@@ -4,9 +4,9 @@
   "functions": {
     "modules": 7,
     "features": 29,
-    "items": 172
+    "items": 173
   },
-  "warnings_total": 339,
+  "warnings_total": 341,
   "warnings": {
     "已上线但无设计映射": [
       "M00.F01.I01",
@@ -30,6 +30,7 @@
       "M03.F01.I07",
       "M03.F01.I08",
       "M03.F02.I01",
+      "M03.F02.I03",
       "M03.F02.I05",
       "M03.F03.I01",
       "M03.F03.I02",
@@ -137,6 +138,7 @@
       "M03.F01.I03",
       "M03.F01.I04",
       "M03.F02.I01",
+      "M03.F02.I03",
       "M03.F02.I05",
       "M03.F03.I01",
       "M03.F03.I02",
@@ -227,6 +229,7 @@
       "M03.F01.I07",
       "M03.F01.I08",
       "M03.F02.I01",
+      "M03.F02.I03",
       "M03.F02.I05",
       "M03.F03.I01",
       "M03.F03.I02",
@@ -331,9 +334,7 @@
       "M01.F04.I04",
       "M02.F01.I04",
       "M03.F01.I05",
-      "M03.F02.I04",
       "M03.F03.I05",
-      "M03.F03.I15",
       "M03.F05.I04",
       "M03.F06.I04",
       "M03.F07.I04",
@@ -350,6 +351,7 @@
     "开发中但代码里无 UI 入口(用户还点不到)": [
       "M01.F04.I03",
       "M01.F04.I04",
+      "M03.F01.I11",
       "M03.F02.I04",
       "M03.F03.I15",
       "M03.F05.I04",
@@ -369,8 +371,8 @@
       "designs": [],
       "tests": [
         "output\\lab-management-system-contract-test\\tests\\auth-me.test.ts:644 (annot)",
-        "output\\lab-management-system-contract-test\\tests\\auth-write.test.ts:1315 (annot)",
-        "output\\lab-management-system-contract-test\\tests\\auth-write.test.ts:972 (annot)",
+        "output\\lab-management-system-contract-test\\tests\\auth-write.test.ts:1630 (annot)",
+        "output\\lab-management-system-contract-test\\tests\\auth-write.test.ts:1973 (annot)",
         "output\\lab-management-system-contract-test\\tests\\calculation-methods-write.test.ts:1640 (annot)",
         "output\\lab-management-system-contract-test\\tests\\calculation-methods.test.ts:3089 (annot)",
         "output\\lab-management-system-contract-test\\tests\\contracts.test.ts:4881 (annot)",
@@ -432,8 +434,8 @@
       "designs": [],
       "tests": [
         "output\\lab-management-system-contract-test\\tests\\auth-read.test.ts:1047 (annot)",
-        "output\\lab-management-system-contract-test\\tests\\auth-write.test.ts:6385 (annot)",
-        "output\\lab-management-system-contract-test\\tests\\auth-write.test.ts:8867 (annot)",
+        "output\\lab-management-system-contract-test\\tests\\auth-write.test.ts:12331 (annot)",
+        "output\\lab-management-system-contract-test\\tests\\auth-write.test.ts:9849 (annot)",
         "output\\lab-management-system-contract-test\\tests\\contracts.test.ts:3455 (annot)",
         "output\\lab-management-system-contract-test\\tests\\inspection-catalog-write.test.ts:2879 (annot)",
         "output\\lab-management-system-contract-test\\tests\\inspection-dictionary-write.test.ts:3616 (annot)",
@@ -474,7 +476,7 @@
       "flows": [],
       "designs": [],
       "tests": [
-        "output\\lab-management-system-contract-test\\tests\\auth-write.test.ts:958 (annot)",
+        "output\\lab-management-system-contract-test\\tests\\auth-write.test.ts:1616 (annot)",
         "output\\lab-management-system-contract-test\\tests\\auth.test.ts:1310 (annot)",
         "output\\lab-management-system-contract-test\\tests\\auth.test.ts:394 (path)",
         "output\\lab-management-system-contract-test\\tests\\calculation-methods.test.ts:1254 (annot)",
@@ -501,7 +503,7 @@
       "designs": [],
       "tests": [
         "output\\lab-management-system-contract-test\\tests\\auth-read.test.ts:4261 (annot)",
-        "output\\lab-management-system-contract-test\\tests\\auth-write.test.ts:5364 (annot)",
+        "output\\lab-management-system-contract-test\\tests\\auth-write.test.ts:8828 (annot)",
         "output\\lab-management-system-contract-test\\tests\\calculation-methods-write.test.ts:4067 (annot)",
         "output\\lab-management-system-contract-test\\tests\\contracts.test.ts:8707 (annot)",
         "output\\lab-management-system-contract-test\\tests\\inspection-catalog.test.ts:3708 (annot)",
@@ -534,7 +536,7 @@
       "flows": [],
       "designs": [],
       "tests": [
-        "output\\lab-management-system-contract-test\\tests\\auth-write.test.ts:989 (annot)"
+        "output\\lab-management-system-contract-test\\tests\\auth-write.test.ts:1647 (annot)"
       ],
       "entry": []
     },
@@ -542,7 +544,9 @@
       "name": "登出",
       "status": "已上线",
       "type": "接口",
-      "requirements": [],
+      "requirements": [
+        "docs\\requirements\\REQ-2026-043-receipts-anchor-and-ux-ruling.md"
+      ],
       "flows": [],
       "designs": [],
       "tests": [],
@@ -650,7 +654,9 @@
       "name": "创建接样单",
       "status": "已上线",
       "type": "接口",
-      "requirements": [],
+      "requirements": [
+        "docs\\requirements\\REQ-2026-043-receipts-anchor-and-ux-ruling.md"
+      ],
       "flows": [],
       "designs": [],
       "tests": [],
@@ -735,6 +741,19 @@
       "tests": [],
       "entry": []
     },
+    "M03.F01.I11": {
+      "name": "接样三态过滤器",
+      "status": "开发中",
+      "type": "按钮",
+      "requirements": [
+        "docs\\requirements\\README.md",
+        "docs\\requirements\\REQ-2026-043-receipts-anchor-and-ux-ruling.md"
+      ],
+      "flows": [],
+      "designs": [],
+      "tests": [],
+      "entry": []
+    },
     "M03.F02.I01": {
       "name": "任务分配",
       "status": "已上线",
@@ -760,9 +779,12 @@
     },
     "M03.F02.I03": {
       "name": "任务取消（清空分配）",
-      "status": "已废弃",
+      "status": "已上线",
       "type": "按钮",
-      "requirements": [],
+      "requirements": [
+        "docs\\requirements\\README.md",
+        "docs\\requirements\\REQ-2026-043-receipts-anchor-and-ux-ruling.md"
+      ],
       "flows": [],
       "designs": [],
       "tests": [],
@@ -772,7 +794,9 @@
       "name": "任务分配三态过滤器",
       "status": "开发中",
       "type": "按钮",
-      "requirements": [],
+      "requirements": [
+        "docs\\requirements\\REQ-2026-043-receipts-anchor-and-ux-ruling.md"
+      ],
       "flows": [],
       "designs": [],
       "tests": [],
@@ -956,7 +980,9 @@
       "name": "数据录入三态过滤器",
       "status": "开发中",
       "type": "按钮",
-      "requirements": [],
+      "requirements": [
+        "docs\\requirements\\REQ-2026-043-receipts-anchor-and-ux-ruling.md"
+      ],
       "flows": [],
       "designs": [],
       "tests": [],

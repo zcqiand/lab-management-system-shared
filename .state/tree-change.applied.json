@@ -1,16 +1,22 @@
 {
   "schema": 1,
   "approved": false,
-  "base_sha": "ef1a45e3f5e01bc1",
-  "summary": "M03.F01.I07 措辞改述：ext 补录弹窗已退役（2026-12-01 用户裁定），录入面=样品维护 extDefs 表单；PUT ext API 与 ext:<key> 取数链语义不变，行不废弃只改述",
+  "base_sha": "e0fef5c0eab95ae0",
+  "summary": "2026-12-05 人裁批（用户对四项挂账「按推荐修复」）：①M03.F01 新增 I11 接样三态过滤器——接样页 FlowStagePage 三态过滤器真实存在（nextjs/react），家族形状镜像 M03.F02.I04 / M03.F03.I15；②M03.F02.I03 任务取消（清空分配）废弃→回活——取消任务按钮 nextjs/react 消费面真实存在且挂本行，2026-09-17 废弃理由（无 entry/tests 挂载）已失效，废弃翻转属人裁项、本提案凭用户 2026-12-05 人裁指令落",
   "changes": [
     {
-      "id": "M03.F01.I07",
+      "id": "M03.F01.I11",
+      "action": "新增",
+      "name": "接样三态过滤器",
+      "reason": "接样管理页三态过滤器（全部/未提交/已提交，前端过滤器，触发 GET /api/receipts?flowStatus=…）；家族形状镜像 M03.F02.I04（任务分配三态过滤器）/ M03.F03.I15（数据录入三态过滤器），2026-12-05 人裁批补登记"
+    },
+    {
+      "id": "M03.F02.I03",
       "action": "变更",
-      "name": "接样单 ext 字段维护",
-      "reason": "ReportPreviewModal 预览前补录弹窗 SampleExtFieldsModal 已退役（nextjs 2026-12-01 批）；行语义仍成立（PUT /api/samples/{id}/ext + ext:<key> 取数链在消费），仅「补录」措辞过时——名称改「接样单 ext 字段维护」，描述去「补录」改「持久化到 Sample.ext（录入面=样品维护 extDefs 表单）」"
+      "name": "任务取消（清空分配）",
+      "reason": "废弃→回活（人裁 2026-12-05）：取消任务按钮 nextjs/react 两仓真实存在（data-fn=M03.F02.I03 + 测试断言），2026-09-17 废弃理由『无 entry/tests 挂载』已失效；行语义不变（清空 assignee/assigneeId/plannedTestDate，调 PUT /api/receipts/{id}/task 共 I01 端点），状态回 已上线"
     }
   ],
   "sync_files": [],
-  "applied_at": "2026-12-03T13:24:04+0800"
+  "applied_at": "2026-12-05T14:50:01+0800"
 }
