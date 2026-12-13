@@ -5479,7 +5479,6 @@ components:
       type: object
       required:
         - code
-        - tenantId
         - name
         - sortOrder
         - createdAt
@@ -5488,9 +5487,6 @@ components:
         code:
           type: string
           description: 品牌 code（主键）
-        tenantId:
-          type: string
-          description: 租户 ID
         inspectionObjectCode:
           type: string
           description: 归属检测对象 code（逻辑 FK → inspection_objects，不强制）
@@ -5515,7 +5511,6 @@ components:
       type: object
       required:
         - code
-        - tenantId
         - name
         - sortOrder
         - createdAt
@@ -5524,9 +5519,6 @@ components:
         code:
           type: string
           description: 等级 code（主键）
-        tenantId:
-          type: string
-          description: 租户 ID
         inspectionObjectCode:
           type: string
           description: 归属检测对象 code（逻辑 FK → inspection_objects，不强制）
@@ -5551,7 +5543,6 @@ components:
       type: object
       required:
         - code
-        - tenantId
         - name
         - sortOrder
         - createdAt
@@ -5560,9 +5551,6 @@ components:
         code:
           type: string
           description: 型号 code（主键）
-        tenantId:
-          type: string
-          description: 租户 ID
         inspectionObjectCode:
           type: string
           description: 归属检测对象 code（逻辑 FK → inspection_objects，不强制）
@@ -5715,7 +5703,6 @@ components:
       type: object
       required:
         - code
-        - tenantId
         - name
         - sortOrder
         - createdAt
@@ -5724,9 +5711,6 @@ components:
         code:
           type: string
           description: 规格 code（主键）
-        tenantId:
-          type: string
-          description: 租户 ID
         inspectionObjectCode:
           type: string
           description: 归属检测对象 code（逻辑 FK → inspection_objects，不强制）

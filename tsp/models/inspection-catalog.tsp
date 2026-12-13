@@ -2,14 +2,15 @@ using TypeSpec.Http;
 
 // M04 基础数据四码表 — brand / model / spec / grade（结构完全一致）。
 // code 主键；inspection_object_code 逻辑 FK 到 inspection_objects（M06，不强制）。
+// tenantId 已摘（2026-12-13 人裁：四码表归平台级全局共享、DB 无 tenant_id 列，rules 响应剥键；
+// 对照 2026-11-09 人裁 shared schema.ts 字典表全局共享无 tenant_id + 2026-11-18 人裁 账 49
+// tech_req 同类全局参照数据摘键先例——契约面 stale 残留同步清）。
 namespace Lab.Management.Shared;
 
 /** 品牌码表（M04 四码表之一） */
 model InspectionBrand {
   /** 品牌 code（主键） */
   code: string;
-  /** 租户 ID */
-  tenantId: string;
   /** 归属检测对象 code（逻辑 FK → inspection_objects，不强制） */
   inspectionObjectCode?: string;
   /** 品牌名称 */
@@ -28,8 +29,6 @@ model InspectionBrand {
 model InspectionModel {
   /** 型号 code（主键） */
   code: string;
-  /** 租户 ID */
-  tenantId: string;
   /** 归属检测对象 code（逻辑 FK → inspection_objects，不强制） */
   inspectionObjectCode?: string;
   /** 型号名称 */
@@ -48,8 +47,6 @@ model InspectionModel {
 model InspectionSpec {
   /** 规格 code（主键） */
   code: string;
-  /** 租户 ID */
-  tenantId: string;
   /** 归属检测对象 code（逻辑 FK → inspection_objects，不强制） */
   inspectionObjectCode?: string;
   /** 规格名称 */
@@ -68,8 +65,6 @@ model InspectionSpec {
 model InspectionGrade {
   /** 等级 code（主键） */
   code: string;
-  /** 租户 ID */
-  tenantId: string;
   /** 归属检测对象 code（逻辑 FK → inspection_objects，不强制） */
   inspectionObjectCode?: string;
   /** 等级名称 */
