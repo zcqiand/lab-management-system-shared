@@ -1,23 +1,24 @@
 {
-  "current_task": "码表批② tenantId 摘键 regen 波收官（2026-12-13）——shared 4d42191 四码表摘键 + 18 消费仓随波落地全绿；fastapi 停手保全 wip/contract-catchup-20261213 挂件 1 专批",
+  "schema": 1,
+  "project": "lab-management-system-shared",
+  "updated_at": "2026-12-14",
+  "current_task": "REQ-2026-044 批③ RN 项收官（react-native 直连 rules 全链落地 b4efe36）",
   "done": [
-    "四码表（InspectionBrand/Model/Spec/Grade）tenantId required 摘键（4d42191，裁令链=2026-11-09 DB 裁+tech_req 账 49 先例+2026-12-13 用户摘键令），openapi 重烘 16 行纯删除",
-    "消费仓 regen 波 18 仓落地全绿：nextjs/react/vue/rules/angular/react-native/springboot/aspnetcore/go/django/laravel/kotlin(+BigDecimal 支撑件三件套 cdd4b63)/android(+垫撤 002bfac)/flutter/harmonyos/rails(+13 op 501 stub)/swift",
-    "REQ-2026-043 记录面漏提交补账（dba70f6：tree-change.applied.json+alignment.json）",
-    "陈旧 descope 提案令焚账（approved 未 apply、base_sha 过期、与终裁零树操作一致）"
+    "REQ-2026-044 §6 执行记录落档（9d0e416）：批② 12 栈 L0-L5 exit 0 + CT 404 断言面收窄（135f46a）；批③ 前端 rules 直连 + rules CORS 收口（c98aa1a）",
+    "批③ CI 收官：lab CT CI 历史首次绿 run 49190305725（45 连红终结）；lab e2e CI 绿 run 49198416204（132 用例全绿）",
+    "e2e 根修链两件落 e2e 仓：gen:shared 步（4537805）+ react/vue env 补 VITE_SAAS_CLIENT_ID（0467b22）",
+    "部署波收官注记+CHANGELOG 补条(0a3328c/73a6a51)",
+    "§6 追加批③ RN 项执行记录（83af118）：orval 双源+mutator 分流+RN_LAB_RULES_API_URL fail-fast，挂账批③ 清账",
+    "nextjs 81 行树镜像 descope 已批落盘（suite cc82217 随批，非此行原记的待人批态）"
   ],
-  "next": "等用户点头 push（shared 本波 commit 8546aa6..dba70f6 全链未 push）；fastapi 专批（件 1 扩容）排批；x-fuzz emit 注入幂等化根修挂账",
-  "open_questions": [
-    "fastapi 专批排期（6 周全窗脱节+L4 六周假绿，数个 REQ 切片当量）",
-    "contract-test L2 既有挂账：nextjs /api/print/{*} 私生端点须落 shared .tsp（人批正门）",
-    "angular src/data/generated/*.json 四码表死镜像退役候选",
-    "function-tree 六行措辞仍写已退役 tenantId 语义（改树 vs 契约回补）"
+  "next": [
+    "L5 撤除 aee1f08 待人批",
+    "deferred minors 三件另批",
+    "家族挂账：rules 源 staleness 盲区（gen-shared.ts 只记 shared HEAD，rules 成 8 tag 唯一源后变更不标 STALE）跨仓批待人裁"
   ],
+  "open_questions": [],
   "dont": [
-    "四码表是平台级全局共享：DB 无 tenant_id 列、响应剥键——新码表模型勿再带 tenantId（账 49 先例同族）",
-    "gen-shared 首跑撞 x-fuzz Duplicate field=瞬态指纹，复跑即净；根修（emit 注入幂等化）未做，别当契约坏",
-    "drizzle SQL 禁手改（schema-first）；db:generate 需 PG_* env fail-fast",
-    "摘键类契约变更 diff 形状：每模型 −1 行×4 面（dart）/−7 行（swift），远超即停手"
+    "shared 树变更人批正门（ADR-0042）；摘面后 M06/M04 消费栈端点只认 rules"
   ],
-  "last_gate_passed_at": "2026-12-13"
+  "last_gate_passed_at": "2026-12-14"
 }
