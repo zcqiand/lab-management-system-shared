@@ -97,3 +97,13 @@
   死 3 例，本地 fresh-clone sim 复现定性）。
 - **prod 部署波**：rules v0.1.4-20261214 先行（M06/M04 面 + CORS 收口在前端仓之前）
   → nextjs / react / vue 随后；探活结果随波补注记。
+  **首航三连红根修**：前端仓 Dockerfile 只 clone shared sibling，批② labRules
+  orval entry 读 `../lab-management-system-rules/generated/openapi/openapi.yaml`
+  → vue v0.3.59 / nextjs v0.3.98 docker build orval ENOENT（run 49200243627 /
+  49200222659）；react v0.3.35 deploy 未走到（CI test job L4 牌号弹窗 30s waitFor
+  超时=负载假红，本地复跑 21/21 绿定性）。根修=三仓 Dockerfile 追加 rules
+  sibling clone（vue ad37615 / nextjs 1252529 / react 4516f25）。
+  **复航全绿（2026-12-14）**：vue v0.3.60 / nextjs v0.3.99 / react v0.3.36
+  deploy run 49201337111 / 49201346088 / 49201354743 全绿；prod 探活（Mozilla
+  UA）lab-vue / lab-nextjs / lab-react `GET /` 200 + lab-rules `/healthz`
+  `{"ok":true}` + nextjs `/api/health` 200——REQ-2026-044 全案收官。
