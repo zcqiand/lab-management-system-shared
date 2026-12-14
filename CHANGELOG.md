@@ -4,6 +4,11 @@
 
 ## [Unreleased]
 
+- docs(req): **REQ-2026-044 部署波收官补注（2026-12-14）**——§6 补首航三连红根修
+  （前端仓 Dockerfile 补 clone rules sibling：vue ad37615/nextjs 1252529/react
+  4516f25）+ 复航 v0.3.60/v0.3.99/v0.3.36 deploy 三绿 + prod 探活全绿（lab-vue/
+  lab-nextjs/lab-react `/` 200 + lab-rules `/healthz` ok）。REQ-2026-044 全案收官。
+
 - docs(req): **REQ-2026-044 收官注记（批②+批③背靠背 2026-12-14）**——§6 执行记录落档：
   批② 12 栈 L0-L5 exit 0 + CT 404 断言面；批③ 前端 rules 直连（react/vue/nextjs）+
   rules CORS 收口 + **lab CT CI 历史首次绿**（run 49190305725，45 连红终结：42704
