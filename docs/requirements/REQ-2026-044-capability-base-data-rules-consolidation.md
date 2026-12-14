@@ -78,3 +78,22 @@
 - 树 M06/M04 行处置（废弃 vs 摘除）与 shared BASE 行状态推进，走人批正门（ADR-0061 即凭证）。
 - CT per-target domain applicability 治理改动（TARGETS 加 face 声明）是 5.128(b) 候选，
   本批仅做仓内最小过滤实现，stack.json/TARGETS 治理面不动。
+
+## 6. 执行记录（收官 2026-12-14）
+
+- **批①**：rules 门 L0-L5 exit 0；CT 八 target 对 M06/M04 面 404 断言收窄 rules target
+  （135f46a）；rules 树承接行 mirror 登记完成（tree_change --apply 免批类①）。
+- **批②**：摘面 regen 后 12 栈（nextjs/aspnetcore/springboot/rails/fastapi/kotlin/
+  laravel/go/django/angular/flutter/vue）门 L0-L5 exit 0（SDD ledger 全数在案）；
+  CT 非 rules target 断言面随批收窄。
+- **批③**：前端 rules 直连落地（react e625725 / vue 97fe120 / nextjs d4a9f9e，B3 流程域
+  保留本栈）+ rules CORS 全集收口（c98aa1a）。**lab CT CI 历史首次绿**（run
+  49190305725，45 连红终结；4 后端 live + saas IdP 真化基座；根修链=42704
+  postgres.js URL 启动参数 f63a9d9 + L5 不可达 gate 步撤除 aee1f08〔待人批候选〕）。
+  **lab e2e CI 绿**（run 49198416204，132 用例全绿；根修链=gen:shared 步补装 4537805
+  ——orval 生成物 gitignored 全新克隆缺失〔nextjs Module not found 打坏 dev server、
+  vue Pre-transform error〕+ react/vue env 补 VITE_SAAS_CLIENT_ID 0467b22——LoginPage
+  ADR-0019 fail-fast throw，react eager import 整 app 死 38 例 / vue 懒加载仅 login
+  死 3 例，本地 fresh-clone sim 复现定性）。
+- **prod 部署波**：rules v0.1.4-20261214 先行（M06/M04 面 + CORS 收口在前端仓之前）
+  → nextjs / react / vue 随后；探活结果随波补注记。

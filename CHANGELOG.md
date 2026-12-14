@@ -4,6 +4,13 @@
 
 ## [Unreleased]
 
+- docs(req): **REQ-2026-044 收官注记（批②+批③背靠背 2026-12-14）**——§6 执行记录落档：
+  批② 12 栈 L0-L5 exit 0 + CT 404 断言面；批③ 前端 rules 直连（react/vue/nextjs）+
+  rules CORS 收口 + **lab CT CI 历史首次绿**（run 49190305725，45 连红终结：42704
+  postgres.js URL 启动参数根修 f63a9d9 + L5 不可达 gate 步撤除 aee1f08〔待人批候选〕）
+  + **lab e2e CI 绿 132 用例**（run 49198416204：gen:shared 步补装 4537805 +
+  VITE_SAAS_CLIENT_ID 补键 0467b22，根因链见 §6）。prod 部署波（rules 先行）随波补注记。
+  兄弟仓同步清单：contract-test/e2e/react/vue/nextjs/rules（各自 CHANGELOG 已同批入账）。
 - fix(scripts): migrate-db.mjs DATABASE_URL 形态反向解析 PG_*（2026-12-14）——drizzle.config.ts
   只认 PG_*（fail-fast，ADR-0019），DATABASE_URL 形态入口（两家族 e2e ci.yml 的
   `DATABASE_URL="$E2E_DATABASE_URL" node scripts/migrate-db.mjs`）此前 drizzle-kit 子进程
