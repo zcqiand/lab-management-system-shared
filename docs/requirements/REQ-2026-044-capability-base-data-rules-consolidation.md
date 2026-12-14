@@ -107,3 +107,4 @@
   deploy run 49201337111 / 49201346088 / 49201354743 全绿；prod 探活（Mozilla
   UA）lab-vue / lab-nextjs / lab-react `GET /` 200 + lab-rules `/healthz`
   `{"ok":true}` + nextjs `/api/health` 200——REQ-2026-044 全案收官。
+- **批③ RN 项（2026-12-14）**：react-native 消费面直连 rules 落地（orval 双源 + mutator 分流 + RN_LAB_RULES_API_URL fail-fast；鉴权零改动直传），挂账批③ 清账。

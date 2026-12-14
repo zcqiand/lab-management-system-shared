@@ -4,6 +4,10 @@
 
 ## [Unreleased]
 
+- docs(req): **REQ-2026-044 §6 追加批③ RN 项执行记录（2026-12-14）**——react-native
+  消费面直连 rules 落地（orval 双源 + mutator 分流 + RN_LAB_RULES_API_URL fail-fast；
+  鉴权零改动直传），挂账批③ 清账。shared 侧仅 REQ §6 追加一行，契约面零改动。
+  兄弟仓同步清单：react-native（CHANGELOG + session.json 同批入账）。
 - docs(req): **REQ-2026-044 部署波收官补注（2026-12-14）**——§6 补首航三连红根修
   （前端仓 Dockerfile 补 clone rules sibling：vue ad37615/nextjs 1252529/react
   4516f25）+ 复航 v0.3.60/v0.3.99/v0.3.36 deploy 三绿 + prod 探活全绿（lab-vue/
