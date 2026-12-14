@@ -4,6 +4,15 @@
 
 ## [Unreleased]
 
+- fix(scripts): migrate-db.mjs DATABASE_URL 形态反向解析 PG_*（2026-12-14）——drizzle.config.ts
+  只认 PG_*（fail-fast，ADR-0019），DATABASE_URL 形态入口（两家族 e2e ci.yml 的
+  `DATABASE_URL="$E2E_DATABASE_URL" node scripts/migrate-db.mjs`）此前 drizzle-kit 子进程
+  读到空 PG_HOST 直接退出=`PG_HOST env required`，两家族 e2e 定时 CI 连红 5 天
+  （lab run 49077478941 / saas 同形状）。修：DATABASE_URL 在场时解析 hostname/port/
+  user/password/dbname 灌 PG_*（显式 PG_* 优先不覆盖）。red→green 本机实证：lab_test/
+  saas_test 双库 `PG_HOST env required`→`migrations applied successfully`。
+  兄弟仓同步清单：saas shared 同款同批。
+
 - feat(contract)!: **REQ-2026-044 批② Task 2——M06/M04 route 面摘除（ADR-0061 人裁候选 a）**：
   main.tsp 删 8 行 route import（inspection-dictionary/catalog/technical-requirements/
   calculation-methods/report-names/param-interfaces/report-name-interfaces/calc），emit 后
