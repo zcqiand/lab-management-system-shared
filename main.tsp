@@ -28,11 +28,19 @@ import "./tsp/routes/samples.tsp";
 import "./tsp/routes/test-records.tsp";
 import "./tsp/routes/summary.tsp";
 import "./tsp/routes/print.tsp";
-// REQ-2026-044 批②（ADR-0061 人裁）：M06（F01-F10）+ M04（F06-F09）route 面
-// 已摘除，SSOT 迁入 lab-management-system-rules 仓本地 tsp（rules 27f0dcb）。
-// 本仓自此只承载 B3 流程域 + auth + summary + print。models/*.tsp 源文件保留
-// （emit omit-unreachable-types 自动剪不可达面）。
-
+// REQ-2026-044 批④（ADR-0062，2026-12-14 人裁）：M06/M04 route 面 SSOT 回归本仓
+//（翻批②候选 a 的既成执行；route 文件批② 未删，与 rules fork 字节相同）。
+// 各后端栈 gen-shared 在 codegen 前对 M06/M04 tag 做 drop 过滤（gen 面维持批②
+// 摘面形状）；rules 与前端直接消费本 spec。批②注记见 git 历史。
+import "./tsp/routes/inspection-dictionary.tsp";
+import "./tsp/routes/inspection-catalog.tsp";
+import "./tsp/routes/technical-requirements.tsp";
+import "./tsp/routes/calculation-methods.tsp";
+import "./tsp/routes/report-names.tsp";
+import "./tsp/routes/param-interfaces.tsp";
+import "./tsp/routes/report-name-interfaces.tsp";
+import "./tsp/routes/calc.tsp";
+// REQ-2026-044 批②注记已随批④（ADR-0062）SSOT 回归本仓退役——route 面已回挂，见上方批④块。
 using TypeSpec.Http;
 
 // ============================================================

@@ -13,8 +13,8 @@ describe("OpenAPI snapshot", () => {
     expect(content).toContain("/api/auth/login");
     expect(content).toContain("/api/contracts");
     expect(content).toContain("/api/receipts");
-    // REQ-2026-044 批②（ADR-0061）：M06/M04 面已摘——四码表自此不在 shared SSOT。
-    expect(content).not.toContain("/api/catalog/brands");
+    // REQ-2026-044 批④（ADR-0062）：M06/M04 面 SSOT 回归 shared（后端 gen 走 drop 过滤）。
+    expect(content).toContain("/api/catalog/brands");
   });
 
   it("contains all route groups", () => {
@@ -47,7 +47,7 @@ describe("OpenAPI snapshot", () => {
     }
   });
 
-  it("M06/M04 面已摘除（REQ-2026-044 批②，SSOT 迁 rules）", () => {
+  it("M06/M04 面 SSOT 回归（REQ-2026-044 批④，ADR-0062 翻批②）", () => {
     const content = readFileSync(OPENAPI_PATH, "utf-8");
     for (const path of [
       "/api/catalog/brands",
@@ -55,7 +55,6 @@ describe("OpenAPI snapshot", () => {
       "/api/catalog/specs",
       "/api/catalog/grades",
       "/api/technical-requirements",
-      "/api/summary/stats2", // 相邻前缀粘连哨兵：保证 not.toContain 无误伤
       "/api/inspection/specialties",
       "/api/inspection/objects",
       "/api/inspection/parameters",
@@ -69,9 +68,9 @@ describe("OpenAPI snapshot", () => {
       "/api/calc/evaluate",
       "/api/calc/records/{recordId}",
     ]) {
-      expect(content, `M06/M04 面应已摘除: ${path}`).not.toContain(path);
+      expect(content, `M06/M04 面应已回归: ${path}`).toContain(path);
     }
-    // 哨兵面必须仍在（保证上面的 not.toContain 测的是这份文件而非读错）
+    // 哨兵面必须仍在（保证上面的 toContain 测的是这份文件而非读错）
     expect(content).toContain("/api/print/render");
     expect(content).toContain("/api/summary/stats");
   });
