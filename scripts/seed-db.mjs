@@ -33,6 +33,49 @@ const DRY_RUN = process.argv.includes("--dry-run");
 const RESET = process.argv.includes("--reset");
 const SEEDS_DIR = resolve(SHARED_ROOT, "seeds");
 
+// ── i18n 种子分文件（2026-12-28 人裁 B 案）─────────────────────────────────
+// 语言副本行住 seeds-i18n/（seeds/ 保持 base 口径，数量护栏/CI/CT 数据面确定性
+// 不变）。灌库侧按目标库名分流：*_test 只灌 base；dev/prod 演示库把 seeds-i18n
+// 副本行按表追加到 base 之后（upsert 冲突锚同 base 逐表 PK）。无库名段 fail-fast。
+const SEEDS_I18N_DIR = resolve(SHARED_ROOT, "seeds-i18n");
+
+export function shouldIncludeI18n(databaseUrl) {
+  const m = /\/([A-Za-z0-9_]+)(\?|$)/.exec(databaseUrl);
+  if (!m) {
+    throw new Error(
+      `[seed-db] DATABASE_URL 无库名段，拒绝判定 i18n 加灌与否: ${databaseUrl}`,
+    );
+  }
+  return !m[1].endsWith("_test");
+}
+
+function loadI18nTables() {
+  if (!existsSync(SEEDS_I18N_DIR)) return null;
+  const tables = {};
+  for (const file of readdirSync(SEEDS_I18N_DIR)) {
+    if (file === "_meta.json" || file === "manifest.json" || !file.endsWith(".json")) continue;
+    tables[file.replace(/\.json$/, "")] = JSON.parse(
+      readFileSync(resolve(SEEDS_I18N_DIR, file), "utf8"),
+    );
+  }
+  return Object.keys(tables).length ? tables : null;
+}
+
+// 副本行按表追加；i18n 出现 base 没有的表名 = 表名拼错，fail-fast
+export function mergeI18nTables(base, i18n) {
+  const out = Object.fromEntries(
+    Object.entries(base).map(([k, rows]) => [k, [...rows]]),
+  );
+  for (const [table, rows] of Object.entries(i18n)) {
+    if (!(table in out)) {
+      throw new Error(`[seed-db] seeds-i18n 表在 base 快照不存在: ${table}`);
+    }
+    out[table] = [...out[table], ...rows];
+  }
+  return out;
+}
+
+
 export function buildUpsertSql(tableName, rows, conflictCols) {
   if (!Array.isArray(conflictCols) || conflictCols.length === 0) {
     throw new Error(
@@ -154,7 +197,22 @@ async function main() {
     process.exit(1);
   }
 
-  const { meta, tables } = loadSnapshot();
+  const { meta, tables: baseTables } = loadSnapshot();
+  // i18n 加灌（2026-12-28 B 案）：非 *_test 库把 seeds-i18n 副本行按表追加
+  let tables = baseTables;
+  if (shouldIncludeI18n(DATABASE_URL)) {
+    const i18n = loadI18nTables();
+    if (i18n) {
+      const before = Object.values(tables).reduce((a, r) => a + r.length, 0);
+      tables = mergeI18nTables(tables, i18n);
+      const after = Object.values(tables).reduce((a, r) => a + r.length, 0);
+      console.log(
+        `[seed-db] i18n 加灌（非 test 库）：seeds-i18n +${after - before} 行`,
+      );
+    } else {
+      console.log("[seed-db] i18n 加灌跳过：seeds-i18n/ 不存在或为空");
+    }
+  }
   console.log(
     `Snapshot: ${meta.table_count} tables / ${meta.total_rows} rows / dumped_at=${meta.dumped_at} / source=${meta.source_db}`,
   );

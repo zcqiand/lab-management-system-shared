@@ -1,0 +1,152 @@
+[
+  {
+    "report_name_code": "RN-102-1-tw",
+    "report_name_interface_code": "sri-rebar-mech-tw",
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-10T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-2-tw",
+    "report_name_interface_code": "sri-mech-joint-tw",
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-10T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-3-tw",
+    "report_name_interface_code": "sri-welding-tw",
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-10T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-1-tw",
+    "report_name_interface_code": "sri-concrete-strength-tw",
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-10T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-2-tw",
+    "report_name_interface_code": "sri-concrete-impermeability-tw",
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-10T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-1-en",
+    "report_name_interface_code": "sri-rebar-mech-en",
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-10T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-2-en",
+    "report_name_interface_code": "sri-mech-joint-en",
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-10T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-3-en",
+    "report_name_interface_code": "sri-welding-en",
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-10T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-1-en",
+    "report_name_interface_code": "sri-concrete-strength-en",
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-10T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-2-en",
+    "report_name_interface_code": "sri-concrete-impermeability-en",
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-10T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-1-ja",
+    "report_name_interface_code": "sri-rebar-mech-ja",
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-10T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-2-ja",
+    "report_name_interface_code": "sri-mech-joint-ja",
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-10T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-3-ja",
+    "report_name_interface_code": "sri-welding-ja",
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-10T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-1-ja",
+    "report_name_interface_code": "sri-concrete-strength-ja",
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-10T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-2-ja",
+    "report_name_interface_code": "sri-concrete-impermeability-ja",
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-10T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-1-de",
+    "report_name_interface_code": "sri-rebar-mech-de",
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-10T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-2-de",
+    "report_name_interface_code": "sri-mech-joint-de",
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-10T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-3-de",
+    "report_name_interface_code": "sri-welding-de",
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-10T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-1-de",
+    "report_name_interface_code": "sri-concrete-strength-de",
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-10T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-2-de",
+    "report_name_interface_code": "sri-concrete-impermeability-de",
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-10T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-1-es",
+    "report_name_interface_code": "sri-rebar-mech-es",
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-10T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-2-es",
+    "report_name_interface_code": "sri-mech-joint-es",
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-10T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-3-es",
+    "report_name_interface_code": "sri-welding-es",
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-10T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-1-es",
+    "report_name_interface_code": "sri-concrete-strength-es",
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-10T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-2-es",
+    "report_name_interface_code": "sri-concrete-impermeability-es",
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-10T00:00:00Z"
+  }
+]

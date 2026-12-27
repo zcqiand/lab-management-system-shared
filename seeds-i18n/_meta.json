@@ -1,0 +1,13 @@
+{
+  "generated_by": "_work/2026-12-27-i18n-data/build-lab-seeds.mjs（2026-12-28 人裁 B 案）",
+  "source": "base-lab-seeds + cache-{tw,en,ja,de,es}.json",
+  "note": "语言副本行专用目录：seeds/ 保持 base 口径；灌库侧 seed-db.mjs 仅对非 *_test 库按表追加本目录行",
+  "locales": [
+    "zh-TW",
+    "en",
+    "ja",
+    "de",
+    "es"
+  ],
+  "table_count": 26
+}

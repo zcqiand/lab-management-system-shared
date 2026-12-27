@@ -4,6 +4,15 @@
 
 ## [Unreleased]
 
+- feat(seeds): **i18n 种子分文件 B 案（2026-12-28 人裁）**——语言副本行退役混排进
+  `seeds/`（混排会冲全家族种子数量护栏：nextjs 种子护栏 12 件 + rules 孪生 helper +
+  CT 断言面），改住独立 `seeds-i18n/`：26 表全量 5 语副本行 32,270 行 + `_meta.json`
+  （生成器 `_work/2026-12-27-i18n-data/build-lab-seeds.mjs`，validate ALL OK）。
+  `seeds/` 保持 base 口径，护栏/CI/CT 零触碰。`scripts/seed-db.mjs` 增
+  `shouldIncludeI18n`（库段 *_test→false / dev·prod→true，无库名段 fail-fast）与
+  `mergeI18nTables`（副本行按表追加、不就地污染入参、未知表名炸）；CLI 按库名分流
+  加灌（upsert 冲突锚同 base 逐表 PK 不变）。TDD：tests 增 4 例契约（红证在案）+
+  d.mts 两函数声明。兄弟仓同步清单：saas-shared（同款 mergeI18nRows）、lab-nextjs。
 - docs(req): **REQ-2026-044 §6 追加批③ RN 项执行记录（2026-12-14）**——react-native
   消费面直连 rules 落地（orval 双源 + mutator 分流 + RN_LAB_RULES_API_URL fail-fast；
   鉴权零改动直传），挂账批③ 清账。shared 侧仅 REQ §6 追加一行，契约面零改动。

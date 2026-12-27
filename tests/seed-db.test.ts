@@ -4,6 +4,7 @@ import { describe, it, expect } from "vitest";
 import { createRequire } from "node:module";
 import { resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
+import { shouldIncludeI18n, mergeI18nTables } from "../scripts/seed-db.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const SHARED_ROOT = resolve(__dirname, "..");
@@ -149,5 +150,34 @@ describe.skipIf(!process.env.DATABASE_URL)("seed-db 集成（lab_test）", () =>
     expect(Number(rows[0].t)).toBeGreaterThanOrEqual(meta.table_count);
     await client.end();
     expect(out1).toEqual(out2); // 幂等：两次输出一致（摘要只含表名+行数，确定性）
+  });
+});
+
+// i18n 种子分文件（2026-12-28 人裁 B 案）：语言副本行住 seeds-i18n/，seeds/ 保持
+// base 口径（数量护栏/CI/CT 数据面确定性不变）。灌库合并规则：目标库非 *_test
+// 才加灌（lab_dev/lab_prod 演示库吃 i18n 副本；lab_test 只灌 base）。
+describe("seed-db i18n 合并契约（2026-12-28 B 案）", () => {
+  it("shouldIncludeI18n：_test 库 false，dev/prod true，库段带 query string 同判", () => {
+    expect(shouldIncludeI18n("postgresql://postgres:postgres@127.0.0.1:54321/lab_test")).toBe(false);
+    expect(shouldIncludeI18n("postgresql://postgres:postgres@127.0.0.1:54321/lab_test?sslmode=disable")).toBe(false);
+    expect(shouldIncludeI18n("postgresql://postgres:postgres@127.0.0.1:54321/lab_dev")).toBe(true);
+    expect(shouldIncludeI18n("postgresql://postgres:postgres@100.79.128.25:5432/lab_prod")).toBe(true);
+  });
+
+  it("shouldIncludeI18n：无库名段 fail-fast 抛错（禁兜底）", () => {
+    expect(() => shouldIncludeI18n("postgresql://postgres:postgres@127.0.0.1:54321/")).toThrow();
+  });
+
+  it("mergeI18nTables：副本行按表追加到 base 之后，base 行不动", () => {
+    const base = { contracts: [{ id: "c1" }], samples: [{ id: "s1" }] };
+    const i18n = { contracts: [{ id: "c1-en" }], samples: [{ id: "s1-en" }, { id: "s1-ja" }] };
+    const merged = mergeI18nTables(base, i18n);
+    expect(merged.contracts.map((r: { id: string }) => r.id)).toEqual(["c1", "c1-en"]);
+    expect(merged.samples.map((r: { id: string }) => r.id)).toEqual(["s1", "s1-en", "s1-ja"]);
+    expect(base.contracts).toHaveLength(1); // 入参不被就地污染
+  });
+
+  it("mergeI18nTables：i18n 出现 base 没有的表名 fail-fast 抛错（表名拼错即炸）", () => {
+    expect(() => mergeI18nTables({ contracts: [] }, { cotracts: [] })).toThrow();
   });
 });

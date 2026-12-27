@@ -1,0 +1,3722 @@
+[
+  {
+    "report_name_code": "RN-101-tw",
+    "inspection_standard_code": "GB 175-2023-tw",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-101-tw",
+    "inspection_standard_code": "GB/T 1345-2026-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-101-tw",
+    "inspection_standard_code": "GB/T 1346-2024-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-101-tw",
+    "inspection_standard_code": "GB/T 176-2025-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-101-tw",
+    "inspection_standard_code": "GB/T 17671-2021-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-101-tw",
+    "inspection_standard_code": "GB/T 208-2014-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-101-tw",
+    "inspection_standard_code": "GB/T 2419-2005-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-101-tw",
+    "inspection_standard_code": "GB/T 8074-2008-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-101-tw",
+    "inspection_standard_code": "JTG 3420-2020-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-1-tw",
+    "inspection_standard_code": "GB 1499.2-2024-tw",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-1-tw",
+    "inspection_standard_code": "GB/T 21839-2019-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-1-tw",
+    "inspection_standard_code": "GB/T 228.1-2021-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-1-tw",
+    "inspection_standard_code": "GB/T 232-2024-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-1-tw",
+    "inspection_standard_code": "GB/T 28900-2022-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-2-tw",
+    "inspection_standard_code": "GB/T 228.1-2021-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-2-tw",
+    "inspection_standard_code": "GB/T 42901-2023-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-2-tw",
+    "inspection_standard_code": "JGJ 107-2016-tw",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-3-tw",
+    "inspection_standard_code": "GB/T 228.1-2021-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-3-tw",
+    "inspection_standard_code": "GB/T 2651-2023-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-3-tw",
+    "inspection_standard_code": "GB/T 2653-2026-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-3-tw",
+    "inspection_standard_code": "JGJ 18-2012-tw",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-3-tw",
+    "inspection_standard_code": "JGJ/T 27-2014-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-103-1-tw",
+    "inspection_standard_code": "GB/T 14684-2022-tw",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-103-1-tw",
+    "inspection_standard_code": "JGJ 52-2006-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-103-2-tw",
+    "inspection_standard_code": "GB/T 14685-2022-tw",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-103-3-tw",
+    "inspection_standard_code": "GB/T 14684-2022-tw",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-103-3-tw",
+    "inspection_standard_code": "JGJ 52-2006-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-103-4-tw",
+    "inspection_standard_code": "GB/T 14685-2022-tw",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-103-4-tw",
+    "inspection_standard_code": "JGJ 52-2006-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-103-5-tw",
+    "inspection_standard_code": "JGJ 52-2006-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-1-tw",
+    "inspection_standard_code": "GB/T 15762-2020-tw",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-2-tw",
+    "inspection_standard_code": "JC/T 746-2023-tw",
+    "role": "JUDGMENT",
+    "remark": "2026-11-30 人裁改綁（批R39）：混凝土瓦正標 JC/T 746-2023（批R51 2026-12-01 由 2007 升版 2023，作廢處置人裁=升級）；原掛 GB/T 21144-2023 係混凝土實心磚錯配（21144 行保留，實心磚自身有效）",
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-12-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-3-tw",
+    "inspection_standard_code": "GB/T 2542-2012-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-4-tw",
+    "inspection_standard_code": "GB/T 2542-2012-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-4-tw",
+    "inspection_standard_code": "GB/T 4111-2013-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-4-tw",
+    "inspection_standard_code": "GB/T 5101-2017-tw",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-5-tw",
+    "inspection_standard_code": "GB/T 10294-2008-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-5-tw",
+    "inspection_standard_code": "GB/T 11968-2020-tw",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-5-tw",
+    "inspection_standard_code": "GB/T 11969-2020-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-1-tw",
+    "inspection_standard_code": "GB/T 50081-2019-tw",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-1-tw",
+    "inspection_standard_code": "GB/T 50081-2019-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-1-tw",
+    "inspection_standard_code": "JTG 3420-2020-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-1-tw",
+    "inspection_standard_code": "SL/T 352-2020-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-2-tw",
+    "inspection_standard_code": "GB/T 50081-2019-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-2-tw",
+    "inspection_standard_code": "GB/T 50082-2024-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-2-tw",
+    "inspection_standard_code": "GB/T 50082-2009-tw",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-3-tw",
+    "inspection_standard_code": "JGJ 63-2006-tw",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-3-tw",
+    "inspection_standard_code": "GB/T 50081-2019-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-3-tw",
+    "inspection_standard_code": "JGJ 52-2006-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-106-1-tw",
+    "inspection_standard_code": "GB 8076-2008-tw",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-106-2-tw",
+    "inspection_standard_code": "GB/T 23439-2017-tw",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-11-30T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-1-tw",
+    "inspection_standard_code": "GB/T 176-2025-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-1-tw",
+    "inspection_standard_code": "GB/T 18046-2017-tw",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-1-tw",
+    "inspection_standard_code": "GB/T 208-2014-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-1-tw",
+    "inspection_standard_code": "GB/T 8074-2008-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-1-tw",
+    "inspection_standard_code": "JTG 3432-2024-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-2-tw",
+    "inspection_standard_code": "GB/T 1345-2026-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-2-tw",
+    "inspection_standard_code": "GB/T 1346-2024-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-2-tw",
+    "inspection_standard_code": "GB/T 1596-2017-tw",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-2-tw",
+    "inspection_standard_code": "GB/T 176-2025-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-2-tw",
+    "inspection_standard_code": "GB/T 208-2014-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-108-1-tw",
+    "inspection_standard_code": "GB/T 25181-2019-tw",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-108-1-tw",
+    "inspection_standard_code": "JGJ/T 70-2009-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-108-2-tw",
+    "inspection_standard_code": "GB/T 50081-2019-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-108-2-tw",
+    "inspection_standard_code": "JGJ/T 70-2009-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-108-2-tw",
+    "inspection_standard_code": "SL/T 352-2020-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-108-2-tw",
+    "inspection_standard_code": "GB/T 25181-2019-tw",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-109-1-tw",
+    "inspection_standard_code": "GB/T 50123-2019-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-109-1-tw",
+    "inspection_standard_code": "JTG 3430-2020-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-109-1-tw",
+    "inspection_standard_code": "JTG 3441-2024-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-109-1-tw",
+    "inspection_standard_code": "JTG 3430-2020-tw",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-109-2-tw",
+    "inspection_standard_code": "GB/T 50123-2019-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-109-2-tw",
+    "inspection_standard_code": "JTG 3430-2020-tw",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-109-3-tw",
+    "inspection_standard_code": "GB/T 50123-2019-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-109-3-tw",
+    "inspection_standard_code": "JTG 3430-2020-tw",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-1-tw",
+    "inspection_standard_code": "GB 18242-2008-tw",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-11-30T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-1-tw",
+    "inspection_standard_code": "GB/T 328.10-2007-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-1-tw",
+    "inspection_standard_code": "GB/T 328.11-2007-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-1-tw",
+    "inspection_standard_code": "GB/T 328.14-2007-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-1-tw",
+    "inspection_standard_code": "GB/T 328.18-2007-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-1-tw",
+    "inspection_standard_code": "GB/T 328.20-2007-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-1-tw",
+    "inspection_standard_code": "GB/T 328.26-2007-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-1-tw",
+    "inspection_standard_code": "GB/T 328.4-2007-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-1-tw",
+    "inspection_standard_code": "GB/T 328.8-2007-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-2-tw",
+    "inspection_standard_code": "GB/T 18173.2-2014-tw",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-2-tw",
+    "inspection_standard_code": "GB/T 39693.4-2025-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-2-tw",
+    "inspection_standard_code": "GB/T 528-2009-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-3-tw",
+    "inspection_standard_code": "GB/T 18173.3-2014-tw",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-3-tw",
+    "inspection_standard_code": "GB/T 328.20-2007-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-4-tw",
+    "inspection_standard_code": "GB/T 16777-2008-tw",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-103-5-tw",
+    "inspection_standard_code": "GB/T 17431.1-2010-tw",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-3-tw",
+    "inspection_standard_code": "GB/T 21149-2019-tw",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-4-tw",
+    "inspection_standard_code": "GB/T 18173.2-2014-tw",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-101-en",
+    "inspection_standard_code": "GB 175-2023-en",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-101-en",
+    "inspection_standard_code": "GB/T 1345-2026-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-101-en",
+    "inspection_standard_code": "GB/T 1346-2024-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-101-en",
+    "inspection_standard_code": "GB/T 176-2025-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-101-en",
+    "inspection_standard_code": "GB/T 17671-2021-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-101-en",
+    "inspection_standard_code": "GB/T 208-2014-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-101-en",
+    "inspection_standard_code": "GB/T 2419-2005-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-101-en",
+    "inspection_standard_code": "GB/T 8074-2008-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-101-en",
+    "inspection_standard_code": "JTG 3420-2020-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-1-en",
+    "inspection_standard_code": "GB 1499.2-2024-en",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-1-en",
+    "inspection_standard_code": "GB/T 21839-2019-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-1-en",
+    "inspection_standard_code": "GB/T 228.1-2021-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-1-en",
+    "inspection_standard_code": "GB/T 232-2024-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-1-en",
+    "inspection_standard_code": "GB/T 28900-2022-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-2-en",
+    "inspection_standard_code": "GB/T 228.1-2021-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-2-en",
+    "inspection_standard_code": "GB/T 42901-2023-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-2-en",
+    "inspection_standard_code": "JGJ 107-2016-en",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-3-en",
+    "inspection_standard_code": "GB/T 228.1-2021-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-3-en",
+    "inspection_standard_code": "GB/T 2651-2023-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-3-en",
+    "inspection_standard_code": "GB/T 2653-2026-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-3-en",
+    "inspection_standard_code": "JGJ 18-2012-en",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-3-en",
+    "inspection_standard_code": "JGJ/T 27-2014-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-103-1-en",
+    "inspection_standard_code": "GB/T 14684-2022-en",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-103-1-en",
+    "inspection_standard_code": "JGJ 52-2006-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-103-2-en",
+    "inspection_standard_code": "GB/T 14685-2022-en",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-103-3-en",
+    "inspection_standard_code": "GB/T 14684-2022-en",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-103-3-en",
+    "inspection_standard_code": "JGJ 52-2006-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-103-4-en",
+    "inspection_standard_code": "GB/T 14685-2022-en",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-103-4-en",
+    "inspection_standard_code": "JGJ 52-2006-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-103-5-en",
+    "inspection_standard_code": "JGJ 52-2006-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-1-en",
+    "inspection_standard_code": "GB/T 15762-2020-en",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-2-en",
+    "inspection_standard_code": "JC/T 746-2023-en",
+    "role": "JUDGMENT",
+    "remark": "2026-11-30 human-ruled rebinding (batch R39): concrete tile correct standard JC/T 746-2023 (batch R51 2026-12-01 upgraded from 2007 to 2023, obsolete handling human ruling=upgrade); originally linked to GB/T 21144-2023 was a concrete solid brick mismatch (21144 row retained, solid brick itself valid)",
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-12-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-3-en",
+    "inspection_standard_code": "GB/T 2542-2012-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-4-en",
+    "inspection_standard_code": "GB/T 2542-2012-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-4-en",
+    "inspection_standard_code": "GB/T 4111-2013-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-4-en",
+    "inspection_standard_code": "GB/T 5101-2017-en",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-5-en",
+    "inspection_standard_code": "GB/T 10294-2008-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-5-en",
+    "inspection_standard_code": "GB/T 11968-2020-en",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-5-en",
+    "inspection_standard_code": "GB/T 11969-2020-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-1-en",
+    "inspection_standard_code": "GB/T 50081-2019-en",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-1-en",
+    "inspection_standard_code": "GB/T 50081-2019-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-1-en",
+    "inspection_standard_code": "JTG 3420-2020-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-1-en",
+    "inspection_standard_code": "SL/T 352-2020-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-2-en",
+    "inspection_standard_code": "GB/T 50081-2019-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-2-en",
+    "inspection_standard_code": "GB/T 50082-2024-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-2-en",
+    "inspection_standard_code": "GB/T 50082-2009-en",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-3-en",
+    "inspection_standard_code": "JGJ 63-2006-en",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-3-en",
+    "inspection_standard_code": "GB/T 50081-2019-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-3-en",
+    "inspection_standard_code": "JGJ 52-2006-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-106-1-en",
+    "inspection_standard_code": "GB 8076-2008-en",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-106-2-en",
+    "inspection_standard_code": "GB/T 23439-2017-en",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-11-30T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-1-en",
+    "inspection_standard_code": "GB/T 176-2025-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-1-en",
+    "inspection_standard_code": "GB/T 18046-2017-en",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-1-en",
+    "inspection_standard_code": "GB/T 208-2014-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-1-en",
+    "inspection_standard_code": "GB/T 8074-2008-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-1-en",
+    "inspection_standard_code": "JTG 3432-2024-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-2-en",
+    "inspection_standard_code": "GB/T 1345-2026-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-2-en",
+    "inspection_standard_code": "GB/T 1346-2024-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-2-en",
+    "inspection_standard_code": "GB/T 1596-2017-en",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-2-en",
+    "inspection_standard_code": "GB/T 176-2025-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-2-en",
+    "inspection_standard_code": "GB/T 208-2014-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-108-1-en",
+    "inspection_standard_code": "GB/T 25181-2019-en",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-108-1-en",
+    "inspection_standard_code": "JGJ/T 70-2009-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-108-2-en",
+    "inspection_standard_code": "GB/T 50081-2019-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-108-2-en",
+    "inspection_standard_code": "JGJ/T 70-2009-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-108-2-en",
+    "inspection_standard_code": "SL/T 352-2020-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-108-2-en",
+    "inspection_standard_code": "GB/T 25181-2019-en",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-109-1-en",
+    "inspection_standard_code": "GB/T 50123-2019-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-109-1-en",
+    "inspection_standard_code": "JTG 3430-2020-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-109-1-en",
+    "inspection_standard_code": "JTG 3441-2024-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-109-1-en",
+    "inspection_standard_code": "JTG 3430-2020-en",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-109-2-en",
+    "inspection_standard_code": "GB/T 50123-2019-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-109-2-en",
+    "inspection_standard_code": "JTG 3430-2020-en",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-109-3-en",
+    "inspection_standard_code": "GB/T 50123-2019-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-109-3-en",
+    "inspection_standard_code": "JTG 3430-2020-en",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-1-en",
+    "inspection_standard_code": "GB 18242-2008-en",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-11-30T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-1-en",
+    "inspection_standard_code": "GB/T 328.10-2007-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-1-en",
+    "inspection_standard_code": "GB/T 328.11-2007-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-1-en",
+    "inspection_standard_code": "GB/T 328.14-2007-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-1-en",
+    "inspection_standard_code": "GB/T 328.18-2007-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-1-en",
+    "inspection_standard_code": "GB/T 328.20-2007-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-1-en",
+    "inspection_standard_code": "GB/T 328.26-2007-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-1-en",
+    "inspection_standard_code": "GB/T 328.4-2007-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-1-en",
+    "inspection_standard_code": "GB/T 328.8-2007-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-2-en",
+    "inspection_standard_code": "GB/T 18173.2-2014-en",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-2-en",
+    "inspection_standard_code": "GB/T 39693.4-2025-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-2-en",
+    "inspection_standard_code": "GB/T 528-2009-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-3-en",
+    "inspection_standard_code": "GB/T 18173.3-2014-en",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-3-en",
+    "inspection_standard_code": "GB/T 328.20-2007-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-4-en",
+    "inspection_standard_code": "GB/T 16777-2008-en",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-103-5-en",
+    "inspection_standard_code": "GB/T 17431.1-2010-en",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-3-en",
+    "inspection_standard_code": "GB/T 21149-2019-en",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-4-en",
+    "inspection_standard_code": "GB/T 18173.2-2014-en",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-101-ja",
+    "inspection_standard_code": "GB 175-2023-ja",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-101-ja",
+    "inspection_standard_code": "GB/T 1345-2026-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-101-ja",
+    "inspection_standard_code": "GB/T 1346-2024-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-101-ja",
+    "inspection_standard_code": "GB/T 176-2025-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-101-ja",
+    "inspection_standard_code": "GB/T 17671-2021-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-101-ja",
+    "inspection_standard_code": "GB/T 208-2014-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-101-ja",
+    "inspection_standard_code": "GB/T 2419-2005-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-101-ja",
+    "inspection_standard_code": "GB/T 8074-2008-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-101-ja",
+    "inspection_standard_code": "JTG 3420-2020-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-1-ja",
+    "inspection_standard_code": "GB 1499.2-2024-ja",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-1-ja",
+    "inspection_standard_code": "GB/T 21839-2019-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-1-ja",
+    "inspection_standard_code": "GB/T 228.1-2021-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-1-ja",
+    "inspection_standard_code": "GB/T 232-2024-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-1-ja",
+    "inspection_standard_code": "GB/T 28900-2022-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-2-ja",
+    "inspection_standard_code": "GB/T 228.1-2021-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-2-ja",
+    "inspection_standard_code": "GB/T 42901-2023-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-2-ja",
+    "inspection_standard_code": "JGJ 107-2016-ja",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-3-ja",
+    "inspection_standard_code": "GB/T 228.1-2021-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-3-ja",
+    "inspection_standard_code": "GB/T 2651-2023-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-3-ja",
+    "inspection_standard_code": "GB/T 2653-2026-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-3-ja",
+    "inspection_standard_code": "JGJ 18-2012-ja",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-3-ja",
+    "inspection_standard_code": "JGJ/T 27-2014-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-103-1-ja",
+    "inspection_standard_code": "GB/T 14684-2022-ja",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-103-1-ja",
+    "inspection_standard_code": "JGJ 52-2006-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-103-2-ja",
+    "inspection_standard_code": "GB/T 14685-2022-ja",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-103-3-ja",
+    "inspection_standard_code": "GB/T 14684-2022-ja",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-103-3-ja",
+    "inspection_standard_code": "JGJ 52-2006-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-103-4-ja",
+    "inspection_standard_code": "GB/T 14685-2022-ja",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-103-4-ja",
+    "inspection_standard_code": "JGJ 52-2006-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-103-5-ja",
+    "inspection_standard_code": "JGJ 52-2006-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-1-ja",
+    "inspection_standard_code": "GB/T 15762-2020-ja",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-2-ja",
+    "inspection_standard_code": "JC/T 746-2023-ja",
+    "role": "JUDGMENT",
+    "remark": "2026-11-30 人手裁定で再バインド（批R39）：コンクリート瓦の正規規格 JC/T 746-2023（批R51 2026-12-01 に 2007 から 2023 へ改訂、廃止処理の人手裁定=昇格）；元の GB/T 21144-2023 への紐付けはコンクリート実心れんがの誤配（21144 行は保持、実心れんが自体は有効）",
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-12-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-3-ja",
+    "inspection_standard_code": "GB/T 2542-2012-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-4-ja",
+    "inspection_standard_code": "GB/T 2542-2012-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-4-ja",
+    "inspection_standard_code": "GB/T 4111-2013-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-4-ja",
+    "inspection_standard_code": "GB/T 5101-2017-ja",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-5-ja",
+    "inspection_standard_code": "GB/T 10294-2008-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-5-ja",
+    "inspection_standard_code": "GB/T 11968-2020-ja",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-5-ja",
+    "inspection_standard_code": "GB/T 11969-2020-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-1-ja",
+    "inspection_standard_code": "GB/T 50081-2019-ja",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-1-ja",
+    "inspection_standard_code": "GB/T 50081-2019-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-1-ja",
+    "inspection_standard_code": "JTG 3420-2020-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-1-ja",
+    "inspection_standard_code": "SL/T 352-2020-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-2-ja",
+    "inspection_standard_code": "GB/T 50081-2019-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-2-ja",
+    "inspection_standard_code": "GB/T 50082-2024-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-2-ja",
+    "inspection_standard_code": "GB/T 50082-2009-ja",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-3-ja",
+    "inspection_standard_code": "JGJ 63-2006-ja",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-3-ja",
+    "inspection_standard_code": "GB/T 50081-2019-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-3-ja",
+    "inspection_standard_code": "JGJ 52-2006-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-106-1-ja",
+    "inspection_standard_code": "GB 8076-2008-ja",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-106-2-ja",
+    "inspection_standard_code": "GB/T 23439-2017-ja",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-11-30T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-1-ja",
+    "inspection_standard_code": "GB/T 176-2025-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-1-ja",
+    "inspection_standard_code": "GB/T 18046-2017-ja",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-1-ja",
+    "inspection_standard_code": "GB/T 208-2014-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-1-ja",
+    "inspection_standard_code": "GB/T 8074-2008-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-1-ja",
+    "inspection_standard_code": "JTG 3432-2024-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-2-ja",
+    "inspection_standard_code": "GB/T 1345-2026-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-2-ja",
+    "inspection_standard_code": "GB/T 1346-2024-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-2-ja",
+    "inspection_standard_code": "GB/T 1596-2017-ja",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-2-ja",
+    "inspection_standard_code": "GB/T 176-2025-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-2-ja",
+    "inspection_standard_code": "GB/T 208-2014-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-108-1-ja",
+    "inspection_standard_code": "GB/T 25181-2019-ja",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-108-1-ja",
+    "inspection_standard_code": "JGJ/T 70-2009-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-108-2-ja",
+    "inspection_standard_code": "GB/T 50081-2019-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-108-2-ja",
+    "inspection_standard_code": "JGJ/T 70-2009-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-108-2-ja",
+    "inspection_standard_code": "SL/T 352-2020-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-108-2-ja",
+    "inspection_standard_code": "GB/T 25181-2019-ja",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-109-1-ja",
+    "inspection_standard_code": "GB/T 50123-2019-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-109-1-ja",
+    "inspection_standard_code": "JTG 3430-2020-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-109-1-ja",
+    "inspection_standard_code": "JTG 3441-2024-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-109-1-ja",
+    "inspection_standard_code": "JTG 3430-2020-ja",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-109-2-ja",
+    "inspection_standard_code": "GB/T 50123-2019-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-109-2-ja",
+    "inspection_standard_code": "JTG 3430-2020-ja",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-109-3-ja",
+    "inspection_standard_code": "GB/T 50123-2019-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-109-3-ja",
+    "inspection_standard_code": "JTG 3430-2020-ja",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-1-ja",
+    "inspection_standard_code": "GB 18242-2008-ja",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-11-30T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-1-ja",
+    "inspection_standard_code": "GB/T 328.10-2007-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-1-ja",
+    "inspection_standard_code": "GB/T 328.11-2007-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-1-ja",
+    "inspection_standard_code": "GB/T 328.14-2007-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-1-ja",
+    "inspection_standard_code": "GB/T 328.18-2007-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-1-ja",
+    "inspection_standard_code": "GB/T 328.20-2007-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-1-ja",
+    "inspection_standard_code": "GB/T 328.26-2007-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-1-ja",
+    "inspection_standard_code": "GB/T 328.4-2007-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-1-ja",
+    "inspection_standard_code": "GB/T 328.8-2007-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-2-ja",
+    "inspection_standard_code": "GB/T 18173.2-2014-ja",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-2-ja",
+    "inspection_standard_code": "GB/T 39693.4-2025-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-2-ja",
+    "inspection_standard_code": "GB/T 528-2009-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-3-ja",
+    "inspection_standard_code": "GB/T 18173.3-2014-ja",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-3-ja",
+    "inspection_standard_code": "GB/T 328.20-2007-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-4-ja",
+    "inspection_standard_code": "GB/T 16777-2008-ja",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-103-5-ja",
+    "inspection_standard_code": "GB/T 17431.1-2010-ja",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-3-ja",
+    "inspection_standard_code": "GB/T 21149-2019-ja",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-4-ja",
+    "inspection_standard_code": "GB/T 18173.2-2014-ja",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-101-de",
+    "inspection_standard_code": "GB 175-2023-de",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-101-de",
+    "inspection_standard_code": "GB/T 1345-2026-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-101-de",
+    "inspection_standard_code": "GB/T 1346-2024-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-101-de",
+    "inspection_standard_code": "GB/T 176-2025-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-101-de",
+    "inspection_standard_code": "GB/T 17671-2021-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-101-de",
+    "inspection_standard_code": "GB/T 208-2014-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-101-de",
+    "inspection_standard_code": "GB/T 2419-2005-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-101-de",
+    "inspection_standard_code": "GB/T 8074-2008-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-101-de",
+    "inspection_standard_code": "JTG 3420-2020-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-1-de",
+    "inspection_standard_code": "GB 1499.2-2024-de",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-1-de",
+    "inspection_standard_code": "GB/T 21839-2019-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-1-de",
+    "inspection_standard_code": "GB/T 228.1-2021-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-1-de",
+    "inspection_standard_code": "GB/T 232-2024-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-1-de",
+    "inspection_standard_code": "GB/T 28900-2022-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-2-de",
+    "inspection_standard_code": "GB/T 228.1-2021-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-2-de",
+    "inspection_standard_code": "GB/T 42901-2023-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-2-de",
+    "inspection_standard_code": "JGJ 107-2016-de",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-3-de",
+    "inspection_standard_code": "GB/T 228.1-2021-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-3-de",
+    "inspection_standard_code": "GB/T 2651-2023-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-3-de",
+    "inspection_standard_code": "GB/T 2653-2026-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-3-de",
+    "inspection_standard_code": "JGJ 18-2012-de",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-3-de",
+    "inspection_standard_code": "JGJ/T 27-2014-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-103-1-de",
+    "inspection_standard_code": "GB/T 14684-2022-de",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-103-1-de",
+    "inspection_standard_code": "JGJ 52-2006-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-103-2-de",
+    "inspection_standard_code": "GB/T 14685-2022-de",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-103-3-de",
+    "inspection_standard_code": "GB/T 14684-2022-de",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-103-3-de",
+    "inspection_standard_code": "JGJ 52-2006-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-103-4-de",
+    "inspection_standard_code": "GB/T 14685-2022-de",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-103-4-de",
+    "inspection_standard_code": "JGJ 52-2006-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-103-5-de",
+    "inspection_standard_code": "JGJ 52-2006-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-1-de",
+    "inspection_standard_code": "GB/T 15762-2020-de",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-2-de",
+    "inspection_standard_code": "JC/T 746-2023-de",
+    "role": "JUDGMENT",
+    "remark": "Manuelle Neuzuordnung vom 2026-11-30 (Batch R39): Betondachziegel korrekte Norm JC/T 746-2023 (Batch R51 am 2026-12-01 von 2007 auf Version 2023 aktualisiert, manuelle Entscheidung zur Rücknahme = Aktualisierung); ursprünglich GB/T 21144-2023 zugeordnet, was eine Fehlzuordnung zu Betonvollsteinen war (Zeile 21144 bleibt erhalten, Vollsteine selbst weiterhin gültig)",
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-12-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-3-de",
+    "inspection_standard_code": "GB/T 2542-2012-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-4-de",
+    "inspection_standard_code": "GB/T 2542-2012-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-4-de",
+    "inspection_standard_code": "GB/T 4111-2013-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-4-de",
+    "inspection_standard_code": "GB/T 5101-2017-de",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-5-de",
+    "inspection_standard_code": "GB/T 10294-2008-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-5-de",
+    "inspection_standard_code": "GB/T 11968-2020-de",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-5-de",
+    "inspection_standard_code": "GB/T 11969-2020-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-1-de",
+    "inspection_standard_code": "GB/T 50081-2019-de",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-1-de",
+    "inspection_standard_code": "GB/T 50081-2019-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-1-de",
+    "inspection_standard_code": "JTG 3420-2020-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-1-de",
+    "inspection_standard_code": "SL/T 352-2020-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-2-de",
+    "inspection_standard_code": "GB/T 50081-2019-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-2-de",
+    "inspection_standard_code": "GB/T 50082-2024-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-2-de",
+    "inspection_standard_code": "GB/T 50082-2009-de",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-3-de",
+    "inspection_standard_code": "JGJ 63-2006-de",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-3-de",
+    "inspection_standard_code": "GB/T 50081-2019-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-3-de",
+    "inspection_standard_code": "JGJ 52-2006-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-106-1-de",
+    "inspection_standard_code": "GB 8076-2008-de",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-106-2-de",
+    "inspection_standard_code": "GB/T 23439-2017-de",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-11-30T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-1-de",
+    "inspection_standard_code": "GB/T 176-2025-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-1-de",
+    "inspection_standard_code": "GB/T 18046-2017-de",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-1-de",
+    "inspection_standard_code": "GB/T 208-2014-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-1-de",
+    "inspection_standard_code": "GB/T 8074-2008-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-1-de",
+    "inspection_standard_code": "JTG 3432-2024-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-2-de",
+    "inspection_standard_code": "GB/T 1345-2026-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-2-de",
+    "inspection_standard_code": "GB/T 1346-2024-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-2-de",
+    "inspection_standard_code": "GB/T 1596-2017-de",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-2-de",
+    "inspection_standard_code": "GB/T 176-2025-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-2-de",
+    "inspection_standard_code": "GB/T 208-2014-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-108-1-de",
+    "inspection_standard_code": "GB/T 25181-2019-de",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-108-1-de",
+    "inspection_standard_code": "JGJ/T 70-2009-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-108-2-de",
+    "inspection_standard_code": "GB/T 50081-2019-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-108-2-de",
+    "inspection_standard_code": "JGJ/T 70-2009-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-108-2-de",
+    "inspection_standard_code": "SL/T 352-2020-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-108-2-de",
+    "inspection_standard_code": "GB/T 25181-2019-de",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-109-1-de",
+    "inspection_standard_code": "GB/T 50123-2019-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-109-1-de",
+    "inspection_standard_code": "JTG 3430-2020-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-109-1-de",
+    "inspection_standard_code": "JTG 3441-2024-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-109-1-de",
+    "inspection_standard_code": "JTG 3430-2020-de",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-109-2-de",
+    "inspection_standard_code": "GB/T 50123-2019-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-109-2-de",
+    "inspection_standard_code": "JTG 3430-2020-de",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-109-3-de",
+    "inspection_standard_code": "GB/T 50123-2019-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-109-3-de",
+    "inspection_standard_code": "JTG 3430-2020-de",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-1-de",
+    "inspection_standard_code": "GB 18242-2008-de",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-11-30T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-1-de",
+    "inspection_standard_code": "GB/T 328.10-2007-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-1-de",
+    "inspection_standard_code": "GB/T 328.11-2007-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-1-de",
+    "inspection_standard_code": "GB/T 328.14-2007-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-1-de",
+    "inspection_standard_code": "GB/T 328.18-2007-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-1-de",
+    "inspection_standard_code": "GB/T 328.20-2007-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-1-de",
+    "inspection_standard_code": "GB/T 328.26-2007-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-1-de",
+    "inspection_standard_code": "GB/T 328.4-2007-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-1-de",
+    "inspection_standard_code": "GB/T 328.8-2007-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-2-de",
+    "inspection_standard_code": "GB/T 18173.2-2014-de",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-2-de",
+    "inspection_standard_code": "GB/T 39693.4-2025-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-2-de",
+    "inspection_standard_code": "GB/T 528-2009-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-3-de",
+    "inspection_standard_code": "GB/T 18173.3-2014-de",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-3-de",
+    "inspection_standard_code": "GB/T 328.20-2007-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-4-de",
+    "inspection_standard_code": "GB/T 16777-2008-de",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-103-5-de",
+    "inspection_standard_code": "GB/T 17431.1-2010-de",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-3-de",
+    "inspection_standard_code": "GB/T 21149-2019-de",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-4-de",
+    "inspection_standard_code": "GB/T 18173.2-2014-de",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-101-es",
+    "inspection_standard_code": "GB 175-2023-es",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-101-es",
+    "inspection_standard_code": "GB/T 1345-2026-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-101-es",
+    "inspection_standard_code": "GB/T 1346-2024-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-101-es",
+    "inspection_standard_code": "GB/T 176-2025-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-101-es",
+    "inspection_standard_code": "GB/T 17671-2021-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-101-es",
+    "inspection_standard_code": "GB/T 208-2014-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-101-es",
+    "inspection_standard_code": "GB/T 2419-2005-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-101-es",
+    "inspection_standard_code": "GB/T 8074-2008-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-101-es",
+    "inspection_standard_code": "JTG 3420-2020-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-1-es",
+    "inspection_standard_code": "GB 1499.2-2024-es",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-1-es",
+    "inspection_standard_code": "GB/T 21839-2019-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-1-es",
+    "inspection_standard_code": "GB/T 228.1-2021-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-1-es",
+    "inspection_standard_code": "GB/T 232-2024-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-1-es",
+    "inspection_standard_code": "GB/T 28900-2022-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-2-es",
+    "inspection_standard_code": "GB/T 228.1-2021-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-2-es",
+    "inspection_standard_code": "GB/T 42901-2023-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-2-es",
+    "inspection_standard_code": "JGJ 107-2016-es",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-3-es",
+    "inspection_standard_code": "GB/T 228.1-2021-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-3-es",
+    "inspection_standard_code": "GB/T 2651-2023-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-3-es",
+    "inspection_standard_code": "GB/T 2653-2026-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-3-es",
+    "inspection_standard_code": "JGJ 18-2012-es",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-102-3-es",
+    "inspection_standard_code": "JGJ/T 27-2014-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-103-1-es",
+    "inspection_standard_code": "GB/T 14684-2022-es",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-103-1-es",
+    "inspection_standard_code": "JGJ 52-2006-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-103-2-es",
+    "inspection_standard_code": "GB/T 14685-2022-es",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-103-3-es",
+    "inspection_standard_code": "GB/T 14684-2022-es",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-103-3-es",
+    "inspection_standard_code": "JGJ 52-2006-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-103-4-es",
+    "inspection_standard_code": "GB/T 14685-2022-es",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-103-4-es",
+    "inspection_standard_code": "JGJ 52-2006-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-103-5-es",
+    "inspection_standard_code": "JGJ 52-2006-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-1-es",
+    "inspection_standard_code": "GB/T 15762-2020-es",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-2-es",
+    "inspection_standard_code": "JC/T 746-2023-es",
+    "role": "JUDGMENT",
+    "remark": "2026-11-30 revinculación por decisión humana (lote R39): teja de hormigón norma correcta JC/T 746-2023 (lote R51 2026-12-01 actualizada de 2007 a 2023, tratamiento de anulación por decisión humana=actualización); la vinculación original a GB/T 21144-2023 era un emparejamiento erróneo con ladrillo macizo de hormigón (la fila 21144 se conserva, el ladrillo macizo es válido por sí mismo)",
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-12-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-3-es",
+    "inspection_standard_code": "GB/T 2542-2012-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-4-es",
+    "inspection_standard_code": "GB/T 2542-2012-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-4-es",
+    "inspection_standard_code": "GB/T 4111-2013-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-4-es",
+    "inspection_standard_code": "GB/T 5101-2017-es",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-5-es",
+    "inspection_standard_code": "GB/T 10294-2008-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-5-es",
+    "inspection_standard_code": "GB/T 11968-2020-es",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-5-es",
+    "inspection_standard_code": "GB/T 11969-2020-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-1-es",
+    "inspection_standard_code": "GB/T 50081-2019-es",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-1-es",
+    "inspection_standard_code": "GB/T 50081-2019-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-1-es",
+    "inspection_standard_code": "JTG 3420-2020-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-1-es",
+    "inspection_standard_code": "SL/T 352-2020-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-2-es",
+    "inspection_standard_code": "GB/T 50081-2019-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-2-es",
+    "inspection_standard_code": "GB/T 50082-2024-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-2-es",
+    "inspection_standard_code": "GB/T 50082-2009-es",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-3-es",
+    "inspection_standard_code": "JGJ 63-2006-es",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-3-es",
+    "inspection_standard_code": "GB/T 50081-2019-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-105-3-es",
+    "inspection_standard_code": "JGJ 52-2006-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-106-1-es",
+    "inspection_standard_code": "GB 8076-2008-es",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-106-2-es",
+    "inspection_standard_code": "GB/T 23439-2017-es",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-11-30T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-1-es",
+    "inspection_standard_code": "GB/T 176-2025-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-1-es",
+    "inspection_standard_code": "GB/T 18046-2017-es",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-1-es",
+    "inspection_standard_code": "GB/T 208-2014-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-1-es",
+    "inspection_standard_code": "GB/T 8074-2008-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-1-es",
+    "inspection_standard_code": "JTG 3432-2024-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-2-es",
+    "inspection_standard_code": "GB/T 1345-2026-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-2-es",
+    "inspection_standard_code": "GB/T 1346-2024-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-2-es",
+    "inspection_standard_code": "GB/T 1596-2017-es",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-2-es",
+    "inspection_standard_code": "GB/T 176-2025-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-107-2-es",
+    "inspection_standard_code": "GB/T 208-2014-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-108-1-es",
+    "inspection_standard_code": "GB/T 25181-2019-es",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-108-1-es",
+    "inspection_standard_code": "JGJ/T 70-2009-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-108-2-es",
+    "inspection_standard_code": "GB/T 50081-2019-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-108-2-es",
+    "inspection_standard_code": "JGJ/T 70-2009-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-108-2-es",
+    "inspection_standard_code": "SL/T 352-2020-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-108-2-es",
+    "inspection_standard_code": "GB/T 25181-2019-es",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-109-1-es",
+    "inspection_standard_code": "GB/T 50123-2019-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-109-1-es",
+    "inspection_standard_code": "JTG 3430-2020-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-109-1-es",
+    "inspection_standard_code": "JTG 3441-2024-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-109-1-es",
+    "inspection_standard_code": "JTG 3430-2020-es",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-109-2-es",
+    "inspection_standard_code": "GB/T 50123-2019-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-109-2-es",
+    "inspection_standard_code": "JTG 3430-2020-es",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-109-3-es",
+    "inspection_standard_code": "GB/T 50123-2019-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-109-3-es",
+    "inspection_standard_code": "JTG 3430-2020-es",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-1-es",
+    "inspection_standard_code": "GB 18242-2008-es",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-11-30T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-1-es",
+    "inspection_standard_code": "GB/T 328.10-2007-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-1-es",
+    "inspection_standard_code": "GB/T 328.11-2007-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-1-es",
+    "inspection_standard_code": "GB/T 328.14-2007-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-1-es",
+    "inspection_standard_code": "GB/T 328.18-2007-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-1-es",
+    "inspection_standard_code": "GB/T 328.20-2007-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-1-es",
+    "inspection_standard_code": "GB/T 328.26-2007-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-1-es",
+    "inspection_standard_code": "GB/T 328.4-2007-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-1-es",
+    "inspection_standard_code": "GB/T 328.8-2007-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-2-es",
+    "inspection_standard_code": "GB/T 18173.2-2014-es",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-2-es",
+    "inspection_standard_code": "GB/T 39693.4-2025-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-2-es",
+    "inspection_standard_code": "GB/T 528-2009-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-3-es",
+    "inspection_standard_code": "GB/T 18173.3-2014-es",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-3-es",
+    "inspection_standard_code": "GB/T 328.20-2007-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-4-es",
+    "inspection_standard_code": "GB/T 16777-2008-es",
+    "role": "TESTING",
+    "remark": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-103-5-es",
+    "inspection_standard_code": "GB/T 17431.1-2010-es",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-104-3-es",
+    "inspection_standard_code": "GB/T 21149-2019-es",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  },
+  {
+    "report_name_code": "RN-110-4-es",
+    "inspection_standard_code": "GB/T 18173.2-2014-es",
+    "role": "JUDGMENT",
+    "remark": null,
+    "created_at": "2026-11-29T00:00:00Z",
+    "updated_at": "2026-11-29T00:00:00Z"
+  }
+]

@@ -1,0 +1,647 @@
+[
+  {
+    "code": "sri-rebar-mech-tw",
+    "name": "鋼筋原材樣品擴展屬性",
+    "description": "RN-102-1 鋼筋力學性能樣品擴充屬性（2026-11-10 ext_fields→interface 遷移）：質保單編號。",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "qualityCertNo",
+          "label": "質保單編號",
+          "type": "input"
+        }
+      ]
+    },
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-10T00:00:00Z"
+  },
+  {
+    "code": "sri-mech-joint-tw",
+    "name": "鋼筋機械連接接頭樣品擴充屬性",
+    "description": "RN-102-2 樣品擴充屬性（2026-11-10 ext_fields→interface 遷移）：接頭類型 + 對應部位混凝土澆置時間。",
+    "version": 2,
+    "config": {
+      "fields": [
+        {
+          "field": "jointType",
+          "label": "接頭類型",
+          "type": "select",
+          "options": [
+            "套筒擠壓接頭",
+            "錐螺紋接頭",
+            "剝肋滾軋直螺紋接頭",
+            "直接滾軋直螺紋接頭",
+            "墩粗直螺紋接頭"
+          ]
+        },
+        {
+          "field": "concreteCastingDate",
+          "label": "對應部位混凝土澆築時間",
+          "type": "input"
+        }
+      ]
+    },
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-14T16:20:47.744Z"
+  },
+  {
+    "code": "sri-welding-tw",
+    "name": "鋼筋焊接接頭樣品擴展屬性",
+    "description": "RN-102-3 樣品擴充屬性（2026-11-10 ext_fields→interface 遷移）：焊工姓名/焊工證號 + 澆築時間。",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "welderName",
+          "label": "焊工姓名",
+          "type": "input"
+        },
+        {
+          "field": "welderCertNo",
+          "label": "焊工證號",
+          "type": "input"
+        },
+        {
+          "field": "concreteCastingDate",
+          "label": "對應部位混凝土澆築時間",
+          "type": "input"
+        }
+      ]
+    },
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-10T00:00:00Z"
+  },
+  {
+    "code": "sri-concrete-strength-tw",
+    "name": "混凝土抗壓強度樣品擴充屬性",
+    "description": "RN-105-1 樣品擴充屬性（2026-11-10 人裁：samples curing_condition/age 列刪除，按報告名稱移入 ext）：養護條件 + 齡期。",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "curingCondition",
+          "label": "養護條件",
+          "type": "select",
+          "options": [
+            "自然養護",
+            "標準養護",
+            "蒸壓養護"
+          ],
+          "defaultValue": "自然養護"
+        },
+        {
+          "field": "age",
+          "label": "齡期",
+          "type": "input"
+        }
+      ]
+    },
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-10T00:00:00Z"
+  },
+  {
+    "code": "sri-concrete-impermeability-tw",
+    "name": "混凝土抗滲樣品擴展屬性",
+    "description": "RN-105-2 樣品擴充屬性（2026-11-10 人裁：samples curing_condition/age 列刪除，按報告名稱移入 ext）：養護條件 + 齡期。",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "curingCondition",
+          "label": "養護條件",
+          "type": "select",
+          "options": [
+            "自然養護",
+            "標準養護",
+            "蒸壓養護"
+          ],
+          "defaultValue": "自然養護"
+        },
+        {
+          "field": "age",
+          "label": "齡期",
+          "type": "input"
+        }
+      ]
+    },
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-10T00:00:00Z"
+  },
+  {
+    "code": "sri-rebar-mech-en",
+    "name": "Steel reinforcement raw material sample extended attributes",
+    "description": "RN-102-1 steel reinforcement mechanical properties sample extended attribute (2026-11-10 ext_fields→interface migration): quality certificate number.",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "qualityCertNo",
+          "label": "Quality guarantee certificate number",
+          "type": "input"
+        }
+      ]
+    },
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-10T00:00:00Z"
+  },
+  {
+    "code": "sri-mech-joint-en",
+    "name": "Extended attributes of mechanically spliced rebar joint samples",
+    "description": "RN-102-2 Sample extended attributes (2026-11-10 ext_fields→interface migration): joint type + concrete pouring time of corresponding part.",
+    "version": 2,
+    "config": {
+      "fields": [
+        {
+          "field": "jointType",
+          "label": "Joint type",
+          "type": "select",
+          "options": [
+            "Sleeve extrusion joint",
+            "Taper threaded joint",
+            "Rib-stripping and rolling straight-thread joint",
+            "Direct rolling straight-thread joint",
+            "Upset forged straight thread joint"
+          ]
+        },
+        {
+          "field": "concreteCastingDate",
+          "label": "Concrete pouring time for corresponding location",
+          "type": "input"
+        }
+      ]
+    },
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-14T16:20:47.744Z"
+  },
+  {
+    "code": "sri-welding-en",
+    "name": "Steel reinforcement welded joint sample extended attributes",
+    "description": "RN-102-3 sample extended attributes (2026-11-10 ext_fields→interface migration): welder name/welder certificate number + pouring time.",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "welderName",
+          "label": "Welder name",
+          "type": "input"
+        },
+        {
+          "field": "welderCertNo",
+          "label": "Welder certificate number",
+          "type": "input"
+        },
+        {
+          "field": "concreteCastingDate",
+          "label": "Concrete pouring time for corresponding location",
+          "type": "input"
+        }
+      ]
+    },
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-10T00:00:00Z"
+  },
+  {
+    "code": "sri-concrete-strength-en",
+    "name": "Extended attributes of concrete compressive strength samples",
+    "description": "RN-105-1 sample extended attributes (2026-11-10 human ruling: samples curing_condition/age columns deleted, moved into ext per report name): curing condition + age.",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "curingCondition",
+          "label": "Curing conditions",
+          "type": "select",
+          "options": [
+            "Natural curing",
+            "Standard curing",
+            "Autoclave curing"
+          ],
+          "defaultValue": "Natural curing"
+        },
+        {
+          "field": "age",
+          "label": "Age",
+          "type": "input"
+        }
+      ]
+    },
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-10T00:00:00Z"
+  },
+  {
+    "code": "sri-concrete-impermeability-en",
+    "name": "Extended attributes of concrete impermeability samples",
+    "description": "RN-105-2 sample extended attributes (2026-11-10 human ruling: samples curing_condition/age columns deleted, moved into ext per report name): curing condition + age.",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "curingCondition",
+          "label": "Curing conditions",
+          "type": "select",
+          "options": [
+            "Natural curing",
+            "Standard curing",
+            "Autoclave curing"
+          ],
+          "defaultValue": "Natural curing"
+        },
+        {
+          "field": "age",
+          "label": "Age",
+          "type": "input"
+        }
+      ]
+    },
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-10T00:00:00Z"
+  },
+  {
+    "code": "sri-rebar-mech-ja",
+    "name": "鉄筋原材試料拡張属性",
+    "description": "RN-102-1 鉄筋力学性能サンプル拡張属性（2026-11-10 ext_fields→interface 移行）：品質保証書番号。",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "qualityCertNo",
+          "label": "品質保証書番号",
+          "type": "input"
+        }
+      ]
+    },
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-10T00:00:00Z"
+  },
+  {
+    "code": "sri-mech-joint-ja",
+    "name": "鉄筋機械式継手供試体拡張属性",
+    "description": "RN-102-2 試料拡張属性（2026-11-10 ext_fields→interface 移行）：継手タイプ + 対応部位コンクリート打設時間。",
+    "version": 2,
+    "config": {
+      "fields": [
+        {
+          "field": "jointType",
+          "label": "継手タイプ",
+          "type": "select",
+          "options": [
+            "スリーブ圧着継手",
+            "テーパねじ継手",
+            "リブ剥ぎ圧延直ねじ継手",
+            "直接圧延直ねじ継手",
+            "アプセット直ねじ継手"
+          ]
+        },
+        {
+          "field": "concreteCastingDate",
+          "label": "対応部位コンクリート打設時間",
+          "type": "input"
+        }
+      ]
+    },
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-14T16:20:47.744Z"
+  },
+  {
+    "code": "sri-welding-ja",
+    "name": "鉄筋溶接継手供試体拡張属性",
+    "description": "RN-102-3 サンプル拡張属性（2026-11-10 ext_fields→interface 移行）：溶接工氏名/溶接工証番号 + 打設時刻。",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "welderName",
+          "label": "溶接工氏名",
+          "type": "input"
+        },
+        {
+          "field": "welderCertNo",
+          "label": "溶接工資格番号",
+          "type": "input"
+        },
+        {
+          "field": "concreteCastingDate",
+          "label": "対応部位コンクリート打設時間",
+          "type": "input"
+        }
+      ]
+    },
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-10T00:00:00Z"
+  },
+  {
+    "code": "sri-concrete-strength-ja",
+    "name": "コンクリート圧縮強度供試体拡張属性",
+    "description": "RN-105-1 試料拡張属性（2026-11-10 人手裁定：samples curing_condition/age 列を削除、報告名称により ext へ移入）：養生条件＋材齢。",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "curingCondition",
+          "label": "養生条件",
+          "type": "select",
+          "options": [
+            "自然養生",
+            "標準養生",
+            "蒸気養生"
+          ],
+          "defaultValue": "自然養生"
+        },
+        {
+          "field": "age",
+          "label": "材齢",
+          "type": "input"
+        }
+      ]
+    },
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-10T00:00:00Z"
+  },
+  {
+    "code": "sri-concrete-impermeability-ja",
+    "name": "コンクリート透水供試体拡張属性",
+    "description": "RN-105-2 試料拡張属性（2026-11-10 人手裁定：samples curing_condition/age 列を削除、報告名称により ext へ移入）：養生条件＋材齢。",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "curingCondition",
+          "label": "養生条件",
+          "type": "select",
+          "options": [
+            "自然養生",
+            "標準養生",
+            "蒸気養生"
+          ],
+          "defaultValue": "自然養生"
+        },
+        {
+          "field": "age",
+          "label": "材齢",
+          "type": "input"
+        }
+      ]
+    },
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-10T00:00:00Z"
+  },
+  {
+    "code": "sri-rebar-mech-de",
+    "name": "Erweiterte Probenattribute für Bewehrungsstahl-Rohmaterial",
+    "description": "RN-102-1 Erweiterte Attribute der Probe für mechanische Eigenschaften von Bewehrungsstahl (2026-11-10 ext_fields→interface-Migration): Nummer des Qualitätszertifikats.",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "qualityCertNo",
+          "label": "Nummer des Qualitätszertifikats",
+          "type": "input"
+        }
+      ]
+    },
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-10T00:00:00Z"
+  },
+  {
+    "code": "sri-mech-joint-de",
+    "name": "Erweiterte Attribute der Probe für mechanische Verbindungen von Bewehrungsstahl",
+    "description": "RN-102-2 Proben-Erweiterungsattribute (2026-11-10 ext_fields→interface-Migration): Verbindungstyp + Betonierzeit des entsprechenden Bauteilbetons.",
+    "version": 2,
+    "config": {
+      "fields": [
+        {
+          "field": "jointType",
+          "label": "Stoßtyp",
+          "type": "select",
+          "options": [
+            "Muffenpressverbindung",
+            "Konusgewinde-Verbindungsstück",
+            "Gerippter gerollter Parallelgewindeanschluss",
+            "Direkt gerollter Parallelgewindeanschluss",
+            "Stauch-Geradgewinde-Verbindung"
+          ]
+        },
+        {
+          "field": "concreteCastingDate",
+          "label": "Betonierzeitpunkt des Betons am entsprechenden Bauteil",
+          "type": "input"
+        }
+      ]
+    },
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-14T16:20:47.744Z"
+  },
+  {
+    "code": "sri-welding-de",
+    "name": "Erweiterte Attribute der Proben von Bewehrungsstahl-Schweißverbindungen",
+    "description": "RN-102-3 Probe-Erweiterungsattribute (2026-11-10 ext_fields→interface Migration): Schweißername/Schweißerausweisnummer + Betonierzeit.",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "welderName",
+          "label": "Name des Schweißers",
+          "type": "input"
+        },
+        {
+          "field": "welderCertNo",
+          "label": "Schweißerausweisnummer",
+          "type": "input"
+        },
+        {
+          "field": "concreteCastingDate",
+          "label": "Betonierzeitpunkt des Betons am entsprechenden Bauteil",
+          "type": "input"
+        }
+      ]
+    },
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-10T00:00:00Z"
+  },
+  {
+    "code": "sri-concrete-strength-de",
+    "name": "Erweiterte Probenattribute für Betondruckfestigkeit",
+    "description": "RN-105-1 Proben-Erweiterungsattribute (2026-11-10 manuelle Entscheidung: samples-Spalten curing_condition/age gelöscht, gemäß Berichtsname nach ext verschoben): Aushärtebedingung + Alter.",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "curingCondition",
+          "label": "Nachbehandlungsbedingungen",
+          "type": "select",
+          "options": [
+            "natürliche Nachbehandlung",
+            "Norm-Nachbehandlung",
+            "Dampfhärtung"
+          ],
+          "defaultValue": "natürliche Nachbehandlung"
+        },
+        {
+          "field": "age",
+          "label": "Alter",
+          "type": "input"
+        }
+      ]
+    },
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-10T00:00:00Z"
+  },
+  {
+    "code": "sri-concrete-impermeability-de",
+    "name": "Erweiterte Attribute der Betonprobe für Wasserundurchlässigkeit",
+    "description": "RN-105-2 Proben-Erweiterungsattribute (2026-11-10 manuelle Entscheidung: samples-Spalten curing_condition/age gelöscht, gemäß Berichtsname nach ext verschoben): Aushärtebedingung + Alter.",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "curingCondition",
+          "label": "Nachbehandlungsbedingungen",
+          "type": "select",
+          "options": [
+            "natürliche Nachbehandlung",
+            "Norm-Nachbehandlung",
+            "Dampfhärtung"
+          ],
+          "defaultValue": "natürliche Nachbehandlung"
+        },
+        {
+          "field": "age",
+          "label": "Alter",
+          "type": "input"
+        }
+      ]
+    },
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-10T00:00:00Z"
+  },
+  {
+    "code": "sri-rebar-mech-es",
+    "name": "Propiedades extendidas de muestras de acero de refuerzo en bruto",
+    "description": "RN-102-1 atributos extendidos de muestra de propiedades mecánicas de acero de refuerzo (migración ext_fields→interface 2026-11-10): número de certificado de garantía de calidad.",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "qualityCertNo",
+          "label": "Número de póliza de garantía",
+          "type": "input"
+        }
+      ]
+    },
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-10T00:00:00Z"
+  },
+  {
+    "code": "sri-mech-joint-es",
+    "name": "Atributos extendidos de muestras de uniones mecánicas de acero de refuerzo",
+    "description": "Atributos extendidos de muestra RN-102-2 (migración ext_fields→interface 2026-11-10): tipo de junta + tiempo de vertido de hormigón de la parte correspondiente.",
+    "version": 2,
+    "config": {
+      "fields": [
+        {
+          "field": "jointType",
+          "label": "Tipo de unión",
+          "type": "select",
+          "options": [
+            "Junta por extrusión de manguito",
+            "Junta de rosca cónica",
+            "Junta de rosca recta por laminado con eliminación de nervaduras",
+            "Junta de rosca recta por laminado directo",
+            "Junta roscada recta recalcada"
+          ]
+        },
+        {
+          "field": "concreteCastingDate",
+          "label": "Fecha de hormigonado del hormigón de la parte correspondiente",
+          "type": "input"
+        }
+      ]
+    },
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-14T16:20:47.744Z"
+  },
+  {
+    "code": "sri-welding-es",
+    "name": "Propiedades extendidas de muestra de empalme soldado de acero de refuerzo",
+    "description": "Atributos extendidos de muestra RN-102-3 (migración ext_fields→interface 2026-11-10): nombre del soldador/número de certificado del soldador + hora de vertido.",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "welderName",
+          "label": "Nombre del soldador",
+          "type": "input"
+        },
+        {
+          "field": "welderCertNo",
+          "label": "Número de certificado del soldador",
+          "type": "input"
+        },
+        {
+          "field": "concreteCastingDate",
+          "label": "Fecha de hormigonado del hormigón de la parte correspondiente",
+          "type": "input"
+        }
+      ]
+    },
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-10T00:00:00Z"
+  },
+  {
+    "code": "sri-concrete-strength-es",
+    "name": "Atributos extendidos de las muestras de resistencia a compresión del hormigón",
+    "description": "RN-105-1 Atributos extendidos de muestra (decisión humana 2026-11-10: columnas samples curing_condition/age eliminadas, movidas a ext según el nombre del informe): condición de curado + edad.",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "curingCondition",
+          "label": "Condiciones de curado",
+          "type": "select",
+          "options": [
+            "Curado natural",
+            "Curado estándar",
+            "Curado en autoclave"
+          ],
+          "defaultValue": "Curado natural"
+        },
+        {
+          "field": "age",
+          "label": "Edad",
+          "type": "input"
+        }
+      ]
+    },
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-10T00:00:00Z"
+  },
+  {
+    "code": "sri-concrete-impermeability-es",
+    "name": "Atributos extendidos de la muestra de impermeabilidad del hormigón",
+    "description": "RN-105-2 Atributos extendidos de muestra (decisión humana 2026-11-10: columnas samples curing_condition/age eliminadas, movidas a ext según el nombre del informe): condición de curado + edad.",
+    "version": 1,
+    "config": {
+      "fields": [
+        {
+          "field": "curingCondition",
+          "label": "Condiciones de curado",
+          "type": "select",
+          "options": [
+            "Curado natural",
+            "Curado estándar",
+            "Curado en autoclave"
+          ],
+          "defaultValue": "Curado natural"
+        },
+        {
+          "field": "age",
+          "label": "Edad",
+          "type": "input"
+        }
+      ]
+    },
+    "created_at": "2026-11-10T00:00:00Z",
+    "updated_at": "2026-11-10T00:00:00Z"
+  }
+]

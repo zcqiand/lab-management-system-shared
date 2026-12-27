@@ -1,0 +1,452 @@
+[
+  {
+    "code": "SP01-tw",
+    "official_no": "一",
+    "name": "建築材料及構配件",
+    "is_official": true,
+    "enabled": true,
+    "sort_order": 1,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "code": "SP02-tw",
+    "official_no": "二",
+    "name": "主體結構及裝飾裝修",
+    "is_official": true,
+    "enabled": true,
+    "sort_order": 2,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "code": "SP03-tw",
+    "official_no": "三",
+    "name": "鋼結構",
+    "is_official": true,
+    "enabled": true,
+    "sort_order": 3,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "code": "SP04-tw",
+    "official_no": "四",
+    "name": "地基基礎",
+    "is_official": true,
+    "enabled": true,
+    "sort_order": 4,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "code": "SP05-tw",
+    "official_no": "五",
+    "name": "建築節能",
+    "is_official": true,
+    "enabled": true,
+    "sort_order": 5,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "code": "SP06-tw",
+    "official_no": "六",
+    "name": "建築帷幕牆",
+    "is_official": true,
+    "enabled": true,
+    "sort_order": 6,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "code": "SP07-tw",
+    "official_no": "七",
+    "name": "市政工程材料",
+    "is_official": true,
+    "enabled": true,
+    "sort_order": 7,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "code": "SP08-tw",
+    "official_no": "八",
+    "name": "道路工程",
+    "is_official": true,
+    "enabled": true,
+    "sort_order": 8,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "code": "SP09-tw",
+    "official_no": "九",
+    "name": "橋梁及地下工程",
+    "is_official": true,
+    "enabled": true,
+    "sort_order": 9,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "code": "SP01-en",
+    "official_no": "One",
+    "name": "Building materials and components",
+    "is_official": true,
+    "enabled": true,
+    "sort_order": 1,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "code": "SP02-en",
+    "official_no": "Two",
+    "name": "Main structure and decoration",
+    "is_official": true,
+    "enabled": true,
+    "sort_order": 2,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "code": "SP03-en",
+    "official_no": "Three",
+    "name": "Steel structure",
+    "is_official": true,
+    "enabled": true,
+    "sort_order": 3,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "code": "SP04-en",
+    "official_no": "Four",
+    "name": "Foundation",
+    "is_official": true,
+    "enabled": true,
+    "sort_order": 4,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "code": "SP05-en",
+    "official_no": "Five",
+    "name": "Building energy efficiency",
+    "is_official": true,
+    "enabled": true,
+    "sort_order": 5,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "code": "SP06-en",
+    "official_no": "Six",
+    "name": "Building curtain wall",
+    "is_official": true,
+    "enabled": true,
+    "sort_order": 6,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "code": "SP07-en",
+    "official_no": "Seven",
+    "name": "Municipal engineering materials",
+    "is_official": true,
+    "enabled": true,
+    "sort_order": 7,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "code": "SP08-en",
+    "official_no": "Eight",
+    "name": "Road engineering",
+    "is_official": true,
+    "enabled": true,
+    "sort_order": 8,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "code": "SP09-en",
+    "official_no": "Nine",
+    "name": "Bridges and underground works",
+    "is_official": true,
+    "enabled": true,
+    "sort_order": 9,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "code": "SP01-ja",
+    "official_no": "一",
+    "name": "建築材料及び構配件",
+    "is_official": true,
+    "enabled": true,
+    "sort_order": 1,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "code": "SP02-ja",
+    "official_no": "二",
+    "name": "主体構造及び装飾仕上げ",
+    "is_official": true,
+    "enabled": true,
+    "sort_order": 2,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "code": "SP03-ja",
+    "official_no": "三",
+    "name": "鋼構造",
+    "is_official": true,
+    "enabled": true,
+    "sort_order": 3,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "code": "SP04-ja",
+    "official_no": "四",
+    "name": "地盤基礎",
+    "is_official": true,
+    "enabled": true,
+    "sort_order": 4,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "code": "SP05-ja",
+    "official_no": "五",
+    "name": "建築省エネルギー",
+    "is_official": true,
+    "enabled": true,
+    "sort_order": 5,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "code": "SP06-ja",
+    "official_no": "六",
+    "name": "建築カーテンウォール",
+    "is_official": true,
+    "enabled": true,
+    "sort_order": 6,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "code": "SP07-ja",
+    "official_no": "七",
+    "name": "市政工程材料",
+    "is_official": true,
+    "enabled": true,
+    "sort_order": 7,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "code": "SP08-ja",
+    "official_no": "八",
+    "name": "道路工事",
+    "is_official": true,
+    "enabled": true,
+    "sort_order": 8,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "code": "SP09-ja",
+    "official_no": "九",
+    "name": "橋梁及び地下工事",
+    "is_official": true,
+    "enabled": true,
+    "sort_order": 9,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "code": "SP01-de",
+    "official_no": "eins",
+    "name": "Baumaterialien und Bauteile",
+    "is_official": true,
+    "enabled": true,
+    "sort_order": 1,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "code": "SP02-de",
+    "official_no": "zwei",
+    "name": "Tragwerk und Ausbau",
+    "is_official": true,
+    "enabled": true,
+    "sort_order": 2,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "code": "SP03-de",
+    "official_no": "drei",
+    "name": "Stahlkonstruktion",
+    "is_official": true,
+    "enabled": true,
+    "sort_order": 3,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "code": "SP04-de",
+    "official_no": "vier",
+    "name": "Baugrund und Gründung",
+    "is_official": true,
+    "enabled": true,
+    "sort_order": 4,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "code": "SP05-de",
+    "official_no": "fünf",
+    "name": "Gebäudeenergieeffizienz",
+    "is_official": true,
+    "enabled": true,
+    "sort_order": 5,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "code": "SP06-de",
+    "official_no": "sechs",
+    "name": "Gebäudefassade",
+    "is_official": true,
+    "enabled": true,
+    "sort_order": 6,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "code": "SP07-de",
+    "official_no": "sieben",
+    "name": "Materialien für den Tief- und Straßenbau",
+    "is_official": true,
+    "enabled": true,
+    "sort_order": 7,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "code": "SP08-de",
+    "official_no": "acht",
+    "name": "Straßenbau",
+    "is_official": true,
+    "enabled": true,
+    "sort_order": 8,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "code": "SP09-de",
+    "official_no": "Neun",
+    "name": "Brücken- und Tiefbau",
+    "is_official": true,
+    "enabled": true,
+    "sort_order": 9,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "code": "SP01-es",
+    "official_no": "Uno",
+    "name": "Materiales de construcción y componentes",
+    "is_official": true,
+    "enabled": true,
+    "sort_order": 1,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "code": "SP02-es",
+    "official_no": "Dos",
+    "name": "Estructura principal y acabados decorativos",
+    "is_official": true,
+    "enabled": true,
+    "sort_order": 2,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "code": "SP03-es",
+    "official_no": "Tres",
+    "name": "Estructura de acero",
+    "is_official": true,
+    "enabled": true,
+    "sort_order": 3,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "code": "SP04-es",
+    "official_no": "Cuatro",
+    "name": "Cimentación y bases",
+    "is_official": true,
+    "enabled": true,
+    "sort_order": 4,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "code": "SP05-es",
+    "official_no": "Cinco",
+    "name": "Eficiencia energética en edificios",
+    "is_official": true,
+    "enabled": true,
+    "sort_order": 5,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "code": "SP06-es",
+    "official_no": "Seis",
+    "name": "Fachadas de edificios",
+    "is_official": true,
+    "enabled": true,
+    "sort_order": 6,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "code": "SP07-es",
+    "official_no": "Siete",
+    "name": "Materiales para obras municipales",
+    "is_official": true,
+    "enabled": true,
+    "sort_order": 7,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "code": "SP08-es",
+    "official_no": "Ocho",
+    "name": "Ingeniería de carreteras",
+    "is_official": true,
+    "enabled": true,
+    "sort_order": 8,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  },
+  {
+    "code": "SP09-es",
+    "official_no": "Nueve",
+    "name": "Puentes y obras subterráneas",
+    "is_official": true,
+    "enabled": true,
+    "sort_order": 9,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  }
+]
