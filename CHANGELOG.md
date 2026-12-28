@@ -4,6 +4,7 @@
 
 ## [Unreleased]
 
+- feat(seeds-i18n): **en trim 连带回放——技术要求 label 大小写对齐（2026-12-28 人批收尾批 Task 1 连带）**——cache-en.json 30 目标键 trim（菜单标题瘦身为 ≤28 紧凑名词，正典表与全过程见 saas-identity-platform-shared CHANGELOG 同批条）后 `build-lab-seeds.mjs` 确定性重生成，本仓唯一连带 = `seeds-i18n/inspection_param_interfaces.json` 46 行 label「Technical requirements」→「Technical Requirements」（参考数据 label 与检测能力菜单标题共用 zh 键「技术要求」，trim 大小写方向一致；diff 对账 uniq 计数实证无其他键混入）。base `seeds/` 一行不动。
 - feat(seeds): **i18n 种子分文件 B 案（2026-12-28 人裁）**——语言副本行退役混排进
   `seeds/`（混排会冲全家族种子数量护栏：nextjs 种子护栏 12 件 + rules 孪生 helper +
   CT 断言面），改住独立 `seeds-i18n/`：26 表全量 5 语副本行 32,270 行 + `_meta.json`
