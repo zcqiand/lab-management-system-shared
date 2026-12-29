@@ -1,24 +1,30 @@
 {
   "schema": 1,
   "project": "lab-management-system-shared",
-  "updated_at": "2026-12-14",
-  "current_task": "REQ-2026-044 批③ RN 项收官（react-native 直连 rules 全链落地 b4efe36）",
+  "updated_at": "2026-12-28",
+  "current_task": "i18n 种子分文件 B 案收官（16d9ee3）：seeds-i18n/ 26 表副本行 + seed-db 按库名分流加灌，L0-L5 exit 0",
   "done": [
-    "REQ-2026-044 §6 执行记录落档（9d0e416）：批② 12 栈 L0-L5 exit 0 + CT 404 断言面收窄（135f46a）；批③ 前端 rules 直连 + rules CORS 收口（c98aa1a）",
-    "批③ CI 收官：lab CT CI 历史首次绿 run 49190305725（45 连红终结）；lab e2e CI 绿 run 49198416204（132 用例全绿）",
-    "e2e 根修链两件落 e2e 仓：gen:shared 步（4537805）+ react/vue env 补 VITE_SAAS_CLIENT_ID（0467b22）",
-    "部署波收官注记+CHANGELOG 补条(0a3328c/73a6a51)",
-    "§6 追加批③ RN 项执行记录（83af118）：orval 双源+mutator 分流+RN_LAB_RULES_API_URL fail-fast，挂账批③ 清账",
-    "nextjs 81 行树镜像 descope 已批落盘（suite cc82217 随批，非此行原记的待人批态）"
+    "2026-12-28 人裁 B 案落地：语言副本行退役混排进 seeds/（混排会冲 nextjs 种子护栏 12 件 + rules 孪生 helper + CT 断言面），改住独立 seeds-i18n/（26 表 32,270 行 5 语副本：catalog code/FK 追加语言后缀 + 文本平移 + 业务 FK 链重映射 + tenant_id acme→acme-<sfx>）+ _meta.json；seeds/ 保持 base 口径",
+    "seed-db.mjs：shouldIncludeI18n（库段 *_test→false/dev·prod→true，无库名段 fail-fast）+ mergeI18nTables（按表追加/不污染入参/未知表名炸）；CLI 按库名分流（upsert 冲突锚同 base 逐表 PK 不变）；TDD 4 例契约红先",
+    "生成器 _work/2026-12-27-i18n-data/build-lab-seeds.mjs 改产 seeds-i18n（validate-lab-seeds.mjs ALL OK，按副本行布局重写）；门 L0-L5 exit 0；CHANGELOG B 案条目落账",
+    "CT §3 staleness 销账：10 消费仓 gen-shared marker 刷至 16d9ee3（生成物零 diff，6 仓已 commit 带记账，react/vue 脏仓仅 marker 单件 commit）"
   ],
   "next": [
-    "L5 撤除 aee1f08 待人批",
-    "deferred minors 三件另批",
-    "家族挂账：rules 源 staleness 盲区（gen-shared.ts 只记 shared HEAD，rules 成 8 tag 唯一源后变更不标 STALE）跨仓批待人裁"
+    "dev 灌装验证（双键铁律：bash inline DATABASE_URL + export SAAS_TENANT_ID= 非空真值，禁 unset）：DATABASE_URL=...lab_dev node scripts/seed-db.mjs——应见「i18n 加灌」log；灌后 SSO alice-en/dev123456（saas 租户 acme-en）打 lab-nextjs 定性语言副本数据可达",
+    "seed-drift-check.mjs 对 dev 库跑一次定性：i18n 副本行会不会报 drift（若报，drift-check 须加 seeds-i18n 感知）",
+    "prod 加灌（lab_prod）= 外向操作待人批；push 归用户；rules 仓种子护栏读 seeds/ 不动零回放"
   ],
-  "open_questions": [],
+  "open_questions": [
+    "de/es 各 65/84 条 remark/description 残留 CJK（cache 缺项）：补翻 vs 接受，待人裁",
+    "SSO 登录语言租户（acme-en）时 lab SSO 镜像（-sso 后缀行）只镜像 base 租户——语言租户要不要 SSO 镜像行，待设计裁"
+  ],
   "dont": [
-    "shared 树变更人批正门（ADR-0042）；摘面后 M06/M04 消费栈端点只认 rules"
+    "别把 seeds-i18n 行混回 seeds/：junction 923/std-bind 558/30 模板 URL/CRUD fixtures 等护栏全按 base 钉数，混回即红（本批首跑实证 12+ 件）",
+    "seeds-i18n 只走生成器再生，禁手改",
+    "灌 test 库不会吃到 i18n（shouldIncludeI18n 分流）"
   ],
-  "last_gate_passed_at": "2026-12-14"
+  "last_gate_passed_at": "2026-12-28 (L0-L5 全绿)",
+  "active_branch": "master",
+  "last_session_summary": "i18n 种子 B 案收官落账 16d9ee3；dev 灌装验证与 drift-check 定性挂账",
+  "note_2026_12_28_gate_close": "2026-12-28 收工门 --all exit 2 全 13 仓定性清偿完毕；lab_test 已重灌（双键铁律压 SAAS_TENANT_ID）——react/angular 门随之回绿=残留毒化实付二例"
 }
