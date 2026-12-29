@@ -29,6 +29,8 @@ model TestRecord {
 
   /** 技术要求快照（录入时点的要求文案，报告/列表直读） */
   requirement: string;
+  /** 技术要求快照五语孪生（refdata-i18n ①数据孪生：键=locale（en/zh-TW/ja/de/es），值=译文；可空=未灌译文回落基列） */
+  requirementI18n?: Record<string>;
   /** 实测结果快照 */
   result: string;
   /** 判定结论快照（自动/人工判定产物） */

@@ -90,8 +90,12 @@ model InspectionObject {
   sourceProjectNo: string;
   /** 来源项目名称（标准原文条目名） */
   sourceProjectName: string;
+  /** 来源项目名称五语孪生（refdata-i18n ①数据孪生：键=locale（en/zh-TW/ja/de/es），值=译文；可空=未灌译文回落基列） */
+  sourceProjectNameI18n?: Record<string>;
   /** 项目名称 */
   name: string;
+  /** 项目名称五语孪生（refdata-i18n ①） */
+  nameI18n?: Record<string>;
   /** 是否资质可选项目 */
   isOptionalForQualification: boolean;
   /** 是否官方项目 */
@@ -138,8 +142,12 @@ model InspectionParameter {
   code: string;
   /** 参数名称 */
   name: string;
+  /** 参数名称五语孪生（refdata-i18n ①） */
+  nameI18n?: Record<string>;
   /** 计量单位 */
   unit?: string;
+  /** 计量单位五语孪生（refdata-i18n ①） */
+  unitI18n?: Record<string>;
   /** 来源类型（官方/自建） */
   sourceType: InspectionParameterSourceType;
   /** 排序号 */
@@ -174,6 +182,8 @@ model InspectionStandard {
   code: string;
   /** 标准名称（含编号，如 GB/T 50081-2019） */
   name: string;
+  /** 标准名称五语孪生（refdata-i18n ①） */
+  nameI18n?: Record<string>;
   /** 版本号 */
   version?: string;
   /** 标准状态 */
@@ -234,6 +244,8 @@ model ObjectParameterLink {
   sourcePage?: int32;
   /** 备注 */
   remark?: string;
+  /** 备注五语孪生（refdata-i18n ①） */
+  remarkI18n?: Record<string>;
 }
 
 /** 项目↔标准关联行（role 区分检测/判定依据） */
@@ -246,6 +258,8 @@ model ObjectStandardLink {
   role: InspectionStandardRole;
   /** 备注 */
   remark?: string;
+  /** 备注五语孪生（refdata-i18n ①） */
+  remarkI18n?: Record<string>;
 }
 
 /** 标准↔参数关联行（该标准下定义的参数） */

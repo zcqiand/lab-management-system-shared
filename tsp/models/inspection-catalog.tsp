@@ -15,8 +15,12 @@ model InspectionBrand {
   inspectionObjectCode?: string;
   /** 品牌名称 */
   name: string;
+  /** 名称五语孪生（refdata-i18n ①数据孪生：键=locale（en/zh-TW/ja/de/es），值=译文；可空=未灌译文回落基列） */
+  nameI18n?: Record<string>;
   /** 备注 */
   remark?: string;
+  /** 备注五语孪生（refdata-i18n ①） */
+  remarkI18n?: Record<string>;
   /** 排序号 */
   sortOrder: int32;
   /** 创建时间 */
@@ -33,8 +37,12 @@ model InspectionModel {
   inspectionObjectCode?: string;
   /** 型号名称 */
   name: string;
+  /** 名称五语孪生（refdata-i18n ①数据孪生：键=locale（en/zh-TW/ja/de/es），值=译文；可空=未灌译文回落基列） */
+  nameI18n?: Record<string>;
   /** 备注 */
   remark?: string;
+  /** 备注五语孪生（refdata-i18n ①） */
+  remarkI18n?: Record<string>;
   /** 排序号 */
   sortOrder: int32;
   /** 创建时间 */
@@ -51,8 +59,12 @@ model InspectionSpec {
   inspectionObjectCode?: string;
   /** 规格名称 */
   name: string;
+  /** 名称五语孪生（refdata-i18n ①数据孪生：键=locale（en/zh-TW/ja/de/es），值=译文；可空=未灌译文回落基列） */
+  nameI18n?: Record<string>;
   /** 备注 */
   remark?: string;
+  /** 备注五语孪生（refdata-i18n ①） */
+  remarkI18n?: Record<string>;
   /** 排序号 */
   sortOrder: int32;
   /** 创建时间 */
@@ -69,8 +81,12 @@ model InspectionGrade {
   inspectionObjectCode?: string;
   /** 等级名称 */
   name: string;
+  /** 名称五语孪生（refdata-i18n ①数据孪生：键=locale（en/zh-TW/ja/de/es），值=译文；可空=未灌译文回落基列） */
+  nameI18n?: Record<string>;
   /** 备注 */
   remark?: string;
+  /** 备注五语孪生（refdata-i18n ①） */
+  remarkI18n?: Record<string>;
   /** 排序号 */
   sortOrder: int32;
   /** 创建时间 */

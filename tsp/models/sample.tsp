@@ -15,12 +15,16 @@ model Sample {
   sampleCode: string;
   /** 样品名称 */
   sampleName?: string;
+  /** 样品名称五语孪生（refdata-i18n ①数据孪生：键=locale（en/zh-TW/ja/de/es），值=译文；可空=未灌译文回落基列） */
+  sampleNameI18n?: Record<string>;
 
   // 逻辑 FK → inspection_models/specs/grades/brands（M04），不强制
   /** 型号（逻辑引用 M04 检测字典型号码表，不强制） */
   "model"?: string;
   /** 规格（逻辑引用 M04 规格码表） */
   specification?: string;
+  /** 规格五语孪生（refdata-i18n ①） */
+  specificationI18n?: Record<string>;
   /** 等级（逻辑引用 M04 等级码表） */
   grade?: string;
   /** 品牌（逻辑引用 M04 品牌码表） */
@@ -28,16 +32,26 @@ model Sample {
 
   /** 生产单位 */
   manufacturer?: string;
+  /** 生产单位五语孪生（refdata-i18n ①） */
+  manufacturerI18n?: Record<string>;
   /** 结构部位 */
   structuralPart?: string;
+  /** 结构部位五语孪生（refdata-i18n ①） */
+  structuralPartI18n?: Record<string>;
   /** 代表数量（该样品代表的工程量，如 250 m³） */
   representQuantity?: string;
+  /** 代表数量五语孪生（refdata-i18n ①） */
+  representQuantityI18n?: Record<string>;
   /** 样品数量 */
   sampleQuantity?: string;
+  /** 样品数量五语孪生（refdata-i18n ①） */
+  sampleQuantityI18n?: Record<string>;
   /** 批号 */
   batchNumber?: string;
   /** 供应单位 */
   supplyUnit?: string;
+  /** 供应单位五语孪生（refdata-i18n ①） */
+  supplyUnitI18n?: Record<string>;
   /** 进场日期 */
   arrivalDate?: string;
   /** 取样日期 */

@@ -24,15 +24,23 @@ model Contract {
 
   /** 委托单位 */
   clientUnit: string;
+  /** 委托单位五语孪生（refdata-i18n ①数据孪生：键=locale（en/zh-TW/ja/de/es），值=译文；可空=未灌译文回落基列） */
+  clientUnitI18n?: Record<string>;
 
   /** 工程名称 */
   projectName: string;
+  /** 工程名称五语孪生（refdata-i18n ①） */
+  projectNameI18n?: Record<string>;
 
   /** 工程地点 */
   projectLocation?: string;
+  /** 工程地点五语孪生（refdata-i18n ①） */
+  projectLocationI18n?: Record<string>;
 
   /** 施工单位 */
   constructionUnit: string;
+  /** 施工单位五语孪生（refdata-i18n ①） */
+  constructionUnitI18n?: Record<string>;
 
   // 逻辑 FK → inspection_specialties（M06 已废弃，不强制）
   /** 检测专项 code（逻辑引用 M06 检测专项，不强制） */
@@ -40,22 +48,34 @@ model Contract {
 
   /** 建设单位 */
   buildingUnit?: string;
+  /** 建设单位五语孪生（refdata-i18n ①） */
+  buildingUnitI18n?: Record<string>;
   /** 监理单位 */
   supervisorUnit?: string;
+  /** 监理单位五语孪生（refdata-i18n ①） */
+  supervisorUnitI18n?: Record<string>;
   /** 送样人员 */
   inspectionPerson?: string;
+  /** 送样人员五语孪生（refdata-i18n ①） */
+  inspectionPersonI18n?: Record<string>;
   /** 送样人员电话 */
   inspectionPhone?: string;
 
   /** 见证单位 */
   witnessUnit: string;
+  /** 见证单位五语孪生（refdata-i18n ①） */
+  witnessUnitI18n?: Record<string>;
   /** 见证人 */
   witness: string;
+  /** 见证人五语孪生（refdata-i18n ①） */
+  witnessI18n?: Record<string>;
   /** 见证人电话 */
   witnessPhone?: string;
 
   /** 联系人 */
   contactPerson?: string;
+  /** 联系人五语孪生（refdata-i18n ①） */
+  contactPersonI18n?: Record<string>;
   /** 联系电话 */
   contactPhone?: string;
 

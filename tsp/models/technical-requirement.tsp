@@ -78,6 +78,8 @@ model TechnicalRequirement {
   expression?: string;
   /** 计量单位 */
   unit?: string;
+  /** 计量单位五语孪生（refdata-i18n ①数据孪生：键=locale（en/zh-TW/ja/de/es），值=译文；可空=未灌译文回落基列） */
+  unitI18n?: Record<string>;
   /** 判定比较符 */
   comparison: RequirementComparison;
   /** 判定模式 */
@@ -87,6 +89,8 @@ model TechnicalRequirement {
 
   /** 标准原文条款号（溯源） */
   clause?: string;
+  /** 条款号五语孪生（refdata-i18n ①） */
+  clauseI18n?: Record<string>;
   /** 标准原文出处页码（溯源） */
   sourcePage?: int32;
   /** 来源语料哈希（导入版本比对） */
@@ -106,6 +110,8 @@ model TechnicalRequirement {
   sieve?: string;
   /** 备注 */
   remark?: string;
+  /** 备注五语孪生（refdata-i18n ①） */
+  remarkI18n?: Record<string>;
   /** 排序号 */
   sortOrder: int32;
   /** 创建时间 */

@@ -37,8 +37,12 @@ model CalculationMethod {
   conditions?: string;
   /** 修约规则（展示/判定前的数值修约口径） */
   roundingRule?: string;
+  /** 修约规则五语孪生（refdata-i18n ①数据孪生：键=locale（en/zh-TW/ja/de/es），值=译文；可空=未灌译文回落基列） */
+  roundingRuleI18n?: Record<string>;
   /** 备注 */
   remark?: string;
+  /** 备注五语孪生（refdata-i18n ①） */
+  remarkI18n?: Record<string>;
   /** 排序号 */
   sortOrder: int32;
   /** 创建时间 */

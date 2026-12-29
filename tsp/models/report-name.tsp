@@ -11,14 +11,22 @@ model InspectionReportName {
   code: string;
   /** 报告名称简称 */
   name: string;
+  /** 报告名称简称五语孪生（refdata-i18n ①数据孪生：键=locale（en/zh-TW/ja/de/es），值=译文；可空=未灌译文回落基列） */
+  nameI18n?: Record<string>;
   /** 报告全称 */
   fullName?: string;
+  /** 报告全称五语孪生（refdata-i18n ①） */
+  fullNameI18n?: Record<string>;
   /** 报告模板路径 */
   templatePath?: string;
   /** 汇总表用名称 */
   summaryName?: string;
+  /** 汇总表用名称五语孪生（refdata-i18n ①） */
+  summaryNameI18n?: Record<string>;
   /** 描述 */
   description?: string;
+  /** 描述五语孪生（refdata-i18n ①） */
+  descriptionI18n?: Record<string>;
   /** 排序号 */
   sortOrder: int32;
   /** 创建时间 */
@@ -69,6 +77,8 @@ model ReportNameStandardLink {
   role: InspectionStandardRole;
   /** 备注 */
   remark?: string;
+  /** 备注五语孪生（refdata-i18n ①） */
+  remarkI18n?: Record<string>;
 }
 
 /** 报告名称↔参数关联行 */
@@ -89,8 +99,12 @@ model ReportNameInterface {
   code: string;
   /** 界面名称 */
   name?: string;
+  /** 界面名称五语孪生（refdata-i18n ①） */
+  nameI18n?: Record<string>;
   /** 描述 */
   description?: string;
+  /** 描述五语孪生（refdata-i18n ①） */
+  descriptionI18n?: Record<string>;
   @doc("表单结构版本，结构迭代升级用，服务端管理，缺省 1。")
   version: int32;
   @doc("表单结构定义（Schema）：{ title?, fields[], computed?, params? }。")

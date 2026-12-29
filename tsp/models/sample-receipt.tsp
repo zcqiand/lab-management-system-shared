@@ -38,40 +38,70 @@ model SampleReceipt {
 
   /** 工程名称 */
   projectName?: string;
+  /** 五语孪生（refdata-i18n ①数据孪生：键=locale（en/zh-TW/ja/de/es），值=译文；可空=未灌译文回落基列） */
+  projectNameI18n?: Record<string>;
   /** 委托单位 */
   clientUnit?: string;
+  /** clientUnit五语孪生（refdata-i18n ①） */
+  clientUnitI18n?: Record<string>;
   /** 建设单位 */
   buildingUnit?: string;
+  /** buildingUnit五语孪生（refdata-i18n ①） */
+  buildingUnitI18n?: Record<string>;
   /** 监理单位 */
   supervisorUnit?: string;
+  /** supervisorUnit五语孪生（refdata-i18n ①） */
+  supervisorUnitI18n?: Record<string>;
   /** 施工单位 */
   constructionUnit?: string;
+  /** constructionUnit五语孪生（refdata-i18n ①） */
+  constructionUnitI18n?: Record<string>;
   /** 见证单位 */
   witnessUnit?: string;
+  /** witnessUnit五语孪生（refdata-i18n ①） */
+  witnessUnitI18n?: Record<string>;
   /** 取样地点 */
   samplingLocation?: string;
+  /** samplingLocation五语孪生（refdata-i18n ①） */
+  samplingLocationI18n?: Record<string>;
   /** 见证人 */
   witness?: string;
+  /** witness五语孪生（refdata-i18n ①） */
+  witnessI18n?: Record<string>;
   /** 见证人电话 */
   witnessPhone?: string;
   /** 取样人 */
   inspector?: string;
+  /** inspector五语孪生（refdata-i18n ①） */
+  inspectorI18n?: Record<string>;
   /** 取样人电话 */
   inspectorPhone?: string;
 
   /** 接样人 */
   receivedBy: string;
+  /** receivedBy五语孪生（refdata-i18n ①） */
+  receivedByI18n?: Record<string>;
   /** 样品来源 */
   sampleSource: string;
+  /** sampleSource五语孪生（refdata-i18n ①） */
+  sampleSourceI18n?: Record<string>;
   /** 检测类别（业务分类文案） */
   testCategory: string;
+  /** testCategory五语孪生（refdata-i18n ①） */
+  testCategoryI18n?: Record<string>;
 
   /** 检测环境 */
   testEnvironment?: string;
+  /** testEnvironment五语孪生（refdata-i18n ①） */
+  testEnvironmentI18n?: Record<string>;
   /** 主要设备 */
   mainEquipment?: string;
+  /** mainEquipment五语孪生（refdata-i18n ①） */
+  mainEquipmentI18n?: Record<string>;
   /** 检测人员 */
   testOperator?: string;
+  /** testOperator五语孪生（refdata-i18n ①） */
+  testOperatorI18n?: Record<string>;
   /** 检测开始日期 */
   testStartDate?: string;
   /** 检测结束日期 */
@@ -84,6 +114,8 @@ model SampleReceipt {
   retestMode?: RetestMode;
   /** 备注 */
   remark?: string;
+  /** remark五语孪生（refdata-i18n ①） */
+  remarkI18n?: Record<string>;
 
   // jsonb：标准码数组 / 检测依据 / 参数码数组（FK → InspectionParameter.code）
   /** 判定依据标准 code 数组 */
@@ -100,12 +132,16 @@ model SampleReceipt {
 
   /** 最近一次提交人 */
   lastSubmittedBy?: string;
+  /** lastSubmittedBy五语孪生（refdata-i18n ①） */
+  lastSubmittedByI18n?: Record<string>;
 
   // M03.F02 任务分配
   /** 检测任务负责人 ID */
   assigneeId?: string;
   /** 检测任务负责人姓名 */
   assigneeName?: string;
+  /** assigneeName五语孪生（refdata-i18n ①） */
+  assigneeNameI18n?: Record<string>;
   /** 计划检测日期 */
   plannedTestDate?: string;
 
@@ -116,6 +152,8 @@ model SampleReceipt {
   reportDate?: string;
   /** 报告结论 */
   conclusion?: string;
+  /** conclusion五语孪生（refdata-i18n ①） */
+  conclusionI18n?: Record<string>;
   /** 检测结果（通过/不通过/未评定） */
   result?: ReceiptResult;
   /** 报告签发时间 */
