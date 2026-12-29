@@ -1,0 +1,1 @@
+ALTER TABLE "inspection_specialties" ADD COLUMN "name_i18n" jsonb;

@@ -1,92 +1,155 @@
 [
-  {
-    "code": "SP01",
-    "official_no": "1",
-    "name": "建筑材料及构配件",
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 1,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "SP02",
-    "official_no": "2",
-    "name": "主体结构及装饰装修",
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 2,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "SP03",
-    "official_no": "3",
-    "name": "钢结构",
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 3,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "SP04",
-    "official_no": "4",
-    "name": "地基基础",
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 4,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "SP05",
-    "official_no": "5",
-    "name": "建筑节能",
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 5,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "SP06",
-    "official_no": "6",
-    "name": "建筑幕墙",
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 6,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "SP07",
-    "official_no": "7",
-    "name": "市政工程材料",
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 7,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "SP08",
-    "official_no": "8",
-    "name": "道路工程",
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 8,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "SP09",
-    "official_no": "9",
-    "name": "桥梁及地下工程",
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 9,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
+ {
+  "code": "SP01",
+  "official_no": "1",
+  "name": "建筑材料及构配件",
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 1,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Construction materials and components",
+   "zh-TW": "建築材料及構配件",
+   "ja": "建築材料および構成部材",
+   "de": "Baustoffe und Bauteile",
+   "es": "Materiales de construcción y componentes"
   }
+ },
+ {
+  "code": "SP02",
+  "official_no": "2",
+  "name": "主体结构及装饰装修",
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 2,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Main structure and decoration",
+   "zh-TW": "主體結構及裝飾裝修",
+   "ja": "主体構造および仕上げ",
+   "de": "Tragstruktur und Ausbau",
+   "es": "Estructura principal y acabados"
+  }
+ },
+ {
+  "code": "SP03",
+  "official_no": "3",
+  "name": "钢结构",
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 3,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Steel structure",
+   "zh-TW": "鋼結構",
+   "ja": "鉄骨構造",
+   "de": "Stahlbau",
+   "es": "Estructura de acero"
+  }
+ },
+ {
+  "code": "SP04",
+  "official_no": "4",
+  "name": "地基基础",
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 4,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Subgrade and foundations",
+   "zh-TW": "地基基礎",
+   "ja": "地盤・基礎",
+   "de": "Baugrund und Gründung",
+   "es": "Terreno y cimentación"
+  }
+ },
+ {
+  "code": "SP05",
+  "official_no": "5",
+  "name": "建筑节能",
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 5,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Building energy efficiency",
+   "zh-TW": "建築節能",
+   "ja": "建築省エネルギー",
+   "de": "Gebäudeenergieeffizienz",
+   "es": "Eficiencia energética de edificios"
+  }
+ },
+ {
+  "code": "SP06",
+  "official_no": "6",
+  "name": "建筑幕墙",
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 6,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Building curtain wall",
+   "zh-TW": "建築幕牆",
+   "ja": "カーテンウォール",
+   "de": "Vorhangfassade",
+   "es": "Fachada cortina"
+  }
+ },
+ {
+  "code": "SP07",
+  "official_no": "7",
+  "name": "市政工程材料",
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 7,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Municipal engineering materials",
+   "zh-TW": "市政工程材料",
+   "ja": "市政工学材料",
+   "de": "Materialien für kommunale Ingenieurbauwerke",
+   "es": "Materiales para ingeniería municipal"
+  }
+ },
+ {
+  "code": "SP08",
+  "official_no": "8",
+  "name": "道路工程",
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 8,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Road engineering",
+   "zh-TW": "道路工程",
+   "ja": "道路工学",
+   "de": "Straßenbau",
+   "es": "Ingeniería de carreteras"
+  }
+ },
+ {
+  "code": "SP09",
+  "official_no": "9",
+  "name": "桥梁及地下工程",
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 9,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Bridge and underground engineering",
+   "zh-TW": "橋樑及地下工程",
+   "ja": "橋梁および地下工学",
+   "de": "Brücken- und Untergrundbau",
+   "es": "Ingeniería de puentes y obras subterráneas"
+  }
+ }
 ]
