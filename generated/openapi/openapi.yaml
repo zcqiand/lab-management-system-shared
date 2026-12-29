@@ -4682,9 +4682,19 @@ components:
         roundingRule:
           type: string
           description: 修约规则（展示/判定前的数值修约口径）
+        roundingRuleI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 修约规则五语孪生（refdata-i18n ①数据孪生：键=locale（en/zh-TW/ja/de/es），值=译文；可空=未灌译文回落基列）
         remark:
           type: string
           description: 备注
+        remarkI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 备注五语孪生（refdata-i18n ①）
         sortOrder:
           type: integer
           format: int32
@@ -4723,42 +4733,92 @@ components:
         clientUnit:
           type: string
           description: 委托单位
+        clientUnitI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 委托单位五语孪生（refdata-i18n ①数据孪生：键=locale（en/zh-TW/ja/de/es），值=译文；可空=未灌译文回落基列）
         projectName:
           type: string
           description: 工程名称
+        projectNameI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 工程名称五语孪生（refdata-i18n ①）
         projectLocation:
           type: string
           description: 工程地点
+        projectLocationI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 工程地点五语孪生（refdata-i18n ①）
         constructionUnit:
           type: string
           description: 施工单位
+        constructionUnitI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 施工单位五语孪生（refdata-i18n ①）
         inspectionSpecialtyCode:
           type: string
           description: 检测专项 code（逻辑引用 M06 检测专项，不强制）
         buildingUnit:
           type: string
           description: 建设单位
+        buildingUnitI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 建设单位五语孪生（refdata-i18n ①）
         supervisorUnit:
           type: string
           description: 监理单位
+        supervisorUnitI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 监理单位五语孪生（refdata-i18n ①）
         inspectionPerson:
           type: string
           description: 送样人员
+        inspectionPersonI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 送样人员五语孪生（refdata-i18n ①）
         inspectionPhone:
           type: string
           description: 送样人员电话
         witnessUnit:
           type: string
           description: 见证单位
+        witnessUnitI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 见证单位五语孪生（refdata-i18n ①）
         witness:
           type: string
           description: 见证人
+        witnessI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 见证人五语孪生（refdata-i18n ①）
         witnessPhone:
           type: string
           description: 见证人电话
         contactPerson:
           type: string
           description: 联系人
+        contactPersonI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 联系人五语孪生（refdata-i18n ①）
         contactPhone:
           type: string
           description: 联系电话
@@ -5493,9 +5553,19 @@ components:
         name:
           type: string
           description: 品牌名称
+        nameI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 名称五语孪生（refdata-i18n ①数据孪生：键=locale（en/zh-TW/ja/de/es），值=译文；可空=未灌译文回落基列）
         remark:
           type: string
           description: 备注
+        remarkI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 备注五语孪生（refdata-i18n ①）
         sortOrder:
           type: integer
           format: int32
@@ -5525,9 +5595,19 @@ components:
         name:
           type: string
           description: 等级名称
+        nameI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 名称五语孪生（refdata-i18n ①数据孪生：键=locale（en/zh-TW/ja/de/es），值=译文；可空=未灌译文回落基列）
         remark:
           type: string
           description: 备注
+        remarkI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 备注五语孪生（refdata-i18n ①）
         sortOrder:
           type: integer
           format: int32
@@ -5557,9 +5637,19 @@ components:
         name:
           type: string
           description: 型号名称
+        nameI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 名称五语孪生（refdata-i18n ①数据孪生：键=locale（en/zh-TW/ja/de/es），值=译文；可空=未灌译文回落基列）
         remark:
           type: string
           description: 备注
+        remarkI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 备注五语孪生（refdata-i18n ①）
         sortOrder:
           type: integer
           format: int32
@@ -5598,9 +5688,19 @@ components:
         sourceProjectName:
           type: string
           description: 来源项目名称（标准原文条目名）
+        sourceProjectNameI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 来源项目名称五语孪生（refdata-i18n ①数据孪生：键=locale（en/zh-TW/ja/de/es），值=译文；可空=未灌译文回落基列）
         name:
           type: string
           description: 项目名称
+        nameI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 项目名称五语孪生（refdata-i18n ①）
         isOptionalForQualification:
           type: boolean
           description: 是否资质可选项目
@@ -5637,9 +5737,19 @@ components:
         name:
           type: string
           description: 参数名称
+        nameI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 参数名称五语孪生（refdata-i18n ①）
         unit:
           type: string
           description: 计量单位
+        unitI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 计量单位五语孪生（refdata-i18n ①）
         sourceType:
           allOf:
             - $ref: '#/components/schemas/InspectionParameterSourceType'
@@ -5676,18 +5786,38 @@ components:
         name:
           type: string
           description: 报告名称简称
+        nameI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 报告名称简称五语孪生（refdata-i18n ①数据孪生：键=locale（en/zh-TW/ja/de/es），值=译文；可空=未灌译文回落基列）
         fullName:
           type: string
           description: 报告全称
+        fullNameI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 报告全称五语孪生（refdata-i18n ①）
         templatePath:
           type: string
           description: 报告模板路径
         summaryName:
           type: string
           description: 汇总表用名称
+        summaryNameI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 汇总表用名称五语孪生（refdata-i18n ①）
         description:
           type: string
           description: 描述
+        descriptionI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 描述五语孪生（refdata-i18n ①）
         sortOrder:
           type: integer
           format: int32
@@ -5717,9 +5847,19 @@ components:
         name:
           type: string
           description: 规格名称
+        nameI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 名称五语孪生（refdata-i18n ①数据孪生：键=locale（en/zh-TW/ja/de/es），值=译文；可空=未灌译文回落基列）
         remark:
           type: string
           description: 备注
+        remarkI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 备注五语孪生（refdata-i18n ①）
         sortOrder:
           type: integer
           format: int32
@@ -5790,6 +5930,11 @@ components:
         name:
           type: string
           description: 标准名称（含编号，如 GB/T 50081-2019）
+        nameI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 标准名称五语孪生（refdata-i18n ①）
         version:
           type: string
           description: 版本号
@@ -5938,6 +6083,11 @@ components:
         remark:
           type: string
           description: 备注
+        remarkI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 备注五语孪生（refdata-i18n ①）
       description: 项目↔参数关联行（携带资质等级与出处页码）
     ObjectReportNameLink:
       type: object
@@ -5975,6 +6125,11 @@ components:
         remark:
           type: string
           description: 备注
+        remarkI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 备注五语孪生（refdata-i18n ①）
       description: 项目↔标准关联行（role 区分检测/判定依据）
     ParamInterface:
       type: object
@@ -5990,9 +6145,19 @@ components:
         name:
           type: string
           description: 界面名称
+        nameI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 界面名称五语孪生（refdata-i18n ①数据孪生：键=locale（en/zh-TW/ja/de/es），值=译文；可空=未灌译文回落基列）
         description:
           type: string
           description: 描述
+        descriptionI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 描述五语孪生（refdata-i18n ①）
         version:
           type: integer
           format: int32
@@ -6187,9 +6352,19 @@ components:
         name:
           type: string
           description: 界面名称
+        nameI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 界面名称五语孪生（refdata-i18n ①）
         description:
           type: string
           description: 描述
+        descriptionI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 描述五语孪生（refdata-i18n ①）
         version:
           type: integer
           format: int32
@@ -6254,6 +6429,11 @@ components:
         remark:
           type: string
           description: 备注
+        remarkI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 备注五语孪生（refdata-i18n ①）
       description: 报告名称↔标准关联行（role 区分检测/判定依据）
     RequirementComparison:
       type: string
@@ -6320,12 +6500,22 @@ components:
         sampleName:
           type: string
           description: 样品名称
+        sampleNameI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 样品名称五语孪生（refdata-i18n ①数据孪生：键=locale（en/zh-TW/ja/de/es），值=译文；可空=未灌译文回落基列）
         model:
           type: string
           description: 型号（逻辑引用 M04 检测字典型号码表，不强制）
         specification:
           type: string
           description: 规格（逻辑引用 M04 规格码表）
+        specificationI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 规格五语孪生（refdata-i18n ①）
         grade:
           type: string
           description: 等级（逻辑引用 M04 等级码表）
@@ -6335,21 +6525,46 @@ components:
         manufacturer:
           type: string
           description: 生产单位
+        manufacturerI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 生产单位五语孪生（refdata-i18n ①）
         structuralPart:
           type: string
           description: 结构部位
+        structuralPartI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 结构部位五语孪生（refdata-i18n ①）
         representQuantity:
           type: string
           description: 代表数量（该样品代表的工程量，如 250 m³）
+        representQuantityI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 代表数量五语孪生（refdata-i18n ①）
         sampleQuantity:
           type: string
           description: 样品数量
+        sampleQuantityI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 样品数量五语孪生（refdata-i18n ①）
         batchNumber:
           type: string
           description: 批号
         supplyUnit:
           type: string
           description: 供应单位
+        supplyUnitI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 供应单位五语孪生（refdata-i18n ①）
         arrivalDate:
           type: string
           description: 进场日期
@@ -6415,54 +6630,129 @@ components:
         projectName:
           type: string
           description: 工程名称
+        projectNameI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 五语孪生（refdata-i18n ①数据孪生：键=locale（en/zh-TW/ja/de/es），值=译文；可空=未灌译文回落基列）
         clientUnit:
           type: string
           description: 委托单位
+        clientUnitI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: clientUnit五语孪生（refdata-i18n ①）
         buildingUnit:
           type: string
           description: 建设单位
+        buildingUnitI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: buildingUnit五语孪生（refdata-i18n ①）
         supervisorUnit:
           type: string
           description: 监理单位
+        supervisorUnitI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: supervisorUnit五语孪生（refdata-i18n ①）
         constructionUnit:
           type: string
           description: 施工单位
+        constructionUnitI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: constructionUnit五语孪生（refdata-i18n ①）
         witnessUnit:
           type: string
           description: 见证单位
+        witnessUnitI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: witnessUnit五语孪生（refdata-i18n ①）
         samplingLocation:
           type: string
           description: 取样地点
+        samplingLocationI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: samplingLocation五语孪生（refdata-i18n ①）
         witness:
           type: string
           description: 见证人
+        witnessI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: witness五语孪生（refdata-i18n ①）
         witnessPhone:
           type: string
           description: 见证人电话
         inspector:
           type: string
           description: 取样人
+        inspectorI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: inspector五语孪生（refdata-i18n ①）
         inspectorPhone:
           type: string
           description: 取样人电话
         receivedBy:
           type: string
           description: 接样人
+        receivedByI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: receivedBy五语孪生（refdata-i18n ①）
         sampleSource:
           type: string
           description: 样品来源
+        sampleSourceI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: sampleSource五语孪生（refdata-i18n ①）
         testCategory:
           type: string
           description: 检测类别（业务分类文案）
+        testCategoryI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: testCategory五语孪生（refdata-i18n ①）
         testEnvironment:
           type: string
           description: 检测环境
+        testEnvironmentI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: testEnvironment五语孪生（refdata-i18n ①）
         mainEquipment:
           type: string
           description: 主要设备
+        mainEquipmentI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: mainEquipment五语孪生（refdata-i18n ①）
         testOperator:
           type: string
           description: 检测人员
+        testOperatorI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: testOperator五语孪生（refdata-i18n ①）
         testStartDate:
           type: string
           description: 检测开始日期
@@ -6479,6 +6769,11 @@ components:
         remark:
           type: string
           description: 备注
+        remarkI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: remark五语孪生（refdata-i18n ①）
         judgmentBasis:
           type: array
           items:
@@ -6506,12 +6801,22 @@ components:
         lastSubmittedBy:
           type: string
           description: 最近一次提交人
+        lastSubmittedByI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: lastSubmittedBy五语孪生（refdata-i18n ①）
         assigneeId:
           type: string
           description: 检测任务负责人 ID
         assigneeName:
           type: string
           description: 检测任务负责人姓名
+        assigneeNameI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: assigneeName五语孪生（refdata-i18n ①）
         plannedTestDate:
           type: string
           description: 计划检测日期
@@ -6524,6 +6829,11 @@ components:
         conclusion:
           type: string
           description: 报告结论
+        conclusionI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: conclusion五语孪生（refdata-i18n ①）
         result:
           allOf:
             - $ref: '#/components/schemas/ReceiptResult'
@@ -6676,6 +6986,11 @@ components:
         unit:
           type: string
           description: 计量单位
+        unitI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 计量单位五语孪生（refdata-i18n ①数据孪生：键=locale（en/zh-TW/ja/de/es），值=译文；可空=未灌译文回落基列）
         comparison:
           allOf:
             - $ref: '#/components/schemas/RequirementComparison'
@@ -6691,6 +7006,11 @@ components:
         clause:
           type: string
           description: 标准原文条款号（溯源）
+        clauseI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 条款号五语孪生（refdata-i18n ①）
         sourcePage:
           type: integer
           format: int32
@@ -6716,6 +7036,11 @@ components:
         remark:
           type: string
           description: 备注
+        remarkI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 备注五语孪生（refdata-i18n ①）
         sortOrder:
           type: integer
           format: int32
@@ -6762,6 +7087,11 @@ components:
         requirement:
           type: string
           description: 技术要求快照（录入时点的要求文案，报告/列表直读）
+        requirementI18n:
+          type: object
+          additionalProperties:
+            type: string
+          description: 技术要求快照五语孪生（refdata-i18n ①数据孪生：键=locale（en/zh-TW/ja/de/es），值=译文；可空=未灌译文回落基列）
         result:
           type: string
           description: 实测结果快照
