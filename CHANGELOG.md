@@ -4,6 +4,8 @@
 
 ## [Unreleased]
 
+- feat(seeds): **P1a 码值规范化——code/official_no 中文段 → 通用英文 kebab-case（refdata-i18n 五语批 Task 2，2026-12-29 人批 plan）**——seeds/ 11 文件 1379 格段级替换（37 独立中文段 slug-map，按 `-_/` 切段防子串误伤；official_no 一~九 → 1~9），幂等复跑 0 变更；FK 合图对照 HEAD 悬挂集逐字节一致（unique 578 全为 seeds 外表引用的固有业务流水号，零新增）。`seeds-i18n/` 11 文件 6895 行由生成器重生成（`_work/2026-12-27-i18n-data/base-lab-seeds` 快照先同步新 base 再 `build-lab-seeds.mjs` 重跑——生成器保持正典，直改会被下次再生成冲回）。fix(scripts)：**seed-db.mjs 大表分批 buildUpsertBatches（MAX_BIND_PARAMS=30000）**——seeds-i18n technical_requirements 7905 行 × 25 列单条 INSERT 40542 bind 参数炸 PG 协议（"bind message has 40542 parameter formats but 0 parameters"，dev/prod 加灌 i18n 后必炸的真缺陷）；TDD：tests/seed-db.test.ts 增 2 例（超限拆批/小表单批，红证在案 15/15 绿）。lab_dev `--reset` 重灌后码列非 ASCII = 0。镜像面：lab-angular `src/data/generated` 11 文件 672 格同款替换（camelCase 键）；lab-nextjs/CT fixtures/契约 examples 码形扫描零命中免改；nextjs 测试锚 `IP-0001-凝结时间` 为「参数码-name 基列」合成断言不受码值规范化影响。兄弟仓同步清单：lab-angular（同批已改）。
+
 - feat(seeds-i18n): **en trim 连带回放——技术要求 label 大小写对齐（2026-12-28 人批收尾批 Task 1 连带）**——cache-en.json 30 目标键 trim（菜单标题瘦身为 ≤28 紧凑名词，正典表与全过程见 saas-identity-platform-shared CHANGELOG 同批条）后 `build-lab-seeds.mjs` 确定性重生成，本仓唯一连带 = `seeds-i18n/inspection_param_interfaces.json` 46 行 label「Technical requirements」→「Technical Requirements」（参考数据 label 与检测能力菜单标题共用 zh 键「技术要求」，trim 大小写方向一致；diff 对账 uniq 计数实证无其他键混入）。base `seeds/` 一行不动。
 - feat(seeds): **i18n 种子分文件 B 案（2026-12-28 人裁）**——语言副本行退役混排进
   `seeds/`（混排会冲全家族种子数量护栏：nextjs 种子护栏 12 件 + rules 孪生 helper +

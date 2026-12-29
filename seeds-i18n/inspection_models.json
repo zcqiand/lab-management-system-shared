@@ -9,8 +9,8 @@
     "updated_at": "2026-11-14T16:20:47.744Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-APP-tw",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-tw",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-APP-tw",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-tw",
     "name": "塑性體改質瀝青防水卷材 APP",
     "remark": "GB 18243-2008（2026-12-02 對齊批改名；名稱=品種全名+代號，代號對齊 TR 匯入端 model 值）",
     "sort_order": 17,
@@ -18,8 +18,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-SBS-tw",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-tw",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-SBS-tw",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-tw",
     "name": "彈性體改質瀝青防水卷材 SBS",
     "remark": "GB 18242（2026-12-02 對齊批改名；名稱=品種全名+代號，代號對齊 TR 導入端 model 值）",
     "sort_order": 16,
@@ -27,8 +27,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-PY-tw",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-tw",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-PY-tw",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-tw",
     "name": "塑性體改質瀝青防水卷材 PY",
     "remark": "GB 18243-2008 表2 PY 列（2026-12-02 使用者指令補種；名稱=品種全名+代號，代號對齊 TR 匯入端 model 值）",
     "sort_order": 19,
@@ -36,8 +36,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-x-tw",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-tw",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-x-tw",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-tw",
     "name": "瀝青複合胎柔性防水捲材",
     "remark": "錄入下拉維護面（先於匯入鏈在冊，TR 現行值域零引用；對象在冊判定標準面：GB 12952-2011、GB 18173.1-2012、GB 18242-2008、GB 18967-2009、GB 50208-2011、GB 55030-2022、GB/T 18242-2025、GB/T 23457-2017、GB/T 23457-2025、GB/T 326-2007、GB18242-2008、GB18243-2008；2026-12-02 使用者指令備註補記）",
     "sort_order": 18,
@@ -45,8 +45,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-x-2-tw",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-tw",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-x-2-tw",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-tw",
     "name": "改性瀝青聚乙烯胎防水捲",
     "remark": "錄入下拉維護面（先於匯入鏈在冊，TR 現行值域零引用；對象在冊判定標準面：GB 12952-2011、GB 18173.1-2012、GB 18242-2008、GB 18967-2009、GB 50208-2011、GB 55030-2022、GB/T 18242-2025、GB/T 23457-2017、GB/T 23457-2025、GB/T 326-2007、GB18242-2008、GB18243-2008；2026-12-02 使用者指令備註補記）",
     "sort_order": 19,
@@ -54,8 +54,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-x-3-tw",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-tw",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-x-3-tw",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-tw",
     "name": "石油瀝青紙胎油氈",
     "remark": "錄入下拉維護面（先於匯入鏈在冊，TR 現行值域零引用；對象在冊判定標準面：GB 12952-2011、GB 18173.1-2012、GB 18242-2008、GB 18967-2009、GB 50208-2011、GB 55030-2022、GB/T 18242-2025、GB/T 23457-2017、GB/T 23457-2025、GB/T 326-2007、GB18242-2008、GB18243-2008；2026-12-02 使用者指令備註補記）",
     "sort_order": 20,
@@ -63,8 +63,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-x-4-tw",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-tw",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-x-4-tw",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-tw",
     "name": "捲材與捲材",
     "remark": "錄入下拉維護面（先於匯入鏈在冊，TR 現行值域零引用；對象在冊判定標準面：GB 12952-2011、GB 18173.1-2012、GB 18242-2008、GB 18967-2009、GB 50208-2011、GB 55030-2022、GB/T 18242-2025、GB/T 23457-2017、GB/T 23457-2025、GB/T 326-2007、GB18242-2008、GB18243-2008；2026-12-02 使用者指令備註補記）",
     "sort_order": 40,
@@ -72,8 +72,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-x-5-tw",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-tw",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-x-5-tw",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-tw",
     "name": "捲材與鋁板",
     "remark": "錄入下拉維護面（先於匯入鏈在冊，TR 現行值域零引用；對象在冊判定標準面：GB 12952-2011、GB 18173.1-2012、GB 18242-2008、GB 18967-2009、GB 50208-2011、GB 55030-2022、GB/T 18242-2025、GB/T 23457-2017、GB/T 23457-2025、GB/T 326-2007、GB18242-2008、GB18243-2008；2026-12-02 使用者指令備註補記）",
     "sort_order": 41,
@@ -81,8 +81,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-x-6-tw",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-tw",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-x-6-tw",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-tw",
     "name": "捲材與鋁板(上表面)",
     "remark": "錄入下拉維護面（先於匯入鏈在冊，TR 現行值域零引用；對象在冊判定標準面：GB 12952-2011、GB 18173.1-2012、GB 18242-2008、GB 18967-2009、GB 50208-2011、GB 55030-2022、GB/T 18242-2025、GB/T 23457-2017、GB/T 23457-2025、GB/T 326-2007、GB18242-2008、GB18243-2008；2026-12-02 使用者指令備註補記）",
     "sort_order": 42,
@@ -90,8 +90,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-x-7-tw",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-tw",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-x-7-tw",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-tw",
     "name": "捲材與鋁板(下表面)",
     "remark": "錄入下拉維護面（先於匯入鏈在冊，TR 現行值域零引用；對象在冊判定標準面：GB 12952-2011、GB 18173.1-2012、GB 18242-2008、GB 18967-2009、GB 50208-2011、GB 55030-2022、GB/T 18242-2025、GB/T 23457-2017、GB/T 23457-2025、GB/T 326-2007、GB18242-2008、GB18243-2008；2026-12-02 使用者指令備註補記）",
     "sort_order": 43,
@@ -756,8 +756,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水涂料-G-tw",
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料-tw",
+    "code": "MO-OBJ-SP01-P10-waterproof-coating-G-tw",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating-tw",
     "name": "聚合物乳液建築防水塗料 G 型",
     "remark": "JC/T 864-2023 表1（2026-12-02 用戶指令補種；名稱=品種全名+型號位，型號對齊 TR 導入端 model 值）",
     "sort_order": 1,
@@ -765,8 +765,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水涂料-T-tw",
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料-tw",
+    "code": "MO-OBJ-SP01-P10-waterproof-coating-T-tw",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating-tw",
     "name": "聚合物乳液建築防水塗料 T 型",
     "remark": "JC/T 864-2023 表1（2026-12-02 用戶指令補種；名稱=品種全名+型號位，型號對齊 TR 導入端 model 值）",
     "sort_order": 2,
@@ -828,8 +828,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水涂料-反应型-tw",
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料-tw",
+    "code": "MO-OBJ-SP01-P10-waterproof-coating-reactive-tw",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating-tw",
     "name": "反應型",
     "remark": "GB 50208-2011 表A.2.1（2026-12-02 捲材塗料規格軸批 C 裁定按需供貨；原 TR spec 值遷 model 軸）",
     "sort_order": 3,
@@ -837,8 +837,8 @@
     "updated_at": "2026-12-02T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水涂料-水乳型-tw",
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料-tw",
+    "code": "MO-OBJ-SP01-P10-waterproof-coating-emulsion-tw",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating-tw",
     "name": "水乳型",
     "remark": "GB 50208-2011 表A.2.1（2026-12-02 捲材塗料規格軸批 C 裁定按需供貨；原 TR spec 值遷 model 軸）",
     "sort_order": 4,
@@ -846,8 +846,8 @@
     "updated_at": "2026-12-02T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水涂料-聚合物水泥-tw",
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料-tw",
+    "code": "MO-OBJ-SP01-P10-waterproof-coating-polymer-cement-tw",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating-tw",
     "name": "聚合物水泥",
     "remark": "GB 50208-2011 表A.2.1（2026-12-02 捲材塗料規格軸批 C 裁定按需供貨；原 TR spec 值遷 model 軸）",
     "sort_order": 5,
@@ -855,7 +855,7 @@
     "updated_at": "2026-12-02T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP07-P2-针刺法钠基膨润土防水毯-tw",
+    "code": "MO-OBJ-SP07-P2-needle-punched-sodium-bentonite-mat-tw",
     "inspection_object_code": "OBJ-SP07-P2-tw",
     "name": "針刺法鈉基膨潤土防水毯",
     "remark": "GB 50208-2011 表A.4.3（2026-12-02 捲材塗料規格軸批 C 裁定按需供貨；原 TR spec 值遷 model 軸）",
@@ -864,7 +864,7 @@
     "updated_at": "2026-12-02T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP07-P2-覆膜法钠基膨润土防水毯-tw",
+    "code": "MO-OBJ-SP07-P2-film-coated-sodium-bentonite-mat-tw",
     "inspection_object_code": "OBJ-SP07-P2-tw",
     "name": "覆膜法鈉基膨潤土防水毯",
     "remark": "GB 50208-2011 表A.4.3（2026-12-02 捲材塗料規格軸批 C 裁定按需供貨；原 TR spec 值遷 model 軸）",
@@ -873,7 +873,7 @@
     "updated_at": "2026-12-02T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP07-P2-胶粘法钠基膨润土防水毯-tw",
+    "code": "MO-OBJ-SP07-P2-adhesive-bonded-sodium-bentonite-mat-tw",
     "inspection_object_code": "OBJ-SP07-P2-tw",
     "name": "膠粘法鈉基膨潤土防水毯",
     "remark": "GB 50208-2011 表A.4.3（2026-12-02 捲材塗料規格軸批 C 裁定按需供貨；原 TR spec 值遷 model 軸）",
@@ -891,8 +891,8 @@
     "updated_at": "2026-11-14T16:20:47.744Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-APP-en",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-en",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-APP-en",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-en",
     "name": "Plastic-modified bitumen waterproofing membrane APP",
     "remark": "GB 18243-2008 (renamed per alignment batch on 2026-12-02; name = full variety name + code, code aligned with TR import-side model value)",
     "sort_order": 17,
@@ -900,8 +900,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-SBS-en",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-en",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-SBS-en",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-en",
     "name": "Elastomer-modified bitumen waterproofing membrane SBS",
     "remark": "GB 18242 (2026-12-02 alignment batch rename; name = full variety name + code, code aligned to TR import-side model value)",
     "sort_order": 16,
@@ -909,8 +909,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-PY-en",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-en",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-PY-en",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-en",
     "name": "Plastic-modified bitumen waterproofing membrane PY",
     "remark": "GB 18243-2008 Table 2 PY column (2026-12-02 user instruction supplementary seeding; name = full variety name + code, code aligned with TR import-side model value)",
     "sort_order": 19,
@@ -918,8 +918,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-x-en",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-en",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-x-en",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-en",
     "name": "Asphalt composite base flexible waterproofing membrane",
     "remark": "Entry dropdown maintenance aspect (registered prior to the import chain, TR current value domain has zero references; object registration judgment standard aspect: GB 12952-2011, GB 18173.1-2012, GB 18242-2008, GB 18967-2009, GB 50208-2011, GB 55030-2022, GB/T 18242-2025, GB/T 23457-2017, GB/T 23457-2025, GB/T 326-2007, GB18242-2008, GB18243-2008; 2026-12-02 user instruction remark supplementary note)",
     "sort_order": 18,
@@ -927,8 +927,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-x-2-en",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-en",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-x-2-en",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-en",
     "name": "Modified asphalt polyethylene-base waterproofing membrane",
     "remark": "Entry dropdown maintenance aspect (registered prior to the import chain, TR current value domain has zero references; object registration judgment standard aspect: GB 12952-2011, GB 18173.1-2012, GB 18242-2008, GB 18967-2009, GB 50208-2011, GB 55030-2022, GB/T 18242-2025, GB/T 23457-2017, GB/T 23457-2025, GB/T 326-2007, GB18242-2008, GB18243-2008; 2026-12-02 user instruction remark supplementary note)",
     "sort_order": 19,
@@ -936,8 +936,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-x-3-en",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-en",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-x-3-en",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-en",
     "name": "Petroleum asphalt paper-based felt",
     "remark": "Entry dropdown maintenance aspect (registered prior to the import chain, TR current value domain has zero references; object registration judgment standard aspect: GB 12952-2011, GB 18173.1-2012, GB 18242-2008, GB 18967-2009, GB 50208-2011, GB 55030-2022, GB/T 18242-2025, GB/T 23457-2017, GB/T 23457-2025, GB/T 326-2007, GB18242-2008, GB18243-2008; 2026-12-02 user instruction remark supplementary note)",
     "sort_order": 20,
@@ -945,8 +945,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-x-4-en",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-en",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-x-4-en",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-en",
     "name": "Membrane to membrane",
     "remark": "Entry dropdown maintenance aspect (registered prior to the import chain, TR current value domain has zero references; object registration judgment standard aspect: GB 12952-2011, GB 18173.1-2012, GB 18242-2008, GB 18967-2009, GB 50208-2011, GB 55030-2022, GB/T 18242-2025, GB/T 23457-2017, GB/T 23457-2025, GB/T 326-2007, GB18242-2008, GB18243-2008; 2026-12-02 user instruction remark supplementary note)",
     "sort_order": 40,
@@ -954,8 +954,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-x-5-en",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-en",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-x-5-en",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-en",
     "name": "Membrane and aluminum panel",
     "remark": "Entry dropdown maintenance aspect (registered prior to the import chain, TR current value domain has zero references; object registration judgment standard aspect: GB 12952-2011, GB 18173.1-2012, GB 18242-2008, GB 18967-2009, GB 50208-2011, GB 55030-2022, GB/T 18242-2025, GB/T 23457-2017, GB/T 23457-2025, GB/T 326-2007, GB18242-2008, GB18243-2008; 2026-12-02 user instruction remark supplementary note)",
     "sort_order": 41,
@@ -963,8 +963,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-x-6-en",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-en",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-x-6-en",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-en",
     "name": "Membrane and aluminum plate (upper surface)",
     "remark": "Entry dropdown maintenance aspect (registered prior to the import chain, TR current value domain has zero references; object registration judgment standard aspect: GB 12952-2011, GB 18173.1-2012, GB 18242-2008, GB 18967-2009, GB 50208-2011, GB 55030-2022, GB/T 18242-2025, GB/T 23457-2017, GB/T 23457-2025, GB/T 326-2007, GB18242-2008, GB18243-2008; 2026-12-02 user instruction remark supplementary note)",
     "sort_order": 42,
@@ -972,8 +972,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-x-7-en",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-en",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-x-7-en",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-en",
     "name": "Membrane and aluminum plate (lower surface)",
     "remark": "Entry dropdown maintenance aspect (registered prior to the import chain, TR current value domain has zero references; object registration judgment standard aspect: GB 12952-2011, GB 18173.1-2012, GB 18242-2008, GB 18967-2009, GB 50208-2011, GB 55030-2022, GB/T 18242-2025, GB/T 23457-2017, GB/T 23457-2025, GB/T 326-2007, GB18242-2008, GB18243-2008; 2026-12-02 user instruction remark supplementary note)",
     "sort_order": 43,
@@ -1638,8 +1638,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水涂料-G-en",
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料-en",
+    "code": "MO-OBJ-SP01-P10-waterproof-coating-G-en",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating-en",
     "name": "Polymer emulsion architectural waterproofing coating Type G",
     "remark": "JC/T 864-2023 Table 1 (2026-12-02 user instruction supplementary seeding; name=variety full name+model position, model aligned with TR import side model value)",
     "sort_order": 1,
@@ -1647,8 +1647,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水涂料-T-en",
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料-en",
+    "code": "MO-OBJ-SP01-P10-waterproof-coating-T-en",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating-en",
     "name": "Polymer emulsion architectural waterproofing coating Type T",
     "remark": "JC/T 864-2023 Table 1 (2026-12-02 user instruction supplementary seeding; name=variety full name+model position, model aligned with TR import side model value)",
     "sort_order": 2,
@@ -1710,8 +1710,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水涂料-反应型-en",
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料-en",
+    "code": "MO-OBJ-SP01-P10-waterproof-coating-reactive-en",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating-en",
     "name": "Reactive type",
     "remark": "GB 50208-2011 Table A.2.1 (2026-12-02 membrane coating specification axis Batch C ruling: supplied on demand; original TR spec value migrated to model axis)",
     "sort_order": 3,
@@ -1719,8 +1719,8 @@
     "updated_at": "2026-12-02T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水涂料-水乳型-en",
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料-en",
+    "code": "MO-OBJ-SP01-P10-waterproof-coating-emulsion-en",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating-en",
     "name": "Emulsion type",
     "remark": "GB 50208-2011 Table A.2.1 (2026-12-02 membrane coating specification axis Batch C ruling: supplied on demand; original TR spec value migrated to model axis)",
     "sort_order": 4,
@@ -1728,8 +1728,8 @@
     "updated_at": "2026-12-02T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水涂料-聚合物水泥-en",
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料-en",
+    "code": "MO-OBJ-SP01-P10-waterproof-coating-polymer-cement-en",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating-en",
     "name": "Polymer cement",
     "remark": "GB 50208-2011 Table A.2.1 (2026-12-02 membrane coating specification axis Batch C ruling: supplied on demand; original TR spec value migrated to model axis)",
     "sort_order": 5,
@@ -1737,7 +1737,7 @@
     "updated_at": "2026-12-02T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP07-P2-针刺法钠基膨润土防水毯-en",
+    "code": "MO-OBJ-SP07-P2-needle-punched-sodium-bentonite-mat-en",
     "inspection_object_code": "OBJ-SP07-P2-en",
     "name": "Needle-punched sodium bentonite waterproofing blanket",
     "remark": "GB 50208-2011 Table A.4.3 (2026-12-02 membrane coating specification axis Batch C ruling: supplied on demand; original TR spec value migrated to model axis)",
@@ -1746,7 +1746,7 @@
     "updated_at": "2026-12-02T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP07-P2-覆膜法钠基膨润土防水毯-en",
+    "code": "MO-OBJ-SP07-P2-film-coated-sodium-bentonite-mat-en",
     "inspection_object_code": "OBJ-SP07-P2-en",
     "name": "Film-coated sodium bentonite waterproofing blanket",
     "remark": "GB 50208-2011 Table A.4.3 (2026-12-02 membrane coating specification axis Batch C ruling: supplied on demand; original TR spec value migrated to model axis)",
@@ -1755,7 +1755,7 @@
     "updated_at": "2026-12-02T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP07-P2-胶粘法钠基膨润土防水毯-en",
+    "code": "MO-OBJ-SP07-P2-adhesive-bonded-sodium-bentonite-mat-en",
     "inspection_object_code": "OBJ-SP07-P2-en",
     "name": "Adhesive-bonded sodium bentonite waterproofing blanket",
     "remark": "GB 50208-2011 Table A.4.3 (2026-12-02 membrane coating specification axis Batch C ruling: supplied on demand; original TR spec value migrated to model axis)",
@@ -1773,8 +1773,8 @@
     "updated_at": "2026-11-14T16:20:47.744Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-APP-ja",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-ja",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-APP-ja",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-ja",
     "name": "塑性体改質アスファルト防水シート APP",
     "remark": "GB 18243-2008（2026-12-02 对齐批改名；名称=品種全名+代号、代号は TR インポート側 model 値に整合）",
     "sort_order": 17,
@@ -1782,8 +1782,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-SBS-ja",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-ja",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-SBS-ja",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-ja",
     "name": "弾性体改質アスファルト防水シート SBS",
     "remark": "GB 18242（2026-12-02 アライメントバッチ改名；名称=品種フルネーム+記号、記号は TR インポート側 model 値にアライメント）",
     "sort_order": 16,
@@ -1791,8 +1791,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-PY-ja",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-ja",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-PY-ja",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-ja",
     "name": "塑性体改質アスファルト防水シート PY",
     "remark": "GB 18243-2008 表2 PY 列（2026-12-02 ユーザー指令追加登録；名称=品種全名+コード、コードは TR インポート端 model 値に整合）",
     "sort_order": 19,
@@ -1800,8 +1800,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-x-ja",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-ja",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-x-ja",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-ja",
     "name": "アスファルト複合基布柔軟防水シート",
     "remark": "入力ドロップダウン保守面（インポート連鎖より先に登録済み、TR 現行値域からの参照ゼロ；オブジェクト登録判定基準面：GB 12952-2011、GB 18173.1-2012、GB 18242-2008、GB 18967-2009、GB 50208-2011、GB 55030-2022、GB/T 18242-2025、GB/T 23457-2017、GB/T 23457-2025、GB/T 326-2007、GB18242-2008、GB18243-2008；2026-12-02 ユーザー指示の備考を追記）",
     "sort_order": 18,
@@ -1809,8 +1809,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-x-2-ja",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-ja",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-x-2-ja",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-ja",
     "name": "改質アスファルトポリエチレン基布防水シート",
     "remark": "入力ドロップダウン保守面（インポート連鎖より先に登録済み、TR 現行値域からの参照ゼロ；オブジェクト登録判定基準面：GB 12952-2011、GB 18173.1-2012、GB 18242-2008、GB 18967-2009、GB 50208-2011、GB 55030-2022、GB/T 18242-2025、GB/T 23457-2017、GB/T 23457-2025、GB/T 326-2007、GB18242-2008、GB18243-2008；2026-12-02 ユーザー指示の備考を追記）",
     "sort_order": 19,
@@ -1818,8 +1818,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-x-3-ja",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-ja",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-x-3-ja",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-ja",
     "name": "石油アスファルト紙胎油フェルト",
     "remark": "入力ドロップダウン保守面（インポート連鎖より先に登録済み、TR 現行値域からの参照ゼロ；オブジェクト登録判定基準面：GB 12952-2011、GB 18173.1-2012、GB 18242-2008、GB 18967-2009、GB 50208-2011、GB 55030-2022、GB/T 18242-2025、GB/T 23457-2017、GB/T 23457-2025、GB/T 326-2007、GB18242-2008、GB18243-2008；2026-12-02 ユーザー指示の備考を追記）",
     "sort_order": 20,
@@ -1827,8 +1827,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-x-4-ja",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-ja",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-x-4-ja",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-ja",
     "name": "シートとシート",
     "remark": "入力ドロップダウン保守面（インポート連鎖より先に登録済み、TR 現行値域からの参照ゼロ；オブジェクト登録判定基準面：GB 12952-2011、GB 18173.1-2012、GB 18242-2008、GB 18967-2009、GB 50208-2011、GB 55030-2022、GB/T 18242-2025、GB/T 23457-2017、GB/T 23457-2025、GB/T 326-2007、GB18242-2008、GB18243-2008；2026-12-02 ユーザー指示の備考を追記）",
     "sort_order": 40,
@@ -1836,8 +1836,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-x-5-ja",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-ja",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-x-5-ja",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-ja",
     "name": "シート材とアルミパネル",
     "remark": "入力ドロップダウン保守面（インポート連鎖より先に登録済み、TR 現行値域からの参照ゼロ；オブジェクト登録判定基準面：GB 12952-2011、GB 18173.1-2012、GB 18242-2008、GB 18967-2009、GB 50208-2011、GB 55030-2022、GB/T 18242-2025、GB/T 23457-2017、GB/T 23457-2025、GB/T 326-2007、GB18242-2008、GB18243-2008；2026-12-02 ユーザー指示の備考を追記）",
     "sort_order": 41,
@@ -1845,8 +1845,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-x-6-ja",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-ja",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-x-6-ja",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-ja",
     "name": "シートとアルミ板(上面)",
     "remark": "入力ドロップダウン保守面（インポート連鎖より先に登録済み、TR 現行値域からの参照ゼロ；オブジェクト登録判定基準面：GB 12952-2011、GB 18173.1-2012、GB 18242-2008、GB 18967-2009、GB 50208-2011、GB 55030-2022、GB/T 18242-2025、GB/T 23457-2017、GB/T 23457-2025、GB/T 326-2007、GB18242-2008、GB18243-2008；2026-12-02 ユーザー指示の備考を追記）",
     "sort_order": 42,
@@ -1854,8 +1854,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-x-7-ja",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-ja",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-x-7-ja",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-ja",
     "name": "シートとアルミ板(下面)",
     "remark": "入力ドロップダウン保守面（インポート連鎖より先に登録済み、TR 現行値域からの参照ゼロ；オブジェクト登録判定基準面：GB 12952-2011、GB 18173.1-2012、GB 18242-2008、GB 18967-2009、GB 50208-2011、GB 55030-2022、GB/T 18242-2025、GB/T 23457-2017、GB/T 23457-2025、GB/T 326-2007、GB18242-2008、GB18243-2008；2026-12-02 ユーザー指示の備考を追記）",
     "sort_order": 43,
@@ -2520,8 +2520,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水涂料-G-ja",
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料-ja",
+    "code": "MO-OBJ-SP01-P10-waterproof-coating-G-ja",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating-ja",
     "name": "ポリマーエマルション系建築防水塗料 G 型",
     "remark": "JC/T 864-2023 表1（2026-12-02 ユーザー指示補種；名称=品種全名+型番位、型番は TR インポート側 model 値に整合）",
     "sort_order": 1,
@@ -2529,8 +2529,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水涂料-T-ja",
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料-ja",
+    "code": "MO-OBJ-SP01-P10-waterproof-coating-T-ja",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating-ja",
     "name": "ポリマーエマルション系建築防水塗料 T 型",
     "remark": "JC/T 864-2023 表1（2026-12-02 ユーザー指示補種；名称=品種全名+型番位、型番は TR インポート側 model 値に整合）",
     "sort_order": 2,
@@ -2592,8 +2592,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水涂料-反应型-ja",
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料-ja",
+    "code": "MO-OBJ-SP01-P10-waterproof-coating-reactive-ja",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating-ja",
     "name": "反応型",
     "remark": "GB 50208-2011 表A.2.1（2026-12-02 シート塗料規格軸バッチ C 裁定により需要供給扱い；元 TR spec 値を model 軸へ移行）",
     "sort_order": 3,
@@ -2601,8 +2601,8 @@
     "updated_at": "2026-12-02T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水涂料-水乳型-ja",
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料-ja",
+    "code": "MO-OBJ-SP01-P10-waterproof-coating-emulsion-ja",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating-ja",
     "name": "水エマルション型",
     "remark": "GB 50208-2011 表A.2.1（2026-12-02 シート塗料規格軸バッチ C 裁定により需要供給扱い；元 TR spec 値を model 軸へ移行）",
     "sort_order": 4,
@@ -2610,8 +2610,8 @@
     "updated_at": "2026-12-02T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水涂料-聚合物水泥-ja",
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料-ja",
+    "code": "MO-OBJ-SP01-P10-waterproof-coating-polymer-cement-ja",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating-ja",
     "name": "ポリマーセメント",
     "remark": "GB 50208-2011 表A.2.1（2026-12-02 シート塗料規格軸バッチ C 裁定により需要供給扱い；元 TR spec 値を model 軸へ移行）",
     "sort_order": 5,
@@ -2619,7 +2619,7 @@
     "updated_at": "2026-12-02T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP07-P2-针刺法钠基膨润土防水毯-ja",
+    "code": "MO-OBJ-SP07-P2-needle-punched-sodium-bentonite-mat-ja",
     "inspection_object_code": "OBJ-SP07-P2-ja",
     "name": "ニードルパンチ法ナトリウムベントナイト防水マット",
     "remark": "GB 50208-2011 表A.4.3（2026-12-02 シート塗料規格軸バッチ C 裁定により需要供給扱い；元 TR spec 値を model 軸へ移行）",
@@ -2628,7 +2628,7 @@
     "updated_at": "2026-12-02T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP07-P2-覆膜法钠基膨润土防水毯-ja",
+    "code": "MO-OBJ-SP07-P2-film-coated-sodium-bentonite-mat-ja",
     "inspection_object_code": "OBJ-SP07-P2-ja",
     "name": "フィルムラミネート法ナトリウムベントナイト防水マット",
     "remark": "GB 50208-2011 表A.4.3（2026-12-02 シート塗料規格軸バッチ C 裁定により需要供給扱い；元 TR spec 値を model 軸へ移行）",
@@ -2637,7 +2637,7 @@
     "updated_at": "2026-12-02T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP07-P2-胶粘法钠基膨润土防水毯-ja",
+    "code": "MO-OBJ-SP07-P2-adhesive-bonded-sodium-bentonite-mat-ja",
     "inspection_object_code": "OBJ-SP07-P2-ja",
     "name": "接着剤法ナトリウムベントナイト防水マット",
     "remark": "GB 50208-2011 表A.4.3（2026-12-02 シート塗料規格軸バッチ C 裁定により需要供給扱い；元 TR spec 値を model 軸へ移行）",
@@ -2655,8 +2655,8 @@
     "updated_at": "2026-11-14T16:20:47.744Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-APP-de",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-de",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-APP-de",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-de",
     "name": "Plastomer-modifizierte Bitumenabdichtungsbahn APP",
     "remark": "GB 18243-2008 (2026-12-02 Namensänderung durch Abgleichcharge; Name=Vollname der Sorte+Code, Code abgeglichen mit dem model-Wert der TR-Importseite)",
     "sort_order": 17,
@@ -2664,8 +2664,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-SBS-de",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-de",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-SBS-de",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-de",
     "name": "Elastomer-modifizierte Bitumenabdichtungsbahn SBS",
     "remark": "GB 18242 (2026-12-02 Ausrichtungsbatch-Umbenennung; Name=vollständige Sortenbezeichnung+Kurzzeichen, Kurzzeichen abgestimmt auf TR-Importseite model-Wert)",
     "sort_order": 16,
@@ -2673,8 +2673,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-PY-de",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-de",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-PY-de",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-de",
     "name": "Plastomer-modifizierte Bitumenabdichtungsbahn PY",
     "remark": "GB 18243-2008 Tabelle 2 PY-Spalte (2026-12-02 Benutzeranweisung Nachsaat; Name=Vollname der Sorte+Code, Code ausgerichtet an TR-Importseite model-Wert)",
     "sort_order": 19,
@@ -2682,8 +2682,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-x-de",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-de",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-x-de",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-de",
     "name": "Bituminöse Verbundträger-Flexible-Abdichtungsbahn",
     "remark": "Eingabe-Dropdown-Pflegeebene (vor der Importkette registriert, TR aktueller Wertebereich ohne Referenz; Objekt-Registrierungs-Kriteriumsebene: GB 12952-2011, GB 18173.1-2012, GB 18242-2008, GB 18967-2009, GB 50208-2011, GB 55030-2022, GB/T 18242-2025, GB/T 23457-2017, GB/T 23457-2025, GB/T 326-2007, GB18242-2008, GB18243-2008; 2026-12-02 Benutzeranweisung-Bemerkungsnachtrag)",
     "sort_order": 18,
@@ -2691,8 +2691,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-x-2-de",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-de",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-x-2-de",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-de",
     "name": "Modifizierte Bitumen-Polyethylenträger-Abdichtungsbahn",
     "remark": "Eingabe-Dropdown-Pflegeebene (vor der Importkette registriert, TR aktueller Wertebereich ohne Referenz; Objekt-Registrierungs-Kriteriumsebene: GB 12952-2011, GB 18173.1-2012, GB 18242-2008, GB 18967-2009, GB 50208-2011, GB 55030-2022, GB/T 18242-2025, GB/T 23457-2017, GB/T 23457-2025, GB/T 326-2007, GB18242-2008, GB18243-2008; 2026-12-02 Benutzeranweisung-Bemerkungsnachtrag)",
     "sort_order": 19,
@@ -2700,8 +2700,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-x-3-de",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-de",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-x-3-de",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-de",
     "name": "Bitumendachpappe mit Papierfaszination",
     "remark": "Eingabe-Dropdown-Pflegeebene (vor der Importkette registriert, TR aktueller Wertebereich ohne Referenz; Objekt-Registrierungs-Kriteriumsebene: GB 12952-2011, GB 18173.1-2012, GB 18242-2008, GB 18967-2009, GB 50208-2011, GB 55030-2022, GB/T 18242-2025, GB/T 23457-2017, GB/T 23457-2025, GB/T 326-2007, GB18242-2008, GB18243-2008; 2026-12-02 Benutzeranweisung-Bemerkungsnachtrag)",
     "sort_order": 20,
@@ -2709,8 +2709,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-x-4-de",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-de",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-x-4-de",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-de",
     "name": "Bahn mit Bahn",
     "remark": "Eingabe-Dropdown-Pflegeebene (vor der Importkette registriert, TR aktueller Wertebereich ohne Referenz; Objekt-Registrierungs-Kriteriumsebene: GB 12952-2011, GB 18173.1-2012, GB 18242-2008, GB 18967-2009, GB 50208-2011, GB 55030-2022, GB/T 18242-2025, GB/T 23457-2017, GB/T 23457-2025, GB/T 326-2007, GB18242-2008, GB18243-2008; 2026-12-02 Benutzeranweisung-Bemerkungsnachtrag)",
     "sort_order": 40,
@@ -2718,8 +2718,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-x-5-de",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-de",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-x-5-de",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-de",
     "name": "Bahnware und Aluminiumplatte",
     "remark": "Eingabe-Dropdown-Pflegeebene (vor der Importkette registriert, TR aktueller Wertebereich ohne Referenz; Objekt-Registrierungs-Kriteriumsebene: GB 12952-2011, GB 18173.1-2012, GB 18242-2008, GB 18967-2009, GB 50208-2011, GB 55030-2022, GB/T 18242-2025, GB/T 23457-2017, GB/T 23457-2025, GB/T 326-2007, GB18242-2008, GB18243-2008; 2026-12-02 Benutzeranweisung-Bemerkungsnachtrag)",
     "sort_order": 41,
@@ -2727,8 +2727,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-x-6-de",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-de",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-x-6-de",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-de",
     "name": "Bahn mit Aluminiumblech (Oberseite)",
     "remark": "Eingabe-Dropdown-Pflegeebene (vor der Importkette registriert, TR aktueller Wertebereich ohne Referenz; Objekt-Registrierungs-Kriteriumsebene: GB 12952-2011, GB 18173.1-2012, GB 18242-2008, GB 18967-2009, GB 50208-2011, GB 55030-2022, GB/T 18242-2025, GB/T 23457-2017, GB/T 23457-2025, GB/T 326-2007, GB18242-2008, GB18243-2008; 2026-12-02 Benutzeranweisung-Bemerkungsnachtrag)",
     "sort_order": 42,
@@ -2736,8 +2736,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-x-7-de",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-de",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-x-7-de",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-de",
     "name": "Bahn mit Aluminiumblech (Unterseite)",
     "remark": "Eingabe-Dropdown-Pflegeebene (vor der Importkette registriert, TR aktueller Wertebereich ohne Referenz; Objekt-Registrierungs-Kriteriumsebene: GB 12952-2011, GB 18173.1-2012, GB 18242-2008, GB 18967-2009, GB 50208-2011, GB 55030-2022, GB/T 18242-2025, GB/T 23457-2017, GB/T 23457-2025, GB/T 326-2007, GB18242-2008, GB18243-2008; 2026-12-02 Benutzeranweisung-Bemerkungsnachtrag)",
     "sort_order": 43,
@@ -3402,8 +3402,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水涂料-G-de",
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料-de",
+    "code": "MO-OBJ-SP01-P10-waterproof-coating-G-de",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating-de",
     "name": "Polymeremulsions-Bauabdichtungsbeschichtung Typ G",
     "remark": "JC/T 864-2023 Tabelle 1 (2026-12-02 Nutzeranweisung Nachsaat; Name=vollständiger Sortenname+Modellposition, Modell ausgerichtet an TR-Importseite model-Wert)",
     "sort_order": 1,
@@ -3411,8 +3411,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水涂料-T-de",
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料-de",
+    "code": "MO-OBJ-SP01-P10-waterproof-coating-T-de",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating-de",
     "name": "Polymeremulsions-Bauabdichtungsbeschichtung Typ T",
     "remark": "JC/T 864-2023 Tabelle 1 (2026-12-02 Nutzeranweisung Nachsaat; Name=vollständiger Sortenname+Modellposition, Modell ausgerichtet an TR-Importseite model-Wert)",
     "sort_order": 2,
@@ -3474,8 +3474,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水涂料-反应型-de",
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料-de",
+    "code": "MO-OBJ-SP01-P10-waterproof-coating-reactive-de",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating-de",
     "name": "Reaktionstyp",
     "remark": "GB 50208-2011 Tabelle A.2.1 (2026-12-02 Bahn-Beschichtung-Spezifikationsachse Charge C Festlegung bedarfsgerechte Lieferung; ursprünglicher TR spec-Wert auf model-Achse migriert)",
     "sort_order": 3,
@@ -3483,8 +3483,8 @@
     "updated_at": "2026-12-02T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水涂料-水乳型-de",
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料-de",
+    "code": "MO-OBJ-SP01-P10-waterproof-coating-emulsion-de",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating-de",
     "name": "Wasseremulsionstyp",
     "remark": "GB 50208-2011 Tabelle A.2.1 (2026-12-02 Bahn-Beschichtung-Spezifikationsachse Charge C Festlegung bedarfsgerechte Lieferung; ursprünglicher TR spec-Wert auf model-Achse migriert)",
     "sort_order": 4,
@@ -3492,8 +3492,8 @@
     "updated_at": "2026-12-02T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水涂料-聚合物水泥-de",
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料-de",
+    "code": "MO-OBJ-SP01-P10-waterproof-coating-polymer-cement-de",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating-de",
     "name": "Polymerzement",
     "remark": "GB 50208-2011 Tabelle A.2.1 (2026-12-02 Bahn-Beschichtung-Spezifikationsachse Charge C Festlegung bedarfsgerechte Lieferung; ursprünglicher TR spec-Wert auf model-Achse migriert)",
     "sort_order": 5,
@@ -3501,7 +3501,7 @@
     "updated_at": "2026-12-02T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP07-P2-针刺法钠基膨润土防水毯-de",
+    "code": "MO-OBJ-SP07-P2-needle-punched-sodium-bentonite-mat-de",
     "inspection_object_code": "OBJ-SP07-P2-de",
     "name": "Nadelfilz-Natrium-Bentonit-Abdichtungsmatte",
     "remark": "GB 50208-2011 Tabelle A.4.3 (2026-12-02 Bahn-Beschichtung-Spezifikationsachse Charge C Festlegung bedarfsgerechte Lieferung; ursprünglicher TR spec-Wert auf model-Achse migriert)",
@@ -3510,7 +3510,7 @@
     "updated_at": "2026-12-02T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP07-P2-覆膜法钠基膨润土防水毯-de",
+    "code": "MO-OBJ-SP07-P2-film-coated-sodium-bentonite-mat-de",
     "inspection_object_code": "OBJ-SP07-P2-de",
     "name": "Kaschierte Natrium-Bentonit-Abdichtungsmatte",
     "remark": "GB 50208-2011 Tabelle A.4.3 (2026-12-02 Bahn-Beschichtung-Spezifikationsachse Charge C Festlegung bedarfsgerechte Lieferung; ursprünglicher TR spec-Wert auf model-Achse migriert)",
@@ -3519,7 +3519,7 @@
     "updated_at": "2026-12-02T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP07-P2-胶粘法钠基膨润土防水毯-de",
+    "code": "MO-OBJ-SP07-P2-adhesive-bonded-sodium-bentonite-mat-de",
     "inspection_object_code": "OBJ-SP07-P2-de",
     "name": "Geklebte Natrium-Bentonit-Abdichtungsmatte",
     "remark": "GB 50208-2011 Tabelle A.4.3 (2026-12-02 Bahn-Beschichtung-Spezifikationsachse Charge C Festlegung bedarfsgerechte Lieferung; ursprünglicher TR spec-Wert auf model-Achse migriert)",
@@ -3537,8 +3537,8 @@
     "updated_at": "2026-11-14T16:20:47.744Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-APP-es",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-es",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-APP-es",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-es",
     "name": "Impermeabilización con membrana asfáltica modificada con plastómeros APP",
     "remark": "GB 18243-2008 (renombrado en lote de alineación 2026-12-02; nombre=nombre completo de variedad + código, código alineado con el valor model del importador TR)",
     "sort_order": 17,
@@ -3546,8 +3546,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-SBS-es",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-es",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-SBS-es",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-es",
     "name": "Impermeabilización con membrana asfáltica modificada con elastómeros SBS",
     "remark": "GB 18242 (renombrado por lote de alineación 2026-12-02; nombre=nombre completo de variedad+código, código alineado con el valor model del extremo de importación TR)",
     "sort_order": 16,
@@ -3555,8 +3555,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-PY-es",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-es",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-PY-es",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-es",
     "name": "Impermeabilización con membrana asfáltica modificada con plastómeros PY",
     "remark": "GB 18243-2008 Tabla 2 columna PY (siembra complementaria por instrucción de usuario 2026-12-02; nombre=nombre completo de variedad+código, código alineado al valor model del extremo de importación TR)",
     "sort_order": 19,
@@ -3564,8 +3564,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-x-es",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-es",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-x-es",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-es",
     "name": "Membrana impermeabilizante flexible compuesta con base asfáltica",
     "remark": "Superficie de mantenimiento de listas desplegables de entrada (registrada antes de la cadena de importación, TR con cero referencias en el dominio de valores vigente; superficie de criterios de registro de objetos: GB 12952-2011, GB 18173.1-2012, GB 18242-2008, GB 18967-2009, GB 50208-2011, GB 55030-2022, GB/T 18242-2025, GB/T 23457-2017, GB/T 23457-2025, GB/T 326-2007, GB18242-2008, GB18243-2008; nota adicional por instrucción del usuario 2026-12-02)",
     "sort_order": 18,
@@ -3573,8 +3573,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-x-2-es",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-es",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-x-2-es",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-es",
     "name": "Membrana impermeabilizante de polietileno modificado con asfalto",
     "remark": "Superficie de mantenimiento de listas desplegables de entrada (registrada antes de la cadena de importación, TR con cero referencias en el dominio de valores vigente; superficie de criterios de registro de objetos: GB 12952-2011, GB 18173.1-2012, GB 18242-2008, GB 18967-2009, GB 50208-2011, GB 55030-2022, GB/T 18242-2025, GB/T 23457-2017, GB/T 23457-2025, GB/T 326-2007, GB18242-2008, GB18243-2008; nota adicional por instrucción del usuario 2026-12-02)",
     "sort_order": 19,
@@ -3582,8 +3582,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-x-3-es",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-es",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-x-3-es",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-es",
     "name": "Fieltro asfáltico de petróleo con alma de papel",
     "remark": "Superficie de mantenimiento de listas desplegables de entrada (registrada antes de la cadena de importación, TR con cero referencias en el dominio de valores vigente; superficie de criterios de registro de objetos: GB 12952-2011, GB 18173.1-2012, GB 18242-2008, GB 18967-2009, GB 50208-2011, GB 55030-2022, GB/T 18242-2025, GB/T 23457-2017, GB/T 23457-2025, GB/T 326-2007, GB18242-2008, GB18243-2008; nota adicional por instrucción del usuario 2026-12-02)",
     "sort_order": 20,
@@ -3591,8 +3591,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-x-4-es",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-es",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-x-4-es",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-es",
     "name": "Membrana y membrana",
     "remark": "Superficie de mantenimiento de listas desplegables de entrada (registrada antes de la cadena de importación, TR con cero referencias en el dominio de valores vigente; superficie de criterios de registro de objetos: GB 12952-2011, GB 18173.1-2012, GB 18242-2008, GB 18967-2009, GB 50208-2011, GB 55030-2022, GB/T 18242-2025, GB/T 23457-2017, GB/T 23457-2025, GB/T 326-2007, GB18242-2008, GB18243-2008; nota adicional por instrucción del usuario 2026-12-02)",
     "sort_order": 40,
@@ -3600,8 +3600,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-x-5-es",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-es",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-x-5-es",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-es",
     "name": "Impermeabilización en rollo y panel de aluminio",
     "remark": "Superficie de mantenimiento de listas desplegables de entrada (registrada antes de la cadena de importación, TR con cero referencias en el dominio de valores vigente; superficie de criterios de registro de objetos: GB 12952-2011, GB 18173.1-2012, GB 18242-2008, GB 18967-2009, GB 50208-2011, GB 55030-2022, GB/T 18242-2025, GB/T 23457-2017, GB/T 23457-2025, GB/T 326-2007, GB18242-2008, GB18243-2008; nota adicional por instrucción del usuario 2026-12-02)",
     "sort_order": 41,
@@ -3609,8 +3609,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-x-6-es",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-es",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-x-6-es",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-es",
     "name": "Lámina y placa de aluminio (superficie superior)",
     "remark": "Superficie de mantenimiento de listas desplegables de entrada (registrada antes de la cadena de importación, TR con cero referencias en el dominio de valores vigente; superficie de criterios de registro de objetos: GB 12952-2011, GB 18173.1-2012, GB 18242-2008, GB 18967-2009, GB 50208-2011, GB 55030-2022, GB/T 18242-2025, GB/T 23457-2017, GB/T 23457-2025, GB/T 326-2007, GB18242-2008, GB18243-2008; nota adicional por instrucción del usuario 2026-12-02)",
     "sort_order": 42,
@@ -3618,8 +3618,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水卷材-x-7-es",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-es",
+    "code": "MO-OBJ-SP01-P10-waterproof-membrane-x-7-es",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-es",
     "name": "Lámina y placa de aluminio (superficie inferior)",
     "remark": "Superficie de mantenimiento de listas desplegables de entrada (registrada antes de la cadena de importación, TR con cero referencias en el dominio de valores vigente; superficie de criterios de registro de objetos: GB 12952-2011, GB 18173.1-2012, GB 18242-2008, GB 18967-2009, GB 50208-2011, GB 55030-2022, GB/T 18242-2025, GB/T 23457-2017, GB/T 23457-2025, GB/T 326-2007, GB18242-2008, GB18243-2008; nota adicional por instrucción del usuario 2026-12-02)",
     "sort_order": 43,
@@ -4284,8 +4284,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水涂料-G-es",
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料-es",
+    "code": "MO-OBJ-SP01-P10-waterproof-coating-G-es",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating-es",
     "name": "Revestimiento impermeabilizante para edificación a base de emulsión polimérica tipo G",
     "remark": "JC/T 864-2023 tabla 1 (siembra complementaria por instrucción del usuario 2026-12-02; nombre=nombre completo de variedad+posición de modelo, modelo alineado con el valor model del extremo de importación TR)",
     "sort_order": 1,
@@ -4293,8 +4293,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水涂料-T-es",
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料-es",
+    "code": "MO-OBJ-SP01-P10-waterproof-coating-T-es",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating-es",
     "name": "Revestimiento impermeabilizante para edificación a base de emulsión polimérica tipo T",
     "remark": "JC/T 864-2023 tabla 1 (siembra complementaria por instrucción del usuario 2026-12-02; nombre=nombre completo de variedad+posición de modelo, modelo alineado con el valor model del extremo de importación TR)",
     "sort_order": 2,
@@ -4356,8 +4356,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水涂料-反应型-es",
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料-es",
+    "code": "MO-OBJ-SP01-P10-waterproof-coating-reactive-es",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating-es",
     "name": "Tipo reactivo",
     "remark": "GB 50208-2011 Tabla A.2.1 (2026-12-02 lote C de eje de especificaciones de membrana y revestimiento resuelto suministro bajo demanda; valor spec original de TR migrado al eje model)",
     "sort_order": 3,
@@ -4365,8 +4365,8 @@
     "updated_at": "2026-12-02T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水涂料-水乳型-es",
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料-es",
+    "code": "MO-OBJ-SP01-P10-waterproof-coating-emulsion-es",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating-es",
     "name": "Tipo emulsión acuosa",
     "remark": "GB 50208-2011 Tabla A.2.1 (2026-12-02 lote C de eje de especificaciones de membrana y revestimiento resuelto suministro bajo demanda; valor spec original de TR migrado al eje model)",
     "sort_order": 4,
@@ -4374,8 +4374,8 @@
     "updated_at": "2026-12-02T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP01-P10-防水涂料-聚合物水泥-es",
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料-es",
+    "code": "MO-OBJ-SP01-P10-waterproof-coating-polymer-cement-es",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating-es",
     "name": "Cemento polimérico",
     "remark": "GB 50208-2011 Tabla A.2.1 (2026-12-02 lote C de eje de especificaciones de membrana y revestimiento resuelto suministro bajo demanda; valor spec original de TR migrado al eje model)",
     "sort_order": 5,
@@ -4383,7 +4383,7 @@
     "updated_at": "2026-12-02T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP07-P2-针刺法钠基膨润土防水毯-es",
+    "code": "MO-OBJ-SP07-P2-needle-punched-sodium-bentonite-mat-es",
     "inspection_object_code": "OBJ-SP07-P2-es",
     "name": "Manta impermeabilizante de bentonita sódica por método de aguja punzonada",
     "remark": "GB 50208-2011 Tabla A.4.3 (2026-12-02 lote C de eje de especificaciones de membrana y revestimiento resuelto suministro bajo demanda; valor spec original de TR migrado al eje model)",
@@ -4392,7 +4392,7 @@
     "updated_at": "2026-12-02T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP07-P2-覆膜法钠基膨润土防水毯-es",
+    "code": "MO-OBJ-SP07-P2-film-coated-sodium-bentonite-mat-es",
     "inspection_object_code": "OBJ-SP07-P2-es",
     "name": "Manta impermeabilizante de bentonita sódica por método de recubrimiento",
     "remark": "GB 50208-2011 Tabla A.4.3 (2026-12-02 lote C de eje de especificaciones de membrana y revestimiento resuelto suministro bajo demanda; valor spec original de TR migrado al eje model)",
@@ -4401,7 +4401,7 @@
     "updated_at": "2026-12-02T00:00:00Z"
   },
   {
-    "code": "MO-OBJ-SP07-P2-胶粘法钠基膨润土防水毯-es",
+    "code": "MO-OBJ-SP07-P2-adhesive-bonded-sodium-bentonite-mat-es",
     "inspection_object_code": "OBJ-SP07-P2-es",
     "name": "Manta impermeabilizante de bentonita sódica por método adhesivo",
     "remark": "GB 50208-2011 Tabla A.4.3 (2026-12-02 lote C de eje de especificaciones de membrana y revestimiento resuelto suministro bajo demanda; valor spec original de TR migrado al eje model)",

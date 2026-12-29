@@ -1,7 +1,7 @@
 [
   {
     "code": "SP01",
-    "official_no": "一",
+    "official_no": "1",
     "name": "建筑材料及构配件",
     "is_official": true,
     "enabled": true,
@@ -11,7 +11,7 @@
   },
   {
     "code": "SP02",
-    "official_no": "二",
+    "official_no": "2",
     "name": "主体结构及装饰装修",
     "is_official": true,
     "enabled": true,
@@ -21,7 +21,7 @@
   },
   {
     "code": "SP03",
-    "official_no": "三",
+    "official_no": "3",
     "name": "钢结构",
     "is_official": true,
     "enabled": true,
@@ -31,7 +31,7 @@
   },
   {
     "code": "SP04",
-    "official_no": "四",
+    "official_no": "4",
     "name": "地基基础",
     "is_official": true,
     "enabled": true,
@@ -41,7 +41,7 @@
   },
   {
     "code": "SP05",
-    "official_no": "五",
+    "official_no": "5",
     "name": "建筑节能",
     "is_official": true,
     "enabled": true,
@@ -51,7 +51,7 @@
   },
   {
     "code": "SP06",
-    "official_no": "六",
+    "official_no": "6",
     "name": "建筑幕墙",
     "is_official": true,
     "enabled": true,
@@ -61,7 +61,7 @@
   },
   {
     "code": "SP07",
-    "official_no": "七",
+    "official_no": "7",
     "name": "市政工程材料",
     "is_official": true,
     "enabled": true,
@@ -71,7 +71,7 @@
   },
   {
     "code": "SP08",
-    "official_no": "八",
+    "official_no": "8",
     "name": "道路工程",
     "is_official": true,
     "enabled": true,
@@ -81,7 +81,7 @@
   },
   {
     "code": "SP09",
-    "official_no": "九",
+    "official_no": "9",
     "name": "桥梁及地下工程",
     "is_official": true,
     "enabled": true,

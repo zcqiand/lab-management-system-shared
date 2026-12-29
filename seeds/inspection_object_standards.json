@@ -128,7 +128,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_standard_code": "GB18242-2008",
     "role": "JUDGMENT",
     "remark": "批R34-批8 2026-11-29 人裁（双码并存）：本行为 R14 遗留壳（无空格码形，superseded），历史绑定不动保 FK；GB 18242-2008 判定面由带空格码「GB 18242-2008」承载（33 TR+JUDGMENT os，批R34批8 导入）——按码抽取勿取本行",
@@ -136,7 +136,7 @@
     "updated_at": "2026-11-29T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_standard_code": "GB18243-2008",
     "role": "JUDGMENT",
     "remark": null,
@@ -144,7 +144,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_standard_code": "GB 18967-2009",
     "role": "JUDGMENT",
     "remark": null,
@@ -152,7 +152,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_standard_code": "GB 50208-2011",
     "role": "JUDGMENT",
     "remark": null,
@@ -160,7 +160,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_standard_code": "GB 55030-2022",
     "role": "JUDGMENT",
     "remark": null,
@@ -168,7 +168,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_standard_code": "GB/T 18242-2025",
     "role": "JUDGMENT",
     "remark": null,
@@ -176,7 +176,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_standard_code": "GB/T 326-2007",
     "role": "JUDGMENT",
     "remark": null,
@@ -184,7 +184,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_standard_code": "GB/T 328.10-2007",
     "role": "TESTING",
     "remark": null,
@@ -192,7 +192,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_standard_code": "GB/T 328.11-2007",
     "role": "TESTING",
     "remark": null,
@@ -200,7 +200,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_standard_code": "GB/T 328.14-2007",
     "role": "TESTING",
     "remark": null,
@@ -208,7 +208,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_standard_code": "GB/T 328.18-2007",
     "role": "TESTING",
     "remark": null,
@@ -216,7 +216,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_standard_code": "GB/T 328.20-2007",
     "role": "TESTING",
     "remark": null,
@@ -224,7 +224,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_standard_code": "GB/T 328.26-2007",
     "role": "TESTING",
     "remark": null,
@@ -232,7 +232,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_standard_code": "GB/T 328.4-2007",
     "role": "TESTING",
     "remark": null,
@@ -240,7 +240,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_standard_code": "GB/T 328.8-2007",
     "role": "TESTING",
     "remark": null,
@@ -248,7 +248,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_standard_code": "GB 18173.4-2010",
     "role": "JUDGMENT",
     "remark": null,
@@ -256,7 +256,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_standard_code": "GB/T 18173.2-2014",
     "role": "JUDGMENT",
     "remark": null,
@@ -264,7 +264,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_standard_code": "GB/T 18173.3-2014",
     "role": "JUDGMENT",
     "remark": null,
@@ -272,7 +272,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_standard_code": "GB/T 31061-2014",
     "role": "JUDGMENT",
     "remark": null,
@@ -280,7 +280,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_standard_code": "GB/T 39693.4-2025",
     "role": "TESTING",
     "remark": null,
@@ -288,7 +288,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_standard_code": "GB/T 528-2009",
     "role": "TESTING",
     "remark": null,
@@ -296,7 +296,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_standard_code": "GB/T 16777-2008",
     "role": "TESTING",
     "remark": null,
@@ -304,7 +304,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_standard_code": "JC/T 408-2005",
     "role": "JUDGMENT",
     "remark": null,
@@ -312,7 +312,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_standard_code": "JC/T 864-2023",
     "role": "JUDGMENT",
     "remark": null,
@@ -488,7 +488,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate",
     "inspection_standard_code": "GB 6566-2010",
     "role": "JUDGMENT",
     "remark": null,
@@ -496,7 +496,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate",
     "inspection_standard_code": "GB/T 14685-2022",
     "role": "JUDGMENT",
     "remark": null,
@@ -504,7 +504,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate",
     "inspection_standard_code": "JGJ 52-2006",
     "role": "JUDGMENT",
     "remark": null,
@@ -512,7 +512,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate",
     "inspection_standard_code": "JGJ 52-2006",
     "role": "TESTING",
     "remark": null,
@@ -520,7 +520,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate",
     "inspection_standard_code": "TB 10424-2018",
     "role": "JUDGMENT",
     "remark": null,
@@ -528,7 +528,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate",
     "inspection_standard_code": "TB∕T 3275-2018",
     "role": "JUDGMENT",
     "remark": null,
@@ -536,7 +536,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_standard_code": "GB 55008-2021",
     "role": "JUDGMENT",
     "remark": null,
@@ -544,7 +544,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_standard_code": "GB 6566-2010",
     "role": "JUDGMENT",
     "remark": null,
@@ -552,7 +552,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_standard_code": "GB/T 14684-2022",
     "role": "JUDGMENT",
     "remark": null,
@@ -560,7 +560,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_standard_code": "JGJ 52-2006",
     "role": "JUDGMENT",
     "remark": null,
@@ -568,7 +568,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_standard_code": "JGJ 52-2006",
     "role": "TESTING",
     "remark": null,
@@ -576,7 +576,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_standard_code": "JG/T 494-2016",
     "role": "JUDGMENT",
     "remark": null,
@@ -584,7 +584,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_standard_code": "TB 10424-2018",
     "role": "JUDGMENT",
     "remark": null,
@@ -592,7 +592,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_standard_code": "TB∕T 3275-2018",
     "role": "JUDGMENT",
     "remark": null,
@@ -1088,7 +1088,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP05-P11-绝热材料",
+    "inspection_object_code": "OBJ-SP05-P11-thermal-insulation-material",
     "inspection_standard_code": "GB/T 50081-2019",
     "role": "JUDGMENT",
     "remark": null,
@@ -1096,7 +1096,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP05-P11-绝热材料",
+    "inspection_object_code": "OBJ-SP05-P11-thermal-insulation-material",
     "inspection_standard_code": "GB/T 50081-2019",
     "role": "TESTING",
     "remark": null,
@@ -1104,7 +1104,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP05-P11-采暖散热器",
+    "inspection_object_code": "OBJ-SP05-P11-radiator",
     "inspection_standard_code": "GB/T 50081-2019",
     "role": "JUDGMENT",
     "remark": null,
@@ -1112,7 +1112,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP05-P11-采暖散热器",
+    "inspection_object_code": "OBJ-SP05-P11-radiator",
     "inspection_standard_code": "GB/T 50081-2019",
     "role": "TESTING",
     "remark": null,
@@ -1120,7 +1120,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP05-P11-风机盘管机组",
+    "inspection_object_code": "OBJ-SP05-P11-fan-coil-unit",
     "inspection_standard_code": "GB/T 50081-2019",
     "role": "JUDGMENT",
     "remark": null,
@@ -1128,7 +1128,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP05-P11-风机盘管机组",
+    "inspection_object_code": "OBJ-SP05-P11-fan-coil-unit",
     "inspection_standard_code": "GB/T 50081-2019",
     "role": "TESTING",
     "remark": null,
@@ -1136,7 +1136,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP05-P12-灯具",
+    "inspection_object_code": "OBJ-SP05-P12-luminaire",
     "inspection_standard_code": "GB/T 50081-2019",
     "role": "JUDGMENT",
     "remark": null,
@@ -1144,7 +1144,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP05-P12-灯具",
+    "inspection_object_code": "OBJ-SP05-P12-luminaire",
     "inspection_standard_code": "GB/T 50081-2019",
     "role": "TESTING",
     "remark": null,
@@ -1152,7 +1152,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP05-P12-照明光源",
+    "inspection_object_code": "OBJ-SP05-P12-lighting-source",
     "inspection_standard_code": "GB/T 50081-2019",
     "role": "JUDGMENT",
     "remark": null,
@@ -1160,7 +1160,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP05-P12-照明光源",
+    "inspection_object_code": "OBJ-SP05-P12-lighting-source",
     "inspection_standard_code": "GB/T 50081-2019",
     "role": "TESTING",
     "remark": null,
@@ -1168,7 +1168,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP05-P12-设备",
+    "inspection_object_code": "OBJ-SP05-P12-equipment",
     "inspection_standard_code": "GB/T 50081-2019",
     "role": "JUDGMENT",
     "remark": null,
@@ -1176,7 +1176,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP05-P12-设备",
+    "inspection_object_code": "OBJ-SP05-P12-equipment",
     "inspection_standard_code": "GB/T 50081-2019",
     "role": "TESTING",
     "remark": null,
@@ -1184,7 +1184,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP05-P13-太阳能光伏发电系统",
+    "inspection_object_code": "OBJ-SP05-P13-solar-photovoltaic-power-system",
     "inspection_standard_code": "GB/T 50081-2019",
     "role": "JUDGMENT",
     "remark": null,
@@ -1192,7 +1192,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP05-P13-太阳能光伏发电系统",
+    "inspection_object_code": "OBJ-SP05-P13-solar-photovoltaic-power-system",
     "inspection_standard_code": "GB/T 50081-2019",
     "role": "TESTING",
     "remark": null,
@@ -1200,7 +1200,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP05-P13-太阳能光伏组件",
+    "inspection_object_code": "OBJ-SP05-P13-solar-photovoltaic-module",
     "inspection_standard_code": "GB/T 50081-2019",
     "role": "JUDGMENT",
     "remark": null,
@@ -1208,7 +1208,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP05-P13-太阳能光伏组件",
+    "inspection_object_code": "OBJ-SP05-P13-solar-photovoltaic-module",
     "inspection_standard_code": "GB/T 50081-2019",
     "role": "TESTING",
     "remark": null,
@@ -1216,7 +1216,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP05-P13-太阳能热利用系统的太阳能集热系统",
+    "inspection_object_code": "OBJ-SP05-P13-solar-collecting-system",
     "inspection_standard_code": "GB/T 50081-2019",
     "role": "JUDGMENT",
     "remark": null,
@@ -1224,7 +1224,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP05-P13-太阳能热利用系统的太阳能集热系统",
+    "inspection_object_code": "OBJ-SP05-P13-solar-collecting-system",
     "inspection_standard_code": "GB/T 50081-2019",
     "role": "TESTING",
     "remark": null,
@@ -1232,7 +1232,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP05-P13-太阳能集热器",
+    "inspection_object_code": "OBJ-SP05-P13-solar-collector",
     "inspection_standard_code": "GB/T 50081-2019",
     "role": "JUDGMENT",
     "remark": null,
@@ -1240,7 +1240,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP05-P13-太阳能集热器",
+    "inspection_object_code": "OBJ-SP05-P13-solar-collector",
     "inspection_standard_code": "GB/T 50081-2019",
     "role": "TESTING",
     "remark": null,
@@ -1472,7 +1472,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_standard_code": "JGJ 52",
     "role": "JUDGMENT",
     "remark": null,
@@ -1544,7 +1544,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_standard_code": "GB 12952-2011",
     "role": "JUDGMENT",
     "remark": null,
@@ -1552,7 +1552,7 @@
     "updated_at": "2026-11-28T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_standard_code": "GB 18173.1-2012",
     "role": "JUDGMENT",
     "remark": "批R34 批2 2026-11-28 人裁：片材（复合片/自粘片等）绑卷材对象，片材形态入行 remark",
@@ -1560,7 +1560,7 @@
     "updated_at": "2026-11-28T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_standard_code": "GB 18445-2012",
     "role": "JUDGMENT",
     "remark": "批R34 批3 2026-11-28 人裁①：防水涂料（代号 C）绑涂料对象",
@@ -1568,7 +1568,7 @@
     "updated_at": "2026-11-28T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_standard_code": "GB 18445-2012",
     "role": "JUDGMENT",
     "remark": "批R34 批3 2026-11-28 人裁①：防水剂（代号 A）绑「防水密封材料及其他防水材料」（「其他」兜底，零树变更）",
@@ -1576,7 +1576,7 @@
     "updated_at": "2026-11-28T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_standard_code": "GB/T 19250-2013",
     "role": "JUDGMENT",
     "remark": "批R34 批4 2026-11-28 人裁①：聚氨酯防水涂料绑防水涂料对象（零树变更）",
@@ -1584,7 +1584,7 @@
     "updated_at": "2026-11-28T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_standard_code": "GB/T 23445-2009",
     "role": "JUDGMENT",
     "remark": "批R34 批5 2026-11-28 人裁①：聚合物水泥防水涂料绑防水涂料对象（零树变更）",
@@ -1592,7 +1592,7 @@
     "updated_at": "2026-11-28T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_standard_code": "GB/T 23457-2017",
     "role": "JUDGMENT",
     "remark": "批R34-批6 2026-11-29 人裁①③：预铺防水卷材绑防水卷材对象（零树变更），表2 全可判读面判定源",
@@ -1600,7 +1600,7 @@
     "updated_at": "2026-11-29T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_standard_code": "GB/T 23457-2025",
     "role": "JUDGMENT",
     "remark": "批R34-批6 2026-11-29 人裁①③：预铺防水卷材绑防水卷材对象（零树变更），表2 全可判读面判定源",
@@ -1608,7 +1608,7 @@
     "updated_at": "2026-11-29T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_standard_code": "JC/T 984-2011",
     "role": "JUDGMENT",
     "remark": "批R34-批7 2026-11-29 人裁①：聚合物水泥防水砂浆绑「其他防水材料」兜底对象（零树变更，批3 防水剂先例同款），表1 全可判读面判定源",
@@ -1616,7 +1616,7 @@
     "updated_at": "2026-11-29T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_standard_code": "GB 18242-2008",
     "role": "JUDGMENT",
     "remark": "批R34-批8 2026-11-29 人裁①：SBS 改性沥青防水卷材绑防水卷材对象（零树变更，批6 同款），表2 材料性能全可判读面判定源",
@@ -1632,7 +1632,7 @@
     "updated_at": "2026-11-29T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-轻集料",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate",
     "inspection_standard_code": "GB/T 17431.1-2010",
     "role": "JUDGMENT",
     "remark": "批R34人裁1 2026-11-29 裁⑦：RN-103-5 判定依据挂链，对象链背书随批",
@@ -1648,7 +1648,7 @@
     "updated_at": "2026-11-29T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_standard_code": "GB/T 18173.2-2014",
     "role": "JUDGMENT",
     "remark": "批R34人裁1 2026-11-29 裁⑦：RN-110-4 判定依据挂链（JUDGMENT），对象链背书随批",
@@ -1664,7 +1664,7 @@
     "updated_at": "2026-12-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_standard_code": "GB 50208-2011",
     "role": "JUDGMENT",
     "remark": null,
@@ -1672,7 +1672,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_standard_code": "GB 50208-2011",
     "role": "JUDGMENT",
     "remark": null,
@@ -1688,7 +1688,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_standard_code": "JC/T 483-2022",
     "role": "JUDGMENT",
     "remark": "批R54 对象树判定标准注册（聚硫建筑密封胶表3 应用性能导入面，GB 50208-2011 同款形状）",

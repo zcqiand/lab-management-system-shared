@@ -1,7 +1,7 @@
 [
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-S105-tw",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料-tw",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-S105-tw",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate-tw",
     "name": "S105",
     "remark": "錄入下拉維護面（先於匯入鏈在冊，TR 現行值域零引用；對象在冊判定標準面：GB 6566-2010、GB/T 14685-2022、JGJ 52-2006、TB 10424-2018、TB∕T 3275-2018；2026-12-02 使用者指令備註補記）",
     "sort_order": 23,
@@ -9,8 +9,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-S15-tw",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料-tw",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-S15-tw",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate-tw",
     "name": "S15",
     "remark": "錄入下拉維護面（先於匯入鏈在冊，TR 現行值域零引用；對象在冊判定標準面：GB 6566-2010、GB/T 14685-2022、JGJ 52-2006、TB 10424-2018、TB∕T 3275-2018；2026-12-02 使用者指令備註補記）",
     "sort_order": 25,
@@ -18,8 +18,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-S16-tw",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料-tw",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-S16-tw",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate-tw",
     "name": "S16",
     "remark": "錄入下拉維護面（先於匯入鏈在冊，TR 現行值域零引用；對象在冊判定標準面：GB 6566-2010、GB/T 14685-2022、JGJ 52-2006、TB 10424-2018、TB∕T 3275-2018；2026-12-02 使用者指令備註補記）",
     "sort_order": 26,
@@ -27,8 +27,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-S75-tw",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料-tw",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-S75-tw",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate-tw",
     "name": "S75",
     "remark": "錄入下拉維護面（先於匯入鏈在冊，TR 現行值域零引用；對象在冊判定標準面：GB 6566-2010、GB/T 14685-2022、JGJ 52-2006、TB 10424-2018、TB∕T 3275-2018；2026-12-02 使用者指令備註補記）",
     "sort_order": 21,
@@ -36,8 +36,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-S95-tw",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料-tw",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-S95-tw",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate-tw",
     "name": "S95",
     "remark": "錄入下拉維護面（先於匯入鏈在冊，TR 現行值域零引用；對象在冊判定標準面：GB 6566-2010、GB/T 14685-2022、JGJ 52-2006、TB 10424-2018、TB∕T 3275-2018；2026-12-02 使用者指令備註補記）",
     "sort_order": 22,
@@ -432,7 +432,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P7-拌制砂浆和混凝土用-tw",
+    "code": "SP-OBJ-SP01-P7-for-mortar-and-concrete-mixing-tw",
     "inspection_object_code": "OBJ-SP01-P7-tw",
     "name": "拌製砂漿和混凝土用",
     "remark": "碼表溯源補記（2026-12-02 用戶指令「對原來備註空的進行補充，標明來自哪些標準」；引用面：GB/T 1596-2017 表1、GB/T 1596-2017 表1（續），共 18 列）",
@@ -441,7 +441,7 @@
     "updated_at": "2026-11-19T11:17:33.534Z"
   },
   {
-    "code": "SP-OBJ-SP01-P7-水泥活性混合材料用-tw",
+    "code": "SP-OBJ-SP01-P7-for-cement-active-admixture-tw",
     "inspection_object_code": "OBJ-SP01-P7-tw",
     "name": "水泥活性混合材料用",
     "remark": "碼表溯源補記（2026-12-02 使用者指令「對原來備註空的進行補充，標明來自哪些標準」；引用面：GB/T 1596-2017 表2，共 10 行）",
@@ -576,8 +576,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P10-防水卷材-auto-edc6be58-tw",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-tw",
+    "code": "SP-OBJ-SP01-P10-waterproof-membrane-auto-edc6be58-tw",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-tw",
     "name": "3mm",
     "remark": "碼表存量補種（2026-12-02 使用者指令「參考水泥對其他類重新通過標準灌入」；名稱=TR 匯入端 spec 值逐字；引用面：GB 18242-2008 表2、GB/T 18242-2025 表1、GB/T 18242-2025 表2、GB18243-2008 表2，共 5 列）",
     "sort_order": 84,
@@ -585,8 +585,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P10-防水卷材-auto-2c992af0-tw",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-tw",
+    "code": "SP-OBJ-SP01-P10-waterproof-membrane-auto-2c992af0-tw",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-tw",
     "name": "4mm",
     "remark": "碼表存量補種（2026-12-02 使用者指令「參考水泥對其他類重新通過標準灌入」；名稱=TR 匯入端 spec 值逐字；引用面：GB 18242-2008 表2、GB/T 18242-2025 表1、GB/T 18242-2025 表2、GB18243-2008 表2，共 5 列）",
     "sort_order": 85,
@@ -594,8 +594,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P10-防水卷材-auto-27aabe2f-tw",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-tw",
+    "code": "SP-OBJ-SP01-P10-waterproof-membrane-auto-27aabe2f-tw",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-tw",
     "name": "5mm",
     "remark": "碼表存量補種（2026-12-02 用戶指令「參考水泥對其他類重新通過標準灌入」；名稱=TR 導入端 spec 值逐字；引用面：GB 18242-2008 表2、GB18243-2008 表2，共 2 行）",
     "sort_order": 86,
@@ -738,8 +738,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P10-防水卷材-auto-d07a2346-tw",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-tw",
+    "code": "SP-OBJ-SP01-P10-waterproof-membrane-auto-d07a2346-tw",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-tw",
     "name": "PE",
     "remark": "碼表存量補種（2026-12-02 使用者指令「參考水泥對其他類重新通過標準灌入」；名稱=TR 匯入端 spec 值逐字；引用面：GB 18242-2008 表2，共 1 行）",
     "sort_order": 166,
@@ -747,8 +747,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P10-防水卷材-auto-b8c59275-tw",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-tw",
+    "code": "SP-OBJ-SP01-P10-waterproof-membrane-auto-b8c59275-tw",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-tw",
     "name": "S",
     "remark": "碼表存量補種（2026-12-02 使用者指令「參考水泥對其他類重新通過標準灌入」；名稱=TR 匯入端 spec 值逐字；引用面：GB 18242-2008 表2，共 1 行）",
     "sort_order": 167,
@@ -774,8 +774,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-auto-60d7ee13-tw",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料-tw",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-auto-60d7ee13-tw",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate-tw",
     "name": "岩漿岩",
     "remark": "碼表存量補種（2026-12-02 使用者指令「參考水泥對其他類重新通過標準灌入」；名稱=TR 匯入端 spec 值逐字；引用面：GB/T 14685-2022 表6，共 1 行）",
     "sort_order": 170,
@@ -783,8 +783,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-auto-2fe225ab-tw",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料-tw",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-auto-2fe225ab-tw",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate-tw",
     "name": "變質岩",
     "remark": "碼表存量補種（2026-12-02 使用者指令「參考水泥對其他類重新通過標準灌入」；名稱=TR 匯入端 spec 值逐字；引用面：GB/T 14685-2022 表6，共 1 行）",
     "sort_order": 171,
@@ -792,8 +792,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-auto-567c4541-tw",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料-tw",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-auto-567c4541-tw",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate-tw",
     "name": "沉積岩",
     "remark": "碼表存量補種（2026-12-02 使用者指令「參考水泥對其他類重新通過標準灌入」；名稱=TR 匯入端 spec 值逐字；引用面：GB/T 14685-2022 表6，共 1 行）",
     "sort_order": 172,
@@ -819,8 +819,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-6b3f44d4-tw",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-tw",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-6b3f44d4-tw",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-tw",
     "name": "200",
     "remark": "碼表存量補種（2026-12-02 使用者指令「參考水泥對其他類重新透過標準灌入」；名稱=TR 匯入端 spec 值逐字；引用面：GB/T 17431.1-2010 表3，共 1 行）",
     "sort_order": 175,
@@ -828,8 +828,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-b71fac7c-tw",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-tw",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-b71fac7c-tw",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-tw",
     "name": "300",
     "remark": "碼表存量補種（2026-12-02 使用者指令「參考水泥對其他類重新透過標準灌入」；名稱=TR 匯入端 spec 值逐字；引用面：GB/T 17431.1-2010 表3，共 1 行）",
     "sort_order": 176,
@@ -837,8 +837,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-d596613b-tw",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-tw",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-d596613b-tw",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-tw",
     "name": "400",
     "remark": "碼表存量補種（2026-12-02 使用者指令「參考水泥對其他類重新透過標準灌入」；名稱=TR 匯入端 spec 值逐字；引用面：GB/T 17431.1-2010 表3，共 1 行）",
     "sort_order": 177,
@@ -846,8 +846,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-0d2e15ff-tw",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-tw",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-0d2e15ff-tw",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-tw",
     "name": "500",
     "remark": "碼表存量補種（2026-12-02 使用者指令「參考水泥對其他類重新透過標準灌入」；名稱=TR 匯入端 spec 值逐字；引用面：GB/T 17431.1-2010 表3，共 1 行）",
     "sort_order": 178,
@@ -855,8 +855,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-bb775b33-tw",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-tw",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-bb775b33-tw",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-tw",
     "name": "600",
     "remark": "碼表存量補種（2026-12-02 使用者指令「參考水泥對其他類重新透過標準灌入」；名稱=TR 匯入端 spec 值逐字；引用面：GB/T 17431.1-2010 表3，共 3 行）",
     "sort_order": 179,
@@ -864,8 +864,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-b6a5a10c-tw",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-tw",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-b6a5a10c-tw",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-tw",
     "name": "700",
     "remark": "碼表存量補種（2026-12-02 使用者指令「參考水泥對其他類重新透過標準灌入」；名稱=TR 匯入端 spec 值逐字；引用面：GB/T 17431.1-2010 表3，共 3 行）",
     "sort_order": 180,
@@ -873,8 +873,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-bab2938b-tw",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-tw",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-bab2938b-tw",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-tw",
     "name": "800",
     "remark": "碼表存量補種（2026-12-02 使用者指令「參考水泥對其他類重新透過標準灌入」；名稱=TR 匯入端 spec 值逐字；引用面：GB/T 17431.1-2010 表3，共 3 行）",
     "sort_order": 181,
@@ -882,8 +882,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-011daeaf-tw",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-tw",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-011daeaf-tw",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-tw",
     "name": "900",
     "remark": "碼表存量補種（2026-12-02 使用者指令「參考水泥對其他類重新透過標準灌入」；名稱=TR 匯入端 spec 值逐字；引用面：GB/T 17431.1-2010 表3，共 4 行）",
     "sort_order": 182,
@@ -891,8 +891,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-92bb7959-tw",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-tw",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-92bb7959-tw",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-tw",
     "name": "1000",
     "remark": "碼表存量補種（2026-12-02 使用者指令「參考水泥對其他類重新透過標準灌入」；名稱=TR 匯入端 spec 值逐字；引用面：GB/T 17431.1-2010 表3，共 3 行）",
     "sort_order": 183,
@@ -900,8 +900,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-e98e51e5-tw",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-tw",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-e98e51e5-tw",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-tw",
     "name": "1100~1200",
     "remark": "碼表存量補種（2026-12-02 使用者指令「參考水泥對其他類重新透過標準灌入」；名稱=TR 匯入端 spec 值逐字；引用面：GB/T 17431.1-2010 表3，共 1 行）",
     "sort_order": 184,
@@ -1125,8 +1125,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-S105-en",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料-en",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-S105-en",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate-en",
     "name": "S105",
     "remark": "Entry dropdown maintenance page (registered before the import chain, zero references in current TR value domain; criteria for determining object registration: GB 6566-2010, GB/T 14685-2022, JGJ 52-2006, TB 10424-2018, TB∕T 3275-2018; added as note per user instruction on 2026-12-02)",
     "sort_order": 23,
@@ -1134,8 +1134,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-S15-en",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料-en",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-S15-en",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate-en",
     "name": "S15",
     "remark": "Entry dropdown maintenance page (registered before the import chain, zero references in current TR value domain; criteria for determining object registration: GB 6566-2010, GB/T 14685-2022, JGJ 52-2006, TB 10424-2018, TB∕T 3275-2018; added as note per user instruction on 2026-12-02)",
     "sort_order": 25,
@@ -1143,8 +1143,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-S16-en",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料-en",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-S16-en",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate-en",
     "name": "S16",
     "remark": "Entry dropdown maintenance page (registered before the import chain, zero references in current TR value domain; criteria for determining object registration: GB 6566-2010, GB/T 14685-2022, JGJ 52-2006, TB 10424-2018, TB∕T 3275-2018; added as note per user instruction on 2026-12-02)",
     "sort_order": 26,
@@ -1152,8 +1152,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-S75-en",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料-en",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-S75-en",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate-en",
     "name": "S75",
     "remark": "Entry dropdown maintenance page (registered before the import chain, zero references in current TR value domain; criteria for determining object registration: GB 6566-2010, GB/T 14685-2022, JGJ 52-2006, TB 10424-2018, TB∕T 3275-2018; added as note per user instruction on 2026-12-02)",
     "sort_order": 21,
@@ -1161,8 +1161,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-S95-en",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料-en",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-S95-en",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate-en",
     "name": "S95",
     "remark": "Entry dropdown maintenance page (registered before the import chain, zero references in current TR value domain; criteria for determining object registration: GB 6566-2010, GB/T 14685-2022, JGJ 52-2006, TB 10424-2018, TB∕T 3275-2018; added as note per user instruction on 2026-12-02)",
     "sort_order": 22,
@@ -1557,7 +1557,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P7-拌制砂浆和混凝土用-en",
+    "code": "SP-OBJ-SP01-P7-for-mortar-and-concrete-mixing-en",
     "inspection_object_code": "OBJ-SP01-P7-en",
     "name": "For mixing mortar and concrete",
     "remark": "Code table traceability supplement (2026-12-02 user instruction \"Supplement the originally empty remarks, indicating which standards they come from\"; citation sources: GB/T 1596-2017 Table 1, GB/T 1596-2017 Table 1 (continued), 18 rows total)",
@@ -1566,7 +1566,7 @@
     "updated_at": "2026-11-19T11:17:33.534Z"
   },
   {
-    "code": "SP-OBJ-SP01-P7-水泥活性混合材料用-en",
+    "code": "SP-OBJ-SP01-P7-for-cement-active-admixture-en",
     "inspection_object_code": "OBJ-SP01-P7-en",
     "name": "For active mixed materials in cement",
     "remark": "Code table provenance supplement (2026-12-02 user instruction \"supplement previously empty remarks and indicate which standards they come from\"; reference: GB/T 1596-2017 Table 2, 10 rows in total)",
@@ -1701,8 +1701,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P10-防水卷材-auto-edc6be58-en",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-en",
+    "code": "SP-OBJ-SP01-P10-waterproof-membrane-auto-edc6be58-en",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-en",
     "name": "3mm",
     "remark": "Code table stock supplement (2026-12-02 user instruction 'refer to cement to re-import other categories through standards'; name=TR import-side spec value verbatim; reference facets: GB 18242-2008 Table 2, GB/T 18242-2025 Table 1, GB/T 18242-2025 Table 2, GB18243-2008 Table 2, total 5 rows)",
     "sort_order": 84,
@@ -1710,8 +1710,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P10-防水卷材-auto-2c992af0-en",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-en",
+    "code": "SP-OBJ-SP01-P10-waterproof-membrane-auto-2c992af0-en",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-en",
     "name": "4mm",
     "remark": "Code table stock supplement (2026-12-02 user instruction 'refer to cement to re-import other categories through standards'; name=TR import-side spec value verbatim; reference facets: GB 18242-2008 Table 2, GB/T 18242-2025 Table 1, GB/T 18242-2025 Table 2, GB18243-2008 Table 2, total 5 rows)",
     "sort_order": 85,
@@ -1719,8 +1719,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P10-防水卷材-auto-27aabe2f-en",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-en",
+    "code": "SP-OBJ-SP01-P10-waterproof-membrane-auto-27aabe2f-en",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-en",
     "name": "5mm",
     "remark": "Code table existing-entry supplementation (2026-12-02 user instruction \"refer to cement and re-inject the others via standards\"; name = TR import-side spec value verbatim; reference side: GB 18242-2008 Table 2, GB18243-2008 Table 2, 2 rows in total)",
     "sort_order": 86,
@@ -1863,8 +1863,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P10-防水卷材-auto-d07a2346-en",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-en",
+    "code": "SP-OBJ-SP01-P10-waterproof-membrane-auto-d07a2346-en",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-en",
     "name": "PE",
     "remark": "Code table stock backfill (2026-12-02 user instruction \"Refer to cement, re-inject other categories through standards\"; name = literal TR import-side spec values; reference surface: GB 18242-2008 Table 2, 1 row in total)",
     "sort_order": 166,
@@ -1872,8 +1872,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P10-防水卷材-auto-b8c59275-en",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-en",
+    "code": "SP-OBJ-SP01-P10-waterproof-membrane-auto-b8c59275-en",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-en",
     "name": "S",
     "remark": "Code table stock backfill (2026-12-02 user instruction \"Refer to cement, re-inject other categories through standards\"; name = literal TR import-side spec values; reference surface: GB 18242-2008 Table 2, 1 row in total)",
     "sort_order": 167,
@@ -1899,8 +1899,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-auto-60d7ee13-en",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料-en",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-auto-60d7ee13-en",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate-en",
     "name": "Igneous rock",
     "remark": "Code table stock backfill (2026-12-02 user instruction \"refer to cement to re-import other categories via standards\"; name = TR import-side spec value verbatim; reference surface: GB/T 14685-2022 Table 6, 1 row in total)",
     "sort_order": 170,
@@ -1908,8 +1908,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-auto-2fe225ab-en",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料-en",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-auto-2fe225ab-en",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate-en",
     "name": "Metamorphic rock",
     "remark": "Code table stock backfill (2026-12-02 user instruction \"refer to cement to re-import other categories via standards\"; name = TR import-side spec value verbatim; reference surface: GB/T 14685-2022 Table 6, 1 row in total)",
     "sort_order": 171,
@@ -1917,8 +1917,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-auto-567c4541-en",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料-en",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-auto-567c4541-en",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate-en",
     "name": "Sedimentary rock",
     "remark": "Code table stock backfill (2026-12-02 user instruction \"refer to cement to re-import other categories via standards\"; name = TR import-side spec value verbatim; reference surface: GB/T 14685-2022 Table 6, 1 row in total)",
     "sort_order": 172,
@@ -1944,8 +1944,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-6b3f44d4-en",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-en",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-6b3f44d4-en",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-en",
     "name": "200",
     "remark": "Code table backfill (2026-12-02 user instruction \"refer to cement and re-inject other categories via standards\"; name=TR import-side spec value verbatim; citation scope: GB/T 17431.1-2010 Table 3, 1 row in total)",
     "sort_order": 175,
@@ -1953,8 +1953,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-b71fac7c-en",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-en",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-b71fac7c-en",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-en",
     "name": "300",
     "remark": "Code table backfill (2026-12-02 user instruction \"refer to cement and re-inject other categories via standards\"; name=TR import-side spec value verbatim; citation scope: GB/T 17431.1-2010 Table 3, 1 row in total)",
     "sort_order": 176,
@@ -1962,8 +1962,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-d596613b-en",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-en",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-d596613b-en",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-en",
     "name": "400",
     "remark": "Code table backfill (2026-12-02 user instruction \"refer to cement and re-inject other categories via standards\"; name=TR import-side spec value verbatim; citation scope: GB/T 17431.1-2010 Table 3, 1 row in total)",
     "sort_order": 177,
@@ -1971,8 +1971,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-0d2e15ff-en",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-en",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-0d2e15ff-en",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-en",
     "name": "500",
     "remark": "Code table backfill (2026-12-02 user instruction \"refer to cement and re-inject other categories via standards\"; name=TR import-side spec value verbatim; citation scope: GB/T 17431.1-2010 Table 3, 1 row in total)",
     "sort_order": 178,
@@ -1980,8 +1980,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-bb775b33-en",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-en",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-bb775b33-en",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-en",
     "name": "600",
     "remark": "Code table backfill (2026-12-02 user instruction \"refer to cement and re-inject other categories via standards\"; name=TR import-side spec value verbatim; citation scope: GB/T 17431.1-2010 Table 3, 3 rows in total)",
     "sort_order": 179,
@@ -1989,8 +1989,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-b6a5a10c-en",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-en",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-b6a5a10c-en",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-en",
     "name": "700",
     "remark": "Code table backfill (2026-12-02 user instruction \"refer to cement and re-inject other categories via standards\"; name=TR import-side spec value verbatim; citation scope: GB/T 17431.1-2010 Table 3, 3 rows in total)",
     "sort_order": 180,
@@ -1998,8 +1998,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-bab2938b-en",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-en",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-bab2938b-en",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-en",
     "name": "800",
     "remark": "Code table backfill (2026-12-02 user instruction \"refer to cement and re-inject other categories via standards\"; name=TR import-side spec value verbatim; citation scope: GB/T 17431.1-2010 Table 3, 3 rows in total)",
     "sort_order": 181,
@@ -2007,8 +2007,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-011daeaf-en",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-en",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-011daeaf-en",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-en",
     "name": "900",
     "remark": "Code table backfill (2026-12-02 user instruction \"refer to cement and re-inject other categories via standards\"; name=TR import-side spec value verbatim; citation scope: GB/T 17431.1-2010 Table 3, 4 rows in total)",
     "sort_order": 182,
@@ -2016,8 +2016,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-92bb7959-en",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-en",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-92bb7959-en",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-en",
     "name": "1000",
     "remark": "Code table backfill (2026-12-02 user instruction \"refer to cement and re-inject other categories via standards\"; name=TR import-side spec value verbatim; citation scope: GB/T 17431.1-2010 Table 3, 3 rows in total)",
     "sort_order": 183,
@@ -2025,8 +2025,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-e98e51e5-en",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-en",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-e98e51e5-en",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-en",
     "name": "1100~1200",
     "remark": "Code table backfill (2026-12-02 user instruction \"refer to cement and re-inject other categories via standards\"; name=TR import-side spec value verbatim; citation scope: GB/T 17431.1-2010 Table 3, 1 row in total)",
     "sort_order": 184,
@@ -2250,8 +2250,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-S105-ja",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料-ja",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-S105-ja",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate-ja",
     "name": "S105",
     "remark": "入力ドロップダウン保守画面（インポートチェーンより先行して登録済み、TR 現行値域は参照ゼロ；対象登録判定規格面：GB 6566-2010、GB/T 14685-2022、JGJ 52-2006、TB 10424-2018、TB∕T 3275-2018；2026-12-02 ユーザー指示備考追記）",
     "sort_order": 23,
@@ -2259,8 +2259,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-S15-ja",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料-ja",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-S15-ja",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate-ja",
     "name": "S15",
     "remark": "入力ドロップダウン保守画面（インポートチェーンより先行して登録済み、TR 現行値域は参照ゼロ；対象登録判定規格面：GB 6566-2010、GB/T 14685-2022、JGJ 52-2006、TB 10424-2018、TB∕T 3275-2018；2026-12-02 ユーザー指示備考追記）",
     "sort_order": 25,
@@ -2268,8 +2268,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-S16-ja",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料-ja",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-S16-ja",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate-ja",
     "name": "S16",
     "remark": "入力ドロップダウン保守画面（インポートチェーンより先行して登録済み、TR 現行値域は参照ゼロ；対象登録判定規格面：GB 6566-2010、GB/T 14685-2022、JGJ 52-2006、TB 10424-2018、TB∕T 3275-2018；2026-12-02 ユーザー指示備考追記）",
     "sort_order": 26,
@@ -2277,8 +2277,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-S75-ja",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料-ja",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-S75-ja",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate-ja",
     "name": "S75",
     "remark": "入力ドロップダウン保守画面（インポートチェーンより先行して登録済み、TR 現行値域は参照ゼロ；対象登録判定規格面：GB 6566-2010、GB/T 14685-2022、JGJ 52-2006、TB 10424-2018、TB∕T 3275-2018；2026-12-02 ユーザー指示備考追記）",
     "sort_order": 21,
@@ -2286,8 +2286,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-S95-ja",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料-ja",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-S95-ja",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate-ja",
     "name": "S95",
     "remark": "入力ドロップダウン保守画面（インポートチェーンより先行して登録済み、TR 現行値域は参照ゼロ；対象登録判定規格面：GB 6566-2010、GB/T 14685-2022、JGJ 52-2006、TB 10424-2018、TB∕T 3275-2018；2026-12-02 ユーザー指示備考追記）",
     "sort_order": 22,
@@ -2682,7 +2682,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P7-拌制砂浆和混凝土用-ja",
+    "code": "SP-OBJ-SP01-P7-for-mortar-and-concrete-mixing-ja",
     "inspection_object_code": "OBJ-SP01-P7-ja",
     "name": "モルタル及びコンクリート練混ぜ用",
     "remark": "コード表溯源補記（2026-12-02 ユーザー指令「元々備考が空のものを補充し、どの規格に由来するか明記」；引用面：GB/T 1596-2017 表1、GB/T 1596-2017 表1（続）、計 18 行）",
@@ -2691,7 +2691,7 @@
     "updated_at": "2026-11-19T11:17:33.534Z"
   },
   {
-    "code": "SP-OBJ-SP01-P7-水泥活性混合材料用-ja",
+    "code": "SP-OBJ-SP01-P7-for-cement-active-admixture-ja",
     "inspection_object_code": "OBJ-SP01-P7-ja",
     "name": "セメント活性混合材用",
     "remark": "コード表溯及補記（2026-12-02 ユーザー指令「元の備考が空のものを補充し、どの標準からの引用か明記」；引用面：GB/T 1596-2017 表2、全10行）",
@@ -2826,8 +2826,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P10-防水卷材-auto-edc6be58-ja",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-ja",
+    "code": "SP-OBJ-SP01-P10-waterproof-membrane-auto-edc6be58-ja",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-ja",
     "name": "3mm",
     "remark": "コード表既存分の補植（2026-12-02 ユーザー指示「セメントを参考に他類も規格を通じて再投入」；名称=TR インポート端 spec 値逐字；引用面：GB 18242-2008 表2、GB/T 18242-2025 表1、GB/T 18242-2025 表2、GB18243-2008 表2、計 5 行）",
     "sort_order": 84,
@@ -2835,8 +2835,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P10-防水卷材-auto-2c992af0-ja",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-ja",
+    "code": "SP-OBJ-SP01-P10-waterproof-membrane-auto-2c992af0-ja",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-ja",
     "name": "4mm",
     "remark": "コード表既存分の補植（2026-12-02 ユーザー指示「セメントを参考に他類も規格を通じて再投入」；名称=TR インポート端 spec 値逐字；引用面：GB 18242-2008 表2、GB/T 18242-2025 表1、GB/T 18242-2025 表2、GB18243-2008 表2、計 5 行）",
     "sort_order": 85,
@@ -2844,8 +2844,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P10-防水卷材-auto-27aabe2f-ja",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-ja",
+    "code": "SP-OBJ-SP01-P10-waterproof-membrane-auto-27aabe2f-ja",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-ja",
     "name": "5mm",
     "remark": "コード表既存補植（2026-12-02 ユーザー指令「セメントを参考に他類を標準により再灌入」；名称=TR インポート端 spec 値逐字；引用面：GB 18242-2008 表2、GB18243-2008 表2、計 2 行）",
     "sort_order": 86,
@@ -2988,8 +2988,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P10-防水卷材-auto-d07a2346-ja",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-ja",
+    "code": "SP-OBJ-SP01-P10-waterproof-membrane-auto-d07a2346-ja",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-ja",
     "name": "PE",
     "remark": "コード表既存補植（2026-12-02 ユーザー指示「セメントを参考に他類も規格による再灌入を行う」；名称=TR インポート側 spec 値逐語；参照面：GB 18242-2008 表2、計 1 行）",
     "sort_order": 166,
@@ -2997,8 +2997,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P10-防水卷材-auto-b8c59275-ja",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-ja",
+    "code": "SP-OBJ-SP01-P10-waterproof-membrane-auto-b8c59275-ja",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-ja",
     "name": "S",
     "remark": "コード表既存補植（2026-12-02 ユーザー指示「セメントを参考に他類も規格による再灌入を行う」；名称=TR インポート側 spec 値逐語；参照面：GB 18242-2008 表2、計 1 行）",
     "sort_order": 167,
@@ -3024,8 +3024,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-auto-60d7ee13-ja",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料-ja",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-auto-60d7ee13-ja",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate-ja",
     "name": "火成岩",
     "remark": "コード表既存分補填（2026-12-02 ユーザー指示「セメントを参考にその他類を標準により再投入」；名称=TR インポート側 spec 値を逐語；参照面：GB/T 14685-2022 表6、計 1 行）",
     "sort_order": 170,
@@ -3033,8 +3033,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-auto-2fe225ab-ja",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料-ja",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-auto-2fe225ab-ja",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate-ja",
     "name": "変成岩",
     "remark": "コード表既存分補填（2026-12-02 ユーザー指示「セメントを参考にその他類を標準により再投入」；名称=TR インポート側 spec 値を逐語；参照面：GB/T 14685-2022 表6、計 1 行）",
     "sort_order": 171,
@@ -3042,8 +3042,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-auto-567c4541-ja",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料-ja",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-auto-567c4541-ja",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate-ja",
     "name": "堆積岩",
     "remark": "コード表既存分補填（2026-12-02 ユーザー指示「セメントを参考にその他類を標準により再投入」；名称=TR インポート側 spec 値を逐語；参照面：GB/T 14685-2022 表6、計 1 行）",
     "sort_order": 172,
@@ -3069,8 +3069,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-6b3f44d4-ja",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-ja",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-6b3f44d4-ja",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-ja",
     "name": "200",
     "remark": "コード表既存値補充（2026-12-02 ユーザー指示「セメントを参考に他類を標準に基づき再投入」；名称=TR インポート側 spec 値逐字；参照面：GB/T 17431.1-2010 表3、全1行）",
     "sort_order": 175,
@@ -3078,8 +3078,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-b71fac7c-ja",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-ja",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-b71fac7c-ja",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-ja",
     "name": "300",
     "remark": "コード表既存値補充（2026-12-02 ユーザー指示「セメントを参考に他類を標準に基づき再投入」；名称=TR インポート側 spec 値逐字；参照面：GB/T 17431.1-2010 表3、全1行）",
     "sort_order": 176,
@@ -3087,8 +3087,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-d596613b-ja",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-ja",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-d596613b-ja",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-ja",
     "name": "400",
     "remark": "コード表既存値補充（2026-12-02 ユーザー指示「セメントを参考に他類を標準に基づき再投入」；名称=TR インポート側 spec 値逐字；参照面：GB/T 17431.1-2010 表3、全1行）",
     "sort_order": 177,
@@ -3096,8 +3096,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-0d2e15ff-ja",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-ja",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-0d2e15ff-ja",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-ja",
     "name": "500",
     "remark": "コード表既存値補充（2026-12-02 ユーザー指示「セメントを参考に他類を標準に基づき再投入」；名称=TR インポート側 spec 値逐字；参照面：GB/T 17431.1-2010 表3、全1行）",
     "sort_order": 178,
@@ -3105,8 +3105,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-bb775b33-ja",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-ja",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-bb775b33-ja",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-ja",
     "name": "600",
     "remark": "コード表既存値補充（2026-12-02 ユーザー指示「セメントを参考に他類を標準に基づき再投入」；名称=TR インポート側 spec 値逐字；参照面：GB/T 17431.1-2010 表3、全3行）",
     "sort_order": 179,
@@ -3114,8 +3114,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-b6a5a10c-ja",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-ja",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-b6a5a10c-ja",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-ja",
     "name": "700",
     "remark": "コード表既存値補充（2026-12-02 ユーザー指示「セメントを参考に他類を標準に基づき再投入」；名称=TR インポート側 spec 値逐字；参照面：GB/T 17431.1-2010 表3、全3行）",
     "sort_order": 180,
@@ -3123,8 +3123,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-bab2938b-ja",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-ja",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-bab2938b-ja",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-ja",
     "name": "800",
     "remark": "コード表既存値補充（2026-12-02 ユーザー指示「セメントを参考に他類を標準に基づき再投入」；名称=TR インポート側 spec 値逐字；参照面：GB/T 17431.1-2010 表3、全3行）",
     "sort_order": 181,
@@ -3132,8 +3132,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-011daeaf-ja",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-ja",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-011daeaf-ja",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-ja",
     "name": "900",
     "remark": "コード表既存値補充（2026-12-02 ユーザー指示「セメントを参考に他類を標準に基づき再投入」；名称=TR インポート側 spec 値逐字；参照面：GB/T 17431.1-2010 表3、全4行）",
     "sort_order": 182,
@@ -3141,8 +3141,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-92bb7959-ja",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-ja",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-92bb7959-ja",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-ja",
     "name": "1000",
     "remark": "コード表既存値補充（2026-12-02 ユーザー指示「セメントを参考に他類を標準に基づき再投入」；名称=TR インポート側 spec 値逐字；参照面：GB/T 17431.1-2010 表3、全3行）",
     "sort_order": 183,
@@ -3150,8 +3150,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-e98e51e5-ja",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-ja",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-e98e51e5-ja",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-ja",
     "name": "1100~1200",
     "remark": "コード表既存値補充（2026-12-02 ユーザー指示「セメントを参考に他類を標準に基づき再投入」；名称=TR インポート側 spec 値逐字；参照面：GB/T 17431.1-2010 表3、全1行）",
     "sort_order": 184,
@@ -3375,8 +3375,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-S105-de",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料-de",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-S105-de",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate-de",
     "name": "S105",
     "remark": "Erfassungs-Dropdown-Wartungsfläche (vor der Importkette registriert, TR aktueller Wertebereich ohne Referenz; Objekt-Registrierungs-Kriterienschaft: GB 6566-2010, GB/T 14685-2022, JGJ 52-2006, TB 10424-2018, TB∕T 3275-2018; 2026-12-02 Benutzeranweisung nachtragsvermerkt)",
     "sort_order": 23,
@@ -3384,8 +3384,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-S15-de",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料-de",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-S15-de",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate-de",
     "name": "S15",
     "remark": "Erfassungs-Dropdown-Wartungsfläche (vor der Importkette registriert, TR aktueller Wertebereich ohne Referenz; Objekt-Registrierungs-Kriterienschaft: GB 6566-2010, GB/T 14685-2022, JGJ 52-2006, TB 10424-2018, TB∕T 3275-2018; 2026-12-02 Benutzeranweisung nachtragsvermerkt)",
     "sort_order": 25,
@@ -3393,8 +3393,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-S16-de",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料-de",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-S16-de",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate-de",
     "name": "S16",
     "remark": "Erfassungs-Dropdown-Wartungsfläche (vor der Importkette registriert, TR aktueller Wertebereich ohne Referenz; Objekt-Registrierungs-Kriterienschaft: GB 6566-2010, GB/T 14685-2022, JGJ 52-2006, TB 10424-2018, TB∕T 3275-2018; 2026-12-02 Benutzeranweisung nachtragsvermerkt)",
     "sort_order": 26,
@@ -3402,8 +3402,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-S75-de",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料-de",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-S75-de",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate-de",
     "name": "S75",
     "remark": "Erfassungs-Dropdown-Wartungsfläche (vor der Importkette registriert, TR aktueller Wertebereich ohne Referenz; Objekt-Registrierungs-Kriterienschaft: GB 6566-2010, GB/T 14685-2022, JGJ 52-2006, TB 10424-2018, TB∕T 3275-2018; 2026-12-02 Benutzeranweisung nachtragsvermerkt)",
     "sort_order": 21,
@@ -3411,8 +3411,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-S95-de",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料-de",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-S95-de",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate-de",
     "name": "S95",
     "remark": "Erfassungs-Dropdown-Wartungsfläche (vor der Importkette registriert, TR aktueller Wertebereich ohne Referenz; Objekt-Registrierungs-Kriterienschaft: GB 6566-2010, GB/T 14685-2022, JGJ 52-2006, TB 10424-2018, TB∕T 3275-2018; 2026-12-02 Benutzeranweisung nachtragsvermerkt)",
     "sort_order": 22,
@@ -3807,7 +3807,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P7-拌制砂浆和混凝土用-de",
+    "code": "SP-OBJ-SP01-P7-for-mortar-and-concrete-mixing-de",
     "inspection_object_code": "OBJ-SP01-P7-de",
     "name": "Zur Herstellung von Mörtel und Beton",
     "remark": "Code-Tabelle Rückverfolgungsnachtrag (2026-12-02 Benutzeranweisung „Bei ursprünglich leeren Bemerkungen ergänzen, angeben aus welchen Normen“; Referenzfläche: GB/T 1596-2017 Tabelle 1, GB/T 1596-2017 Tabelle 1 (Forts.), insgesamt 18 Zeilen)",
@@ -3816,7 +3816,7 @@
     "updated_at": "2026-11-19T11:17:33.534Z"
   },
   {
-    "code": "SP-OBJ-SP01-P7-水泥活性混合材料用-de",
+    "code": "SP-OBJ-SP01-P7-for-cement-active-admixture-de",
     "inspection_object_code": "OBJ-SP01-P7-de",
     "name": "Für aktive Zementzusatzstoffe",
     "remark": "Codetabelle-Rückverfolgungsnachtrag (2026-12-02 Benutzeranweisung „Ergänzung der ursprünglich leeren Bemerkungen mit Angabe der Quellnormen“; Referenzfläche: GB/T 1596-2017 Tabelle 2, insgesamt 10 Zeilen)",
@@ -3951,8 +3951,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P10-防水卷材-auto-edc6be58-de",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-de",
+    "code": "SP-OBJ-SP01-P10-waterproof-membrane-auto-edc6be58-de",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-de",
     "name": "3mm",
     "remark": "Codespeicher-Nachsaat (2026-12-02 Benutzeranweisung „Referenz Zement, andere Klassen erneut über Norm einspielen“; Name=TR-Importseite spec-Wert wortgetreu; Referenzflächen: GB 18242-2008 Tab. 2, GB/T 18242-2025 Tab. 1, GB/T 18242-2025 Tab. 2, GB18243-2008 Tab. 2, insgesamt 5 Zeilen)",
     "sort_order": 84,
@@ -3960,8 +3960,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P10-防水卷材-auto-2c992af0-de",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-de",
+    "code": "SP-OBJ-SP01-P10-waterproof-membrane-auto-2c992af0-de",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-de",
     "name": "4mm",
     "remark": "Codespeicher-Nachsaat (2026-12-02 Benutzeranweisung „Referenz Zement, andere Klassen erneut über Norm einspielen“; Name=TR-Importseite spec-Wert wortgetreu; Referenzflächen: GB 18242-2008 Tab. 2, GB/T 18242-2025 Tab. 1, GB/T 18242-2025 Tab. 2, GB18243-2008 Tab. 2, insgesamt 5 Zeilen)",
     "sort_order": 85,
@@ -3969,8 +3969,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P10-防水卷材-auto-27aabe2f-de",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-de",
+    "code": "SP-OBJ-SP01-P10-waterproof-membrane-auto-27aabe2f-de",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-de",
     "name": "5mm",
     "remark": "Kodetabelle Bestandsnachsaat (2026-12-02 Benutzeranweisung „mit Bezug auf Zement andere Kategorien erneut über Normen einspeisen“; Name = TR-Importseite spec-Wert wörtlich; Referenzfläche: GB 18242-2008 Tabelle 2, GB18243-2008 Tabelle 2, insgesamt 2 Zeilen)",
     "sort_order": 86,
@@ -4113,8 +4113,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P10-防水卷材-auto-d07a2346-de",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-de",
+    "code": "SP-OBJ-SP01-P10-waterproof-membrane-auto-d07a2346-de",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-de",
     "name": "PE",
     "remark": "Nachträgliche Ergänzung des Codeverzeichnisses (2026-12-02 Benutzeranweisung „Referenz Zement: andere Kategorien erneut über Norm eingespielt“; Name = TR-Importende spec-Wert wortgetreu; Referenzstelle: GB 18242-2008 Tabelle 2, insgesamt 1 Zeile)",
     "sort_order": 166,
@@ -4122,8 +4122,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P10-防水卷材-auto-b8c59275-de",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-de",
+    "code": "SP-OBJ-SP01-P10-waterproof-membrane-auto-b8c59275-de",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-de",
     "name": "S",
     "remark": "Nachträgliche Ergänzung des Codeverzeichnisses (2026-12-02 Benutzeranweisung „Referenz Zement: andere Kategorien erneut über Norm eingespielt“; Name = TR-Importende spec-Wert wortgetreu; Referenzstelle: GB 18242-2008 Tabelle 2, insgesamt 1 Zeile)",
     "sort_order": 167,
@@ -4149,8 +4149,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-auto-60d7ee13-de",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料-de",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-auto-60d7ee13-de",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate-de",
     "name": "Magmatisches Gestein",
     "remark": "Nachbefüllung des Codeschlüsselbestands (2026-12-02 Benutzeranweisung „Referenz Zement, andere Kategorien erneut über die Norm einpflegen“; Name=TR Import-Schnittstelle, spec-Wert wortwörtlich; Referenzfläche: GB/T 14685-2022 Tabelle 6, insgesamt 1 Zeile)",
     "sort_order": 170,
@@ -4158,8 +4158,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-auto-2fe225ab-de",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料-de",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-auto-2fe225ab-de",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate-de",
     "name": "Metamorphes Gestein",
     "remark": "Nachbefüllung des Codeschlüsselbestands (2026-12-02 Benutzeranweisung „Referenz Zement, andere Kategorien erneut über die Norm einpflegen“; Name=TR Import-Schnittstelle, spec-Wert wortwörtlich; Referenzfläche: GB/T 14685-2022 Tabelle 6, insgesamt 1 Zeile)",
     "sort_order": 171,
@@ -4167,8 +4167,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-auto-567c4541-de",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料-de",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-auto-567c4541-de",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate-de",
     "name": "Sedimentgestein",
     "remark": "Nachbefüllung des Codeschlüsselbestands (2026-12-02 Benutzeranweisung „Referenz Zement, andere Kategorien erneut über die Norm einpflegen“; Name=TR Import-Schnittstelle, spec-Wert wortwörtlich; Referenzfläche: GB/T 14685-2022 Tabelle 6, insgesamt 1 Zeile)",
     "sort_order": 172,
@@ -4194,8 +4194,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-6b3f44d4-de",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-de",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-6b3f44d4-de",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-de",
     "name": "200",
     "remark": "Nachträgliche Ergänzung des Codetabellenbestands (2026-12-02 Benutzeranweisung „Referenz Zement, andere Klassen erneut über Norm einspielen\"; Name=TR-Importseite spec-Wert wortgetreu; Referenzebene: GB/T 17431.1-2010 Tabelle 3, insgesamt 1 Zeile)",
     "sort_order": 175,
@@ -4203,8 +4203,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-b71fac7c-de",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-de",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-b71fac7c-de",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-de",
     "name": "300",
     "remark": "Nachträgliche Ergänzung des Codetabellenbestands (2026-12-02 Benutzeranweisung „Referenz Zement, andere Klassen erneut über Norm einspielen\"; Name=TR-Importseite spec-Wert wortgetreu; Referenzebene: GB/T 17431.1-2010 Tabelle 3, insgesamt 1 Zeile)",
     "sort_order": 176,
@@ -4212,8 +4212,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-d596613b-de",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-de",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-d596613b-de",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-de",
     "name": "400",
     "remark": "Nachträgliche Ergänzung des Codetabellenbestands (2026-12-02 Benutzeranweisung „Referenz Zement, andere Klassen erneut über Norm einspielen\"; Name=TR-Importseite spec-Wert wortgetreu; Referenzebene: GB/T 17431.1-2010 Tabelle 3, insgesamt 1 Zeile)",
     "sort_order": 177,
@@ -4221,8 +4221,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-0d2e15ff-de",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-de",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-0d2e15ff-de",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-de",
     "name": "500",
     "remark": "Nachträgliche Ergänzung des Codetabellenbestands (2026-12-02 Benutzeranweisung „Referenz Zement, andere Klassen erneut über Norm einspielen\"; Name=TR-Importseite spec-Wert wortgetreu; Referenzebene: GB/T 17431.1-2010 Tabelle 3, insgesamt 1 Zeile)",
     "sort_order": 178,
@@ -4230,8 +4230,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-bb775b33-de",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-de",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-bb775b33-de",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-de",
     "name": "600",
     "remark": "Nachträgliche Ergänzung des Codetabellenbestands (2026-12-02 Benutzeranweisung „Referenz Zement, andere Klassen erneut über Norm einspielen\"; Name=TR-Importseite spec-Wert wortgetreu; Referenzebene: GB/T 17431.1-2010 Tabelle 3, insgesamt 3 Zeilen)",
     "sort_order": 179,
@@ -4239,8 +4239,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-b6a5a10c-de",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-de",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-b6a5a10c-de",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-de",
     "name": "700",
     "remark": "Nachträgliche Ergänzung des Codetabellenbestands (2026-12-02 Benutzeranweisung „Referenz Zement, andere Klassen erneut über Norm einspielen\"; Name=TR-Importseite spec-Wert wortgetreu; Referenzebene: GB/T 17431.1-2010 Tabelle 3, insgesamt 3 Zeilen)",
     "sort_order": 180,
@@ -4248,8 +4248,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-bab2938b-de",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-de",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-bab2938b-de",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-de",
     "name": "800",
     "remark": "Nachträgliche Ergänzung des Codetabellenbestands (2026-12-02 Benutzeranweisung „Referenz Zement, andere Klassen erneut über Norm einspielen\"; Name=TR-Importseite spec-Wert wortgetreu; Referenzebene: GB/T 17431.1-2010 Tabelle 3, insgesamt 3 Zeilen)",
     "sort_order": 181,
@@ -4257,8 +4257,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-011daeaf-de",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-de",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-011daeaf-de",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-de",
     "name": "900",
     "remark": "Nachträgliche Ergänzung des Codetabellenbestands (2026-12-02 Benutzeranweisung „Referenz Zement, andere Klassen erneut über Norm einspielen\"; Name=TR-Importseite spec-Wert wortgetreu; Referenzebene: GB/T 17431.1-2010 Tabelle 3, insgesamt 4 Zeilen)",
     "sort_order": 182,
@@ -4266,8 +4266,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-92bb7959-de",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-de",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-92bb7959-de",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-de",
     "name": "1000",
     "remark": "Nachträgliche Ergänzung des Codetabellenbestands (2026-12-02 Benutzeranweisung „Referenz Zement, andere Klassen erneut über Norm einspielen\"; Name=TR-Importseite spec-Wert wortgetreu; Referenzebene: GB/T 17431.1-2010 Tabelle 3, insgesamt 3 Zeilen)",
     "sort_order": 183,
@@ -4275,8 +4275,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-e98e51e5-de",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-de",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-e98e51e5-de",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-de",
     "name": "1100~1200",
     "remark": "Nachträgliche Ergänzung des Codetabellenbestands (2026-12-02 Benutzeranweisung „Referenz Zement, andere Klassen erneut über Norm einspielen\"; Name=TR-Importseite spec-Wert wortgetreu; Referenzebene: GB/T 17431.1-2010 Tabelle 3, insgesamt 1 Zeile)",
     "sort_order": 184,
@@ -4500,8 +4500,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-S105-es",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料-es",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-S105-es",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate-es",
     "name": "S105",
     "remark": "Superficie de mantenimiento de listas desplegables de entrada (registrada antes de la cadena de importación, TR con dominio de valores actual sin referencias; estándares de referencia para la determinación de objetos registrados: GB 6566-2010, GB/T 14685-2022, JGJ 52-2006, TB 10424-2018, TB∕T 3275-2018; nota complementaria por instrucción del usuario del 2026-12-02)",
     "sort_order": 23,
@@ -4509,8 +4509,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-S15-es",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料-es",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-S15-es",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate-es",
     "name": "S15",
     "remark": "Superficie de mantenimiento de listas desplegables de entrada (registrada antes de la cadena de importación, TR con dominio de valores actual sin referencias; estándares de referencia para la determinación de objetos registrados: GB 6566-2010, GB/T 14685-2022, JGJ 52-2006, TB 10424-2018, TB∕T 3275-2018; nota complementaria por instrucción del usuario del 2026-12-02)",
     "sort_order": 25,
@@ -4518,8 +4518,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-S16-es",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料-es",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-S16-es",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate-es",
     "name": "S16",
     "remark": "Superficie de mantenimiento de listas desplegables de entrada (registrada antes de la cadena de importación, TR con dominio de valores actual sin referencias; estándares de referencia para la determinación de objetos registrados: GB 6566-2010, GB/T 14685-2022, JGJ 52-2006, TB 10424-2018, TB∕T 3275-2018; nota complementaria por instrucción del usuario del 2026-12-02)",
     "sort_order": 26,
@@ -4527,8 +4527,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-S75-es",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料-es",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-S75-es",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate-es",
     "name": "S75",
     "remark": "Superficie de mantenimiento de listas desplegables de entrada (registrada antes de la cadena de importación, TR con dominio de valores actual sin referencias; estándares de referencia para la determinación de objetos registrados: GB 6566-2010, GB/T 14685-2022, JGJ 52-2006, TB 10424-2018, TB∕T 3275-2018; nota complementaria por instrucción del usuario del 2026-12-02)",
     "sort_order": 21,
@@ -4536,8 +4536,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-S95-es",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料-es",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-S95-es",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate-es",
     "name": "S95",
     "remark": "Superficie de mantenimiento de listas desplegables de entrada (registrada antes de la cadena de importación, TR con dominio de valores actual sin referencias; estándares de referencia para la determinación de objetos registrados: GB 6566-2010, GB/T 14685-2022, JGJ 52-2006, TB 10424-2018, TB∕T 3275-2018; nota complementaria por instrucción del usuario del 2026-12-02)",
     "sort_order": 22,
@@ -4932,7 +4932,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P7-拌制砂浆和混凝土用-es",
+    "code": "SP-OBJ-SP01-P7-for-mortar-and-concrete-mixing-es",
     "inspection_object_code": "OBJ-SP01-P7-es",
     "name": "Para morteros y hormigones de amasado",
     "remark": "Nota complementaria de trazabilidad de tabla de códigos (instrucción de usuario 2026-12-02 «complementar las observaciones que estaban vacías, indicando de qué normas provienen»; referencia: GB/T 1596-2017 Tabla 1, GB/T 1596-2017 Tabla 1 (cont.), total 18 filas)",
@@ -4941,7 +4941,7 @@
     "updated_at": "2026-11-19T11:17:33.534Z"
   },
   {
-    "code": "SP-OBJ-SP01-P7-水泥活性混合材料用-es",
+    "code": "SP-OBJ-SP01-P7-for-cement-active-admixture-es",
     "inspection_object_code": "OBJ-SP01-P7-es",
     "name": "Para materiales cementantes activos",
     "remark": "Nota complementaria de trazabilidad de tabla de códigos (instrucción de usuario 2026-12-02 «completar las observaciones originalmente vacías, indicando de qué normas provienen»; referencia: GB/T 1596-2017 Tabla 2, total 10 filas)",
@@ -5076,8 +5076,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P10-防水卷材-auto-edc6be58-es",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-es",
+    "code": "SP-OBJ-SP01-P10-waterproof-membrane-auto-edc6be58-es",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-es",
     "name": "3mm",
     "remark": "Resiembra de existencias de tabla de códigos (2026-12-02 instrucción de usuario «referencia cemento, recargar otras clases mediante normas»; nombre=valor spec del extremo de importación TR literal; caras de referencia: GB 18242-2008 Tabla 2, GB/T 18242-2025 Tabla 1, GB/T 18242-2025 Tabla 2, GB18243-2008 Tabla 2, total 5 filas)",
     "sort_order": 84,
@@ -5085,8 +5085,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P10-防水卷材-auto-2c992af0-es",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-es",
+    "code": "SP-OBJ-SP01-P10-waterproof-membrane-auto-2c992af0-es",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-es",
     "name": "4mm",
     "remark": "Resiembra de existencias de tabla de códigos (2026-12-02 instrucción de usuario «referencia cemento, recargar otras clases mediante normas»; nombre=valor spec del extremo de importación TR literal; caras de referencia: GB 18242-2008 Tabla 2, GB/T 18242-2025 Tabla 1, GB/T 18242-2025 Tabla 2, GB18243-2008 Tabla 2, total 5 filas)",
     "sort_order": 85,
@@ -5094,8 +5094,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P10-防水卷材-auto-27aabe2f-es",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-es",
+    "code": "SP-OBJ-SP01-P10-waterproof-membrane-auto-27aabe2f-es",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-es",
     "name": "5mm",
     "remark": "Resiembra de existencias de tabla de códigos (2026-12-02 instrucción de usuario「referenciar cemento para reinyectar los demás tipos mediante normas」; nombre=valor spec del lado de importación TR literal; cara de referencia: GB 18242-2008 Tabla 2, GB18243-2008 Tabla 2, total 2 filas)",
     "sort_order": 86,
@@ -5238,8 +5238,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P10-防水卷材-auto-d07a2346-es",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-es",
+    "code": "SP-OBJ-SP01-P10-waterproof-membrane-auto-d07a2346-es",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-es",
     "name": "PE",
     "remark": "Reposición de códigos existentes en la tabla maestra (2026-12-02 instrucción del usuario «reinsertar por norma las demás categorías tomando como referencia el cemento»; nombre=valor spec del extremo de importación TR literal; referencia: GB 18242-2008 tabla 2, 1 fila en total)",
     "sort_order": 166,
@@ -5247,8 +5247,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P10-防水卷材-auto-b8c59275-es",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-es",
+    "code": "SP-OBJ-SP01-P10-waterproof-membrane-auto-b8c59275-es",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-es",
     "name": "S",
     "remark": "Reposición de códigos existentes en la tabla maestra (2026-12-02 instrucción del usuario «reinsertar por norma las demás categorías tomando como referencia el cemento»; nombre=valor spec del extremo de importación TR literal; referencia: GB 18242-2008 tabla 2, 1 fila en total)",
     "sort_order": 167,
@@ -5274,8 +5274,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-auto-60d7ee13-es",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料-es",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-auto-60d7ee13-es",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate-es",
     "name": "Roca ígnea",
     "remark": "Resiembra de existencias en tabla de códigos (2026-12-02 instrucción del usuario «tomando cemento como referencia, volver a cargar las demás categorías según la norma»; nombre=valor spec del extremo de importación TR literal; referencia: GB/T 14685-2022 tabla 6, 1 fila en total)",
     "sort_order": 170,
@@ -5283,8 +5283,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-auto-2fe225ab-es",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料-es",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-auto-2fe225ab-es",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate-es",
     "name": "Roca metamórfica",
     "remark": "Resiembra de existencias en tabla de códigos (2026-12-02 instrucción del usuario «tomando cemento como referencia, volver a cargar las demás categorías según la norma»; nombre=valor spec del extremo de importación TR literal; referencia: GB/T 14685-2022 tabla 6, 1 fila en total)",
     "sort_order": 171,
@@ -5292,8 +5292,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-auto-567c4541-es",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料-es",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-auto-567c4541-es",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate-es",
     "name": "Roca sedimentaria",
     "remark": "Resiembra de existencias en tabla de códigos (2026-12-02 instrucción del usuario «tomando cemento como referencia, volver a cargar las demás categorías según la norma»; nombre=valor spec del extremo de importación TR literal; referencia: GB/T 14685-2022 tabla 6, 1 fila en total)",
     "sort_order": 172,
@@ -5319,8 +5319,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-6b3f44d4-es",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-es",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-6b3f44d4-es",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-es",
     "name": "200",
     "remark": "Resiembra de códigos existentes (instrucción de usuario del 2026-12-02 «rellenar de nuevo las demás categorías mediante normas con referencia al cemento»; nombre=valor spec del lado de importación TR literal; ámbito de referencia: GB/T 17431.1-2010 tabla 3, 1 fila en total)",
     "sort_order": 175,
@@ -5328,8 +5328,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-b71fac7c-es",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-es",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-b71fac7c-es",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-es",
     "name": "300",
     "remark": "Resiembra de códigos existentes (instrucción de usuario del 2026-12-02 «rellenar de nuevo las demás categorías mediante normas con referencia al cemento»; nombre=valor spec del lado de importación TR literal; ámbito de referencia: GB/T 17431.1-2010 tabla 3, 1 fila en total)",
     "sort_order": 176,
@@ -5337,8 +5337,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-d596613b-es",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-es",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-d596613b-es",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-es",
     "name": "400",
     "remark": "Resiembra de códigos existentes (instrucción de usuario del 2026-12-02 «rellenar de nuevo las demás categorías mediante normas con referencia al cemento»; nombre=valor spec del lado de importación TR literal; ámbito de referencia: GB/T 17431.1-2010 tabla 3, 1 fila en total)",
     "sort_order": 177,
@@ -5346,8 +5346,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-0d2e15ff-es",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-es",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-0d2e15ff-es",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-es",
     "name": "500",
     "remark": "Resiembra de códigos existentes (instrucción de usuario del 2026-12-02 «rellenar de nuevo las demás categorías mediante normas con referencia al cemento»; nombre=valor spec del lado de importación TR literal; ámbito de referencia: GB/T 17431.1-2010 tabla 3, 1 fila en total)",
     "sort_order": 178,
@@ -5355,8 +5355,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-bb775b33-es",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-es",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-bb775b33-es",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-es",
     "name": "600",
     "remark": "Resiembra de códigos existentes (instrucción de usuario del 2026-12-02 «rellenar de nuevo las demás categorías mediante normas con referencia al cemento»; nombre=valor spec del lado de importación TR literal; ámbito de referencia: GB/T 17431.1-2010 tabla 3, 3 filas en total)",
     "sort_order": 179,
@@ -5364,8 +5364,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-b6a5a10c-es",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-es",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-b6a5a10c-es",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-es",
     "name": "700",
     "remark": "Resiembra de códigos existentes (instrucción de usuario del 2026-12-02 «rellenar de nuevo las demás categorías mediante normas con referencia al cemento»; nombre=valor spec del lado de importación TR literal; ámbito de referencia: GB/T 17431.1-2010 tabla 3, 3 filas en total)",
     "sort_order": 180,
@@ -5373,8 +5373,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-bab2938b-es",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-es",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-bab2938b-es",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-es",
     "name": "800",
     "remark": "Resiembra de códigos existentes (instrucción de usuario del 2026-12-02 «rellenar de nuevo las demás categorías mediante normas con referencia al cemento»; nombre=valor spec del lado de importación TR literal; ámbito de referencia: GB/T 17431.1-2010 tabla 3, 3 filas en total)",
     "sort_order": 181,
@@ -5382,8 +5382,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-011daeaf-es",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-es",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-011daeaf-es",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-es",
     "name": "900",
     "remark": "Resiembra de códigos existentes (instrucción de usuario del 2026-12-02 «rellenar de nuevo las demás categorías mediante normas con referencia al cemento»; nombre=valor spec del lado de importación TR literal; ámbito de referencia: GB/T 17431.1-2010 tabla 3, 4 filas en total)",
     "sort_order": 182,
@@ -5391,8 +5391,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-92bb7959-es",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-es",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-92bb7959-es",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-es",
     "name": "1000",
     "remark": "Resiembra de códigos existentes (instrucción de usuario del 2026-12-02 «rellenar de nuevo las demás categorías mediante normas con referencia al cemento»; nombre=valor spec del lado de importación TR literal; ámbito de referencia: GB/T 17431.1-2010 tabla 3, 3 filas en total)",
     "sort_order": 183,
@@ -5400,8 +5400,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-e98e51e5-es",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-es",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-e98e51e5-es",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-es",
     "name": "1100~1200",
     "remark": "Resiembra de códigos existentes (instrucción de usuario del 2026-12-02 «rellenar de nuevo las demás categorías mediante normas con referencia al cemento»; nombre=valor spec del lado de importación TR literal; ámbito de referencia: GB/T 17431.1-2010 tabla 3, 1 fila en total)",
     "sort_order": 184,

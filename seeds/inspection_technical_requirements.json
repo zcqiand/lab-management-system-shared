@@ -513,7 +513,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate",
     "inspection_parameter_code": "IP-0171",
     "judgment_standard_code": "GB/T 14685-2022",
     "conditions": "",
@@ -540,7 +540,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0004",
     "judgment_standard_code": "GB/T 14684-2022",
     "conditions": "",
@@ -567,7 +567,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0171",
     "judgment_standard_code": "GB/T 14684-2022",
     "conditions": "",
@@ -594,7 +594,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0172",
     "judgment_standard_code": "GB/T 14684-2022",
     "conditions": "",
@@ -621,7 +621,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0173",
     "judgment_standard_code": "GB/T 14684-2022",
     "conditions": "",
@@ -648,7 +648,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0175",
     "judgment_standard_code": "GB/T 14684-2022",
     "conditions": "",
@@ -675,7 +675,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0177",
     "judgment_standard_code": "GB/T 14684-2022",
     "conditions": "",
@@ -702,7 +702,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0179",
     "judgment_standard_code": "GB/T 14684-2022",
     "conditions": "",
@@ -729,7 +729,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0185",
     "judgment_standard_code": "GB/T 14684-2022",
     "conditions": "",
@@ -756,7 +756,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0442",
     "judgment_standard_code": "GB/T 14684-2022",
     "conditions": "",
@@ -783,7 +783,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0561",
     "judgment_standard_code": "GB/T 14684-2022",
     "conditions": "",
@@ -810,7 +810,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0577",
     "judgment_standard_code": "GB/T 14684-2022",
     "conditions": "",
@@ -837,7 +837,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0577",
     "judgment_standard_code": "JGJ 52",
     "conditions": "",
@@ -16200,7 +16200,7 @@
     "updated_at": "2026-11-16T06:23:35.559Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate",
     "inspection_parameter_code": "IP-0177",
     "judgment_standard_code": "GB/T 14685-2022",
     "conditions": "",
@@ -16227,7 +16227,7 @@
     "updated_at": "2026-11-17T08:53:35.411Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0171",
     "judgment_standard_code": "TB 10424-2018",
     "grade": "<C30",
@@ -16254,7 +16254,7 @@
     "updated_at": "2026-11-17T12:28:59.869Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0171",
     "judgment_standard_code": "TB 10424-2018",
     "grade": "C30~C45",
@@ -16281,7 +16281,7 @@
     "updated_at": "2026-11-17T12:28:59.869Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0171",
     "judgment_standard_code": "TB 10424-2018",
     "grade": "≥C50",
@@ -16308,7 +16308,7 @@
     "updated_at": "2026-11-17T12:28:59.869Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0171",
     "judgment_standard_code": "TB 10424-2018",
     "grade": "",
@@ -16335,7 +16335,7 @@
     "updated_at": "2026-11-17T12:28:59.869Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0172",
     "judgment_standard_code": "TB 10424-2018",
     "grade": "",
@@ -16362,7 +16362,7 @@
     "updated_at": "2026-11-17T12:28:59.869Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0183",
     "judgment_standard_code": "TB 10424-2018",
     "grade": "",
@@ -16389,7 +16389,7 @@
     "updated_at": "2026-11-17T12:28:59.869Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0184",
     "judgment_standard_code": "TB 10424-2018",
     "grade": "",
@@ -16416,7 +16416,7 @@
     "updated_at": "2026-11-17T12:28:59.869Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0059",
     "judgment_standard_code": "TB 10424-2018",
     "grade": "",
@@ -16443,7 +16443,7 @@
     "updated_at": "2026-11-17T12:28:59.869Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0175",
     "judgment_standard_code": "TB 10424-2018",
     "grade": "",
@@ -16470,7 +16470,7 @@
     "updated_at": "2026-11-17T12:28:59.869Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0004",
     "judgment_standard_code": "TB 10424-2018",
     "grade": "",
@@ -16497,7 +16497,7 @@
     "updated_at": "2026-11-17T12:28:59.869Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate",
     "inspection_parameter_code": "IP-0171",
     "judgment_standard_code": "TB 10424-2018",
     "grade": "<C30",
@@ -16524,7 +16524,7 @@
     "updated_at": "2026-11-17T12:28:59.869Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate",
     "inspection_parameter_code": "IP-0171",
     "judgment_standard_code": "TB 10424-2018",
     "grade": "C30~C45",
@@ -16551,7 +16551,7 @@
     "updated_at": "2026-11-17T12:28:59.869Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate",
     "inspection_parameter_code": "IP-0171",
     "judgment_standard_code": "TB 10424-2018",
     "grade": "≥C50",
@@ -16578,7 +16578,7 @@
     "updated_at": "2026-11-17T12:28:59.869Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate",
     "inspection_parameter_code": "IP-0172",
     "judgment_standard_code": "TB 10424-2018",
     "grade": "",
@@ -16605,7 +16605,7 @@
     "updated_at": "2026-11-17T12:28:59.869Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate",
     "inspection_parameter_code": "IP-0175",
     "judgment_standard_code": "TB 10424-2018",
     "grade": "",
@@ -16632,7 +16632,7 @@
     "updated_at": "2026-11-17T12:28:59.869Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0171",
     "judgment_standard_code": "TB∕T 3275-2018",
     "grade": "<C30",
@@ -16659,7 +16659,7 @@
     "updated_at": "2026-11-17T12:28:59.869Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0171",
     "judgment_standard_code": "TB∕T 3275-2018",
     "grade": "C30~C45",
@@ -16686,7 +16686,7 @@
     "updated_at": "2026-11-17T12:28:59.869Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0171",
     "judgment_standard_code": "TB∕T 3275-2018",
     "grade": "≥C50",
@@ -16713,7 +16713,7 @@
     "updated_at": "2026-11-17T12:28:59.869Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0171",
     "judgment_standard_code": "TB∕T 3275-2018",
     "grade": "",
@@ -16740,7 +16740,7 @@
     "updated_at": "2026-11-17T12:28:59.869Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0172",
     "judgment_standard_code": "TB∕T 3275-2018",
     "grade": "",
@@ -16767,7 +16767,7 @@
     "updated_at": "2026-11-17T12:28:59.869Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0183",
     "judgment_standard_code": "TB∕T 3275-2018",
     "grade": "",
@@ -16794,7 +16794,7 @@
     "updated_at": "2026-11-17T12:28:59.869Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0184",
     "judgment_standard_code": "TB∕T 3275-2018",
     "grade": "",
@@ -16821,7 +16821,7 @@
     "updated_at": "2026-11-17T12:28:59.869Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0181",
     "judgment_standard_code": "TB∕T 3275-2018",
     "grade": "",
@@ -16848,7 +16848,7 @@
     "updated_at": "2026-11-17T12:28:59.869Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0059",
     "judgment_standard_code": "TB∕T 3275-2018",
     "grade": "",
@@ -16875,7 +16875,7 @@
     "updated_at": "2026-11-17T12:28:59.869Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0175",
     "judgment_standard_code": "TB∕T 3275-2018",
     "grade": "",
@@ -16902,7 +16902,7 @@
     "updated_at": "2026-11-17T12:28:59.869Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0182",
     "judgment_standard_code": "TB∕T 3275-2018",
     "grade": "",
@@ -16929,7 +16929,7 @@
     "updated_at": "2026-11-17T12:28:59.869Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0004",
     "judgment_standard_code": "TB∕T 3275-2018",
     "grade": "",
@@ -16956,7 +16956,7 @@
     "updated_at": "2026-11-17T12:28:59.869Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate",
     "inspection_parameter_code": "IP-0174",
     "judgment_standard_code": "TB∕T 3275-2018",
     "grade": "<C30",
@@ -16983,7 +16983,7 @@
     "updated_at": "2026-11-17T12:28:59.869Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate",
     "inspection_parameter_code": "IP-0174",
     "judgment_standard_code": "TB∕T 3275-2018",
     "grade": "C30~C45",
@@ -17010,7 +17010,7 @@
     "updated_at": "2026-11-17T12:28:59.869Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate",
     "inspection_parameter_code": "IP-0174",
     "judgment_standard_code": "TB∕T 3275-2018",
     "grade": "≥C50",
@@ -17037,7 +17037,7 @@
     "updated_at": "2026-11-17T12:28:59.869Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate",
     "inspection_parameter_code": "IP-0171",
     "judgment_standard_code": "TB∕T 3275-2018",
     "grade": "<C30",
@@ -17064,7 +17064,7 @@
     "updated_at": "2026-11-17T12:28:59.869Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate",
     "inspection_parameter_code": "IP-0171",
     "judgment_standard_code": "TB∕T 3275-2018",
     "grade": "C30~C45",
@@ -17091,7 +17091,7 @@
     "updated_at": "2026-11-17T12:28:59.869Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate",
     "inspection_parameter_code": "IP-0171",
     "judgment_standard_code": "TB∕T 3275-2018",
     "grade": "≥C50",
@@ -17118,7 +17118,7 @@
     "updated_at": "2026-11-17T12:28:59.869Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate",
     "inspection_parameter_code": "IP-0172",
     "judgment_standard_code": "TB∕T 3275-2018",
     "grade": "",
@@ -17145,7 +17145,7 @@
     "updated_at": "2026-11-17T12:28:59.869Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate",
     "inspection_parameter_code": "IP-0175",
     "judgment_standard_code": "TB∕T 3275-2018",
     "grade": "",
@@ -18846,7 +18846,7 @@
     "updated_at": "2026-11-20T04:37:22.633Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0009",
     "judgment_standard_code": "GB18243-2008",
     "conditions": "",
@@ -18873,7 +18873,7 @@
     "updated_at": "2026-11-20T06:21:48.146Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0009",
     "judgment_standard_code": "GB18243-2008",
     "conditions": "",
@@ -18900,7 +18900,7 @@
     "updated_at": "2026-11-20T06:21:48.146Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0009",
     "judgment_standard_code": "GB18243-2008",
     "conditions": "",
@@ -18927,7 +18927,7 @@
     "updated_at": "2026-11-20T06:21:48.146Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0045",
     "judgment_standard_code": "JC/T 864-2023",
     "conditions": "",
@@ -18954,7 +18954,7 @@
     "updated_at": "2026-11-20T07:16:12.758Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0045",
     "judgment_standard_code": "JC/T 864-2023",
     "conditions": "",
@@ -18981,7 +18981,7 @@
     "updated_at": "2026-11-20T07:16:12.758Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0034",
     "judgment_standard_code": "JC/T 864-2023",
     "conditions": "",
@@ -19008,7 +19008,7 @@
     "updated_at": "2026-11-20T07:16:12.758Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0034",
     "judgment_standard_code": "JC/T 864-2023",
     "conditions": "",
@@ -19035,7 +19035,7 @@
     "updated_at": "2026-11-20T07:16:12.758Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0017",
     "judgment_standard_code": "JC/T 864-2023",
     "conditions": "",
@@ -19062,7 +19062,7 @@
     "updated_at": "2026-11-20T07:16:12.758Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0017",
     "judgment_standard_code": "JC/T 864-2023",
     "conditions": "",
@@ -19926,7 +19926,7 @@
     "updated_at": "2026-11-20T22:52:37.686Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0396",
     "judgment_standard_code": "GB/T 18242-2025",
     "conditions": "",
@@ -19953,7 +19953,7 @@
     "updated_at": "2026-11-21T05:27:43.789Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0396",
     "judgment_standard_code": "GB/T 18242-2025",
     "conditions": "",
@@ -19980,7 +19980,7 @@
     "updated_at": "2026-11-21T05:27:43.789Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0009",
     "judgment_standard_code": "GB/T 18242-2025",
     "conditions": "",
@@ -20007,7 +20007,7 @@
     "updated_at": "2026-11-21T05:27:43.789Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0009",
     "judgment_standard_code": "GB/T 18242-2025",
     "conditions": "",
@@ -20034,7 +20034,7 @@
     "updated_at": "2026-11-21T05:27:43.789Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0010",
     "judgment_standard_code": "GB/T 18242-2025",
     "conditions": "",
@@ -20061,7 +20061,7 @@
     "updated_at": "2026-11-21T05:27:43.789Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0010",
     "judgment_standard_code": "GB/T 18242-2025",
     "conditions": "",
@@ -20088,7 +20088,7 @@
     "updated_at": "2026-11-21T05:27:43.789Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0010",
     "judgment_standard_code": "GB/T 18242-2025",
     "conditions": "",
@@ -20115,7 +20115,7 @@
     "updated_at": "2026-11-21T05:27:43.789Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0010",
     "judgment_standard_code": "GB/T 18242-2025",
     "conditions": "",
@@ -20142,7 +20142,7 @@
     "updated_at": "2026-11-21T05:27:43.789Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0044",
     "judgment_standard_code": "GB/T 18242-2025",
     "conditions": "",
@@ -20169,7 +20169,7 @@
     "updated_at": "2026-11-21T05:27:43.789Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0044",
     "judgment_standard_code": "GB/T 18242-2025",
     "conditions": "",
@@ -20196,7 +20196,7 @@
     "updated_at": "2026-11-21T05:27:43.789Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0044",
     "judgment_standard_code": "GB/T 18242-2025",
     "conditions": "",
@@ -20223,7 +20223,7 @@
     "updated_at": "2026-11-21T05:27:43.789Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0044",
     "judgment_standard_code": "GB/T 18242-2025",
     "conditions": "",
@@ -20250,7 +20250,7 @@
     "updated_at": "2026-11-21T05:27:43.789Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0059",
     "judgment_standard_code": "GB/T 18242-2025",
     "conditions": "23℃,7d",
@@ -20277,7 +20277,7 @@
     "updated_at": "2026-11-21T05:27:43.789Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0643",
     "judgment_standard_code": "GB/T 18242-2025",
     "conditions": "",
@@ -20304,7 +20304,7 @@
     "updated_at": "2026-11-21T05:27:43.789Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0644",
     "judgment_standard_code": "GB/T 18242-2025",
     "conditions": "",
@@ -20331,7 +20331,7 @@
     "updated_at": "2026-11-21T05:27:43.789Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0641",
     "judgment_standard_code": "GB/T 18242-2025",
     "conditions": "热老化 70℃,14d",
@@ -20358,7 +20358,7 @@
     "updated_at": "2026-11-21T05:27:43.789Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0642",
     "judgment_standard_code": "GB/T 18242-2025",
     "conditions": "热老化 70℃,14d",
@@ -20385,7 +20385,7 @@
     "updated_at": "2026-11-21T05:27:43.789Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0640",
     "judgment_standard_code": "GB/T 18242-2025",
     "conditions": "80℃,10d",
@@ -20412,7 +20412,7 @@
     "updated_at": "2026-11-21T05:27:43.789Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0019",
     "judgment_standard_code": "GB/T 18242-2025",
     "conditions": "无处理（23℃）",
@@ -20439,7 +20439,7 @@
     "updated_at": "2026-11-21T05:27:43.789Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0646",
     "judgment_standard_code": "GB/T 18242-2025",
     "conditions": "",
@@ -20466,7 +20466,7 @@
     "updated_at": "2026-11-21T05:27:43.789Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0421",
     "judgment_standard_code": "GB/T 18242-2025",
     "conditions": "",
@@ -20493,7 +20493,7 @@
     "updated_at": "2026-11-21T05:27:43.789Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0645",
     "judgment_standard_code": "GB/T 18242-2025",
     "conditions": "",
@@ -20520,7 +20520,7 @@
     "updated_at": "2026-11-21T05:27:43.789Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0014",
     "judgment_standard_code": "GB/T 18242-2025",
     "conditions": "",
@@ -20547,7 +20547,7 @@
     "updated_at": "2026-11-21T05:27:43.789Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0014",
     "judgment_standard_code": "GB/T 18242-2025",
     "conditions": "",
@@ -20574,7 +20574,7 @@
     "updated_at": "2026-11-21T05:27:43.789Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0021",
     "judgment_standard_code": "GB/T 18242-2025",
     "conditions": "试验温度 90℃",
@@ -20601,7 +20601,7 @@
     "updated_at": "2026-11-21T05:27:43.789Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0021",
     "judgment_standard_code": "GB/T 18242-2025",
     "conditions": "试验温度 105℃",
@@ -20628,7 +20628,7 @@
     "updated_at": "2026-11-21T05:27:43.789Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0021",
     "judgment_standard_code": "GB/T 18242-2025",
     "conditions": "试验温度 110℃",
@@ -20655,7 +20655,7 @@
     "updated_at": "2026-11-21T05:27:43.789Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0021",
     "judgment_standard_code": "GB/T 18242-2025",
     "conditions": "试验温度 130℃",
@@ -20682,7 +20682,7 @@
     "updated_at": "2026-11-21T05:27:43.789Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0022",
     "judgment_standard_code": "GB/T 18242-2025",
     "conditions": "试验温度 -20℃",
@@ -20709,7 +20709,7 @@
     "updated_at": "2026-11-21T05:27:43.789Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0022",
     "judgment_standard_code": "GB/T 18242-2025",
     "conditions": "试验温度 -25℃",
@@ -20736,7 +20736,7 @@
     "updated_at": "2026-11-21T05:27:43.789Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0022",
     "judgment_standard_code": "GB/T 18242-2025",
     "conditions": "试验温度 -7℃",
@@ -20763,7 +20763,7 @@
     "updated_at": "2026-11-21T05:27:43.789Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0022",
     "judgment_standard_code": "GB/T 18242-2025",
     "conditions": "试验温度 -15℃",
@@ -20790,7 +20790,7 @@
     "updated_at": "2026-11-21T05:27:43.789Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0013",
     "judgment_standard_code": "GB/T 18242-2025",
     "conditions": "热老化 70℃,14d；试验温度 -18℃",
@@ -20817,7 +20817,7 @@
     "updated_at": "2026-11-21T05:27:43.789Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0013",
     "judgment_standard_code": "GB/T 18242-2025",
     "conditions": "热老化 70℃,14d；试验温度 -23℃",
@@ -20844,7 +20844,7 @@
     "updated_at": "2026-11-21T05:27:43.789Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0013",
     "judgment_standard_code": "GB/T 18242-2025",
     "conditions": "热老化 70℃,14d；试验温度 -5℃",
@@ -20871,7 +20871,7 @@
     "updated_at": "2026-11-21T05:27:43.789Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0013",
     "judgment_standard_code": "GB/T 18242-2025",
     "conditions": "热老化 70℃,14d；试验温度 -13℃",
@@ -20898,7 +20898,7 @@
     "updated_at": "2026-11-21T05:27:43.789Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0297",
     "judgment_standard_code": "GB/T 18242-2025",
     "conditions": "",
@@ -20925,7 +20925,7 @@
     "updated_at": "2026-11-21T05:27:43.789Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0647",
     "judgment_standard_code": "GB/T 18242-2025",
     "conditions": "无处理（23℃）/热处理（70℃,7d）/浸水处理（23℃,7d）",
@@ -22626,7 +22626,7 @@
     "updated_at": "2026-11-26T06:57:07.192Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0577",
     "judgment_standard_code": "JG/T 494-2016",
     "conditions": "",
@@ -22653,7 +22653,7 @@
     "updated_at": "2026-11-27T00:06:57.518Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0577",
     "judgment_standard_code": "JG/T 494-2016",
     "conditions": "",
@@ -22680,7 +22680,7 @@
     "updated_at": "2026-11-27T00:06:57.518Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0577",
     "judgment_standard_code": "JG/T 494-2016",
     "conditions": "",
@@ -22707,7 +22707,7 @@
     "updated_at": "2026-11-27T00:06:57.518Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0577",
     "judgment_standard_code": "JG/T 494-2016",
     "conditions": "",
@@ -22734,7 +22734,7 @@
     "updated_at": "2026-11-27T00:06:57.518Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0577",
     "judgment_standard_code": "JG/T 494-2016",
     "conditions": "",
@@ -22761,7 +22761,7 @@
     "updated_at": "2026-11-27T00:06:57.518Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0577",
     "judgment_standard_code": "JG/T 494-2016",
     "conditions": "",
@@ -22788,7 +22788,7 @@
     "updated_at": "2026-11-27T00:06:57.518Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0577",
     "judgment_standard_code": "JG/T 494-2016",
     "conditions": "",
@@ -22815,7 +22815,7 @@
     "updated_at": "2026-11-27T00:06:57.518Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0577",
     "judgment_standard_code": "JG/T 494-2016",
     "conditions": "",
@@ -22842,7 +22842,7 @@
     "updated_at": "2026-11-27T00:06:57.518Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0577",
     "judgment_standard_code": "JG/T 494-2016",
     "conditions": "",
@@ -22869,7 +22869,7 @@
     "updated_at": "2026-11-27T00:06:57.518Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0577",
     "judgment_standard_code": "JG/T 494-2016",
     "conditions": "",
@@ -22896,7 +22896,7 @@
     "updated_at": "2026-11-27T00:06:57.518Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0577",
     "judgment_standard_code": "JG/T 494-2016",
     "conditions": "",
@@ -22923,7 +22923,7 @@
     "updated_at": "2026-11-27T00:06:57.518Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0577",
     "judgment_standard_code": "JG/T 494-2016",
     "conditions": "",
@@ -22950,7 +22950,7 @@
     "updated_at": "2026-11-27T00:06:57.518Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0577",
     "judgment_standard_code": "JG/T 494-2016",
     "conditions": "",
@@ -22977,7 +22977,7 @@
     "updated_at": "2026-11-27T00:06:57.518Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0577",
     "judgment_standard_code": "JG/T 494-2016",
     "conditions": "",
@@ -23004,7 +23004,7 @@
     "updated_at": "2026-11-27T00:06:57.518Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0577",
     "judgment_standard_code": "JG/T 494-2016",
     "conditions": "",
@@ -23031,7 +23031,7 @@
     "updated_at": "2026-11-27T00:06:57.518Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0577",
     "judgment_standard_code": "JG/T 494-2016",
     "conditions": "",
@@ -23058,7 +23058,7 @@
     "updated_at": "2026-11-27T00:06:57.518Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0577",
     "judgment_standard_code": "JG/T 494-2016",
     "conditions": "",
@@ -23085,7 +23085,7 @@
     "updated_at": "2026-11-27T00:06:57.518Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0577",
     "judgment_standard_code": "JG/T 494-2016",
     "conditions": "",
@@ -23112,7 +23112,7 @@
     "updated_at": "2026-11-27T00:06:57.518Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0577",
     "judgment_standard_code": "JG/T 494-2016",
     "conditions": "",
@@ -23139,7 +23139,7 @@
     "updated_at": "2026-11-27T00:06:57.518Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0171",
     "judgment_standard_code": "JG/T 494-2016",
     "conditions": "",
@@ -23166,7 +23166,7 @@
     "updated_at": "2026-11-27T00:06:57.518Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0171",
     "judgment_standard_code": "JG/T 494-2016",
     "conditions": "",
@@ -23193,7 +23193,7 @@
     "updated_at": "2026-11-27T00:06:57.518Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0172",
     "judgment_standard_code": "JG/T 494-2016",
     "conditions": "",
@@ -23220,7 +23220,7 @@
     "updated_at": "2026-11-27T00:06:57.518Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0184",
     "judgment_standard_code": "JG/T 494-2016",
     "conditions": "",
@@ -23247,7 +23247,7 @@
     "updated_at": "2026-11-27T00:06:57.518Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0680",
     "judgment_standard_code": "JG/T 494-2016",
     "conditions": "",
@@ -23274,7 +23274,7 @@
     "updated_at": "2026-11-27T00:06:57.518Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0680",
     "judgment_standard_code": "JG/T 494-2016",
     "conditions": "",
@@ -23301,7 +23301,7 @@
     "updated_at": "2026-11-27T00:06:57.518Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0183",
     "judgment_standard_code": "JG/T 494-2016",
     "conditions": "",
@@ -23328,7 +23328,7 @@
     "updated_at": "2026-11-27T00:06:57.518Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0182",
     "judgment_standard_code": "JG/T 494-2016",
     "conditions": "",
@@ -23355,7 +23355,7 @@
     "updated_at": "2026-11-27T00:06:57.518Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0004",
     "judgment_standard_code": "JG/T 494-2016",
     "conditions": "",
@@ -23382,7 +23382,7 @@
     "updated_at": "2026-11-27T00:06:57.518Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0004",
     "judgment_standard_code": "JG/T 494-2016",
     "conditions": "",
@@ -23409,7 +23409,7 @@
     "updated_at": "2026-11-27T00:06:57.518Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0185",
     "judgment_standard_code": "JG/T 494-2016",
     "conditions": "",
@@ -23436,7 +23436,7 @@
     "updated_at": "2026-11-27T00:06:57.518Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0175",
     "judgment_standard_code": "JG/T 494-2016",
     "conditions": "",
@@ -23463,7 +23463,7 @@
     "updated_at": "2026-11-27T00:06:57.518Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0177",
     "judgment_standard_code": "JG/T 494-2016",
     "conditions": "",
@@ -23490,7 +23490,7 @@
     "updated_at": "2026-11-27T00:06:57.518Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0178",
     "judgment_standard_code": "JG/T 494-2016",
     "conditions": "",
@@ -23517,7 +23517,7 @@
     "updated_at": "2026-11-27T00:06:57.518Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0179",
     "judgment_standard_code": "JG/T 494-2016",
     "conditions": "",
@@ -26379,7 +26379,7 @@
     "updated_at": "2026-11-27T12:57:45.577Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0014",
     "judgment_standard_code": "GB 12952-2011",
     "conditions": "",
@@ -26406,7 +26406,7 @@
     "updated_at": "2026-11-28T00:51:28.087Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0686",
     "judgment_standard_code": "GB 12952-2011",
     "conditions": "",
@@ -26433,7 +26433,7 @@
     "updated_at": "2026-11-28T00:51:28.087Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0687",
     "judgment_standard_code": "GB 12952-2011",
     "conditions": "",
@@ -26460,7 +26460,7 @@
     "updated_at": "2026-11-28T00:51:28.087Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0059",
     "judgment_standard_code": "GB 12952-2011",
     "conditions": "",
@@ -26487,7 +26487,7 @@
     "updated_at": "2026-11-28T00:51:28.087Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0688",
     "judgment_standard_code": "GB 12952-2011",
     "conditions": "",
@@ -26514,7 +26514,7 @@
     "updated_at": "2026-11-28T00:51:28.087Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0688",
     "judgment_standard_code": "GB 12952-2011",
     "conditions": "",
@@ -26541,7 +26541,7 @@
     "updated_at": "2026-11-28T00:51:28.087Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0688",
     "judgment_standard_code": "GB 12952-2011",
     "conditions": "",
@@ -26568,7 +26568,7 @@
     "updated_at": "2026-11-28T00:51:28.087Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0396",
     "judgment_standard_code": "GB 12952-2011",
     "conditions": "",
@@ -26595,7 +26595,7 @@
     "updated_at": "2026-11-28T00:51:28.087Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0689",
     "judgment_standard_code": "GB 12952-2011",
     "conditions": "",
@@ -26622,7 +26622,7 @@
     "updated_at": "2026-11-28T00:51:28.087Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0034",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "常温(23℃)",
@@ -26649,7 +26649,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0034",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "常温(23℃)",
@@ -26676,7 +26676,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0034",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "常温(23℃)",
@@ -26703,7 +26703,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0034",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "常温(23℃)",
@@ -26730,7 +26730,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0034",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "高温(60℃)",
@@ -26757,7 +26757,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0034",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "高温(60℃)",
@@ -26784,7 +26784,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0034",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "高温(60℃)",
@@ -26811,7 +26811,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0034",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "高温(60℃)",
@@ -26838,7 +26838,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0017",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "常温(23℃)",
@@ -26865,7 +26865,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0017",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "常温(23℃)",
@@ -26892,7 +26892,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0017",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "常温(23℃)",
@@ -26919,7 +26919,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0017",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "常温(23℃)",
@@ -26946,7 +26946,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0017",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "低温(-20℃)",
@@ -26973,7 +26973,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0017",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "低温(-20℃)",
@@ -27000,7 +27000,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0017",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "低温(-20℃)",
@@ -27027,7 +27027,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0018",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "",
@@ -27054,7 +27054,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0018",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "",
@@ -27081,7 +27081,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0018",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "",
@@ -27108,7 +27108,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0018",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "",
@@ -27135,7 +27135,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0014",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "",
@@ -27162,7 +27162,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0014",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "",
@@ -27189,7 +27189,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0014",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "",
@@ -27216,7 +27216,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0014",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "",
@@ -27243,7 +27243,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0041",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "",
@@ -27270,7 +27270,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0041",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "",
@@ -27297,7 +27297,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0041",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "",
@@ -27324,7 +27324,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0041",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "",
@@ -27351,7 +27351,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0691",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "",
@@ -27378,7 +27378,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0691",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "",
@@ -27405,7 +27405,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0691",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "",
@@ -27432,7 +27432,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0691",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "",
@@ -27459,7 +27459,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0692",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "",
@@ -27486,7 +27486,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0692",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "",
@@ -27513,7 +27513,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0692",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "",
@@ -27540,7 +27540,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0692",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "",
@@ -27567,7 +27567,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0693",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "",
@@ -27594,7 +27594,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0693",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "",
@@ -27621,7 +27621,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0693",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "",
@@ -27648,7 +27648,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0693",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "",
@@ -27675,7 +27675,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0694",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "",
@@ -27702,7 +27702,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0694",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "",
@@ -27729,7 +27729,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0694",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "",
@@ -27756,7 +27756,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0694",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "",
@@ -27783,7 +27783,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0695",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "",
@@ -27810,7 +27810,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0695",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "",
@@ -27837,7 +27837,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0696",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "",
@@ -27864,7 +27864,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0696",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "",
@@ -27891,7 +27891,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0696",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "",
@@ -27918,7 +27918,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0696",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "",
@@ -27945,7 +27945,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0697",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "",
@@ -27972,7 +27972,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0697",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "",
@@ -27999,7 +27999,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0697",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "",
@@ -28026,7 +28026,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0697",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "",
@@ -28053,7 +28053,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0042",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "片材与片材·标准试验条件",
@@ -28080,7 +28080,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0042",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "片材与片材·标准试验条件",
@@ -28107,7 +28107,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0042",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "片材与片材·标准试验条件",
@@ -28134,7 +28134,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0042",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "片材与片材·标准试验条件",
@@ -28161,7 +28161,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0043",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "浸水保持率(23℃×168h)",
@@ -28188,7 +28188,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0043",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "浸水保持率(23℃×168h)",
@@ -28215,7 +28215,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0690",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "",
@@ -28242,7 +28242,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0041",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "自粘层",
@@ -28269,7 +28269,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0698",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "自粘层",
@@ -28296,7 +28296,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0042",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "自粘层·片材与片材·标准试验条件",
@@ -28323,7 +28323,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0042",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "自粘层·片材与铝板·标准试验条件",
@@ -28350,7 +28350,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0042",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "自粘层·片材与水泥砂浆板·标准试验条件",
@@ -28377,7 +28377,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0042",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "自粘层·片材与片材·热空气老化后(80℃×168h)",
@@ -28404,7 +28404,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0042",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "自粘层·片材与铝板·热空气老化后(80℃×168h)",
@@ -28431,7 +28431,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0042",
     "judgment_standard_code": "GB 18173.1-2012",
     "conditions": "自粘层·片材与水泥砂浆板·热空气老化后(80℃×168h)",
@@ -28458,7 +28458,7 @@
     "updated_at": "2026-11-28T05:50:32.639Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0065",
     "judgment_standard_code": "GB 18445-2012",
     "conditions": "",
@@ -28485,7 +28485,7 @@
     "updated_at": "2026-11-28T06:23:33.866Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0156",
     "judgment_standard_code": "GB 18445-2012",
     "conditions": "",
@@ -28512,7 +28512,7 @@
     "updated_at": "2026-11-28T06:23:33.866Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0004",
     "judgment_standard_code": "GB 18445-2012",
     "conditions": "",
@@ -28539,7 +28539,7 @@
     "updated_at": "2026-11-28T06:23:33.866Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0703",
     "judgment_standard_code": "GB 18445-2012",
     "conditions": "加水搅拌后",
@@ -28566,7 +28566,7 @@
     "updated_at": "2026-11-28T06:23:33.866Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0703",
     "judgment_standard_code": "GB 18445-2012",
     "conditions": "搅拌后20 min",
@@ -28593,7 +28593,7 @@
     "updated_at": "2026-11-28T06:23:33.866Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0557",
     "judgment_standard_code": "GB 18445-2012",
     "conditions": "",
@@ -28620,7 +28620,7 @@
     "updated_at": "2026-11-28T06:23:33.866Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0558",
     "judgment_standard_code": "GB 18445-2012",
     "conditions": "",
@@ -28647,7 +28647,7 @@
     "updated_at": "2026-11-28T06:23:33.866Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0699",
     "judgment_standard_code": "GB 18445-2012",
     "conditions": "",
@@ -28674,7 +28674,7 @@
     "updated_at": "2026-11-28T06:23:33.866Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0700",
     "judgment_standard_code": "GB 18445-2012",
     "conditions": "砂浆·带涂层",
@@ -28701,7 +28701,7 @@
     "updated_at": "2026-11-28T06:23:33.866Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0700",
     "judgment_standard_code": "GB 18445-2012",
     "conditions": "砂浆·去除涂层",
@@ -28728,7 +28728,7 @@
     "updated_at": "2026-11-28T06:23:33.866Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0700",
     "judgment_standard_code": "GB 18445-2012",
     "conditions": "混凝土·带涂层",
@@ -28755,7 +28755,7 @@
     "updated_at": "2026-11-28T06:23:33.866Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0700",
     "judgment_standard_code": "GB 18445-2012",
     "conditions": "混凝土·去除涂层",
@@ -28782,7 +28782,7 @@
     "updated_at": "2026-11-28T06:23:33.866Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0701",
     "judgment_standard_code": "GB 18445-2012",
     "conditions": "带涂层·混凝土",
@@ -28809,7 +28809,7 @@
     "updated_at": "2026-11-28T06:23:33.866Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0065",
     "judgment_standard_code": "GB 18445-2012",
     "conditions": "",
@@ -28836,7 +28836,7 @@
     "updated_at": "2026-11-28T06:23:48.114Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0156",
     "judgment_standard_code": "GB 18445-2012",
     "conditions": "",
@@ -28863,7 +28863,7 @@
     "updated_at": "2026-11-28T06:23:48.114Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0004",
     "judgment_standard_code": "GB 18445-2012",
     "conditions": "",
@@ -28890,7 +28890,7 @@
     "updated_at": "2026-11-28T06:23:48.114Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0386",
     "judgment_standard_code": "GB 18445-2012",
     "conditions": "初凝",
@@ -28917,7 +28917,7 @@
     "updated_at": "2026-11-28T06:23:48.114Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0200",
     "judgment_standard_code": "GB 18445-2012",
     "conditions": "",
@@ -28944,7 +28944,7 @@
     "updated_at": "2026-11-28T06:23:48.114Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0704",
     "judgment_standard_code": "GB 18445-2012",
     "conditions": "",
@@ -28971,7 +28971,7 @@
     "updated_at": "2026-11-28T06:23:48.114Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0705",
     "judgment_standard_code": "GB 18445-2012",
     "conditions": "",
@@ -28998,7 +28998,7 @@
     "updated_at": "2026-11-28T06:23:48.114Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0216",
     "judgment_standard_code": "GB 18445-2012",
     "conditions": "",
@@ -29025,7 +29025,7 @@
     "updated_at": "2026-11-28T06:23:48.114Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0700",
     "judgment_standard_code": "GB 18445-2012",
     "conditions": "掺防水剂·混凝土",
@@ -29052,7 +29052,7 @@
     "updated_at": "2026-11-28T06:23:48.114Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0702",
     "judgment_standard_code": "GB 18445-2012",
     "conditions": "掺防水剂·混凝土",
@@ -29079,7 +29079,7 @@
     "updated_at": "2026-11-28T06:23:48.114Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0045",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "",
@@ -29106,7 +29106,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0045",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "",
@@ -29133,7 +29133,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0025",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "",
@@ -29160,7 +29160,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0706",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "",
@@ -29187,7 +29187,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0707",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "20 min时",
@@ -29214,7 +29214,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0034",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "",
@@ -29241,7 +29241,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0034",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "",
@@ -29268,7 +29268,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0034",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "",
@@ -29295,7 +29295,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0017",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "",
@@ -29322,7 +29322,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0017",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "",
@@ -29349,7 +29349,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0017",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "",
@@ -29376,7 +29376,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0018",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "",
@@ -29403,7 +29403,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0018",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "",
@@ -29430,7 +29430,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0018",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "",
@@ -29457,7 +29457,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0041",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "",
@@ -29484,7 +29484,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0014",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "",
@@ -29511,7 +29511,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0708",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "",
@@ -29538,7 +29538,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0057",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "",
@@ -29565,7 +29565,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0059",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "",
@@ -29592,7 +29592,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0691",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "热处理(80℃,168h)",
@@ -29619,7 +29619,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0017",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "热处理(80℃,168h)",
@@ -29646,7 +29646,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0017",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "热处理(80℃,168h)",
@@ -29673,7 +29673,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0017",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "热处理(80℃,168h)",
@@ -29700,7 +29700,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0041",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "热处理(80℃,168h)",
@@ -29727,7 +29727,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0693",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "碱处理(0.1%NaOH+饱和Ca(OH)₂溶液,168h)",
@@ -29754,7 +29754,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0017",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "碱处理(0.1%NaOH+饱和Ca(OH)₂溶液,168h)",
@@ -29781,7 +29781,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0017",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "碱处理(0.1%NaOH+饱和Ca(OH)₂溶液,168h)",
@@ -29808,7 +29808,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0017",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "碱处理(0.1%NaOH+饱和Ca(OH)₂溶液,168h)",
@@ -29835,7 +29835,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0041",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "碱处理(0.1%NaOH+饱和Ca(OH)₂溶液,168h)",
@@ -29862,7 +29862,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0709",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "酸处理(2%H₂SO₄溶液,168h)",
@@ -29889,7 +29889,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0017",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "酸处理(2%H₂SO₄溶液,168h)",
@@ -29916,7 +29916,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0017",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "酸处理(2%H₂SO₄溶液,168h)",
@@ -29943,7 +29943,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0017",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "酸处理(2%H₂SO₄溶液,168h)",
@@ -29970,7 +29970,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0041",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "酸处理(2%H₂SO₄溶液,168h)",
@@ -29997,7 +29997,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0696",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "人工气候老化(1000h)",
@@ -30024,7 +30024,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0017",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "人工气候老化(1000h)",
@@ -30051,7 +30051,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0017",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "人工气候老化(1000h)",
@@ -30078,7 +30078,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0017",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "人工气候老化(1000h)",
@@ -30105,7 +30105,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0041",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "人工气候老化(1000h)",
@@ -30132,7 +30132,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0297",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "",
@@ -30159,7 +30159,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0451",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "上人屋面、停车场等外露通行部位",
@@ -30186,7 +30186,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0716",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "上人屋面、停车场等外露通行部位",
@@ -30213,7 +30213,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0717",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "桥梁、桥面等动态变形部位",
@@ -30240,7 +30240,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0710",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "",
@@ -30267,7 +30267,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0710",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "",
@@ -30294,7 +30294,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0711",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "",
@@ -30321,7 +30321,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0711",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "",
@@ -30348,7 +30348,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0116",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "",
@@ -30375,7 +30375,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0712",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "",
@@ -30402,7 +30402,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0712",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "",
@@ -30429,7 +30429,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0713",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "",
@@ -30456,7 +30456,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0713",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "",
@@ -30483,7 +30483,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0714",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "",
@@ -30510,7 +30510,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0714",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "",
@@ -30537,7 +30537,7 @@
     "updated_at": "2026-11-28T06:58:26.543Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0758",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "",
@@ -30564,7 +30564,7 @@
     "updated_at": "2026-12-02T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0759",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "",
@@ -30591,7 +30591,7 @@
     "updated_at": "2026-12-02T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0760",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "",
@@ -30618,7 +30618,7 @@
     "updated_at": "2026-12-02T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0761",
     "judgment_standard_code": "GB/T 19250-2013",
     "conditions": "",
@@ -30645,7 +30645,7 @@
     "updated_at": "2026-12-02T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0045",
     "judgment_standard_code": "GB/T 23445-2009",
     "conditions": "",
@@ -30672,7 +30672,7 @@
     "updated_at": "2026-11-28T09:35:33.630Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0045",
     "judgment_standard_code": "GB/T 23445-2009",
     "conditions": "",
@@ -30699,7 +30699,7 @@
     "updated_at": "2026-11-28T09:35:33.630Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0045",
     "judgment_standard_code": "GB/T 23445-2009",
     "conditions": "",
@@ -30726,7 +30726,7 @@
     "updated_at": "2026-11-28T09:35:33.630Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0034",
     "judgment_standard_code": "GB/T 23445-2009",
     "conditions": "",
@@ -30753,7 +30753,7 @@
     "updated_at": "2026-11-28T09:35:33.630Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0034",
     "judgment_standard_code": "GB/T 23445-2009",
     "conditions": "",
@@ -30780,7 +30780,7 @@
     "updated_at": "2026-11-28T09:35:33.630Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0034",
     "judgment_standard_code": "GB/T 23445-2009",
     "conditions": "",
@@ -30807,7 +30807,7 @@
     "updated_at": "2026-11-28T09:35:33.630Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0691",
     "judgment_standard_code": "GB/T 23445-2009",
     "conditions": "加热处理(80℃,168h)",
@@ -30834,7 +30834,7 @@
     "updated_at": "2026-11-28T09:35:33.630Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0691",
     "judgment_standard_code": "GB/T 23445-2009",
     "conditions": "加热处理(80℃,168h)",
@@ -30861,7 +30861,7 @@
     "updated_at": "2026-11-28T09:35:33.630Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0691",
     "judgment_standard_code": "GB/T 23445-2009",
     "conditions": "加热处理(80℃,168h)",
@@ -30888,7 +30888,7 @@
     "updated_at": "2026-11-28T09:35:33.630Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0693",
     "judgment_standard_code": "GB/T 23445-2009",
     "conditions": "碱处理(168h)",
@@ -30915,7 +30915,7 @@
     "updated_at": "2026-11-28T09:35:33.630Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0693",
     "judgment_standard_code": "GB/T 23445-2009",
     "conditions": "碱处理(168h)",
@@ -30942,7 +30942,7 @@
     "updated_at": "2026-11-28T09:35:33.630Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0693",
     "judgment_standard_code": "GB/T 23445-2009",
     "conditions": "碱处理(168h)",
@@ -30969,7 +30969,7 @@
     "updated_at": "2026-11-28T09:35:33.630Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0718",
     "judgment_standard_code": "GB/T 23445-2009",
     "conditions": "浸水处理(168h)",
@@ -30996,7 +30996,7 @@
     "updated_at": "2026-11-28T09:35:33.630Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0718",
     "judgment_standard_code": "GB/T 23445-2009",
     "conditions": "浸水处理(168h)",
@@ -31023,7 +31023,7 @@
     "updated_at": "2026-11-28T09:35:33.630Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0718",
     "judgment_standard_code": "GB/T 23445-2009",
     "conditions": "浸水处理(168h)",
@@ -31050,7 +31050,7 @@
     "updated_at": "2026-11-28T09:35:33.630Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0017",
     "judgment_standard_code": "GB/T 23445-2009",
     "conditions": "",
@@ -31077,7 +31077,7 @@
     "updated_at": "2026-11-28T09:35:33.630Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0017",
     "judgment_standard_code": "GB/T 23445-2009",
     "conditions": "",
@@ -31104,7 +31104,7 @@
     "updated_at": "2026-11-28T09:35:33.630Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0017",
     "judgment_standard_code": "GB/T 23445-2009",
     "conditions": "",
@@ -31131,7 +31131,7 @@
     "updated_at": "2026-11-28T09:35:33.630Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0017",
     "judgment_standard_code": "GB/T 23445-2009",
     "conditions": "加热处理(80℃,168h)",
@@ -31158,7 +31158,7 @@
     "updated_at": "2026-11-28T09:35:33.630Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0017",
     "judgment_standard_code": "GB/T 23445-2009",
     "conditions": "碱处理(168h)",
@@ -31185,7 +31185,7 @@
     "updated_at": "2026-11-28T09:35:33.630Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0017",
     "judgment_standard_code": "GB/T 23445-2009",
     "conditions": "浸水处理(168h)",
@@ -31212,7 +31212,7 @@
     "updated_at": "2026-11-28T09:35:33.630Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0022",
     "judgment_standard_code": "GB/T 23445-2009",
     "conditions": "",
@@ -31239,7 +31239,7 @@
     "updated_at": "2026-11-28T09:35:33.630Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0014",
     "judgment_standard_code": "GB/T 23445-2009",
     "conditions": "",
@@ -31266,7 +31266,7 @@
     "updated_at": "2026-11-28T09:35:33.630Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0058",
     "judgment_standard_code": "GB/T 23445-2009",
     "conditions": "",
@@ -31293,7 +31293,7 @@
     "updated_at": "2026-11-28T09:35:33.630Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0058",
     "judgment_standard_code": "GB/T 23445-2009",
     "conditions": "",
@@ -31320,7 +31320,7 @@
     "updated_at": "2026-11-28T09:35:33.630Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0057",
     "judgment_standard_code": "GB/T 23445-2009",
     "conditions": "",
@@ -31347,7 +31347,7 @@
     "updated_at": "2026-11-28T09:35:33.630Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0057",
     "judgment_standard_code": "GB/T 23445-2009",
     "conditions": "",
@@ -31374,7 +31374,7 @@
     "updated_at": "2026-11-28T09:35:33.630Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0057",
     "judgment_standard_code": "GB/T 23445-2009",
     "conditions": "",
@@ -31401,7 +31401,7 @@
     "updated_at": "2026-11-28T09:35:33.630Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0699",
     "judgment_standard_code": "GB/T 23445-2009",
     "conditions": "潮湿基层",
@@ -31428,7 +31428,7 @@
     "updated_at": "2026-11-28T09:35:33.630Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0057",
     "judgment_standard_code": "GB/T 23445-2009",
     "conditions": "碱处理(168h)",
@@ -31455,7 +31455,7 @@
     "updated_at": "2026-11-28T09:35:33.630Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0057",
     "judgment_standard_code": "GB/T 23445-2009",
     "conditions": "浸水处理(168h)",
@@ -31482,7 +31482,7 @@
     "updated_at": "2026-11-28T09:35:33.630Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0017",
     "judgment_standard_code": "GB/T 23445-2009",
     "conditions": "加热处理(80℃,168h)",
@@ -31509,7 +31509,7 @@
     "updated_at": "2026-11-28T09:42:33.652Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0017",
     "judgment_standard_code": "GB/T 23445-2009",
     "conditions": "加热处理(80℃,168h)",
@@ -31536,7 +31536,7 @@
     "updated_at": "2026-11-28T09:42:33.652Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0017",
     "judgment_standard_code": "GB/T 23445-2009",
     "conditions": "碱处理(168h)",
@@ -31563,7 +31563,7 @@
     "updated_at": "2026-11-28T09:42:33.652Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0017",
     "judgment_standard_code": "GB/T 23445-2009",
     "conditions": "碱处理(168h)",
@@ -31590,7 +31590,7 @@
     "updated_at": "2026-11-28T09:42:33.652Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0017",
     "judgment_standard_code": "GB/T 23445-2009",
     "conditions": "浸水处理(168h)",
@@ -31617,7 +31617,7 @@
     "updated_at": "2026-11-28T09:42:33.652Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0017",
     "judgment_standard_code": "GB/T 23445-2009",
     "conditions": "浸水处理(168h)",
@@ -31644,7 +31644,7 @@
     "updated_at": "2026-11-28T09:42:33.652Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0699",
     "judgment_standard_code": "GB/T 23445-2009",
     "conditions": "潮湿基层",
@@ -31671,7 +31671,7 @@
     "updated_at": "2026-11-28T09:42:33.652Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0699",
     "judgment_standard_code": "GB/T 23445-2009",
     "conditions": "潮湿基层",
@@ -31698,7 +31698,7 @@
     "updated_at": "2026-11-28T09:42:33.652Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0057",
     "judgment_standard_code": "GB/T 23445-2009",
     "conditions": "碱处理(168h)",
@@ -31725,7 +31725,7 @@
     "updated_at": "2026-11-28T09:42:33.652Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0057",
     "judgment_standard_code": "GB/T 23445-2009",
     "conditions": "碱处理(168h)",
@@ -31752,7 +31752,7 @@
     "updated_at": "2026-11-28T09:42:33.652Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0057",
     "judgment_standard_code": "GB/T 23445-2009",
     "conditions": "浸水处理(168h)",
@@ -31779,7 +31779,7 @@
     "updated_at": "2026-11-28T09:42:33.652Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0057",
     "judgment_standard_code": "GB/T 23445-2009",
     "conditions": "浸水处理(168h)",
@@ -31806,7 +31806,7 @@
     "updated_at": "2026-11-28T09:42:33.652Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0034",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "",
@@ -31833,7 +31833,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0034",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "",
@@ -31860,7 +31860,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0034",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "",
@@ -31887,7 +31887,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0720",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "",
@@ -31914,7 +31914,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0720",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "",
@@ -31941,7 +31941,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0720",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "",
@@ -31968,7 +31968,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0723",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "",
@@ -31995,7 +31995,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0009",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "",
@@ -32022,7 +32022,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0010",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "",
@@ -32049,7 +32049,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0719",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "",
@@ -32076,7 +32076,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0018",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "",
@@ -32103,7 +32103,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0018",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "",
@@ -32130,7 +32130,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0018",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "",
@@ -32157,7 +32157,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0721",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "",
@@ -32184,7 +32184,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0722",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "",
@@ -32211,7 +32211,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0687",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "地下工程底板/仰拱部位",
@@ -32238,7 +32238,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0021",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "",
@@ -32265,7 +32265,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0021",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "",
@@ -32292,7 +32292,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0021",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "",
@@ -32319,7 +32319,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0041",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "",
@@ -32346,7 +32346,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0041",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "",
@@ -32373,7 +32373,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0041",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "",
@@ -32400,7 +32400,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0022",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "",
@@ -32427,7 +32427,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0022",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "",
@@ -32454,7 +32454,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0022",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "",
@@ -32481,7 +32481,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0724",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "",
@@ -32508,7 +32508,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0014",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "",
@@ -32535,7 +32535,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0020",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "无处理",
@@ -32562,7 +32562,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0020",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "热处理",
@@ -32589,7 +32589,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0020",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "浸水处理",
@@ -32616,7 +32616,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0725",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "无处理",
@@ -32643,7 +32643,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0725",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "无处理",
@@ -32670,7 +32670,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0725",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "无处理",
@@ -32697,7 +32697,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0725",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "浸水处理",
@@ -32724,7 +32724,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0725",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "浸水处理",
@@ -32751,7 +32751,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0725",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "浸水处理",
@@ -32778,7 +32778,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0725",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "泥沙污染表面",
@@ -32805,7 +32805,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0725",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "泥沙污染表面",
@@ -32832,7 +32832,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0725",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "泥沙污染表面",
@@ -32859,7 +32859,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0725",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "氙弧灯处理",
@@ -32886,7 +32886,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0725",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "氙弧灯处理",
@@ -32913,7 +32913,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0725",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "氙弧灯处理",
@@ -32940,7 +32940,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0725",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "热处理",
@@ -32967,7 +32967,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0725",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "热处理",
@@ -32994,7 +32994,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0725",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "热处理",
@@ -33021,7 +33021,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0726",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "",
@@ -33048,7 +33048,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0726",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "",
@@ -33075,7 +33075,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0019",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "无处理·焊接",
@@ -33102,7 +33102,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0019",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "无处理·自粘",
@@ -33129,7 +33129,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0019",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "无处理·胶粘",
@@ -33156,7 +33156,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0019",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "无处理·热熔",
@@ -33183,7 +33183,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0019",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "无处理·胶粘带",
@@ -33210,7 +33210,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0019",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "热处理·焊接",
@@ -33237,7 +33237,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0019",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "热处理·自粘",
@@ -33264,7 +33264,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0019",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "热处理·胶粘",
@@ -33291,7 +33291,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0019",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "热处理·热熔",
@@ -33318,7 +33318,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0019",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "热处理·胶粘带",
@@ -33345,7 +33345,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0019",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "浸水处理·焊接",
@@ -33372,7 +33372,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0019",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "浸水处理·自粘",
@@ -33399,7 +33399,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0019",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "浸水处理·胶粘",
@@ -33426,7 +33426,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0019",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "浸水处理·热熔",
@@ -33453,7 +33453,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0019",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "浸水处理·胶粘带",
@@ -33480,7 +33480,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0041",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "热空气老化后",
@@ -33507,7 +33507,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0041",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "热空气老化后",
@@ -33534,7 +33534,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0041",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "热空气老化后",
@@ -33561,7 +33561,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0022",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "热空气老化后",
@@ -33588,7 +33588,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0022",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "热空气老化后",
@@ -33615,7 +33615,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0022",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "热空气老化后",
@@ -33642,7 +33642,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0729",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "",
@@ -33669,7 +33669,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0691",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "",
@@ -33696,7 +33696,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0727",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "",
@@ -33723,7 +33723,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0035",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "",
@@ -33750,7 +33750,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0728",
     "judgment_standard_code": "GB/T 23457-2025",
     "conditions": "",
@@ -33777,7 +33777,7 @@
     "updated_at": "2026-11-29T00:59:19.852Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0010",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "",
@@ -33804,7 +33804,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0010",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "",
@@ -33831,7 +33831,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0010",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "",
@@ -33858,7 +33858,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0009",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "",
@@ -33885,7 +33885,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0719",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "",
@@ -33912,7 +33912,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0034",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "",
@@ -33939,7 +33939,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0034",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "",
@@ -33966,7 +33966,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0720",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "",
@@ -33993,7 +33993,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0720",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "",
@@ -34020,7 +34020,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0723",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "",
@@ -34047,7 +34047,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0027",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "",
@@ -34074,7 +34074,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0730",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "",
@@ -34101,7 +34101,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0730",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "",
@@ -34128,7 +34128,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0730",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "",
@@ -34155,7 +34155,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0686",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "",
@@ -34182,7 +34182,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0687",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "",
@@ -34209,7 +34209,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0021",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "",
@@ -34236,7 +34236,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0021",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "",
@@ -34263,7 +34263,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0021",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "",
@@ -34290,7 +34290,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0041",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "",
@@ -34317,7 +34317,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0041",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "",
@@ -34344,7 +34344,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0022",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "",
@@ -34371,7 +34371,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0022",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "",
@@ -34398,7 +34398,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0041",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "热空气老化后",
@@ -34425,7 +34425,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0041",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "热空气老化后",
@@ -34452,7 +34452,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0022",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "热空气老化后",
@@ -34479,7 +34479,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0022",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "热空气老化后",
@@ -34506,7 +34506,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0724",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "",
@@ -34533,7 +34533,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0014",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "",
@@ -34560,7 +34560,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0725",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "无处理",
@@ -34587,7 +34587,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0725",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "无处理",
@@ -34614,7 +34614,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0725",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "无处理",
@@ -34641,7 +34641,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0725",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "浸水处理",
@@ -34668,7 +34668,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0725",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "浸水处理",
@@ -34695,7 +34695,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0725",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "浸水处理",
@@ -34722,7 +34722,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0725",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "泥沙污染表面",
@@ -34749,7 +34749,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0725",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "泥沙污染表面",
@@ -34776,7 +34776,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0725",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "泥沙污染表面",
@@ -34803,7 +34803,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0725",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "紫外线处理",
@@ -34830,7 +34830,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0725",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "紫外线处理",
@@ -34857,7 +34857,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0725",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "紫外线处理",
@@ -34884,7 +34884,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0725",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "热处理",
@@ -34911,7 +34911,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0725",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "热处理",
@@ -34938,7 +34938,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0725",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "热处理",
@@ -34965,7 +34965,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0726",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "",
@@ -34992,7 +34992,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0726",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "",
@@ -35019,7 +35019,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0726",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "",
@@ -35046,7 +35046,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0019",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "无处理",
@@ -35073,7 +35073,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0019",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "无处理",
@@ -35100,7 +35100,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0019",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "无处理",
@@ -35127,7 +35127,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0019",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "浸水处理",
@@ -35154,7 +35154,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0019",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "浸水处理",
@@ -35181,7 +35181,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0019",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "浸水处理",
@@ -35208,7 +35208,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0727",
     "judgment_standard_code": "GB/T 23457-2017",
     "conditions": "",
@@ -35235,7 +35235,7 @@
     "updated_at": "2026-11-29T00:59:22.851Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0550",
     "judgment_standard_code": "JC/T 984-2011",
     "conditions": "",
@@ -35262,7 +35262,7 @@
     "updated_at": "2026-11-29T04:02:12.493Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0550",
     "judgment_standard_code": "JC/T 984-2011",
     "conditions": "",
@@ -35289,7 +35289,7 @@
     "updated_at": "2026-11-29T04:02:12.493Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0551",
     "judgment_standard_code": "JC/T 984-2011",
     "conditions": "",
@@ -35316,7 +35316,7 @@
     "updated_at": "2026-11-29T04:02:12.493Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0551",
     "judgment_standard_code": "JC/T 984-2011",
     "conditions": "",
@@ -35343,7 +35343,7 @@
     "updated_at": "2026-11-29T04:02:12.493Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0107",
     "judgment_standard_code": "JC/T 984-2011",
     "conditions": "",
@@ -35370,7 +35370,7 @@
     "updated_at": "2026-11-29T04:02:12.493Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0107",
     "judgment_standard_code": "JC/T 984-2011",
     "conditions": "",
@@ -35397,7 +35397,7 @@
     "updated_at": "2026-11-29T04:02:12.493Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0731",
     "judgment_standard_code": "JC/T 984-2011",
     "conditions": "",
@@ -35424,7 +35424,7 @@
     "updated_at": "2026-11-29T04:02:12.493Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0731",
     "judgment_standard_code": "JC/T 984-2011",
     "conditions": "",
@@ -35451,7 +35451,7 @@
     "updated_at": "2026-11-29T04:02:12.493Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0732",
     "judgment_standard_code": "JC/T 984-2011",
     "conditions": "",
@@ -35478,7 +35478,7 @@
     "updated_at": "2026-11-29T04:02:12.493Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0732",
     "judgment_standard_code": "JC/T 984-2011",
     "conditions": "",
@@ -35505,7 +35505,7 @@
     "updated_at": "2026-11-29T04:02:12.493Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0733",
     "judgment_standard_code": "JC/T 984-2011",
     "conditions": "",
@@ -35532,7 +35532,7 @@
     "updated_at": "2026-11-29T04:02:12.493Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0733",
     "judgment_standard_code": "JC/T 984-2011",
     "conditions": "",
@@ -35559,7 +35559,7 @@
     "updated_at": "2026-11-29T04:02:12.493Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0558",
     "judgment_standard_code": "JC/T 984-2011",
     "conditions": "",
@@ -35586,7 +35586,7 @@
     "updated_at": "2026-11-29T04:02:12.493Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0558",
     "judgment_standard_code": "JC/T 984-2011",
     "conditions": "",
@@ -35613,7 +35613,7 @@
     "updated_at": "2026-11-29T04:02:12.493Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0557",
     "judgment_standard_code": "JC/T 984-2011",
     "conditions": "",
@@ -35640,7 +35640,7 @@
     "updated_at": "2026-11-29T04:02:12.493Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0557",
     "judgment_standard_code": "JC/T 984-2011",
     "conditions": "",
@@ -35667,7 +35667,7 @@
     "updated_at": "2026-11-29T04:02:12.493Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0046",
     "judgment_standard_code": "JC/T 984-2011",
     "conditions": "",
@@ -35694,7 +35694,7 @@
     "updated_at": "2026-11-29T04:02:12.493Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0046",
     "judgment_standard_code": "JC/T 984-2011",
     "conditions": "",
@@ -35721,7 +35721,7 @@
     "updated_at": "2026-11-29T04:02:12.493Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0734",
     "judgment_standard_code": "JC/T 984-2011",
     "conditions": "",
@@ -35748,7 +35748,7 @@
     "updated_at": "2026-11-29T04:02:12.493Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0734",
     "judgment_standard_code": "JC/T 984-2011",
     "conditions": "",
@@ -35775,7 +35775,7 @@
     "updated_at": "2026-11-29T04:02:12.493Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0735",
     "judgment_standard_code": "JC/T 984-2011",
     "conditions": "",
@@ -35802,7 +35802,7 @@
     "updated_at": "2026-11-29T04:02:12.493Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0735",
     "judgment_standard_code": "JC/T 984-2011",
     "conditions": "",
@@ -35829,7 +35829,7 @@
     "updated_at": "2026-11-29T04:02:12.493Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0021",
     "judgment_standard_code": "JC/T 984-2011",
     "conditions": "",
@@ -35856,7 +35856,7 @@
     "updated_at": "2026-11-29T04:02:12.493Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0021",
     "judgment_standard_code": "JC/T 984-2011",
     "conditions": "",
@@ -35883,7 +35883,7 @@
     "updated_at": "2026-11-29T04:02:12.493Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0452",
     "judgment_standard_code": "JC/T 984-2011",
     "conditions": "",
@@ -35910,7 +35910,7 @@
     "updated_at": "2026-11-29T04:02:12.493Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0452",
     "judgment_standard_code": "JC/T 984-2011",
     "conditions": "",
@@ -35937,7 +35937,7 @@
     "updated_at": "2026-11-29T04:02:12.493Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0570",
     "judgment_standard_code": "JC/T 984-2011",
     "conditions": "",
@@ -35964,7 +35964,7 @@
     "updated_at": "2026-11-29T04:02:12.493Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0570",
     "judgment_standard_code": "JC/T 984-2011",
     "conditions": "",
@@ -35991,7 +35991,7 @@
     "updated_at": "2026-11-29T04:02:12.493Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0059",
     "judgment_standard_code": "JC/T 984-2011",
     "conditions": "",
@@ -36018,7 +36018,7 @@
     "updated_at": "2026-11-29T04:02:12.493Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0059",
     "judgment_standard_code": "JC/T 984-2011",
     "conditions": "",
@@ -36045,7 +36045,7 @@
     "updated_at": "2026-11-29T04:02:12.493Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0009",
     "judgment_standard_code": "GB 18242-2008",
     "conditions": "",
@@ -36072,7 +36072,7 @@
     "updated_at": "2026-11-29T04:51:30.666Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0009",
     "judgment_standard_code": "GB 18242-2008",
     "conditions": "",
@@ -36099,7 +36099,7 @@
     "updated_at": "2026-11-29T04:51:30.666Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0009",
     "judgment_standard_code": "GB 18242-2008",
     "conditions": "",
@@ -36126,7 +36126,7 @@
     "updated_at": "2026-11-29T04:51:30.666Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0021",
     "judgment_standard_code": "GB 18242-2008",
     "conditions": "",
@@ -36153,7 +36153,7 @@
     "updated_at": "2026-11-29T04:51:30.666Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0021",
     "judgment_standard_code": "GB 18242-2008",
     "conditions": "",
@@ -36180,7 +36180,7 @@
     "updated_at": "2026-11-29T04:51:30.666Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0022",
     "judgment_standard_code": "GB 18242-2008",
     "conditions": "",
@@ -36207,7 +36207,7 @@
     "updated_at": "2026-11-29T04:51:30.666Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0022",
     "judgment_standard_code": "GB 18242-2008",
     "conditions": "",
@@ -36234,7 +36234,7 @@
     "updated_at": "2026-11-29T04:51:30.666Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0014",
     "judgment_standard_code": "GB 18242-2008",
     "conditions": "",
@@ -36261,7 +36261,7 @@
     "updated_at": "2026-11-29T04:51:30.666Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0014",
     "judgment_standard_code": "GB 18242-2008",
     "conditions": "",
@@ -36288,7 +36288,7 @@
     "updated_at": "2026-11-29T04:51:30.666Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0736",
     "judgment_standard_code": "GB 18242-2008",
     "conditions": "",
@@ -36315,7 +36315,7 @@
     "updated_at": "2026-11-29T04:51:30.666Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0736",
     "judgment_standard_code": "GB 18242-2008",
     "conditions": "",
@@ -36342,7 +36342,7 @@
     "updated_at": "2026-11-29T04:51:30.666Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0736",
     "judgment_standard_code": "GB 18242-2008",
     "conditions": "",
@@ -36369,7 +36369,7 @@
     "updated_at": "2026-11-29T04:51:30.666Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0737",
     "judgment_standard_code": "GB 18242-2008",
     "conditions": "",
@@ -36396,7 +36396,7 @@
     "updated_at": "2026-11-29T04:51:30.666Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0738",
     "judgment_standard_code": "GB 18242-2008",
     "conditions": "",
@@ -36423,7 +36423,7 @@
     "updated_at": "2026-11-29T04:51:30.666Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0739",
     "judgment_standard_code": "GB 18242-2008",
     "conditions": "",
@@ -36450,7 +36450,7 @@
     "updated_at": "2026-11-29T04:51:30.666Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0739",
     "judgment_standard_code": "GB 18242-2008",
     "conditions": "",
@@ -36477,7 +36477,7 @@
     "updated_at": "2026-11-29T04:51:30.666Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0729",
     "judgment_standard_code": "GB 18242-2008",
     "conditions": "",
@@ -36504,7 +36504,7 @@
     "updated_at": "2026-11-29T04:51:30.666Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0740",
     "judgment_standard_code": "GB 18242-2008",
     "conditions": "",
@@ -36531,7 +36531,7 @@
     "updated_at": "2026-11-29T04:51:30.666Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0741",
     "judgment_standard_code": "GB 18242-2008",
     "conditions": "",
@@ -36558,7 +36558,7 @@
     "updated_at": "2026-11-29T04:51:30.666Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0741",
     "judgment_standard_code": "GB 18242-2008",
     "conditions": "",
@@ -36585,7 +36585,7 @@
     "updated_at": "2026-11-29T04:51:30.666Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0640",
     "judgment_standard_code": "GB 18242-2008",
     "conditions": "",
@@ -36612,7 +36612,7 @@
     "updated_at": "2026-11-29T04:51:30.666Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0640",
     "judgment_standard_code": "GB 18242-2008",
     "conditions": "",
@@ -36639,7 +36639,7 @@
     "updated_at": "2026-11-29T04:51:30.666Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0642",
     "judgment_standard_code": "GB 18242-2008",
     "conditions": "",
@@ -36666,7 +36666,7 @@
     "updated_at": "2026-11-29T04:51:30.666Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0019",
     "judgment_standard_code": "GB 18242-2008",
     "conditions": "",
@@ -36693,7 +36693,7 @@
     "updated_at": "2026-11-29T04:51:30.666Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0721",
     "judgment_standard_code": "GB 18242-2008",
     "conditions": "",
@@ -36720,7 +36720,7 @@
     "updated_at": "2026-11-29T04:51:30.666Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0644",
     "judgment_standard_code": "GB 18242-2008",
     "conditions": "",
@@ -36747,7 +36747,7 @@
     "updated_at": "2026-11-29T04:51:30.666Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0646",
     "judgment_standard_code": "GB 18242-2008",
     "conditions": "",
@@ -36774,7 +36774,7 @@
     "updated_at": "2026-11-29T04:51:30.666Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0744",
     "judgment_standard_code": "GB 18242-2008",
     "conditions": "",
@@ -36801,7 +36801,7 @@
     "updated_at": "2026-11-29T04:51:30.666Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0744",
     "judgment_standard_code": "GB 18242-2008",
     "conditions": "",
@@ -36828,7 +36828,7 @@
     "updated_at": "2026-11-29T04:51:30.666Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0742",
     "judgment_standard_code": "GB 18242-2008",
     "conditions": "",
@@ -36855,7 +36855,7 @@
     "updated_at": "2026-11-29T04:51:30.666Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0743",
     "judgment_standard_code": "GB 18242-2008",
     "conditions": "",
@@ -36882,7 +36882,7 @@
     "updated_at": "2026-11-29T04:51:30.666Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0743",
     "judgment_standard_code": "GB 18242-2008",
     "conditions": "",
@@ -36909,7 +36909,7 @@
     "updated_at": "2026-11-29T04:51:30.666Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0723",
     "judgment_standard_code": "GB 18242-2008",
     "conditions": "",
@@ -36936,7 +36936,7 @@
     "updated_at": "2026-11-29T04:51:30.666Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0352",
     "judgment_standard_code": "GB/T 18173.2-2014",
     "conditions": "",
@@ -36963,7 +36963,7 @@
     "updated_at": "2026-11-29T08:53:45.713Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0352",
     "judgment_standard_code": "GB/T 18173.2-2014",
     "conditions": "",
@@ -36990,7 +36990,7 @@
     "updated_at": "2026-11-29T08:53:45.713Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0352",
     "judgment_standard_code": "GB/T 18173.2-2014",
     "conditions": "",
@@ -37017,7 +37017,7 @@
     "updated_at": "2026-11-29T08:53:45.713Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0352",
     "judgment_standard_code": "GB/T 18173.2-2014",
     "conditions": "",
@@ -37044,7 +37044,7 @@
     "updated_at": "2026-11-29T08:53:45.713Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0745",
     "judgment_standard_code": "GB/T 18173.2-2014",
     "conditions": "",
@@ -37071,7 +37071,7 @@
     "updated_at": "2026-11-29T08:53:45.713Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0745",
     "judgment_standard_code": "GB/T 18173.2-2014",
     "conditions": "",
@@ -37098,7 +37098,7 @@
     "updated_at": "2026-11-29T08:53:45.713Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0745",
     "judgment_standard_code": "GB/T 18173.2-2014",
     "conditions": "",
@@ -37125,7 +37125,7 @@
     "updated_at": "2026-11-29T08:53:45.713Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0745",
     "judgment_standard_code": "GB/T 18173.2-2014",
     "conditions": "",
@@ -37152,7 +37152,7 @@
     "updated_at": "2026-11-29T08:53:45.713Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0695",
     "judgment_standard_code": "GB/T 18173.2-2014",
     "conditions": "",
@@ -37179,7 +37179,7 @@
     "updated_at": "2026-11-29T08:53:45.713Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0746",
     "judgment_standard_code": "GB/T 18173.2-2014",
     "conditions": "",
@@ -37206,7 +37206,7 @@
     "updated_at": "2026-11-29T08:53:45.713Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0039",
     "judgment_standard_code": "GB/T 18173.3-2014",
     "conditions": "",
@@ -37233,7 +37233,7 @@
     "updated_at": "2026-11-29T10:08:19.821Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0039",
     "judgment_standard_code": "GB/T 18173.3-2014",
     "conditions": "",
@@ -37260,7 +37260,7 @@
     "updated_at": "2026-11-29T10:08:19.821Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0039",
     "judgment_standard_code": "GB/T 18173.3-2014",
     "conditions": "",
@@ -37287,7 +37287,7 @@
     "updated_at": "2026-11-29T10:08:19.821Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0039",
     "judgment_standard_code": "GB/T 18173.3-2014",
     "conditions": "",
@@ -37314,7 +37314,7 @@
     "updated_at": "2026-11-29T10:08:19.821Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0041",
     "judgment_standard_code": "GB/T 18173.3-2014",
     "conditions": "",
@@ -37341,7 +37341,7 @@
     "updated_at": "2026-11-29T10:08:19.821Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0034",
     "judgment_standard_code": "GB/T 18173.3-2014",
     "conditions": "",
@@ -37368,7 +37368,7 @@
     "updated_at": "2026-11-29T10:08:19.821Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0039",
     "judgment_standard_code": "GB/T 18173.3-2014",
     "conditions": "",
@@ -37395,7 +37395,7 @@
     "updated_at": "2026-11-29T10:08:19.821Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0039",
     "judgment_standard_code": "GB/T 18173.3-2014",
     "conditions": "",
@@ -37422,7 +37422,7 @@
     "updated_at": "2026-11-29T10:08:19.821Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0039",
     "judgment_standard_code": "GB/T 18173.3-2014",
     "conditions": "",
@@ -37449,7 +37449,7 @@
     "updated_at": "2026-11-29T10:08:19.821Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0747",
     "judgment_standard_code": "GB/T 18173.3-2014",
     "conditions": "",
@@ -37476,7 +37476,7 @@
     "updated_at": "2026-11-29T10:08:19.821Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0748",
     "judgment_standard_code": "GB/T 18173.3-2014",
     "conditions": "",
@@ -37692,7 +37692,7 @@
     "remark": "细度按型号拆行（2026-12-02 用户裁定：筛余档每品种一行，不再多型号混一行；原 grade=组合品种 合并行拆除）；2026-12-02 水泥域维度重排批（品种→model、代号→brand、等级→grade，教训：不轻易合并标准分类）"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate",
     "inspection_parameter_code": "IP-0179",
     "judgment_standard_code": "GB/T 14685-2022",
     "conditions": "",
@@ -37719,7 +37719,7 @@
     "updated_at": "2026-11-29T11:15:00.693Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate",
     "inspection_parameter_code": "IP-0179",
     "judgment_standard_code": "GB/T 14685-2022",
     "conditions": "",
@@ -37746,7 +37746,7 @@
     "updated_at": "2026-11-29T11:15:00.693Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate",
     "inspection_parameter_code": "IP-0179",
     "judgment_standard_code": "GB/T 14685-2022",
     "conditions": "",
@@ -37773,7 +37773,7 @@
     "updated_at": "2026-11-29T11:15:00.693Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate",
     "inspection_parameter_code": "IP-0059",
     "judgment_standard_code": "GB/T 14685-2022",
     "conditions": "",
@@ -37800,7 +37800,7 @@
     "updated_at": "2026-11-29T11:15:00.693Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate",
     "inspection_parameter_code": "IP-0059",
     "judgment_standard_code": "GB/T 14685-2022",
     "conditions": "",
@@ -37827,7 +37827,7 @@
     "updated_at": "2026-11-29T11:15:00.693Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate",
     "inspection_parameter_code": "IP-0059",
     "judgment_standard_code": "GB/T 14685-2022",
     "conditions": "",
@@ -38556,7 +38556,7 @@
     "updated_at": "2026-11-29T11:44:27.122Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate",
     "inspection_parameter_code": "IP-0749",
     "judgment_standard_code": "GB/T 14684-2022",
     "conditions": "",
@@ -38583,7 +38583,7 @@
     "updated_at": "2026-11-29T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate",
     "inspection_parameter_code": "IP-0750",
     "judgment_standard_code": "GB/T 14685-2022",
     "conditions": "",
@@ -38610,7 +38610,7 @@
     "updated_at": "2026-11-29T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate",
     "inspection_parameter_code": "IP-0750",
     "judgment_standard_code": "GB/T 14685-2022",
     "conditions": "",
@@ -38637,7 +38637,7 @@
     "updated_at": "2026-11-29T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate",
     "inspection_parameter_code": "IP-0750",
     "judgment_standard_code": "GB/T 14685-2022",
     "conditions": "",
@@ -39744,7 +39744,7 @@
     "updated_at": "2026-11-30T03:00:06.613Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0011",
     "judgment_standard_code": "GB 18242-2008",
     "conditions": "",
@@ -39771,7 +39771,7 @@
     "updated_at": "2026-11-30T03:00:07.102Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0011",
     "judgment_standard_code": "GB 18242-2008",
     "conditions": "",
@@ -39798,7 +39798,7 @@
     "updated_at": "2026-11-30T03:00:07.102Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0383",
     "judgment_standard_code": "GB 18242-2008",
     "conditions": "",
@@ -40149,7 +40149,7 @@
     "updated_at": "2026-11-30T07:00:28.917Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-轻集料",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate",
     "inspection_parameter_code": "IP-0187",
     "judgment_standard_code": "GB/T 17431.1-2010",
     "conditions": "",
@@ -40176,7 +40176,7 @@
     "updated_at": "2026-11-30T08:44:08.974Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-轻集料",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate",
     "inspection_parameter_code": "IP-0578",
     "judgment_standard_code": "GB/T 17431.1-2010",
     "conditions": "",
@@ -40203,7 +40203,7 @@
     "updated_at": "2026-11-30T08:44:08.974Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-轻集料",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate",
     "inspection_parameter_code": "IP-0578",
     "judgment_standard_code": "GB/T 17431.1-2010",
     "conditions": "",
@@ -40230,7 +40230,7 @@
     "updated_at": "2026-11-30T08:44:08.974Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-轻集料",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate",
     "inspection_parameter_code": "IP-0578",
     "judgment_standard_code": "GB/T 17431.1-2010",
     "conditions": "",
@@ -40473,7 +40473,7 @@
     "updated_at": "2026-11-30T12:09:07.458Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-轻集料",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate",
     "inspection_parameter_code": "IP-0186",
     "judgment_standard_code": "GB/T 17431.1-2010",
     "conditions": "",
@@ -40500,7 +40500,7 @@
     "updated_at": "2026-11-30T15:30:58.132Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-轻集料",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate",
     "inspection_parameter_code": "IP-0186",
     "judgment_standard_code": "GB/T 17431.1-2010",
     "conditions": "",
@@ -40527,7 +40527,7 @@
     "updated_at": "2026-11-30T15:30:58.132Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-轻集料",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate",
     "inspection_parameter_code": "IP-0186",
     "judgment_standard_code": "GB/T 17431.1-2010",
     "conditions": "",
@@ -40554,7 +40554,7 @@
     "updated_at": "2026-11-30T15:30:58.132Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-轻集料",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate",
     "inspection_parameter_code": "IP-0186",
     "judgment_standard_code": "GB/T 17431.1-2010",
     "conditions": "",
@@ -40581,7 +40581,7 @@
     "updated_at": "2026-11-30T15:30:58.132Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-轻集料",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate",
     "inspection_parameter_code": "IP-0186",
     "judgment_standard_code": "GB/T 17431.1-2010",
     "conditions": "",
@@ -40608,7 +40608,7 @@
     "updated_at": "2026-11-30T15:30:58.132Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-轻集料",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate",
     "inspection_parameter_code": "IP-0186",
     "judgment_standard_code": "GB/T 17431.1-2010",
     "conditions": "",
@@ -40635,7 +40635,7 @@
     "updated_at": "2026-11-30T15:30:58.132Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-轻集料",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate",
     "inspection_parameter_code": "IP-0186",
     "judgment_standard_code": "GB/T 17431.1-2010",
     "conditions": "",
@@ -40662,7 +40662,7 @@
     "updated_at": "2026-11-30T15:30:58.132Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-轻集料",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate",
     "inspection_parameter_code": "IP-0186",
     "judgment_standard_code": "GB/T 17431.1-2010",
     "conditions": "",
@@ -40689,7 +40689,7 @@
     "updated_at": "2026-11-30T15:30:58.132Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-轻集料",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate",
     "inspection_parameter_code": "IP-0186",
     "judgment_standard_code": "GB/T 17431.1-2010",
     "conditions": "",
@@ -40716,7 +40716,7 @@
     "updated_at": "2026-11-30T15:30:58.132Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-轻集料",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate",
     "inspection_parameter_code": "IP-0186",
     "judgment_standard_code": "GB/T 17431.1-2010",
     "conditions": "",
@@ -40743,7 +40743,7 @@
     "updated_at": "2026-11-30T15:30:58.132Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-轻集料",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate",
     "inspection_parameter_code": "IP-0186",
     "judgment_standard_code": "GB/T 17431.1-2010",
     "conditions": "",
@@ -40770,7 +40770,7 @@
     "updated_at": "2026-11-30T15:30:58.132Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-轻集料",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate",
     "inspection_parameter_code": "IP-0186",
     "judgment_standard_code": "GB/T 17431.1-2010",
     "conditions": "",
@@ -40797,7 +40797,7 @@
     "updated_at": "2026-11-30T15:30:58.132Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-轻集料",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate",
     "inspection_parameter_code": "IP-0186",
     "judgment_standard_code": "GB/T 17431.1-2010",
     "conditions": "",
@@ -40824,7 +40824,7 @@
     "updated_at": "2026-11-30T15:30:58.132Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-轻集料",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate",
     "inspection_parameter_code": "IP-0186",
     "judgment_standard_code": "GB/T 17431.1-2010",
     "conditions": "",
@@ -40851,7 +40851,7 @@
     "updated_at": "2026-11-30T15:30:58.132Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-轻集料",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate",
     "inspection_parameter_code": "IP-0186",
     "judgment_standard_code": "GB/T 17431.1-2010",
     "conditions": "",
@@ -40878,7 +40878,7 @@
     "updated_at": "2026-11-30T15:30:58.132Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-轻集料",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate",
     "inspection_parameter_code": "IP-0186",
     "judgment_standard_code": "GB/T 17431.1-2010",
     "conditions": "",
@@ -40905,7 +40905,7 @@
     "updated_at": "2026-11-30T15:30:58.132Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-轻集料",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate",
     "inspection_parameter_code": "IP-0186",
     "judgment_standard_code": "GB/T 17431.1-2010",
     "conditions": "",
@@ -40932,7 +40932,7 @@
     "updated_at": "2026-11-30T15:30:58.132Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-轻集料",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate",
     "inspection_parameter_code": "IP-0186",
     "judgment_standard_code": "GB/T 17431.1-2010",
     "conditions": "",
@@ -40959,7 +40959,7 @@
     "updated_at": "2026-11-30T15:30:58.132Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-轻集料",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate",
     "inspection_parameter_code": "IP-0186",
     "judgment_standard_code": "GB/T 17431.1-2010",
     "conditions": "",
@@ -40986,7 +40986,7 @@
     "updated_at": "2026-11-30T15:30:58.132Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-轻集料",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate",
     "inspection_parameter_code": "IP-0186",
     "judgment_standard_code": "GB/T 17431.1-2010",
     "conditions": "",
@@ -41013,7 +41013,7 @@
     "updated_at": "2026-11-30T15:30:58.132Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-轻集料",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate",
     "inspection_parameter_code": "IP-0186",
     "judgment_standard_code": "GB/T 17431.1-2010",
     "conditions": "",
@@ -41202,7 +41202,7 @@
     "updated_at": "2026-11-30T15:32:07.279Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0053",
     "judgment_standard_code": "GB 50208-2011",
     "conditions": "",
@@ -41229,7 +41229,7 @@
     "updated_at": "2026-11-30T16:35:00.803Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0054",
     "judgment_standard_code": "GB 50208-2011",
     "conditions": "",
@@ -41256,7 +41256,7 @@
     "updated_at": "2026-11-30T16:35:00.803Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0053",
     "judgment_standard_code": "GB 50208-2011",
     "conditions": "",
@@ -41283,7 +41283,7 @@
     "updated_at": "2026-11-30T16:35:00.803Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0054",
     "judgment_standard_code": "GB 50208-2011",
     "conditions": "",
@@ -41310,7 +41310,7 @@
     "updated_at": "2026-11-30T16:35:00.803Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0053",
     "judgment_standard_code": "GB 50208-2011",
     "conditions": "",
@@ -41337,7 +41337,7 @@
     "updated_at": "2026-11-30T16:35:00.803Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating",
     "inspection_parameter_code": "IP-0054",
     "judgment_standard_code": "GB 50208-2011",
     "conditions": "",
@@ -41364,7 +41364,7 @@
     "updated_at": "2026-11-30T16:35:00.803Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0026",
     "judgment_standard_code": "GB 50208-2011",
     "conditions": "",
@@ -41391,7 +41391,7 @@
     "updated_at": "2026-11-30T16:35:00.803Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0028",
     "judgment_standard_code": "GB 50208-2011",
     "conditions": "",
@@ -41418,7 +41418,7 @@
     "updated_at": "2026-11-30T16:35:00.803Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0031",
     "judgment_standard_code": "GB 50208-2011",
     "conditions": "",
@@ -41445,7 +41445,7 @@
     "updated_at": "2026-11-30T16:35:00.803Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0033",
     "judgment_standard_code": "GB 50208-2011",
     "conditions": "",
@@ -41553,7 +41553,7 @@
     "updated_at": "2026-11-30T16:35:00.803Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "inspection_parameter_code": "IP-0015",
     "judgment_standard_code": "GB/T 326-2007",
     "conditions": "",
@@ -41715,7 +41715,7 @@
     "updated_at": "2026-11-30T17:00:31.934Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0571",
     "judgment_standard_code": "GB 50208-2011",
     "conditions": "垂直",
@@ -41742,7 +41742,7 @@
     "updated_at": "2026-12-01T05:48:47.249Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0571",
     "judgment_standard_code": "GB 50208-2011",
     "conditions": "水平",
@@ -42012,7 +42012,7 @@
     "updated_at": "2026-12-01T12:02:10.871Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0757",
     "judgment_standard_code": "JC/T 483-2022",
     "conditions": "标准条件",
@@ -42039,7 +42039,7 @@
     "updated_at": "2026-12-01T13:54:09.887Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0757",
     "judgment_standard_code": "JC/T 483-2022",
     "conditions": "标准条件",
@@ -42066,7 +42066,7 @@
     "updated_at": "2026-12-01T13:54:09.887Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0017",
     "judgment_standard_code": "JC/T 483-2022",
     "conditions": "标准条件",
@@ -42093,7 +42093,7 @@
     "updated_at": "2026-12-01T13:54:09.887Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0017",
     "judgment_standard_code": "JC/T 483-2022",
     "conditions": "标准条件",
@@ -42120,7 +42120,7 @@
     "updated_at": "2026-12-01T13:54:09.887Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0757",
     "judgment_standard_code": "JC/T 483-2022",
     "conditions": "28d浸水后",
@@ -42147,7 +42147,7 @@
     "updated_at": "2026-12-01T13:54:09.887Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "inspection_parameter_code": "IP-0017",
     "judgment_standard_code": "JC/T 483-2022",
     "conditions": "28d浸水后",

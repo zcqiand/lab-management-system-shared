@@ -1,7 +1,7 @@
 [
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-S105",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-S105",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate",
     "name": "S105",
     "remark": "录入下拉维护面（先于导入链在册，TR 现行值域零引用；对象在册判定标准面：GB 6566-2010、GB/T 14685-2022、JGJ 52-2006、TB 10424-2018、TB∕T 3275-2018；2026-12-02 用户指令备注补记）",
     "sort_order": 23,
@@ -9,8 +9,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-S15",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-S15",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate",
     "name": "S15",
     "remark": "录入下拉维护面（先于导入链在册，TR 现行值域零引用；对象在册判定标准面：GB 6566-2010、GB/T 14685-2022、JGJ 52-2006、TB 10424-2018、TB∕T 3275-2018；2026-12-02 用户指令备注补记）",
     "sort_order": 25,
@@ -18,8 +18,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-S16",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-S16",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate",
     "name": "S16",
     "remark": "录入下拉维护面（先于导入链在册，TR 现行值域零引用；对象在册判定标准面：GB 6566-2010、GB/T 14685-2022、JGJ 52-2006、TB 10424-2018、TB∕T 3275-2018；2026-12-02 用户指令备注补记）",
     "sort_order": 26,
@@ -27,8 +27,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-S75",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-S75",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate",
     "name": "S75",
     "remark": "录入下拉维护面（先于导入链在册，TR 现行值域零引用；对象在册判定标准面：GB 6566-2010、GB/T 14685-2022、JGJ 52-2006、TB 10424-2018、TB∕T 3275-2018；2026-12-02 用户指令备注补记）",
     "sort_order": 21,
@@ -36,8 +36,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-S95",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-S95",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate",
     "name": "S95",
     "remark": "录入下拉维护面（先于导入链在册，TR 现行值域零引用；对象在册判定标准面：GB 6566-2010、GB/T 14685-2022、JGJ 52-2006、TB 10424-2018、TB∕T 3275-2018；2026-12-02 用户指令备注补记）",
     "sort_order": 22,
@@ -432,7 +432,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P7-拌制砂浆和混凝土用",
+    "code": "SP-OBJ-SP01-P7-for-mortar-and-concrete-mixing",
     "inspection_object_code": "OBJ-SP01-P7",
     "name": "拌制砂浆和混凝土用",
     "remark": "码表溯源补记（2026-12-02 用户指令「对原来备注空的进行补充，标明来自哪些标准」；引用面：GB/T 1596-2017 表1、GB/T 1596-2017 表1（续），共 18 行）",
@@ -441,7 +441,7 @@
     "updated_at": "2026-11-19T11:17:33.534Z"
   },
   {
-    "code": "SP-OBJ-SP01-P7-水泥活性混合材料用",
+    "code": "SP-OBJ-SP01-P7-for-cement-active-admixture",
     "inspection_object_code": "OBJ-SP01-P7",
     "name": "水泥活性混合材料用",
     "remark": "码表溯源补记（2026-12-02 用户指令「对原来备注空的进行补充，标明来自哪些标准」；引用面：GB/T 1596-2017 表2，共 10 行）",
@@ -576,8 +576,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P10-防水卷材-auto-edc6be58",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "code": "SP-OBJ-SP01-P10-waterproof-membrane-auto-edc6be58",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "name": "3mm",
     "remark": "码表存量补种（2026-12-02 用户指令「参考水泥对其他类重新通过标准灌入」；名称=TR 导入端 spec 值逐字；引用面：GB 18242-2008 表2、GB/T 18242-2025 表1、GB/T 18242-2025 表2、GB18243-2008 表2，共 5 行）",
     "sort_order": 84,
@@ -585,8 +585,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P10-防水卷材-auto-2c992af0",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "code": "SP-OBJ-SP01-P10-waterproof-membrane-auto-2c992af0",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "name": "4mm",
     "remark": "码表存量补种（2026-12-02 用户指令「参考水泥对其他类重新通过标准灌入」；名称=TR 导入端 spec 值逐字；引用面：GB 18242-2008 表2、GB/T 18242-2025 表1、GB/T 18242-2025 表2、GB18243-2008 表2，共 5 行）",
     "sort_order": 85,
@@ -594,8 +594,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P10-防水卷材-auto-27aabe2f",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "code": "SP-OBJ-SP01-P10-waterproof-membrane-auto-27aabe2f",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "name": "5mm",
     "remark": "码表存量补种（2026-12-02 用户指令「参考水泥对其他类重新通过标准灌入」；名称=TR 导入端 spec 值逐字；引用面：GB 18242-2008 表2、GB18243-2008 表2，共 2 行）",
     "sort_order": 86,
@@ -738,8 +738,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P10-防水卷材-auto-d07a2346",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "code": "SP-OBJ-SP01-P10-waterproof-membrane-auto-d07a2346",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "name": "PE",
     "remark": "码表存量补种（2026-12-02 用户指令「参考水泥对其他类重新通过标准灌入」；名称=TR 导入端 spec 值逐字；引用面：GB 18242-2008 表2，共 1 行）",
     "sort_order": 166,
@@ -747,8 +747,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P10-防水卷材-auto-b8c59275",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材",
+    "code": "SP-OBJ-SP01-P10-waterproof-membrane-auto-b8c59275",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane",
     "name": "S",
     "remark": "码表存量补种（2026-12-02 用户指令「参考水泥对其他类重新通过标准灌入」；名称=TR 导入端 spec 值逐字；引用面：GB 18242-2008 表2，共 1 行）",
     "sort_order": 167,
@@ -774,8 +774,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-auto-60d7ee13",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-auto-60d7ee13",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate",
     "name": "岩浆岩",
     "remark": "码表存量补种（2026-12-02 用户指令「参考水泥对其他类重新通过标准灌入」；名称=TR 导入端 spec 值逐字；引用面：GB/T 14685-2022 表6，共 1 行）",
     "sort_order": 170,
@@ -783,8 +783,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-auto-2fe225ab",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-auto-2fe225ab",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate",
     "name": "变质岩",
     "remark": "码表存量补种（2026-12-02 用户指令「参考水泥对其他类重新通过标准灌入」；名称=TR 导入端 spec 值逐字；引用面：GB/T 14685-2022 表6，共 1 行）",
     "sort_order": 171,
@@ -792,8 +792,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-粗骨料-auto-567c4541",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料",
+    "code": "SP-OBJ-SP01-P3-coarse-aggregate-auto-567c4541",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate",
     "name": "沉积岩",
     "remark": "码表存量补种（2026-12-02 用户指令「参考水泥对其他类重新通过标准灌入」；名称=TR 导入端 spec 值逐字；引用面：GB/T 14685-2022 表6，共 1 行）",
     "sort_order": 172,
@@ -819,8 +819,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-6b3f44d4",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-6b3f44d4",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate",
     "name": "200",
     "remark": "码表存量补种（2026-12-02 用户指令「参考水泥对其他类重新通过标准灌入」；名称=TR 导入端 spec 值逐字；引用面：GB/T 17431.1-2010 表3，共 1 行）",
     "sort_order": 175,
@@ -828,8 +828,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-b71fac7c",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-b71fac7c",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate",
     "name": "300",
     "remark": "码表存量补种（2026-12-02 用户指令「参考水泥对其他类重新通过标准灌入」；名称=TR 导入端 spec 值逐字；引用面：GB/T 17431.1-2010 表3，共 1 行）",
     "sort_order": 176,
@@ -837,8 +837,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-d596613b",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-d596613b",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate",
     "name": "400",
     "remark": "码表存量补种（2026-12-02 用户指令「参考水泥对其他类重新通过标准灌入」；名称=TR 导入端 spec 值逐字；引用面：GB/T 17431.1-2010 表3，共 1 行）",
     "sort_order": 177,
@@ -846,8 +846,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-0d2e15ff",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-0d2e15ff",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate",
     "name": "500",
     "remark": "码表存量补种（2026-12-02 用户指令「参考水泥对其他类重新通过标准灌入」；名称=TR 导入端 spec 值逐字；引用面：GB/T 17431.1-2010 表3，共 1 行）",
     "sort_order": 178,
@@ -855,8 +855,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-bb775b33",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-bb775b33",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate",
     "name": "600",
     "remark": "码表存量补种（2026-12-02 用户指令「参考水泥对其他类重新通过标准灌入」；名称=TR 导入端 spec 值逐字；引用面：GB/T 17431.1-2010 表3，共 3 行）",
     "sort_order": 179,
@@ -864,8 +864,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-b6a5a10c",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-b6a5a10c",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate",
     "name": "700",
     "remark": "码表存量补种（2026-12-02 用户指令「参考水泥对其他类重新通过标准灌入」；名称=TR 导入端 spec 值逐字；引用面：GB/T 17431.1-2010 表3，共 3 行）",
     "sort_order": 180,
@@ -873,8 +873,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-bab2938b",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-bab2938b",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate",
     "name": "800",
     "remark": "码表存量补种（2026-12-02 用户指令「参考水泥对其他类重新通过标准灌入」；名称=TR 导入端 spec 值逐字；引用面：GB/T 17431.1-2010 表3，共 3 行）",
     "sort_order": 181,
@@ -882,8 +882,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-011daeaf",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-011daeaf",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate",
     "name": "900",
     "remark": "码表存量补种（2026-12-02 用户指令「参考水泥对其他类重新通过标准灌入」；名称=TR 导入端 spec 值逐字；引用面：GB/T 17431.1-2010 表3，共 4 行）",
     "sort_order": 182,
@@ -891,8 +891,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-92bb7959",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-92bb7959",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate",
     "name": "1000",
     "remark": "码表存量补种（2026-12-02 用户指令「参考水泥对其他类重新通过标准灌入」；名称=TR 导入端 spec 值逐字；引用面：GB/T 17431.1-2010 表3，共 3 行）",
     "sort_order": 183,
@@ -900,8 +900,8 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "SP-OBJ-SP01-P3-轻集料-auto-e98e51e5",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料",
+    "code": "SP-OBJ-SP01-P3-lightweight-aggregate-auto-e98e51e5",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate",
     "name": "1100~1200",
     "remark": "码表存量补种（2026-12-02 用户指令「参考水泥对其他类重新通过标准灌入」；名称=TR 导入端 spec 值逐字；引用面：GB/T 17431.1-2010 表3，共 1 行）",
     "sort_order": 184,

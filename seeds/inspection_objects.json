@@ -12,7 +12,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "OBJ-SP01-P10-防水卷材",
+    "code": "OBJ-SP01-P10-waterproof-membrane",
     "source_project_no": "10",
     "source_project_name": "防水材料及防水密封材料",
     "name": "防水卷材",
@@ -24,7 +24,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "OBJ-SP01-P10-防水密封材料及其他防水材料",
+    "code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
     "source_project_no": "10",
     "source_project_name": "防水材料及防水密封材料",
     "name": "防水密封材料及其他防水材料",
@@ -36,7 +36,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "OBJ-SP01-P10-防水涂料",
+    "code": "OBJ-SP01-P10-waterproof-coating",
     "source_project_no": "10",
     "source_project_name": "防水材料及防水密封材料",
     "name": "防水涂料",
@@ -60,7 +60,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "OBJ-SP01-P12-塑料管材",
+    "code": "OBJ-SP01-P12-plastic-pipe",
     "source_project_no": "12",
     "source_project_name": "塑料及金属管材",
     "name": "塑料管材",
@@ -72,7 +72,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "OBJ-SP01-P12-金属管材",
+    "code": "OBJ-SP01-P12-metal-pipe",
     "source_project_no": "12",
     "source_project_name": "塑料及金属管材",
     "name": "金属管材",
@@ -120,7 +120,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "OBJ-SP01-P16-塑料波纹管",
+    "code": "OBJ-SP01-P16-plastic-corrugated-pipe",
     "source_project_no": "16",
     "source_project_name": "预应力混凝土用波纹管",
     "name": "塑料波纹管",
@@ -132,7 +132,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "OBJ-SP01-P16-金属波纹管",
+    "code": "OBJ-SP01-P16-metal-corrugated-pipe",
     "source_project_no": "16",
     "source_project_name": "预应力混凝土用波纹管",
     "name": "金属波纹管",
@@ -156,7 +156,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "OBJ-SP01-P18-位移相关型阻尼器",
+    "code": "OBJ-SP01-P18-displacement-dependent-damper",
     "source_project_no": "18",
     "source_project_name": "建筑消能减震装置",
     "name": "位移相关型阻尼器",
@@ -168,7 +168,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "OBJ-SP01-P18-速度相关型阻尼器",
+    "code": "OBJ-SP01-P18-velocity-dependent-damper",
     "source_project_no": "18",
     "source_project_name": "建筑消能减震装置",
     "name": "速度相关型阻尼器",
@@ -180,7 +180,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "OBJ-SP01-P19-叠层橡胶隔震支座",
+    "code": "OBJ-SP01-P19-laminated-rubber-seismic-isolator",
     "source_project_no": "19",
     "source_project_name": "建筑隔震装置",
     "name": "叠层橡胶隔震支座",
@@ -192,7 +192,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "OBJ-SP01-P19-建筑摩擦摆隔震支座",
+    "code": "OBJ-SP01-P19-friction-pendulum-seismic-isolator",
     "source_project_no": "19",
     "source_project_name": "建筑隔震装置",
     "name": "建筑摩擦摆隔震支座",
@@ -264,7 +264,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "OBJ-SP01-P3-粗骨料",
+    "code": "OBJ-SP01-P3-coarse-aggregate",
     "source_project_no": "3",
     "source_project_name": "骨料、集料",
     "name": "粗骨料",
@@ -276,7 +276,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "OBJ-SP01-P3-细骨料",
+    "code": "OBJ-SP01-P3-fine-aggregate",
     "source_project_no": "3",
     "source_project_name": "骨料、集料",
     "name": "细骨料",
@@ -288,7 +288,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "OBJ-SP01-P3-轻集料",
+    "code": "OBJ-SP01-P3-lightweight-aggregate",
     "source_project_no": "3",
     "source_project_name": "骨料、集料",
     "name": "轻集料",
@@ -648,7 +648,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "OBJ-SP05-P11-绝热材料",
+    "code": "OBJ-SP05-P11-thermal-insulation-material",
     "source_project_no": "11",
     "source_project_name": "供暖通风空调节能工程用材料、构件和设备",
     "name": "绝热材料",
@@ -660,7 +660,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "OBJ-SP05-P11-采暖散热器",
+    "code": "OBJ-SP05-P11-radiator",
     "source_project_no": "11",
     "source_project_name": "供暖通风空调节能工程用材料、构件和设备",
     "name": "采暖散热器",
@@ -672,7 +672,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "OBJ-SP05-P11-风机盘管机组",
+    "code": "OBJ-SP05-P11-fan-coil-unit",
     "source_project_no": "11",
     "source_project_name": "供暖通风空调节能工程用材料、构件和设备",
     "name": "风机盘管机组",
@@ -684,7 +684,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "OBJ-SP05-P12-灯具",
+    "code": "OBJ-SP05-P12-luminaire",
     "source_project_no": "12",
     "source_project_name": "配电与照明节能工程用材料、构件和设备",
     "name": "灯具",
@@ -696,7 +696,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "OBJ-SP05-P12-照明光源",
+    "code": "OBJ-SP05-P12-lighting-source",
     "source_project_no": "12",
     "source_project_name": "配电与照明节能工程用材料、构件和设备",
     "name": "照明光源",
@@ -708,7 +708,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "OBJ-SP05-P12-设备",
+    "code": "OBJ-SP05-P12-equipment",
     "source_project_no": "12",
     "source_project_name": "配电与照明节能工程用材料、构件和设备",
     "name": "设备",
@@ -720,7 +720,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "OBJ-SP05-P13-太阳能光伏发电系统",
+    "code": "OBJ-SP05-P13-solar-photovoltaic-power-system",
     "source_project_no": "13",
     "source_project_name": "可再生能源应用系统",
     "name": "太阳能光伏发电系统",
@@ -732,7 +732,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "OBJ-SP05-P13-太阳能光伏组件",
+    "code": "OBJ-SP05-P13-solar-photovoltaic-module",
     "source_project_no": "13",
     "source_project_name": "可再生能源应用系统",
     "name": "太阳能光伏组件",
@@ -744,7 +744,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "OBJ-SP05-P13-太阳能热利用系统的太阳能集热系统",
+    "code": "OBJ-SP05-P13-solar-collecting-system",
     "source_project_no": "13",
     "source_project_name": "可再生能源应用系统",
     "name": "太阳能热利用系统的太阳能集热系统",
@@ -756,7 +756,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "OBJ-SP05-P13-太阳能集热器",
+    "code": "OBJ-SP05-P13-solar-collector",
     "source_project_no": "13",
     "source_project_name": "可再生能源应用系统",
     "name": "太阳能集热器",
@@ -1068,7 +1068,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "OBJ-SP07-P5-木质素纤维",
+    "code": "OBJ-SP07-P5-lignin-fiber",
     "source_project_no": "5",
     "source_project_name": "沥青混合料用粗集料、细集料、矿粉、木质素纤维",
     "name": "木质素纤维",
@@ -1080,7 +1080,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "OBJ-SP07-P5-矿粉",
+    "code": "OBJ-SP07-P5-mineral-powder",
     "source_project_no": "5",
     "source_project_name": "沥青混合料用粗集料、细集料、矿粉、木质素纤维",
     "name": "矿粉",
@@ -1092,7 +1092,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "OBJ-SP07-P5-粗集料",
+    "code": "OBJ-SP07-P5-coarse-aggregate",
     "source_project_no": "5",
     "source_project_name": "沥青混合料用粗集料、细集料、矿粉、木质素纤维",
     "name": "粗集料",
@@ -1104,7 +1104,7 @@
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
-    "code": "OBJ-SP07-P5-细集料",
+    "code": "OBJ-SP07-P5-fine-aggregate",
     "source_project_no": "5",
     "source_project_name": "沥青混合料用粗集料、细集料、矿粉、木质素纤维",
     "name": "细集料",

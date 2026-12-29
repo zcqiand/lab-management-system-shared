@@ -1,7 +1,7 @@
 [
   {
     "code": "SP01-tw",
-    "official_no": "一",
+    "official_no": "1",
     "name": "建築材料及構配件",
     "is_official": true,
     "enabled": true,
@@ -11,7 +11,7 @@
   },
   {
     "code": "SP02-tw",
-    "official_no": "二",
+    "official_no": "2",
     "name": "主體結構及裝飾裝修",
     "is_official": true,
     "enabled": true,
@@ -21,7 +21,7 @@
   },
   {
     "code": "SP03-tw",
-    "official_no": "三",
+    "official_no": "3",
     "name": "鋼結構",
     "is_official": true,
     "enabled": true,
@@ -31,7 +31,7 @@
   },
   {
     "code": "SP04-tw",
-    "official_no": "四",
+    "official_no": "4",
     "name": "地基基礎",
     "is_official": true,
     "enabled": true,
@@ -41,7 +41,7 @@
   },
   {
     "code": "SP05-tw",
-    "official_no": "五",
+    "official_no": "5",
     "name": "建築節能",
     "is_official": true,
     "enabled": true,
@@ -51,7 +51,7 @@
   },
   {
     "code": "SP06-tw",
-    "official_no": "六",
+    "official_no": "6",
     "name": "建築帷幕牆",
     "is_official": true,
     "enabled": true,
@@ -61,7 +61,7 @@
   },
   {
     "code": "SP07-tw",
-    "official_no": "七",
+    "official_no": "7",
     "name": "市政工程材料",
     "is_official": true,
     "enabled": true,
@@ -71,7 +71,7 @@
   },
   {
     "code": "SP08-tw",
-    "official_no": "八",
+    "official_no": "8",
     "name": "道路工程",
     "is_official": true,
     "enabled": true,
@@ -81,7 +81,7 @@
   },
   {
     "code": "SP09-tw",
-    "official_no": "九",
+    "official_no": "9",
     "name": "橋梁及地下工程",
     "is_official": true,
     "enabled": true,
@@ -91,7 +91,7 @@
   },
   {
     "code": "SP01-en",
-    "official_no": "One",
+    "official_no": "1",
     "name": "Building materials and components",
     "is_official": true,
     "enabled": true,
@@ -101,7 +101,7 @@
   },
   {
     "code": "SP02-en",
-    "official_no": "Two",
+    "official_no": "2",
     "name": "Main structure and decoration",
     "is_official": true,
     "enabled": true,
@@ -111,7 +111,7 @@
   },
   {
     "code": "SP03-en",
-    "official_no": "Three",
+    "official_no": "3",
     "name": "Steel structure",
     "is_official": true,
     "enabled": true,
@@ -121,7 +121,7 @@
   },
   {
     "code": "SP04-en",
-    "official_no": "Four",
+    "official_no": "4",
     "name": "Foundation",
     "is_official": true,
     "enabled": true,
@@ -131,7 +131,7 @@
   },
   {
     "code": "SP05-en",
-    "official_no": "Five",
+    "official_no": "5",
     "name": "Building energy efficiency",
     "is_official": true,
     "enabled": true,
@@ -141,7 +141,7 @@
   },
   {
     "code": "SP06-en",
-    "official_no": "Six",
+    "official_no": "6",
     "name": "Building curtain wall",
     "is_official": true,
     "enabled": true,
@@ -151,7 +151,7 @@
   },
   {
     "code": "SP07-en",
-    "official_no": "Seven",
+    "official_no": "7",
     "name": "Municipal engineering materials",
     "is_official": true,
     "enabled": true,
@@ -161,7 +161,7 @@
   },
   {
     "code": "SP08-en",
-    "official_no": "Eight",
+    "official_no": "8",
     "name": "Road engineering",
     "is_official": true,
     "enabled": true,
@@ -171,7 +171,7 @@
   },
   {
     "code": "SP09-en",
-    "official_no": "Nine",
+    "official_no": "9",
     "name": "Bridges and underground works",
     "is_official": true,
     "enabled": true,
@@ -181,7 +181,7 @@
   },
   {
     "code": "SP01-ja",
-    "official_no": "一",
+    "official_no": "1",
     "name": "建築材料及び構配件",
     "is_official": true,
     "enabled": true,
@@ -191,7 +191,7 @@
   },
   {
     "code": "SP02-ja",
-    "official_no": "二",
+    "official_no": "2",
     "name": "主体構造及び装飾仕上げ",
     "is_official": true,
     "enabled": true,
@@ -201,7 +201,7 @@
   },
   {
     "code": "SP03-ja",
-    "official_no": "三",
+    "official_no": "3",
     "name": "鋼構造",
     "is_official": true,
     "enabled": true,
@@ -211,7 +211,7 @@
   },
   {
     "code": "SP04-ja",
-    "official_no": "四",
+    "official_no": "4",
     "name": "地盤基礎",
     "is_official": true,
     "enabled": true,
@@ -221,7 +221,7 @@
   },
   {
     "code": "SP05-ja",
-    "official_no": "五",
+    "official_no": "5",
     "name": "建築省エネルギー",
     "is_official": true,
     "enabled": true,
@@ -231,7 +231,7 @@
   },
   {
     "code": "SP06-ja",
-    "official_no": "六",
+    "official_no": "6",
     "name": "建築カーテンウォール",
     "is_official": true,
     "enabled": true,
@@ -241,7 +241,7 @@
   },
   {
     "code": "SP07-ja",
-    "official_no": "七",
+    "official_no": "7",
     "name": "市政工程材料",
     "is_official": true,
     "enabled": true,
@@ -251,7 +251,7 @@
   },
   {
     "code": "SP08-ja",
-    "official_no": "八",
+    "official_no": "8",
     "name": "道路工事",
     "is_official": true,
     "enabled": true,
@@ -261,7 +261,7 @@
   },
   {
     "code": "SP09-ja",
-    "official_no": "九",
+    "official_no": "9",
     "name": "橋梁及び地下工事",
     "is_official": true,
     "enabled": true,
@@ -271,7 +271,7 @@
   },
   {
     "code": "SP01-de",
-    "official_no": "eins",
+    "official_no": "1",
     "name": "Baumaterialien und Bauteile",
     "is_official": true,
     "enabled": true,
@@ -281,7 +281,7 @@
   },
   {
     "code": "SP02-de",
-    "official_no": "zwei",
+    "official_no": "2",
     "name": "Tragwerk und Ausbau",
     "is_official": true,
     "enabled": true,
@@ -291,7 +291,7 @@
   },
   {
     "code": "SP03-de",
-    "official_no": "drei",
+    "official_no": "3",
     "name": "Stahlkonstruktion",
     "is_official": true,
     "enabled": true,
@@ -301,7 +301,7 @@
   },
   {
     "code": "SP04-de",
-    "official_no": "vier",
+    "official_no": "4",
     "name": "Baugrund und Gründung",
     "is_official": true,
     "enabled": true,
@@ -311,7 +311,7 @@
   },
   {
     "code": "SP05-de",
-    "official_no": "fünf",
+    "official_no": "5",
     "name": "Gebäudeenergieeffizienz",
     "is_official": true,
     "enabled": true,
@@ -321,7 +321,7 @@
   },
   {
     "code": "SP06-de",
-    "official_no": "sechs",
+    "official_no": "6",
     "name": "Gebäudefassade",
     "is_official": true,
     "enabled": true,
@@ -331,7 +331,7 @@
   },
   {
     "code": "SP07-de",
-    "official_no": "sieben",
+    "official_no": "7",
     "name": "Materialien für den Tief- und Straßenbau",
     "is_official": true,
     "enabled": true,
@@ -341,7 +341,7 @@
   },
   {
     "code": "SP08-de",
-    "official_no": "acht",
+    "official_no": "8",
     "name": "Straßenbau",
     "is_official": true,
     "enabled": true,
@@ -351,7 +351,7 @@
   },
   {
     "code": "SP09-de",
-    "official_no": "Neun",
+    "official_no": "9",
     "name": "Brücken- und Tiefbau",
     "is_official": true,
     "enabled": true,
@@ -361,7 +361,7 @@
   },
   {
     "code": "SP01-es",
-    "official_no": "Uno",
+    "official_no": "1",
     "name": "Materiales de construcción y componentes",
     "is_official": true,
     "enabled": true,
@@ -371,7 +371,7 @@
   },
   {
     "code": "SP02-es",
-    "official_no": "Dos",
+    "official_no": "2",
     "name": "Estructura principal y acabados decorativos",
     "is_official": true,
     "enabled": true,
@@ -381,7 +381,7 @@
   },
   {
     "code": "SP03-es",
-    "official_no": "Tres",
+    "official_no": "3",
     "name": "Estructura de acero",
     "is_official": true,
     "enabled": true,
@@ -391,7 +391,7 @@
   },
   {
     "code": "SP04-es",
-    "official_no": "Cuatro",
+    "official_no": "4",
     "name": "Cimentación y bases",
     "is_official": true,
     "enabled": true,
@@ -401,7 +401,7 @@
   },
   {
     "code": "SP05-es",
-    "official_no": "Cinco",
+    "official_no": "5",
     "name": "Eficiencia energética en edificios",
     "is_official": true,
     "enabled": true,
@@ -411,7 +411,7 @@
   },
   {
     "code": "SP06-es",
-    "official_no": "Seis",
+    "official_no": "6",
     "name": "Fachadas de edificios",
     "is_official": true,
     "enabled": true,
@@ -421,7 +421,7 @@
   },
   {
     "code": "SP07-es",
-    "official_no": "Siete",
+    "official_no": "7",
     "name": "Materiales para obras municipales",
     "is_official": true,
     "enabled": true,
@@ -431,7 +431,7 @@
   },
   {
     "code": "SP08-es",
-    "official_no": "Ocho",
+    "official_no": "8",
     "name": "Ingeniería de carreteras",
     "is_official": true,
     "enabled": true,
@@ -441,7 +441,7 @@
   },
   {
     "code": "SP09-es",
-    "official_no": "Nueve",
+    "official_no": "9",
     "name": "Puentes y obras subterráneas",
     "is_official": true,
     "enabled": true,

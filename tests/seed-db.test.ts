@@ -80,6 +80,42 @@ describe("seed-db buildUpsertSql", () => {
   });
 });
 
+describe("seed-db buildUpsertBatches（大表分批，PG Bind 参数上限防护）", () => {
+  it("超限表拆多条语句：每批 params ≤ 30000，行全覆盖且保序", async () => {
+    const { buildUpsertBatches } = await import("../scripts/seed-db.mjs");
+    const rows = Array.from({ length: 2000 }, (_, i) => {
+      const r: Record<string, unknown> = { code: `R-${i}`, name: `n-${i}`, tenant_id: "TENANT-001" };
+      // 补列到 25 列模拟大宽表
+      for (let j = 0; j < 22; j++) r[`c${j}`] = `v${j}-${r.code}`;
+      return r;
+    });
+    const batches = buildUpsertBatches("big_table", rows, ["code"]);
+    expect(batches.length).toBeGreaterThanOrEqual(2);
+    const seen: string[] = [];
+    for (const b of batches) {
+      expect(b.params.length).toBeLessThanOrEqual(30000);
+      // 每批首参即该批首行 code
+      seen.push(b.params[0] as string);
+    }
+    expect(seen[0]).toBe("R-0");
+    expect(seen[batches.length - 1]).toMatch(/^R-/);
+    // 行全覆盖：各批 sql 的 VALUES 元组数之和 = 2000
+    const tuples = batches.reduce(
+      (n: number, b) => n + (b.sql.match(/\(\$/g)!.length as number),
+      0,
+    );
+    expect(tuples).toBe(2000);
+  });
+
+  it("小表不分批：单批输出与 buildUpsertSql 一致", async () => {
+    const { buildUpsertBatches, buildUpsertSql } = await import("../scripts/seed-db.mjs");
+    const rows = [{ code: "R-0", name: "n" }];
+    const batches = buildUpsertBatches("t", rows, ["code"]);
+    expect(batches).toHaveLength(1);
+    expect(batches[0].sql).toBe(buildUpsertSql("t", rows, ["code"]).sql);
+  });
+});
+
 describe("seed-db mirrorTenantRows（SSO 租户镜像，语义照抄 lab-nextjs seed-db.ts）", () => {
   const T = "00000000-0000-0000-0000-000000000001";
 

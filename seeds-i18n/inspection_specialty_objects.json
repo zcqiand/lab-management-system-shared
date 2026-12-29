@@ -8,21 +8,21 @@
   },
   {
     "inspection_specialty_code": "SP01-tw",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-tw",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-tw",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP01-tw",
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料-tw",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials-tw",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP01-tw",
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料-tw",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating-tw",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
@@ -36,14 +36,14 @@
   },
   {
     "inspection_specialty_code": "SP01-tw",
-    "inspection_object_code": "OBJ-SP01-P12-塑料管材-tw",
+    "inspection_object_code": "OBJ-SP01-P12-plastic-pipe-tw",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP01-tw",
-    "inspection_object_code": "OBJ-SP01-P12-金属管材-tw",
+    "inspection_object_code": "OBJ-SP01-P12-metal-pipe-tw",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
@@ -71,14 +71,14 @@
   },
   {
     "inspection_specialty_code": "SP01-tw",
-    "inspection_object_code": "OBJ-SP01-P16-塑料波纹管-tw",
+    "inspection_object_code": "OBJ-SP01-P16-plastic-corrugated-pipe-tw",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP01-tw",
-    "inspection_object_code": "OBJ-SP01-P16-金属波纹管-tw",
+    "inspection_object_code": "OBJ-SP01-P16-metal-corrugated-pipe-tw",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
@@ -92,28 +92,28 @@
   },
   {
     "inspection_specialty_code": "SP01-tw",
-    "inspection_object_code": "OBJ-SP01-P18-位移相关型阻尼器-tw",
+    "inspection_object_code": "OBJ-SP01-P18-displacement-dependent-damper-tw",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP01-tw",
-    "inspection_object_code": "OBJ-SP01-P18-速度相关型阻尼器-tw",
+    "inspection_object_code": "OBJ-SP01-P18-velocity-dependent-damper-tw",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP01-tw",
-    "inspection_object_code": "OBJ-SP01-P19-叠层橡胶隔震支座-tw",
+    "inspection_object_code": "OBJ-SP01-P19-laminated-rubber-seismic-isolator-tw",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP01-tw",
-    "inspection_object_code": "OBJ-SP01-P19-建筑摩擦摆隔震支座-tw",
+    "inspection_object_code": "OBJ-SP01-P19-friction-pendulum-seismic-isolator-tw",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
@@ -155,21 +155,21 @@
   },
   {
     "inspection_specialty_code": "SP01-tw",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料-tw",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate-tw",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP01-tw",
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-tw",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-tw",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP01-tw",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-tw",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-tw",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
@@ -379,70 +379,70 @@
   },
   {
     "inspection_specialty_code": "SP05-tw",
-    "inspection_object_code": "OBJ-SP05-P11-绝热材料-tw",
+    "inspection_object_code": "OBJ-SP05-P11-thermal-insulation-material-tw",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP05-tw",
-    "inspection_object_code": "OBJ-SP05-P11-采暖散热器-tw",
+    "inspection_object_code": "OBJ-SP05-P11-radiator-tw",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP05-tw",
-    "inspection_object_code": "OBJ-SP05-P11-风机盘管机组-tw",
+    "inspection_object_code": "OBJ-SP05-P11-fan-coil-unit-tw",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP05-tw",
-    "inspection_object_code": "OBJ-SP05-P12-灯具-tw",
+    "inspection_object_code": "OBJ-SP05-P12-luminaire-tw",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP05-tw",
-    "inspection_object_code": "OBJ-SP05-P12-照明光源-tw",
+    "inspection_object_code": "OBJ-SP05-P12-lighting-source-tw",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP05-tw",
-    "inspection_object_code": "OBJ-SP05-P12-设备-tw",
+    "inspection_object_code": "OBJ-SP05-P12-equipment-tw",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP05-tw",
-    "inspection_object_code": "OBJ-SP05-P13-太阳能光伏发电系统-tw",
+    "inspection_object_code": "OBJ-SP05-P13-solar-photovoltaic-power-system-tw",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP05-tw",
-    "inspection_object_code": "OBJ-SP05-P13-太阳能光伏组件-tw",
+    "inspection_object_code": "OBJ-SP05-P13-solar-photovoltaic-module-tw",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP05-tw",
-    "inspection_object_code": "OBJ-SP05-P13-太阳能热利用系统的太阳能集热系统-tw",
+    "inspection_object_code": "OBJ-SP05-P13-solar-collecting-system-tw",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP05-tw",
-    "inspection_object_code": "OBJ-SP05-P13-太阳能集热器-tw",
+    "inspection_object_code": "OBJ-SP05-P13-solar-collector-tw",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
@@ -624,28 +624,28 @@
   },
   {
     "inspection_specialty_code": "SP07-tw",
-    "inspection_object_code": "OBJ-SP07-P5-木质素纤维-tw",
+    "inspection_object_code": "OBJ-SP07-P5-lignin-fiber-tw",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP07-tw",
-    "inspection_object_code": "OBJ-SP07-P5-矿粉-tw",
+    "inspection_object_code": "OBJ-SP07-P5-mineral-powder-tw",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP07-tw",
-    "inspection_object_code": "OBJ-SP07-P5-粗集料-tw",
+    "inspection_object_code": "OBJ-SP07-P5-coarse-aggregate-tw",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP07-tw",
-    "inspection_object_code": "OBJ-SP07-P5-细集料-tw",
+    "inspection_object_code": "OBJ-SP07-P5-fine-aggregate-tw",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
@@ -785,21 +785,21 @@
   },
   {
     "inspection_specialty_code": "SP01-en",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-en",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-en",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP01-en",
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料-en",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials-en",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP01-en",
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料-en",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating-en",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
@@ -813,14 +813,14 @@
   },
   {
     "inspection_specialty_code": "SP01-en",
-    "inspection_object_code": "OBJ-SP01-P12-塑料管材-en",
+    "inspection_object_code": "OBJ-SP01-P12-plastic-pipe-en",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP01-en",
-    "inspection_object_code": "OBJ-SP01-P12-金属管材-en",
+    "inspection_object_code": "OBJ-SP01-P12-metal-pipe-en",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
@@ -848,14 +848,14 @@
   },
   {
     "inspection_specialty_code": "SP01-en",
-    "inspection_object_code": "OBJ-SP01-P16-塑料波纹管-en",
+    "inspection_object_code": "OBJ-SP01-P16-plastic-corrugated-pipe-en",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP01-en",
-    "inspection_object_code": "OBJ-SP01-P16-金属波纹管-en",
+    "inspection_object_code": "OBJ-SP01-P16-metal-corrugated-pipe-en",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
@@ -869,28 +869,28 @@
   },
   {
     "inspection_specialty_code": "SP01-en",
-    "inspection_object_code": "OBJ-SP01-P18-位移相关型阻尼器-en",
+    "inspection_object_code": "OBJ-SP01-P18-displacement-dependent-damper-en",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP01-en",
-    "inspection_object_code": "OBJ-SP01-P18-速度相关型阻尼器-en",
+    "inspection_object_code": "OBJ-SP01-P18-velocity-dependent-damper-en",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP01-en",
-    "inspection_object_code": "OBJ-SP01-P19-叠层橡胶隔震支座-en",
+    "inspection_object_code": "OBJ-SP01-P19-laminated-rubber-seismic-isolator-en",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP01-en",
-    "inspection_object_code": "OBJ-SP01-P19-建筑摩擦摆隔震支座-en",
+    "inspection_object_code": "OBJ-SP01-P19-friction-pendulum-seismic-isolator-en",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
@@ -932,21 +932,21 @@
   },
   {
     "inspection_specialty_code": "SP01-en",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料-en",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate-en",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP01-en",
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-en",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-en",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP01-en",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-en",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-en",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
@@ -1156,70 +1156,70 @@
   },
   {
     "inspection_specialty_code": "SP05-en",
-    "inspection_object_code": "OBJ-SP05-P11-绝热材料-en",
+    "inspection_object_code": "OBJ-SP05-P11-thermal-insulation-material-en",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP05-en",
-    "inspection_object_code": "OBJ-SP05-P11-采暖散热器-en",
+    "inspection_object_code": "OBJ-SP05-P11-radiator-en",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP05-en",
-    "inspection_object_code": "OBJ-SP05-P11-风机盘管机组-en",
+    "inspection_object_code": "OBJ-SP05-P11-fan-coil-unit-en",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP05-en",
-    "inspection_object_code": "OBJ-SP05-P12-灯具-en",
+    "inspection_object_code": "OBJ-SP05-P12-luminaire-en",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP05-en",
-    "inspection_object_code": "OBJ-SP05-P12-照明光源-en",
+    "inspection_object_code": "OBJ-SP05-P12-lighting-source-en",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP05-en",
-    "inspection_object_code": "OBJ-SP05-P12-设备-en",
+    "inspection_object_code": "OBJ-SP05-P12-equipment-en",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP05-en",
-    "inspection_object_code": "OBJ-SP05-P13-太阳能光伏发电系统-en",
+    "inspection_object_code": "OBJ-SP05-P13-solar-photovoltaic-power-system-en",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP05-en",
-    "inspection_object_code": "OBJ-SP05-P13-太阳能光伏组件-en",
+    "inspection_object_code": "OBJ-SP05-P13-solar-photovoltaic-module-en",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP05-en",
-    "inspection_object_code": "OBJ-SP05-P13-太阳能热利用系统的太阳能集热系统-en",
+    "inspection_object_code": "OBJ-SP05-P13-solar-collecting-system-en",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP05-en",
-    "inspection_object_code": "OBJ-SP05-P13-太阳能集热器-en",
+    "inspection_object_code": "OBJ-SP05-P13-solar-collector-en",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
@@ -1401,28 +1401,28 @@
   },
   {
     "inspection_specialty_code": "SP07-en",
-    "inspection_object_code": "OBJ-SP07-P5-木质素纤维-en",
+    "inspection_object_code": "OBJ-SP07-P5-lignin-fiber-en",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP07-en",
-    "inspection_object_code": "OBJ-SP07-P5-矿粉-en",
+    "inspection_object_code": "OBJ-SP07-P5-mineral-powder-en",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP07-en",
-    "inspection_object_code": "OBJ-SP07-P5-粗集料-en",
+    "inspection_object_code": "OBJ-SP07-P5-coarse-aggregate-en",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP07-en",
-    "inspection_object_code": "OBJ-SP07-P5-细集料-en",
+    "inspection_object_code": "OBJ-SP07-P5-fine-aggregate-en",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
@@ -1562,21 +1562,21 @@
   },
   {
     "inspection_specialty_code": "SP01-ja",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-ja",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-ja",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP01-ja",
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料-ja",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials-ja",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP01-ja",
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料-ja",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating-ja",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
@@ -1590,14 +1590,14 @@
   },
   {
     "inspection_specialty_code": "SP01-ja",
-    "inspection_object_code": "OBJ-SP01-P12-塑料管材-ja",
+    "inspection_object_code": "OBJ-SP01-P12-plastic-pipe-ja",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP01-ja",
-    "inspection_object_code": "OBJ-SP01-P12-金属管材-ja",
+    "inspection_object_code": "OBJ-SP01-P12-metal-pipe-ja",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
@@ -1625,14 +1625,14 @@
   },
   {
     "inspection_specialty_code": "SP01-ja",
-    "inspection_object_code": "OBJ-SP01-P16-塑料波纹管-ja",
+    "inspection_object_code": "OBJ-SP01-P16-plastic-corrugated-pipe-ja",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP01-ja",
-    "inspection_object_code": "OBJ-SP01-P16-金属波纹管-ja",
+    "inspection_object_code": "OBJ-SP01-P16-metal-corrugated-pipe-ja",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
@@ -1646,28 +1646,28 @@
   },
   {
     "inspection_specialty_code": "SP01-ja",
-    "inspection_object_code": "OBJ-SP01-P18-位移相关型阻尼器-ja",
+    "inspection_object_code": "OBJ-SP01-P18-displacement-dependent-damper-ja",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP01-ja",
-    "inspection_object_code": "OBJ-SP01-P18-速度相关型阻尼器-ja",
+    "inspection_object_code": "OBJ-SP01-P18-velocity-dependent-damper-ja",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP01-ja",
-    "inspection_object_code": "OBJ-SP01-P19-叠层橡胶隔震支座-ja",
+    "inspection_object_code": "OBJ-SP01-P19-laminated-rubber-seismic-isolator-ja",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP01-ja",
-    "inspection_object_code": "OBJ-SP01-P19-建筑摩擦摆隔震支座-ja",
+    "inspection_object_code": "OBJ-SP01-P19-friction-pendulum-seismic-isolator-ja",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
@@ -1709,21 +1709,21 @@
   },
   {
     "inspection_specialty_code": "SP01-ja",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料-ja",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate-ja",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP01-ja",
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-ja",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-ja",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP01-ja",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-ja",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-ja",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
@@ -1933,70 +1933,70 @@
   },
   {
     "inspection_specialty_code": "SP05-ja",
-    "inspection_object_code": "OBJ-SP05-P11-绝热材料-ja",
+    "inspection_object_code": "OBJ-SP05-P11-thermal-insulation-material-ja",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP05-ja",
-    "inspection_object_code": "OBJ-SP05-P11-采暖散热器-ja",
+    "inspection_object_code": "OBJ-SP05-P11-radiator-ja",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP05-ja",
-    "inspection_object_code": "OBJ-SP05-P11-风机盘管机组-ja",
+    "inspection_object_code": "OBJ-SP05-P11-fan-coil-unit-ja",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP05-ja",
-    "inspection_object_code": "OBJ-SP05-P12-灯具-ja",
+    "inspection_object_code": "OBJ-SP05-P12-luminaire-ja",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP05-ja",
-    "inspection_object_code": "OBJ-SP05-P12-照明光源-ja",
+    "inspection_object_code": "OBJ-SP05-P12-lighting-source-ja",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP05-ja",
-    "inspection_object_code": "OBJ-SP05-P12-设备-ja",
+    "inspection_object_code": "OBJ-SP05-P12-equipment-ja",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP05-ja",
-    "inspection_object_code": "OBJ-SP05-P13-太阳能光伏发电系统-ja",
+    "inspection_object_code": "OBJ-SP05-P13-solar-photovoltaic-power-system-ja",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP05-ja",
-    "inspection_object_code": "OBJ-SP05-P13-太阳能光伏组件-ja",
+    "inspection_object_code": "OBJ-SP05-P13-solar-photovoltaic-module-ja",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP05-ja",
-    "inspection_object_code": "OBJ-SP05-P13-太阳能热利用系统的太阳能集热系统-ja",
+    "inspection_object_code": "OBJ-SP05-P13-solar-collecting-system-ja",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP05-ja",
-    "inspection_object_code": "OBJ-SP05-P13-太阳能集热器-ja",
+    "inspection_object_code": "OBJ-SP05-P13-solar-collector-ja",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
@@ -2178,28 +2178,28 @@
   },
   {
     "inspection_specialty_code": "SP07-ja",
-    "inspection_object_code": "OBJ-SP07-P5-木质素纤维-ja",
+    "inspection_object_code": "OBJ-SP07-P5-lignin-fiber-ja",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP07-ja",
-    "inspection_object_code": "OBJ-SP07-P5-矿粉-ja",
+    "inspection_object_code": "OBJ-SP07-P5-mineral-powder-ja",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP07-ja",
-    "inspection_object_code": "OBJ-SP07-P5-粗集料-ja",
+    "inspection_object_code": "OBJ-SP07-P5-coarse-aggregate-ja",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP07-ja",
-    "inspection_object_code": "OBJ-SP07-P5-细集料-ja",
+    "inspection_object_code": "OBJ-SP07-P5-fine-aggregate-ja",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
@@ -2339,21 +2339,21 @@
   },
   {
     "inspection_specialty_code": "SP01-de",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-de",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-de",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP01-de",
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料-de",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials-de",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP01-de",
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料-de",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating-de",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
@@ -2367,14 +2367,14 @@
   },
   {
     "inspection_specialty_code": "SP01-de",
-    "inspection_object_code": "OBJ-SP01-P12-塑料管材-de",
+    "inspection_object_code": "OBJ-SP01-P12-plastic-pipe-de",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP01-de",
-    "inspection_object_code": "OBJ-SP01-P12-金属管材-de",
+    "inspection_object_code": "OBJ-SP01-P12-metal-pipe-de",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
@@ -2402,14 +2402,14 @@
   },
   {
     "inspection_specialty_code": "SP01-de",
-    "inspection_object_code": "OBJ-SP01-P16-塑料波纹管-de",
+    "inspection_object_code": "OBJ-SP01-P16-plastic-corrugated-pipe-de",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP01-de",
-    "inspection_object_code": "OBJ-SP01-P16-金属波纹管-de",
+    "inspection_object_code": "OBJ-SP01-P16-metal-corrugated-pipe-de",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
@@ -2423,28 +2423,28 @@
   },
   {
     "inspection_specialty_code": "SP01-de",
-    "inspection_object_code": "OBJ-SP01-P18-位移相关型阻尼器-de",
+    "inspection_object_code": "OBJ-SP01-P18-displacement-dependent-damper-de",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP01-de",
-    "inspection_object_code": "OBJ-SP01-P18-速度相关型阻尼器-de",
+    "inspection_object_code": "OBJ-SP01-P18-velocity-dependent-damper-de",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP01-de",
-    "inspection_object_code": "OBJ-SP01-P19-叠层橡胶隔震支座-de",
+    "inspection_object_code": "OBJ-SP01-P19-laminated-rubber-seismic-isolator-de",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP01-de",
-    "inspection_object_code": "OBJ-SP01-P19-建筑摩擦摆隔震支座-de",
+    "inspection_object_code": "OBJ-SP01-P19-friction-pendulum-seismic-isolator-de",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
@@ -2486,21 +2486,21 @@
   },
   {
     "inspection_specialty_code": "SP01-de",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料-de",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate-de",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP01-de",
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-de",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-de",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP01-de",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-de",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-de",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
@@ -2710,70 +2710,70 @@
   },
   {
     "inspection_specialty_code": "SP05-de",
-    "inspection_object_code": "OBJ-SP05-P11-绝热材料-de",
+    "inspection_object_code": "OBJ-SP05-P11-thermal-insulation-material-de",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP05-de",
-    "inspection_object_code": "OBJ-SP05-P11-采暖散热器-de",
+    "inspection_object_code": "OBJ-SP05-P11-radiator-de",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP05-de",
-    "inspection_object_code": "OBJ-SP05-P11-风机盘管机组-de",
+    "inspection_object_code": "OBJ-SP05-P11-fan-coil-unit-de",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP05-de",
-    "inspection_object_code": "OBJ-SP05-P12-灯具-de",
+    "inspection_object_code": "OBJ-SP05-P12-luminaire-de",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP05-de",
-    "inspection_object_code": "OBJ-SP05-P12-照明光源-de",
+    "inspection_object_code": "OBJ-SP05-P12-lighting-source-de",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP05-de",
-    "inspection_object_code": "OBJ-SP05-P12-设备-de",
+    "inspection_object_code": "OBJ-SP05-P12-equipment-de",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP05-de",
-    "inspection_object_code": "OBJ-SP05-P13-太阳能光伏发电系统-de",
+    "inspection_object_code": "OBJ-SP05-P13-solar-photovoltaic-power-system-de",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP05-de",
-    "inspection_object_code": "OBJ-SP05-P13-太阳能光伏组件-de",
+    "inspection_object_code": "OBJ-SP05-P13-solar-photovoltaic-module-de",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP05-de",
-    "inspection_object_code": "OBJ-SP05-P13-太阳能热利用系统的太阳能集热系统-de",
+    "inspection_object_code": "OBJ-SP05-P13-solar-collecting-system-de",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP05-de",
-    "inspection_object_code": "OBJ-SP05-P13-太阳能集热器-de",
+    "inspection_object_code": "OBJ-SP05-P13-solar-collector-de",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
@@ -2955,28 +2955,28 @@
   },
   {
     "inspection_specialty_code": "SP07-de",
-    "inspection_object_code": "OBJ-SP07-P5-木质素纤维-de",
+    "inspection_object_code": "OBJ-SP07-P5-lignin-fiber-de",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP07-de",
-    "inspection_object_code": "OBJ-SP07-P5-矿粉-de",
+    "inspection_object_code": "OBJ-SP07-P5-mineral-powder-de",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP07-de",
-    "inspection_object_code": "OBJ-SP07-P5-粗集料-de",
+    "inspection_object_code": "OBJ-SP07-P5-coarse-aggregate-de",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP07-de",
-    "inspection_object_code": "OBJ-SP07-P5-细集料-de",
+    "inspection_object_code": "OBJ-SP07-P5-fine-aggregate-de",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
@@ -3116,21 +3116,21 @@
   },
   {
     "inspection_specialty_code": "SP01-es",
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-es",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-es",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP01-es",
-    "inspection_object_code": "OBJ-SP01-P10-防水密封材料及其他防水材料-es",
+    "inspection_object_code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials-es",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP01-es",
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料-es",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating-es",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
@@ -3144,14 +3144,14 @@
   },
   {
     "inspection_specialty_code": "SP01-es",
-    "inspection_object_code": "OBJ-SP01-P12-塑料管材-es",
+    "inspection_object_code": "OBJ-SP01-P12-plastic-pipe-es",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP01-es",
-    "inspection_object_code": "OBJ-SP01-P12-金属管材-es",
+    "inspection_object_code": "OBJ-SP01-P12-metal-pipe-es",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
@@ -3179,14 +3179,14 @@
   },
   {
     "inspection_specialty_code": "SP01-es",
-    "inspection_object_code": "OBJ-SP01-P16-塑料波纹管-es",
+    "inspection_object_code": "OBJ-SP01-P16-plastic-corrugated-pipe-es",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP01-es",
-    "inspection_object_code": "OBJ-SP01-P16-金属波纹管-es",
+    "inspection_object_code": "OBJ-SP01-P16-metal-corrugated-pipe-es",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
@@ -3200,28 +3200,28 @@
   },
   {
     "inspection_specialty_code": "SP01-es",
-    "inspection_object_code": "OBJ-SP01-P18-位移相关型阻尼器-es",
+    "inspection_object_code": "OBJ-SP01-P18-displacement-dependent-damper-es",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP01-es",
-    "inspection_object_code": "OBJ-SP01-P18-速度相关型阻尼器-es",
+    "inspection_object_code": "OBJ-SP01-P18-velocity-dependent-damper-es",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP01-es",
-    "inspection_object_code": "OBJ-SP01-P19-叠层橡胶隔震支座-es",
+    "inspection_object_code": "OBJ-SP01-P19-laminated-rubber-seismic-isolator-es",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP01-es",
-    "inspection_object_code": "OBJ-SP01-P19-建筑摩擦摆隔震支座-es",
+    "inspection_object_code": "OBJ-SP01-P19-friction-pendulum-seismic-isolator-es",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
@@ -3263,21 +3263,21 @@
   },
   {
     "inspection_specialty_code": "SP01-es",
-    "inspection_object_code": "OBJ-SP01-P3-粗骨料-es",
+    "inspection_object_code": "OBJ-SP01-P3-coarse-aggregate-es",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP01-es",
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-es",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-es",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP01-es",
-    "inspection_object_code": "OBJ-SP01-P3-轻集料-es",
+    "inspection_object_code": "OBJ-SP01-P3-lightweight-aggregate-es",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
@@ -3487,70 +3487,70 @@
   },
   {
     "inspection_specialty_code": "SP05-es",
-    "inspection_object_code": "OBJ-SP05-P11-绝热材料-es",
+    "inspection_object_code": "OBJ-SP05-P11-thermal-insulation-material-es",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP05-es",
-    "inspection_object_code": "OBJ-SP05-P11-采暖散热器-es",
+    "inspection_object_code": "OBJ-SP05-P11-radiator-es",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP05-es",
-    "inspection_object_code": "OBJ-SP05-P11-风机盘管机组-es",
+    "inspection_object_code": "OBJ-SP05-P11-fan-coil-unit-es",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP05-es",
-    "inspection_object_code": "OBJ-SP05-P12-灯具-es",
+    "inspection_object_code": "OBJ-SP05-P12-luminaire-es",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP05-es",
-    "inspection_object_code": "OBJ-SP05-P12-照明光源-es",
+    "inspection_object_code": "OBJ-SP05-P12-lighting-source-es",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP05-es",
-    "inspection_object_code": "OBJ-SP05-P12-设备-es",
+    "inspection_object_code": "OBJ-SP05-P12-equipment-es",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP05-es",
-    "inspection_object_code": "OBJ-SP05-P13-太阳能光伏发电系统-es",
+    "inspection_object_code": "OBJ-SP05-P13-solar-photovoltaic-power-system-es",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP05-es",
-    "inspection_object_code": "OBJ-SP05-P13-太阳能光伏组件-es",
+    "inspection_object_code": "OBJ-SP05-P13-solar-photovoltaic-module-es",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP05-es",
-    "inspection_object_code": "OBJ-SP05-P13-太阳能热利用系统的太阳能集热系统-es",
+    "inspection_object_code": "OBJ-SP05-P13-solar-collecting-system-es",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP05-es",
-    "inspection_object_code": "OBJ-SP05-P13-太阳能集热器-es",
+    "inspection_object_code": "OBJ-SP05-P13-solar-collector-es",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
@@ -3732,28 +3732,28 @@
   },
   {
     "inspection_specialty_code": "SP07-es",
-    "inspection_object_code": "OBJ-SP07-P5-木质素纤维-es",
+    "inspection_object_code": "OBJ-SP07-P5-lignin-fiber-es",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP07-es",
-    "inspection_object_code": "OBJ-SP07-P5-矿粉-es",
+    "inspection_object_code": "OBJ-SP07-P5-mineral-powder-es",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP07-es",
-    "inspection_object_code": "OBJ-SP07-P5-粗集料-es",
+    "inspection_object_code": "OBJ-SP07-P5-coarse-aggregate-es",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"
   },
   {
     "inspection_specialty_code": "SP07-es",
-    "inspection_object_code": "OBJ-SP07-P5-细集料-es",
+    "inspection_object_code": "OBJ-SP07-P5-fine-aggregate-es",
     "remark": null,
     "created_at": "2026-01-01T00:00:00Z",
     "updated_at": "2026-01-01T00:00:00Z"

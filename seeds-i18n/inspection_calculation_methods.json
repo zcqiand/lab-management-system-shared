@@ -130,7 +130,7 @@
     "updated_at": "2026-11-18T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-tw",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-tw",
     "inspection_parameter_code": "IP-0577-tw",
     "testing_standard_code": "JGJ 52-2006-tw",
     "algorithm_type": "simple_avg",
@@ -585,7 +585,7 @@
     "updated_at": "2026-11-18T06:16:44.395Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料-tw",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating-tw",
     "inspection_parameter_code": "IP-0045-tw",
     "testing_standard_code": "GB/T 16777-2008-tw",
     "algorithm_type": "manual",
@@ -598,7 +598,7 @@
     "updated_at": "2026-11-18T06:44:04.056Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料-tw",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating-tw",
     "inspection_parameter_code": "IP-0057-tw",
     "testing_standard_code": "GB/T 16777-2008-tw",
     "algorithm_type": "manual",
@@ -611,7 +611,7 @@
     "updated_at": "2026-11-18T06:44:04.056Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料-tw",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating-tw",
     "inspection_parameter_code": "IP-0034-tw",
     "testing_standard_code": "GB/T 16777-2008-tw",
     "algorithm_type": "manual",
@@ -624,7 +624,7 @@
     "updated_at": "2026-11-18T06:44:04.056Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-tw",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-tw",
     "inspection_parameter_code": "IP-0010-tw",
     "testing_standard_code": "GB/T 328.8-2007-tw",
     "algorithm_type": "manual",
@@ -637,7 +637,7 @@
     "updated_at": "2026-11-18T06:44:04.056Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-tw",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-tw",
     "inspection_parameter_code": "IP-0011-tw",
     "testing_standard_code": "GB/T 328.8-2007-tw",
     "algorithm_type": "manual",
@@ -1170,7 +1170,7 @@
     "updated_at": "2026-11-25T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-tw",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-tw",
     "inspection_parameter_code": "IP-0004-tw",
     "testing_standard_code": "JG/T 494-2016-tw",
     "algorithm_type": "formula",
@@ -1183,7 +1183,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-tw",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-tw",
     "inspection_parameter_code": "IP-0171-tw",
     "testing_standard_code": "JG/T 494-2016-tw",
     "algorithm_type": "formula",
@@ -1196,7 +1196,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-tw",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-tw",
     "inspection_parameter_code": "IP-0172-tw",
     "testing_standard_code": "JG/T 494-2016-tw",
     "algorithm_type": "formula",
@@ -1209,7 +1209,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-tw",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-tw",
     "inspection_parameter_code": "IP-0175-tw",
     "testing_standard_code": "JG/T 494-2016-tw",
     "algorithm_type": "formula",
@@ -1222,7 +1222,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-tw",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-tw",
     "inspection_parameter_code": "IP-0177-tw",
     "testing_standard_code": "JG/T 494-2016-tw",
     "algorithm_type": "formula",
@@ -1235,7 +1235,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-tw",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-tw",
     "inspection_parameter_code": "IP-0178-tw",
     "testing_standard_code": "JG/T 494-2016-tw",
     "algorithm_type": "formula",
@@ -1248,7 +1248,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-tw",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-tw",
     "inspection_parameter_code": "IP-0179-tw",
     "testing_standard_code": "JG/T 494-2016-tw",
     "algorithm_type": "formula",
@@ -1261,7 +1261,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-tw",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-tw",
     "inspection_parameter_code": "IP-0182-tw",
     "testing_standard_code": "JG/T 494-2016-tw",
     "algorithm_type": "formula",
@@ -1274,7 +1274,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-tw",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-tw",
     "inspection_parameter_code": "IP-0183-tw",
     "testing_standard_code": "JG/T 494-2016-tw",
     "algorithm_type": "formula",
@@ -1287,7 +1287,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-tw",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-tw",
     "inspection_parameter_code": "IP-0185-tw",
     "testing_standard_code": "JG/T 494-2016-tw",
     "algorithm_type": "formula",
@@ -1300,7 +1300,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-tw",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-tw",
     "inspection_parameter_code": "IP-0577-tw",
     "testing_standard_code": "JG/T 494-2016-tw",
     "algorithm_type": "formula",
@@ -1313,7 +1313,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-tw",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-tw",
     "inspection_parameter_code": "IP-0680-tw",
     "testing_standard_code": "JG/T 494-2016-tw",
     "algorithm_type": "formula",
@@ -1521,7 +1521,7 @@
     "updated_at": "2026-11-28T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-tw",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-tw",
     "inspection_parameter_code": "IP-0646-tw",
     "testing_standard_code": "GB/T 18242-2025-tw",
     "algorithm_type": "formula",
@@ -1534,7 +1534,7 @@
     "updated_at": "2026-11-28T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-tw",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-tw",
     "inspection_parameter_code": "IP-0059-tw",
     "testing_standard_code": "JG/T 494-2016-tw",
     "algorithm_type": "formula",
@@ -1690,7 +1690,7 @@
     "updated_at": "2026-11-18T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-en",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-en",
     "inspection_parameter_code": "IP-0577-en",
     "testing_standard_code": "JGJ 52-2006-en",
     "algorithm_type": "simple_avg",
@@ -2145,7 +2145,7 @@
     "updated_at": "2026-11-18T06:16:44.395Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料-en",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating-en",
     "inspection_parameter_code": "IP-0045-en",
     "testing_standard_code": "GB/T 16777-2008-en",
     "algorithm_type": "manual",
@@ -2158,7 +2158,7 @@
     "updated_at": "2026-11-18T06:44:04.056Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料-en",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating-en",
     "inspection_parameter_code": "IP-0057-en",
     "testing_standard_code": "GB/T 16777-2008-en",
     "algorithm_type": "manual",
@@ -2171,7 +2171,7 @@
     "updated_at": "2026-11-18T06:44:04.056Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料-en",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating-en",
     "inspection_parameter_code": "IP-0034-en",
     "testing_standard_code": "GB/T 16777-2008-en",
     "algorithm_type": "manual",
@@ -2184,7 +2184,7 @@
     "updated_at": "2026-11-18T06:44:04.056Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-en",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-en",
     "inspection_parameter_code": "IP-0010-en",
     "testing_standard_code": "GB/T 328.8-2007-en",
     "algorithm_type": "manual",
@@ -2197,7 +2197,7 @@
     "updated_at": "2026-11-18T06:44:04.056Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-en",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-en",
     "inspection_parameter_code": "IP-0011-en",
     "testing_standard_code": "GB/T 328.8-2007-en",
     "algorithm_type": "manual",
@@ -2730,7 +2730,7 @@
     "updated_at": "2026-11-25T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-en",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-en",
     "inspection_parameter_code": "IP-0004-en",
     "testing_standard_code": "JG/T 494-2016-en",
     "algorithm_type": "formula",
@@ -2743,7 +2743,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-en",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-en",
     "inspection_parameter_code": "IP-0171-en",
     "testing_standard_code": "JG/T 494-2016-en",
     "algorithm_type": "formula",
@@ -2756,7 +2756,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-en",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-en",
     "inspection_parameter_code": "IP-0172-en",
     "testing_standard_code": "JG/T 494-2016-en",
     "algorithm_type": "formula",
@@ -2769,7 +2769,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-en",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-en",
     "inspection_parameter_code": "IP-0175-en",
     "testing_standard_code": "JG/T 494-2016-en",
     "algorithm_type": "formula",
@@ -2782,7 +2782,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-en",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-en",
     "inspection_parameter_code": "IP-0177-en",
     "testing_standard_code": "JG/T 494-2016-en",
     "algorithm_type": "formula",
@@ -2795,7 +2795,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-en",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-en",
     "inspection_parameter_code": "IP-0178-en",
     "testing_standard_code": "JG/T 494-2016-en",
     "algorithm_type": "formula",
@@ -2808,7 +2808,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-en",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-en",
     "inspection_parameter_code": "IP-0179-en",
     "testing_standard_code": "JG/T 494-2016-en",
     "algorithm_type": "formula",
@@ -2821,7 +2821,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-en",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-en",
     "inspection_parameter_code": "IP-0182-en",
     "testing_standard_code": "JG/T 494-2016-en",
     "algorithm_type": "formula",
@@ -2834,7 +2834,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-en",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-en",
     "inspection_parameter_code": "IP-0183-en",
     "testing_standard_code": "JG/T 494-2016-en",
     "algorithm_type": "formula",
@@ -2847,7 +2847,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-en",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-en",
     "inspection_parameter_code": "IP-0185-en",
     "testing_standard_code": "JG/T 494-2016-en",
     "algorithm_type": "formula",
@@ -2860,7 +2860,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-en",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-en",
     "inspection_parameter_code": "IP-0577-en",
     "testing_standard_code": "JG/T 494-2016-en",
     "algorithm_type": "formula",
@@ -2873,7 +2873,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-en",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-en",
     "inspection_parameter_code": "IP-0680-en",
     "testing_standard_code": "JG/T 494-2016-en",
     "algorithm_type": "formula",
@@ -3081,7 +3081,7 @@
     "updated_at": "2026-11-28T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-en",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-en",
     "inspection_parameter_code": "IP-0646-en",
     "testing_standard_code": "GB/T 18242-2025-en",
     "algorithm_type": "formula",
@@ -3094,7 +3094,7 @@
     "updated_at": "2026-11-28T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-en",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-en",
     "inspection_parameter_code": "IP-0059-en",
     "testing_standard_code": "JG/T 494-2016-en",
     "algorithm_type": "formula",
@@ -3250,7 +3250,7 @@
     "updated_at": "2026-11-18T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-ja",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-ja",
     "inspection_parameter_code": "IP-0577-ja",
     "testing_standard_code": "JGJ 52-2006-ja",
     "algorithm_type": "simple_avg",
@@ -3705,7 +3705,7 @@
     "updated_at": "2026-11-18T06:16:44.395Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料-ja",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating-ja",
     "inspection_parameter_code": "IP-0045-ja",
     "testing_standard_code": "GB/T 16777-2008-ja",
     "algorithm_type": "manual",
@@ -3718,7 +3718,7 @@
     "updated_at": "2026-11-18T06:44:04.056Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料-ja",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating-ja",
     "inspection_parameter_code": "IP-0057-ja",
     "testing_standard_code": "GB/T 16777-2008-ja",
     "algorithm_type": "manual",
@@ -3731,7 +3731,7 @@
     "updated_at": "2026-11-18T06:44:04.056Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料-ja",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating-ja",
     "inspection_parameter_code": "IP-0034-ja",
     "testing_standard_code": "GB/T 16777-2008-ja",
     "algorithm_type": "manual",
@@ -3744,7 +3744,7 @@
     "updated_at": "2026-11-18T06:44:04.056Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-ja",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-ja",
     "inspection_parameter_code": "IP-0010-ja",
     "testing_standard_code": "GB/T 328.8-2007-ja",
     "algorithm_type": "manual",
@@ -3757,7 +3757,7 @@
     "updated_at": "2026-11-18T06:44:04.056Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-ja",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-ja",
     "inspection_parameter_code": "IP-0011-ja",
     "testing_standard_code": "GB/T 328.8-2007-ja",
     "algorithm_type": "manual",
@@ -4290,7 +4290,7 @@
     "updated_at": "2026-11-25T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-ja",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-ja",
     "inspection_parameter_code": "IP-0004-ja",
     "testing_standard_code": "JG/T 494-2016-ja",
     "algorithm_type": "formula",
@@ -4303,7 +4303,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-ja",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-ja",
     "inspection_parameter_code": "IP-0171-ja",
     "testing_standard_code": "JG/T 494-2016-ja",
     "algorithm_type": "formula",
@@ -4316,7 +4316,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-ja",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-ja",
     "inspection_parameter_code": "IP-0172-ja",
     "testing_standard_code": "JG/T 494-2016-ja",
     "algorithm_type": "formula",
@@ -4329,7 +4329,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-ja",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-ja",
     "inspection_parameter_code": "IP-0175-ja",
     "testing_standard_code": "JG/T 494-2016-ja",
     "algorithm_type": "formula",
@@ -4342,7 +4342,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-ja",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-ja",
     "inspection_parameter_code": "IP-0177-ja",
     "testing_standard_code": "JG/T 494-2016-ja",
     "algorithm_type": "formula",
@@ -4355,7 +4355,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-ja",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-ja",
     "inspection_parameter_code": "IP-0178-ja",
     "testing_standard_code": "JG/T 494-2016-ja",
     "algorithm_type": "formula",
@@ -4368,7 +4368,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-ja",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-ja",
     "inspection_parameter_code": "IP-0179-ja",
     "testing_standard_code": "JG/T 494-2016-ja",
     "algorithm_type": "formula",
@@ -4381,7 +4381,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-ja",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-ja",
     "inspection_parameter_code": "IP-0182-ja",
     "testing_standard_code": "JG/T 494-2016-ja",
     "algorithm_type": "formula",
@@ -4394,7 +4394,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-ja",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-ja",
     "inspection_parameter_code": "IP-0183-ja",
     "testing_standard_code": "JG/T 494-2016-ja",
     "algorithm_type": "formula",
@@ -4407,7 +4407,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-ja",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-ja",
     "inspection_parameter_code": "IP-0185-ja",
     "testing_standard_code": "JG/T 494-2016-ja",
     "algorithm_type": "formula",
@@ -4420,7 +4420,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-ja",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-ja",
     "inspection_parameter_code": "IP-0577-ja",
     "testing_standard_code": "JG/T 494-2016-ja",
     "algorithm_type": "formula",
@@ -4433,7 +4433,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-ja",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-ja",
     "inspection_parameter_code": "IP-0680-ja",
     "testing_standard_code": "JG/T 494-2016-ja",
     "algorithm_type": "formula",
@@ -4641,7 +4641,7 @@
     "updated_at": "2026-11-28T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-ja",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-ja",
     "inspection_parameter_code": "IP-0646-ja",
     "testing_standard_code": "GB/T 18242-2025-ja",
     "algorithm_type": "formula",
@@ -4654,7 +4654,7 @@
     "updated_at": "2026-11-28T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-ja",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-ja",
     "inspection_parameter_code": "IP-0059-ja",
     "testing_standard_code": "JG/T 494-2016-ja",
     "algorithm_type": "formula",
@@ -4810,7 +4810,7 @@
     "updated_at": "2026-11-18T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-de",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-de",
     "inspection_parameter_code": "IP-0577-de",
     "testing_standard_code": "JGJ 52-2006-de",
     "algorithm_type": "simple_avg",
@@ -5265,7 +5265,7 @@
     "updated_at": "2026-11-18T06:16:44.395Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料-de",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating-de",
     "inspection_parameter_code": "IP-0045-de",
     "testing_standard_code": "GB/T 16777-2008-de",
     "algorithm_type": "manual",
@@ -5278,7 +5278,7 @@
     "updated_at": "2026-11-18T06:44:04.056Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料-de",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating-de",
     "inspection_parameter_code": "IP-0057-de",
     "testing_standard_code": "GB/T 16777-2008-de",
     "algorithm_type": "manual",
@@ -5291,7 +5291,7 @@
     "updated_at": "2026-11-18T06:44:04.056Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料-de",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating-de",
     "inspection_parameter_code": "IP-0034-de",
     "testing_standard_code": "GB/T 16777-2008-de",
     "algorithm_type": "manual",
@@ -5304,7 +5304,7 @@
     "updated_at": "2026-11-18T06:44:04.056Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-de",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-de",
     "inspection_parameter_code": "IP-0010-de",
     "testing_standard_code": "GB/T 328.8-2007-de",
     "algorithm_type": "manual",
@@ -5317,7 +5317,7 @@
     "updated_at": "2026-11-18T06:44:04.056Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-de",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-de",
     "inspection_parameter_code": "IP-0011-de",
     "testing_standard_code": "GB/T 328.8-2007-de",
     "algorithm_type": "manual",
@@ -5850,7 +5850,7 @@
     "updated_at": "2026-11-25T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-de",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-de",
     "inspection_parameter_code": "IP-0004-de",
     "testing_standard_code": "JG/T 494-2016-de",
     "algorithm_type": "formula",
@@ -5863,7 +5863,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-de",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-de",
     "inspection_parameter_code": "IP-0171-de",
     "testing_standard_code": "JG/T 494-2016-de",
     "algorithm_type": "formula",
@@ -5876,7 +5876,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-de",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-de",
     "inspection_parameter_code": "IP-0172-de",
     "testing_standard_code": "JG/T 494-2016-de",
     "algorithm_type": "formula",
@@ -5889,7 +5889,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-de",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-de",
     "inspection_parameter_code": "IP-0175-de",
     "testing_standard_code": "JG/T 494-2016-de",
     "algorithm_type": "formula",
@@ -5902,7 +5902,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-de",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-de",
     "inspection_parameter_code": "IP-0177-de",
     "testing_standard_code": "JG/T 494-2016-de",
     "algorithm_type": "formula",
@@ -5915,7 +5915,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-de",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-de",
     "inspection_parameter_code": "IP-0178-de",
     "testing_standard_code": "JG/T 494-2016-de",
     "algorithm_type": "formula",
@@ -5928,7 +5928,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-de",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-de",
     "inspection_parameter_code": "IP-0179-de",
     "testing_standard_code": "JG/T 494-2016-de",
     "algorithm_type": "formula",
@@ -5941,7 +5941,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-de",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-de",
     "inspection_parameter_code": "IP-0182-de",
     "testing_standard_code": "JG/T 494-2016-de",
     "algorithm_type": "formula",
@@ -5954,7 +5954,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-de",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-de",
     "inspection_parameter_code": "IP-0183-de",
     "testing_standard_code": "JG/T 494-2016-de",
     "algorithm_type": "formula",
@@ -5967,7 +5967,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-de",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-de",
     "inspection_parameter_code": "IP-0185-de",
     "testing_standard_code": "JG/T 494-2016-de",
     "algorithm_type": "formula",
@@ -5980,7 +5980,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-de",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-de",
     "inspection_parameter_code": "IP-0577-de",
     "testing_standard_code": "JG/T 494-2016-de",
     "algorithm_type": "formula",
@@ -5993,7 +5993,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-de",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-de",
     "inspection_parameter_code": "IP-0680-de",
     "testing_standard_code": "JG/T 494-2016-de",
     "algorithm_type": "formula",
@@ -6201,7 +6201,7 @@
     "updated_at": "2026-11-28T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-de",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-de",
     "inspection_parameter_code": "IP-0646-de",
     "testing_standard_code": "GB/T 18242-2025-de",
     "algorithm_type": "formula",
@@ -6214,7 +6214,7 @@
     "updated_at": "2026-11-28T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-de",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-de",
     "inspection_parameter_code": "IP-0059-de",
     "testing_standard_code": "JG/T 494-2016-de",
     "algorithm_type": "formula",
@@ -6370,7 +6370,7 @@
     "updated_at": "2026-11-18T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-es",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-es",
     "inspection_parameter_code": "IP-0577-es",
     "testing_standard_code": "JGJ 52-2006-es",
     "algorithm_type": "simple_avg",
@@ -6825,7 +6825,7 @@
     "updated_at": "2026-11-18T06:16:44.395Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料-es",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating-es",
     "inspection_parameter_code": "IP-0045-es",
     "testing_standard_code": "GB/T 16777-2008-es",
     "algorithm_type": "manual",
@@ -6838,7 +6838,7 @@
     "updated_at": "2026-11-18T06:44:04.056Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料-es",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating-es",
     "inspection_parameter_code": "IP-0057-es",
     "testing_standard_code": "GB/T 16777-2008-es",
     "algorithm_type": "manual",
@@ -6851,7 +6851,7 @@
     "updated_at": "2026-11-18T06:44:04.056Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水涂料-es",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-coating-es",
     "inspection_parameter_code": "IP-0034-es",
     "testing_standard_code": "GB/T 16777-2008-es",
     "algorithm_type": "manual",
@@ -6864,7 +6864,7 @@
     "updated_at": "2026-11-18T06:44:04.056Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-es",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-es",
     "inspection_parameter_code": "IP-0010-es",
     "testing_standard_code": "GB/T 328.8-2007-es",
     "algorithm_type": "manual",
@@ -6877,7 +6877,7 @@
     "updated_at": "2026-11-18T06:44:04.056Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-es",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-es",
     "inspection_parameter_code": "IP-0011-es",
     "testing_standard_code": "GB/T 328.8-2007-es",
     "algorithm_type": "manual",
@@ -7410,7 +7410,7 @@
     "updated_at": "2026-11-25T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-es",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-es",
     "inspection_parameter_code": "IP-0004-es",
     "testing_standard_code": "JG/T 494-2016-es",
     "algorithm_type": "formula",
@@ -7423,7 +7423,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-es",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-es",
     "inspection_parameter_code": "IP-0171-es",
     "testing_standard_code": "JG/T 494-2016-es",
     "algorithm_type": "formula",
@@ -7436,7 +7436,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-es",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-es",
     "inspection_parameter_code": "IP-0172-es",
     "testing_standard_code": "JG/T 494-2016-es",
     "algorithm_type": "formula",
@@ -7449,7 +7449,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-es",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-es",
     "inspection_parameter_code": "IP-0175-es",
     "testing_standard_code": "JG/T 494-2016-es",
     "algorithm_type": "formula",
@@ -7462,7 +7462,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-es",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-es",
     "inspection_parameter_code": "IP-0177-es",
     "testing_standard_code": "JG/T 494-2016-es",
     "algorithm_type": "formula",
@@ -7475,7 +7475,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-es",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-es",
     "inspection_parameter_code": "IP-0178-es",
     "testing_standard_code": "JG/T 494-2016-es",
     "algorithm_type": "formula",
@@ -7488,7 +7488,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-es",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-es",
     "inspection_parameter_code": "IP-0179-es",
     "testing_standard_code": "JG/T 494-2016-es",
     "algorithm_type": "formula",
@@ -7501,7 +7501,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-es",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-es",
     "inspection_parameter_code": "IP-0182-es",
     "testing_standard_code": "JG/T 494-2016-es",
     "algorithm_type": "formula",
@@ -7514,7 +7514,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-es",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-es",
     "inspection_parameter_code": "IP-0183-es",
     "testing_standard_code": "JG/T 494-2016-es",
     "algorithm_type": "formula",
@@ -7527,7 +7527,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-es",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-es",
     "inspection_parameter_code": "IP-0185-es",
     "testing_standard_code": "JG/T 494-2016-es",
     "algorithm_type": "formula",
@@ -7540,7 +7540,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-es",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-es",
     "inspection_parameter_code": "IP-0577-es",
     "testing_standard_code": "JG/T 494-2016-es",
     "algorithm_type": "formula",
@@ -7553,7 +7553,7 @@
     "updated_at": "2026-11-27T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-es",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-es",
     "inspection_parameter_code": "IP-0680-es",
     "testing_standard_code": "JG/T 494-2016-es",
     "algorithm_type": "formula",
@@ -7761,7 +7761,7 @@
     "updated_at": "2026-11-28T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P10-防水卷材-es",
+    "inspection_object_code": "OBJ-SP01-P10-waterproof-membrane-es",
     "inspection_parameter_code": "IP-0646-es",
     "testing_standard_code": "GB/T 18242-2025-es",
     "algorithm_type": "formula",
@@ -7774,7 +7774,7 @@
     "updated_at": "2026-11-28T00:00:00Z"
   },
   {
-    "inspection_object_code": "OBJ-SP01-P3-细骨料-es",
+    "inspection_object_code": "OBJ-SP01-P3-fine-aggregate-es",
     "inspection_parameter_code": "IP-0059-es",
     "testing_standard_code": "JG/T 494-2016-es",
     "algorithm_type": "formula",

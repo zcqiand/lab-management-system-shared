@@ -112,6 +112,24 @@ export function buildUpsertSql(tableName, rows, conflictCols) {
   };
 }
 
+// 大表分批：单条多值 INSERT 的 bind 参数数超过 PG 协议上限会炸
+// （Int16 参数计数溢出 → "bind message has N parameter formats but 0 parameters"，
+// seeds-i18n technical_requirements 7905 行×25 列实付 2026-12-29）。
+// 每批 params ≤ MAX_BIND_PARAMS（30000，安全余量 < Int16 上限 32767）。
+// 行序稳定：按顺序切批，批间不重叠不遗漏。
+export const MAX_BIND_PARAMS = 30000;
+export function buildUpsertBatches(tableName, rows, conflictCols, maxParams = MAX_BIND_PARAMS) {
+  if (rows.length === 0) return [];
+  const { cols } = buildUpsertSql(tableName, rows, conflictCols);
+  const rowsPerBatch = Math.max(1, Math.floor(maxParams / cols.length));
+  const batches = [];
+  for (let i = 0; i < rows.length; i += rowsPerBatch) {
+    const slice = rows.slice(i, i + rowsPerBatch);
+    batches.push({ ...buildUpsertSql(tableName, slice, conflictCols), rows: slice });
+  }
+  return batches;
+}
+
 // 种子面 PK 去重（B1 Phase2 等值验证 2026-11-14 补）：种子文件允许同 PK 变体行
 // 共存（calc 报告级 vs 对象级，E2 半账挂账），单条多值 INSERT 撞 PG
 // "cannot affect row a second time"。语义照抄 lab-nextjs seed-db.ts dedupe()：
@@ -358,30 +376,34 @@ async function main() {
       console.log(`  ${table}: 0 rows (empty in snapshot, skipped)`);
       continue;
     }
-    const { sql, cols } = buildUpsertSql(table, rows, pkByTable.get(table));
+    const batches = buildUpsertBatches(table, rows, pkByTable.get(table));
     const jsonbCols = jsonbColsByTable.get(table) ?? new Set();
-    const values = rows.flatMap((r) =>
-      cols.map((c) => {
-        const v = r[c];
-        if (v === null || v === undefined) return null;
-        // jsonb：只要不是 string 都 JSON.stringify（pg driver 不会自动做）
-        if (jsonbCols.has(c)) {
-          return typeof v === "string" ? v : JSON.stringify(v);
+    for (const batch of batches) {
+      const values = batch.rows.flatMap((r) =>
+        batch.cols.map((c) => {
+          const v = r[c];
+          if (v === null || v === undefined) return null;
+          // jsonb：只要不是 string 都 JSON.stringify（pg driver 不会自动做）
+          if (jsonbCols.has(c)) {
+            return typeof v === "string" ? v : JSON.stringify(v);
+          }
+          return v;
+        }),
+      );
+      if (DRY_RUN) {
+        console.log(`[dry-run] would upsert ${batch.rows.length} rows into ${table}`);
+      } else {
+        try {
+          await client.query(batch.sql, values);
+        } catch (e) {
+          console.error(`  ✗ ${table}: ${e.message}`);
+          console.error(`    sql: ${batch.sql.slice(0, 200)}...`);
+          throw e;
         }
-        return v;
-      }),
-    );
-    if (DRY_RUN) {
-      console.log(`[dry-run] would upsert ${rows.length} rows into ${table}`);
-    } else {
-      try {
-        await client.query(sql, values);
-      } catch (e) {
-        console.error(`  ✗ ${table}: ${e.message}`);
-        console.error(`    sql: ${sql.slice(0, 200)}...`);
-        throw e;
       }
-      console.log(`  ${table}: ${rows.length} rows upserted`);
+    }
+    if (!DRY_RUN) {
+      console.log(`  ${table}: ${rows.length} rows upserted${batches.length > 1 ? ` (${batches.length} batches)` : ""}`);
     }
   }
 

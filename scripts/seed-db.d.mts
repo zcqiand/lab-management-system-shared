@@ -5,6 +5,20 @@ export function buildUpsertSql(
   rows: Array<Record<string, unknown>>,
   conflictCols: string[],
 ): { sql: string; params: unknown[]; cols: string[] };
+
+/**
+ * 大表分批（PG Bind 参数上限防护）：单条多值 INSERT bind 参数数 > 32767（Int16
+ * 参数计数溢出）会以 "bind message has N parameter formats but 0 parameters" 炸
+ * （seeds-i18n technical_requirements 7905 行实付 2026-12-29）。每批 params
+ * ≤ MAX_BIND_PARAMS（30000），行序稳定切批，批间不重叠不遗漏；空行集返回 []。
+ */
+export const MAX_BIND_PARAMS: number;
+export function buildUpsertBatches(
+  tableName: string,
+  rows: Array<Record<string, unknown>>,
+  conflictCols: string[],
+  maxParams?: number,
+): Array<{ sql: string; params: unknown[]; cols: string[]; rows: Array<Record<string, unknown>> }>;
 export const SSO_MIRROR_TABLES: Record<
   string,
   { idCol: string; fkCols: string[]; tenant: boolean }
