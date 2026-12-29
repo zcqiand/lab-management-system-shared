@@ -42,7 +42,11 @@ describe("seed-db buildUpsertSql", () => {
 
   it("冲突列覆盖全列时退化为自赋值 no-op，仍禁 DO NOTHING", async () => {
     const { buildUpsertSql } = await import("../scripts/seed-db.mjs");
-    const { sql } = buildUpsertSql("pure_link", [{ a: "1", b: "2" }], ["a", "b"]);
+    const { sql } = buildUpsertSql(
+      "pure_link",
+      [{ a: "1", b: "2" }],
+      ["a", "b"],
+    );
     expect(sql).toContain("ON CONFLICT (a, b) DO UPDATE");
     expect(sql).not.toContain("DO NOTHING");
   });
@@ -50,9 +54,15 @@ describe("seed-db buildUpsertSql", () => {
   it("缺 conflictCols 直接抛错（禁硬编码冲突列，无 PK 表拒灌）", async () => {
     const { buildUpsertSql } = await import("../scripts/seed-db.mjs");
     expect(() =>
-      buildUpsertSql("whatever", [{ id: "x" }], undefined as unknown as string[]),
+      buildUpsertSql(
+        "whatever",
+        [{ id: "x" }],
+        undefined as unknown as string[],
+      ),
     ).toThrow(/conflictCols/);
-    expect(() => buildUpsertSql("whatever", [{ id: "x" }], [])).toThrow(/conflictCols/);
+    expect(() => buildUpsertSql("whatever", [{ id: "x" }], [])).toThrow(
+      /conflictCols/,
+    );
   });
 
   it("列集取全行并集：后行新增列进 INSERT，前行缺位补 null（B1 tenant-mirror 前置）", async () => {
@@ -84,7 +94,11 @@ describe("seed-db buildUpsertBatches（大表分批，PG Bind 参数上限防护
   it("超限表拆多条语句：每批 params ≤ 30000，行全覆盖且保序", async () => {
     const { buildUpsertBatches } = await import("../scripts/seed-db.mjs");
     const rows = Array.from({ length: 2000 }, (_, i) => {
-      const r: Record<string, unknown> = { code: `R-${i}`, name: `n-${i}`, tenant_id: "TENANT-001" };
+      const r: Record<string, unknown> = {
+        code: `R-${i}`,
+        name: `n-${i}`,
+        tenant_id: "TENANT-001",
+      };
       // 补列到 25 列模拟大宽表
       for (let j = 0; j < 22; j++) r[`c${j}`] = `v${j}-${r.code}`;
       return r;
@@ -108,7 +122,8 @@ describe("seed-db buildUpsertBatches（大表分批，PG Bind 参数上限防护
   });
 
   it("小表不分批：单批输出与 buildUpsertSql 一致", async () => {
-    const { buildUpsertBatches, buildUpsertSql } = await import("../scripts/seed-db.mjs");
+    const { buildUpsertBatches, buildUpsertSql } =
+      await import("../scripts/seed-db.mjs");
     const rows = [{ code: "R-0", name: "n" }];
     const batches = buildUpsertBatches("t", rows, ["code"]);
     expect(batches).toHaveLength(1);
@@ -148,45 +163,98 @@ describe("seed-db mirrorTenantRows（SSO 租户镜像，语义照抄 lab-nextjs 
       "inspection_specs",
       "inspection_grades",
     ]) {
-      expect(mirrorTenantRows(table, [{ code: "32.5", name: "32.5" }], T)).toBeNull();
+      expect(
+        mirrorTenantRows(table, [{ code: "32.5", name: "32.5" }], T),
+      ).toBeNull();
     }
   });
 
   it("非镜像表返回 null（inspection_* 基础数据无租户列，天然共享）", async () => {
     const { mirrorTenantRows } = await import("../scripts/seed-db.mjs");
-    expect(mirrorTenantRows("inspection_objects", [{ code: "OBJ-1" }], T)).toBeNull();
-    expect(mirrorTenantRows("contracts", [{ id: "C1", tenant_id: "TENANT-001" }], T)).toBeDefined();
+    expect(
+      mirrorTenantRows("inspection_objects", [{ code: "OBJ-1" }], T),
+    ).toBeNull();
+    expect(
+      mirrorTenantRows("contracts", [{ id: "C1", tenant_id: "TENANT-001" }], T),
+    ).toBeDefined();
+  });
+
+  it("B 案语言副本行不镜像（tenant 后缀 -tw/-en/-ja/-de/-es）——镜像进 SSO 租户会同码撞唯一索引 (tenant, contract_code)", async () => {
+    const { mirrorTenantRows } = await import("../scripts/seed-db.mjs");
+    const rows = [
+      { id: "CONTRACT-001", contract_code: "HT-2026-001", tenant_id: "acme" },
+      // seeds-i18n 副本行：同 contract_code、语言租户
+      {
+        id: "CONTRACT-001-tw",
+        contract_code: "HT-2026-001",
+        tenant_id: "acme-tw",
+      },
+      {
+        id: "CONTRACT-001-en",
+        contract_code: "HT-2026-001",
+        tenant_id: "acme-en",
+      },
+      {
+        id: "CONTRACT-001-ja",
+        contract_code: "HT-2026-001",
+        tenant_id: "acme-ja",
+      },
+      {
+        id: "CONTRACT-001-de",
+        contract_code: "HT-2026-001",
+        tenant_id: "acme-de",
+      },
+      {
+        id: "CONTRACT-001-es",
+        contract_code: "HT-2026-001",
+        tenant_id: "acme-es",
+      },
+    ];
+    const mirrored = mirrorTenantRows("contracts", rows, T)!;
+    // 只镜像 base 行；五语言副本行全部跳过
+    expect(mirrored).toHaveLength(1);
+    expect(mirrored[0].id).toBe("CONTRACT-001-sso");
+    expect(mirrored[0].tenant_id).toBe(T);
   });
 });
 
 describe.skipIf(!process.env.DATABASE_URL)("seed-db 集成（lab_test）", () => {
   // 超时 300s：migrate + 两次灌库（单次 ~47s，远程 PG 逐表 round-trip）+ 对账，
   // 全局默认 10s 恒假红（lab-nextjs dev login 同款教训）
-  it("upsert 灌库后行数与 _meta.total_rows 一致，且重跑幂等", { timeout: 300_000 }, async () => {
-    const { execFileSync } = await import("node:child_process");
-    const run = (args: string[]) =>
-      execFileSync(process.execPath, ["scripts/seed-db.mjs", ...args], {
-        cwd: SHARED_ROOT, env: process.env, encoding: "utf8",
+  it(
+    "upsert 灌库后行数与 _meta.total_rows 一致，且重跑幂等",
+    { timeout: 300_000 },
+    async () => {
+      const { execFileSync } = await import("node:child_process");
+      const run = (args: string[]) =>
+        execFileSync(process.execPath, ["scripts/seed-db.mjs", ...args], {
+          cwd: SHARED_ROOT,
+          env: process.env,
+          encoding: "utf8",
+        });
+      // 先建表（migrate 幂等；PG_* 五件套由调用方 export，drizzle.config.ts fail-fast）
+      execFileSync(process.execPath, ["scripts/migrate-db.mjs"], {
+        cwd: SHARED_ROOT,
+        env: process.env,
       });
-    // 先建表（migrate 幂等；PG_* 五件套由调用方 export，drizzle.config.ts fail-fast）
-    execFileSync(process.execPath, ["scripts/migrate-db.mjs"], {
-      cwd: SHARED_ROOT, env: process.env,
-    });
-    const out1 = run([]);
-    expect(out1).toContain("inspection_brands");
-    const out2 = run([]); // 幂等重跑
-    const pg = require("pg");
-    const client = new pg.Client({ connectionString: process.env.DATABASE_URL });
-    await client.connect();
-    // createRequire 锚在 <shared>/package.json，相对路径从 shared 根解析（brief 原文 ../ 是笔误）
-    const meta = require("./seeds/_meta.json");
-    const { rows } = await client.query(
-      "SELECT (SELECT count(*) FROM information_schema.tables WHERE table_schema='public') AS t",
-    );
-    expect(Number(rows[0].t)).toBeGreaterThanOrEqual(meta.table_count);
-    await client.end();
-    expect(out1).toEqual(out2); // 幂等：两次输出一致（摘要只含表名+行数，确定性）
-  });
+      const out1 = run([]);
+      expect(out1).toContain("inspection_brands");
+      const out2 = run([]); // 幂等重跑
+      const pg = require("pg");
+      const client = new pg.Client({
+        connectionString: process.env.DATABASE_URL,
+      });
+      await client.connect();
+      // createRequire 锚在 <shared>/package.json，相对路径从 shared 根解析（brief 原文 ../ 是笔误）
+      const meta = require("./seeds/_meta.json");
+      const { rows } = await client.query(
+        "SELECT (SELECT count(*) FROM information_schema.tables WHERE table_schema='public') AS t",
+      );
+      expect(Number(rows[0].t)).toBeGreaterThanOrEqual(meta.table_count);
+      await client.end();
+      expect(out1).toEqual(out2); // 幂等：两次输出一致（摘要只含表名+行数，确定性）
+    },
+  );
 });
 
 // i18n 种子分文件（2026-12-28 人裁 B 案）：语言副本行住 seeds-i18n/，seeds/ 保持
@@ -194,26 +262,56 @@ describe.skipIf(!process.env.DATABASE_URL)("seed-db 集成（lab_test）", () =>
 // 才加灌（lab_dev/lab_prod 演示库吃 i18n 副本；lab_test 只灌 base）。
 describe("seed-db i18n 合并契约（2026-12-28 B 案）", () => {
   it("shouldIncludeI18n：_test 库 false，dev/prod true，库段带 query string 同判", () => {
-    expect(shouldIncludeI18n("postgresql://postgres:postgres@127.0.0.1:54321/lab_test")).toBe(false);
-    expect(shouldIncludeI18n("postgresql://postgres:postgres@127.0.0.1:54321/lab_test?sslmode=disable")).toBe(false);
-    expect(shouldIncludeI18n("postgresql://postgres:postgres@127.0.0.1:54321/lab_dev")).toBe(true);
-    expect(shouldIncludeI18n("postgresql://postgres:postgres@100.79.128.25:5432/lab_prod")).toBe(true);
+    expect(
+      shouldIncludeI18n(
+        "postgresql://postgres:postgres@127.0.0.1:54321/lab_test",
+      ),
+    ).toBe(false);
+    expect(
+      shouldIncludeI18n(
+        "postgresql://postgres:postgres@127.0.0.1:54321/lab_test?sslmode=disable",
+      ),
+    ).toBe(false);
+    expect(
+      shouldIncludeI18n(
+        "postgresql://postgres:postgres@127.0.0.1:54321/lab_dev",
+      ),
+    ).toBe(true);
+    expect(
+      shouldIncludeI18n(
+        "postgresql://postgres:postgres@100.79.128.25:5432/lab_prod",
+      ),
+    ).toBe(true);
   });
 
   it("shouldIncludeI18n：无库名段 fail-fast 抛错（禁兜底）", () => {
-    expect(() => shouldIncludeI18n("postgresql://postgres:postgres@127.0.0.1:54321/")).toThrow();
+    expect(() =>
+      shouldIncludeI18n("postgresql://postgres:postgres@127.0.0.1:54321/"),
+    ).toThrow();
   });
 
   it("mergeI18nTables：副本行按表追加到 base 之后，base 行不动", () => {
     const base = { contracts: [{ id: "c1" }], samples: [{ id: "s1" }] };
-    const i18n = { contracts: [{ id: "c1-en" }], samples: [{ id: "s1-en" }, { id: "s1-ja" }] };
+    const i18n = {
+      contracts: [{ id: "c1-en" }],
+      samples: [{ id: "s1-en" }, { id: "s1-ja" }],
+    };
     const merged = mergeI18nTables(base, i18n);
-    expect(merged.contracts.map((r: { id: string }) => r.id)).toEqual(["c1", "c1-en"]);
-    expect(merged.samples.map((r: { id: string }) => r.id)).toEqual(["s1", "s1-en", "s1-ja"]);
+    expect(merged.contracts.map((r: { id: string }) => r.id)).toEqual([
+      "c1",
+      "c1-en",
+    ]);
+    expect(merged.samples.map((r: { id: string }) => r.id)).toEqual([
+      "s1",
+      "s1-en",
+      "s1-ja",
+    ]);
     expect(base.contracts).toHaveLength(1); // 入参不被就地污染
   });
 
   it("mergeI18nTables：i18n 出现 base 没有的表名 fail-fast 抛错（表名拼错即炸）", () => {
-    expect(() => mergeI18nTables({ contracts: [] }, { cotracts: [] })).toThrow();
+    expect(() =>
+      mergeI18nTables({ contracts: [] }, { cotracts: [] }),
+    ).toThrow();
   });
 });

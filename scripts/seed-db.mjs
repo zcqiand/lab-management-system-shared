@@ -53,7 +53,12 @@ function loadI18nTables() {
   if (!existsSync(SEEDS_I18N_DIR)) return null;
   const tables = {};
   for (const file of readdirSync(SEEDS_I18N_DIR)) {
-    if (file === "_meta.json" || file === "manifest.json" || !file.endsWith(".json")) continue;
+    if (
+      file === "_meta.json" ||
+      file === "manifest.json" ||
+      !file.endsWith(".json")
+    )
+      continue;
     tables[file.replace(/\.json$/, "")] = JSON.parse(
       readFileSync(resolve(SEEDS_I18N_DIR, file), "utf8"),
     );
@@ -75,7 +80,6 @@ export function mergeI18nTables(base, i18n) {
   return out;
 }
 
-
 export function buildUpsertSql(tableName, rows, conflictCols) {
   if (!Array.isArray(conflictCols) || conflictCols.length === 0) {
     throw new Error(
@@ -94,7 +98,8 @@ export function buildUpsertSql(tableName, rows, conflictCols) {
     );
   }
   const tuples = rows.map(
-    (_, i) => `(${cols.map((_, j) => `$${i * cols.length + j + 1}`).join(", ")})`,
+    (_, i) =>
+      `(${cols.map((_, j) => `$${i * cols.length + j + 1}`).join(", ")})`,
   );
   let updates = cols.filter((c) => !conflictCols.includes(c));
   if (updates.length === 0) {
@@ -118,14 +123,22 @@ export function buildUpsertSql(tableName, rows, conflictCols) {
 // 每批 params ≤ MAX_BIND_PARAMS（30000，安全余量 < Int16 上限 32767）。
 // 行序稳定：按顺序切批，批间不重叠不遗漏。
 export const MAX_BIND_PARAMS = 30000;
-export function buildUpsertBatches(tableName, rows, conflictCols, maxParams = MAX_BIND_PARAMS) {
+export function buildUpsertBatches(
+  tableName,
+  rows,
+  conflictCols,
+  maxParams = MAX_BIND_PARAMS,
+) {
   if (rows.length === 0) return [];
   const { cols } = buildUpsertSql(tableName, rows, conflictCols);
   const rowsPerBatch = Math.max(1, Math.floor(maxParams / cols.length));
   const batches = [];
   for (let i = 0; i < rows.length; i += rowsPerBatch) {
     const slice = rows.slice(i, i + rowsPerBatch);
-    batches.push({ ...buildUpsertSql(tableName, slice, conflictCols), rows: slice });
+    batches.push({
+      ...buildUpsertSql(tableName, slice, conflictCols),
+      rows: slice,
+    });
   }
   return batches;
 }
@@ -136,7 +149,8 @@ export function buildUpsertBatches(tableName, rows, conflictCols, maxParams = MA
 // 非空字段数最多的行胜（后行往往补全 variant 信息），平局保首行（稳定）。
 export function dedupeByPk(table, rows, pkCols) {
   const fullness = (r) =>
-    Object.values(r).filter((v) => v !== undefined && v !== null && v !== "").length;
+    Object.values(r).filter((v) => v !== undefined && v !== null && v !== "")
+      .length;
   const best = new Map();
   const dropped = new Set();
   for (let i = 0; i < rows.length; i++) {
@@ -171,6 +185,10 @@ export function dedupeByPk(table, rows, pkCols) {
 // 只会在码表维护页产生成对重复行（等/型/规/牌 四页 live 实证）。env 不设则跳过（lab_test
 // 等共享库不灌镜像面；禁兜底不等于禁分支——env 是显式开关，无默认值）。
 const SSO_ID_SUFFIX = "-sso";
+// B 案语言副本行租户后缀（seeds-i18n/_meta.json locales：zh-TW→tw、en/ja/de/es）。
+// 副本行是语言租户（acme-tw 等）的展示面，不镜像进 SSO 租户——同 contract_code/
+// commission_code/sample_code 会撞 (tenant, code) 唯一索引（2026-12-29 lab_dev 实付）。
+const I18N_TENANT_SUFFIXES = ["-tw", "-en", "-ja", "-de", "-es"];
 export const SSO_MIRROR_TABLES = {
   contracts: { idCol: "id", fkCols: [], tenant: true },
   sample_receipts: { idCol: "id", fkCols: ["contract_id"], tenant: true },
@@ -181,22 +199,30 @@ export const SSO_MIRROR_TABLES = {
 export function mirrorTenantRows(table, rows, tenantId) {
   const spec = SSO_MIRROR_TABLES[table];
   if (!spec) return null;
-  return rows.map((r) => ({
-    ...r,
-    [spec.idCol]: `${r[spec.idCol]}${SSO_ID_SUFFIX}`,
-    ...(spec.tenant ? { tenant_id: tenantId } : {}),
-    ...Object.fromEntries(
-      spec.fkCols
-        .filter((f) => r[f]) // 空 FK 值（""/null）不重映射
-        .map((f) => [f, `${r[f]}${SSO_ID_SUFFIX}`]),
-    ),
-  }));
+  return rows
+    .filter(
+      (r) =>
+        !r.tenant_id ||
+        !I18N_TENANT_SUFFIXES.some((s) => String(r.tenant_id).endsWith(s)),
+    )
+    .map((r) => ({
+      ...r,
+      [spec.idCol]: `${r[spec.idCol]}${SSO_ID_SUFFIX}`,
+      ...(spec.tenant ? { tenant_id: tenantId } : {}),
+      ...Object.fromEntries(
+        spec.fkCols
+          .filter((f) => r[f]) // 空 FK 值（""/null）不重映射
+          .map((f) => [f, `${r[f]}${SSO_ID_SUFFIX}`]),
+      ),
+    }));
 }
 
 function loadSnapshot() {
   const metaPath = resolve(SEEDS_DIR, "_meta.json");
   if (!existsSync(metaPath)) {
-    throw new Error(`_meta.json not found in ${SEEDS_DIR}; seed snapshot must be placed first`);
+    throw new Error(
+      `_meta.json not found in ${SEEDS_DIR}; seed snapshot must be placed first`,
+    );
   }
   const meta = JSON.parse(readFileSync(metaPath, "utf8"));
   const tables = {};
@@ -293,7 +319,13 @@ async function main() {
           `tables without PRIMARY KEY, refuse to seed: ${noPk.join(", ")}`,
         );
       }
-      if (new Set(uqRes.rows.filter((r) => r.table_name === t).map((r) => r.constraint_name)).size > 1) {
+      if (
+        new Set(
+          uqRes.rows
+            .filter((r) => r.table_name === t)
+            .map((r) => r.constraint_name),
+        ).size > 1
+      ) {
         ambiguous.push(t);
       }
       pkByTable.set(t, cols);
@@ -391,7 +423,9 @@ async function main() {
         }),
       );
       if (DRY_RUN) {
-        console.log(`[dry-run] would upsert ${batch.rows.length} rows into ${table}`);
+        console.log(
+          `[dry-run] would upsert ${batch.rows.length} rows into ${table}`,
+        );
       } else {
         try {
           await client.query(batch.sql, values);
@@ -403,7 +437,9 @@ async function main() {
       }
     }
     if (!DRY_RUN) {
-      console.log(`  ${table}: ${rows.length} rows upserted${batches.length > 1 ? ` (${batches.length} batches)` : ""}`);
+      console.log(
+        `  ${table}: ${rows.length} rows upserted${batches.length > 1 ? ` (${batches.length} batches)` : ""}`,
+      );
     }
   }
 
@@ -420,12 +456,16 @@ async function main() {
       const actual = Number(rows[0].n);
       const ok = RESET ? actual === expected : actual >= expected;
       if (!ok) {
-        mismatches.push(`  ${table}: expected ${RESET ? "=" : ">="} ${expected}, got ${actual}`);
+        mismatches.push(
+          `  ${table}: expected ${RESET ? "=" : ">="} ${expected}, got ${actual}`,
+        );
       }
     }
     if (mismatches.length > 0) {
       await client.end();
-      throw new Error(`post-flight row count mismatch:\n${mismatches.join("\n")}`);
+      throw new Error(
+        `post-flight row count mismatch:\n${mismatches.join("\n")}`,
+      );
     }
     console.log(
       `\n✓ done. ${tableNames.length} tables seeded; post-flight count(*) verified against snapshot.`,
@@ -436,7 +476,8 @@ async function main() {
 
 // 仅 CLI 直跑时执行（被测试 import 时不连库、不触发 DATABASE_URL fail-fast）
 const isMain =
-  process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url);
+  process.argv[1] &&
+  resolve(process.argv[1]) === fileURLToPath(import.meta.url);
 if (isMain) {
   main().catch((e) => {
     console.error(e.message);
