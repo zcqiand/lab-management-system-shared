@@ -1,131 +1,201 @@
 [
-  {
-    "code": "sri-rebar-mech",
-    "name": "钢筋原材样品扩展属性",
-    "description": "RN-102-1 钢筋力学性能样品扩展属性（2026-11-10 ext_fields→interface 迁移）：质保单编号。",
-    "version": 1,
-    "config": {
-      "fields": [
-        {
-          "field": "qualityCertNo",
-          "label": "质保单编号",
-          "type": "input"
-        }
-      ]
-    },
-    "created_at": "2026-11-10T00:00:00Z",
-    "updated_at": "2026-11-10T00:00:00Z"
+ {
+  "code": "sri-rebar-mech",
+  "name": "钢筋原材样品扩展属性",
+  "description": "RN-102-1 钢筋力学性能样品扩展属性（2026-11-10 ext_fields→interface 迁移）：质保单编号。",
+  "version": 1,
+  "config": {
+   "fields": [
+    {
+     "field": "qualityCertNo",
+     "label": "质保单编号",
+     "type": "input"
+    }
+   ]
   },
-  {
-    "code": "sri-mech-joint",
-    "name": "钢筋机械连接接头样品扩展属性",
-    "description": "RN-102-2 样品扩展属性（2026-11-10 ext_fields→interface 迁移）：接头类型 + 对应部位混凝土浇筑时间。",
-    "version": 2,
-    "config": {
-      "fields": [
-        {
-          "field": "jointType",
-          "label": "接头类型",
-          "type": "select",
-          "options": [
-            "套筒挤压接头",
-            "锥螺纹接头",
-            "剥肋滚轧直螺纹接头",
-            "直接滚轧直螺纹接头",
-            "镦粗直螺纹接头"
-          ]
-        },
-        {
-          "field": "concreteCastingDate",
-          "label": "对应部位混凝土浇筑时间",
-          "type": "input"
-        }
-      ]
-    },
-    "created_at": "2026-11-10T00:00:00Z",
-    "updated_at": "2026-11-14T16:20:47.744Z"
+  "created_at": "2026-11-10T00:00:00Z",
+  "updated_at": "2026-11-10T00:00:00Z",
+  "name_i18n": {
+   "en": "Rebar raw material Sample extended attributes",
+   "zh-TW": "鋼筋原材樣品擴展屬性",
+   "ja": "鉄筋原材料サンプル拡張属性",
+   "de": "Bewehrungsstahl Rohmaterial Probe erweiterte Attribute",
+   "es": "Acero de refuerzo materia prima Muestra atributos extendidos"
   },
-  {
-    "code": "sri-welding",
-    "name": "钢筋焊接接头样品扩展属性",
-    "description": "RN-102-3 样品扩展属性（2026-11-10 ext_fields→interface 迁移）：焊工姓名/焊工证号 + 浇筑时间。",
-    "version": 1,
-    "config": {
-      "fields": [
-        {
-          "field": "welderName",
-          "label": "焊工姓名",
-          "type": "input"
-        },
-        {
-          "field": "welderCertNo",
-          "label": "焊工证号",
-          "type": "input"
-        },
-        {
-          "field": "concreteCastingDate",
-          "label": "对应部位混凝土浇筑时间",
-          "type": "input"
-        }
-      ]
-    },
-    "created_at": "2026-11-10T00:00:00Z",
-    "updated_at": "2026-11-10T00:00:00Z"
-  },
-  {
-    "code": "sri-concrete-strength",
-    "name": "混凝土抗压强度样品扩展属性",
-    "description": "RN-105-1 样品扩展属性（2026-11-10 人裁：samples curing_condition/age 列删除，按报告名称移入 ext）：养护条件 + 龄期。",
-    "version": 1,
-    "config": {
-      "fields": [
-        {
-          "field": "curingCondition",
-          "label": "养护条件",
-          "type": "select",
-          "options": [
-            "自然养护",
-            "标准养护",
-            "蒸压养护"
-          ],
-          "defaultValue": "自然养护"
-        },
-        {
-          "field": "age",
-          "label": "龄期",
-          "type": "input"
-        }
-      ]
-    },
-    "created_at": "2026-11-10T00:00:00Z",
-    "updated_at": "2026-11-10T00:00:00Z"
-  },
-  {
-    "code": "sri-concrete-impermeability",
-    "name": "混凝土抗渗样品扩展属性",
-    "description": "RN-105-2 样品扩展属性（2026-11-10 人裁：samples curing_condition/age 列删除，按报告名称移入 ext）：养护条件 + 龄期。",
-    "version": 1,
-    "config": {
-      "fields": [
-        {
-          "field": "curingCondition",
-          "label": "养护条件",
-          "type": "select",
-          "options": [
-            "自然养护",
-            "标准养护",
-            "蒸压养护"
-          ],
-          "defaultValue": "自然养护"
-        },
-        {
-          "field": "age",
-          "label": "龄期",
-          "type": "input"
-        }
-      ]
-    },
-    "created_at": "2026-11-10T00:00:00Z",
-    "updated_at": "2026-11-10T00:00:00Z"
+  "description_i18n": {
+   "en": "RN-102-1 Rebar mechanical properties Sample extended attributes (2026-11-10 ext_fields→interface migration): quality certificate number.",
+   "zh-TW": "RN-102-1 鋼筋力學性能樣品擴展屬性（2026-11-10 ext_fields→interface 遷移）：質保單編號。",
+   "ja": "RN-102-1 鉄筋機械的性質サンプル拡張属性（2026-11-10 ext_fields→interface 移行）：品質保証書番号。",
+   "de": "RN-102-1 Bewehrungsstahl mechanische Eigenschaften Probe erweiterte Attribute (2026-11-10 ext_fields→interface Migration): Qualitätszertifikatsnummer.",
+   "es": "RN-102-1 Acero de refuerzo propiedades mecánicas Muestra atributos extendidos (2026-11-10 ext_fields→interface migración): número de certificado de calidad."
   }
+ },
+ {
+  "code": "sri-mech-joint",
+  "name": "钢筋机械连接接头样品扩展属性",
+  "description": "RN-102-2 样品扩展属性（2026-11-10 ext_fields→interface 迁移）：接头类型 + 对应部位混凝土浇筑时间。",
+  "version": 2,
+  "config": {
+   "fields": [
+    {
+     "field": "jointType",
+     "label": "接头类型",
+     "type": "select",
+     "options": [
+      "套筒挤压接头",
+      "锥螺纹接头",
+      "剥肋滚轧直螺纹接头",
+      "直接滚轧直螺纹接头",
+      "镦粗直螺纹接头"
+     ]
+    },
+    {
+     "field": "concreteCastingDate",
+     "label": "对应部位混凝土浇筑时间",
+     "type": "input"
+    }
+   ]
+  },
+  "created_at": "2026-11-10T00:00:00Z",
+  "updated_at": "2026-11-14T16:20:47.744Z",
+  "name_i18n": {
+   "en": "Rebar mechanical splice joint Sample extended attributes",
+   "zh-TW": "鋼筋機械連接接頭樣品擴展屬性",
+   "ja": "鉄筋機械継手サンプル拡張属性",
+   "de": "Bewehrungsstahl mechanische Verbindung Probe erweiterte Attribute",
+   "es": "Acero de refuerzo unión mecánica Muestra atributos extendidos"
+  },
+  "description_i18n": {
+   "en": "RN-102-2 Sample extended attributes (2026-11-10 ext_fields→interface migration): joint type + corresponding location Concrete placing time.",
+   "zh-TW": "RN-102-2 樣品擴展屬性（2026-11-10 ext_fields→interface 遷移）：接頭類型 + 對應部位混凝土澆築時間。",
+   "ja": "RN-102-2 サンプル拡張属性（2026-11-10 ext_fields→interface 移行）：継手タイプ + 対応部位コンクリート打設時間。",
+   "de": "RN-102-2 Probe erweiterte Attribute (2026-11-10 ext_fields→interface Migration): Verbindungstyp + entsprechende Position Beton Einfüllzeit.",
+   "es": "RN-102-2 Muestra atributos extendidos (2026-11-10 ext_fields→interface migración): tipo de junta + ubicación correspondiente Hormigón tiempo de colocación."
+  }
+ },
+ {
+  "code": "sri-welding",
+  "name": "钢筋焊接接头样品扩展属性",
+  "description": "RN-102-3 样品扩展属性（2026-11-10 ext_fields→interface 迁移）：焊工姓名/焊工证号 + 浇筑时间。",
+  "version": 1,
+  "config": {
+   "fields": [
+    {
+     "field": "welderName",
+     "label": "焊工姓名",
+     "type": "input"
+    },
+    {
+     "field": "welderCertNo",
+     "label": "焊工证号",
+     "type": "input"
+    },
+    {
+     "field": "concreteCastingDate",
+     "label": "对应部位混凝土浇筑时间",
+     "type": "input"
+    }
+   ]
+  },
+  "created_at": "2026-11-10T00:00:00Z",
+  "updated_at": "2026-11-10T00:00:00Z",
+  "name_i18n": {
+   "en": "Rebar welded joint Sample extended attributes",
+   "zh-TW": "鋼筋焊接接頭樣品擴展屬性",
+   "ja": "鉄筋溶接継手サンプル拡張属性",
+   "de": "Bewehrungsstahl geschweißte Verbindung Probe erweiterte Attribute",
+   "es": "Acero de refuerzo unión soldada Muestra atributos extendidos"
+  },
+  "description_i18n": {
+   "en": "RN-102-3 Sample extended attributes (2026-11-10 ext_fields→interface migration): welder name / welder certificate number + placing time.",
+   "zh-TW": "RN-102-3 樣品擴展屬性（2026-11-10 ext_fields→interface 遷移）：焊工姓名/焊工證號 + 澆築時間。",
+   "ja": "RN-102-3 サンプル拡張属性（2026-11-10 ext_fields→interface 移行）：溶接工氏名/溶接工資格番号 + 打設時間。",
+   "de": "RN-102-3 Probe erweiterte Attribute (2026-11-10 ext_fields→interface Migration): Schweißername / Schweißerausweisnummer + Einfüllzeit.",
+   "es": "RN-102-3 Muestra atributos extendidos (2026-11-10 ext_fields→interface migración): nombre del soldador / número de certificado del soldador + tiempo de colocación."
+  }
+ },
+ {
+  "code": "sri-concrete-strength",
+  "name": "混凝土抗压强度样品扩展属性",
+  "description": "RN-105-1 样品扩展属性（2026-11-10 人裁：samples curing_condition/age 列删除，按报告名称移入 ext）：养护条件 + 龄期。",
+  "version": 1,
+  "config": {
+   "fields": [
+    {
+     "field": "curingCondition",
+     "label": "养护条件",
+     "type": "select",
+     "options": [
+      "自然养护",
+      "标准养护",
+      "蒸压养护"
+     ],
+     "defaultValue": "自然养护"
+    },
+    {
+     "field": "age",
+     "label": "龄期",
+     "type": "input"
+    }
+   ]
+  },
+  "created_at": "2026-11-10T00:00:00Z",
+  "updated_at": "2026-11-10T00:00:00Z",
+  "name_i18n": {
+   "en": "Concrete Compressive strength Sample extended attributes",
+   "zh-TW": "混凝土抗壓強度樣品擴展屬性",
+   "ja": "コンクリート圧縮強度サンプル拡張属性",
+   "de": "Beton Druckfestigkeit Probe erweiterte Attribute",
+   "es": "Hormigón Resistencia a compresión Muestra atributos extendidos"
+  },
+  "description_i18n": {
+   "en": "RN-105-1 Sample extended attributes (2026-11-10 human ruling: samples curing_condition/age column deletion, per Report name moved into ext): Curing condition + Age.",
+   "zh-TW": "RN-105-1 樣品擴展屬性（2026-11-10 人裁：samples curing_condition/age 列刪除，按報告名稱移入 ext）：養護條件 + 齡期。",
+   "ja": "RN-105-1 サンプル拡張属性（2026-11-10 人裁定：samples curing_condition/age 列削除，準拠報告書名称を移動 ext）：養生条件 + 材齢。",
+   "de": "RN-105-1 Probe erweiterte Attribute (2026-11-10 Menschenentscheid: samples curing_condition/age Spaltenlöschung, nach Bericht Name verschoben in ext): Aushärtung Bedingung + Alter.",
+   "es": "RN-105-1 Muestra atributos extendidos (2026-11-10 decisión humana: samples curing_condition/age eliminación de columna, según Informe nombre trasladado a ext): Curado condición + Edad."
+  }
+ },
+ {
+  "code": "sri-concrete-impermeability",
+  "name": "混凝土抗渗样品扩展属性",
+  "description": "RN-105-2 样品扩展属性（2026-11-10 人裁：samples curing_condition/age 列删除，按报告名称移入 ext）：养护条件 + 龄期。",
+  "version": 1,
+  "config": {
+   "fields": [
+    {
+     "field": "curingCondition",
+     "label": "养护条件",
+     "type": "select",
+     "options": [
+      "自然养护",
+      "标准养护",
+      "蒸压养护"
+     ],
+     "defaultValue": "自然养护"
+    },
+    {
+     "field": "age",
+     "label": "龄期",
+     "type": "input"
+    }
+   ]
+  },
+  "created_at": "2026-11-10T00:00:00Z",
+  "updated_at": "2026-11-10T00:00:00Z",
+  "name_i18n": {
+   "en": "Concrete impermeability Sample extended attributes",
+   "zh-TW": "混凝土抗滲樣品擴展屬性",
+   "ja": "コンクリート耐透水性サンプル拡張属性",
+   "de": "Beton Wasserdichtigkeit Probe erweiterte Attribute",
+   "es": "Hormigón impermeabilidad Muestra atributos extendidos"
+  },
+  "description_i18n": {
+   "en": "RN-105-2 Sample extended attributes (2026-11-10 human ruling: samples curing_condition/age column deletion, per Report name moved into ext): Curing condition + Age.",
+   "zh-TW": "RN-105-2 樣品擴展屬性（2026-11-10 人裁：samples curing_condition/age 列刪除，按報告名稱移入 ext）：養護條件 + 齡期。",
+   "ja": "RN-105-2 サンプル拡張属性（2026-11-10 人裁定：samples curing_condition/age 列削除，準拠報告書名称を移動 ext）：養生条件 + 材齢。",
+   "de": "RN-105-2 Probe erweiterte Attribute (2026-11-10 Menschenentscheid: samples curing_condition/age Spaltenlöschung, nach Bericht Name verschoben in ext): Aushärtung Bedingung + Alter.",
+   "es": "RN-105-2 Muestra atributos extendidos (2026-11-10 decisión humana: samples curing_condition/age eliminación de columna, según Informe nombre trasladado a ext): Curado condición + Edad."
+  }
+ }
 ]

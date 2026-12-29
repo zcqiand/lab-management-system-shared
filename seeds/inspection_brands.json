@@ -1,461 +1,818 @@
 [
-  {
-    "code": "BR-OBJ-SP01-P15-HPB235",
-    "inspection_object_code": "OBJ-SP01-P15",
-    "name": "HPB235",
-    "remark": "录入下拉维护面（先于导入链在册，TR 现行值域零引用；对象在册判定标准面：GB/T 50081-2019；2026-12-02 用户指令备注补记）",
-    "sort_order": 26,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P15-HPB300",
-    "inspection_object_code": "OBJ-SP01-P15",
-    "name": "HPB300",
-    "remark": "录入下拉维护面（先于导入链在册，TR 现行值域零引用；对象在册判定标准面：GB/T 50081-2019；2026-12-02 用户指令备注补记）",
-    "sort_order": 27,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P15-HRB335",
-    "inspection_object_code": "OBJ-SP01-P15",
-    "name": "HRB335",
-    "remark": "录入下拉维护面（先于导入链在册，TR 现行值域零引用；对象在册判定标准面：GB/T 50081-2019；2026-12-02 用户指令备注补记）",
-    "sort_order": 28,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P15-HRB335E",
-    "inspection_object_code": "OBJ-SP01-P15",
-    "name": "HRB335E",
-    "remark": "录入下拉维护面（先于导入链在册，TR 现行值域零引用；对象在册判定标准面：GB/T 50081-2019；2026-12-02 用户指令备注补记）",
-    "sort_order": 29,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P15-HRB400",
-    "inspection_object_code": "OBJ-SP01-P15",
-    "name": "HRB400",
-    "remark": "录入下拉维护面（先于导入链在册，TR 现行值域零引用；对象在册判定标准面：GB/T 50081-2019；2026-12-02 用户指令备注补记）",
-    "sort_order": 30,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P15-HRB400E",
-    "inspection_object_code": "OBJ-SP01-P15",
-    "name": "HRB400E",
-    "remark": "录入下拉维护面（先于导入链在册，TR 现行值域零引用；对象在册判定标准面：GB/T 50081-2019；2026-12-02 用户指令备注补记）",
-    "sort_order": 31,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P15-HRB500",
-    "inspection_object_code": "OBJ-SP01-P15",
-    "name": "HRB500",
-    "remark": "录入下拉维护面（先于导入链在册，TR 现行值域零引用；对象在册判定标准面：GB/T 50081-2019；2026-12-02 用户指令备注补记）",
-    "sort_order": 32,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P15-HRB500E",
-    "inspection_object_code": "OBJ-SP01-P15",
-    "name": "HRB500E",
-    "remark": "录入下拉维护面（先于导入链在册，TR 现行值域零引用；对象在册判定标准面：GB/T 50081-2019；2026-12-02 用户指令备注补记）",
-    "sort_order": 33,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P15-HRBF335",
-    "inspection_object_code": "OBJ-SP01-P15",
-    "name": "HRBF335",
-    "remark": "录入下拉维护面（先于导入链在册，TR 现行值域零引用；对象在册判定标准面：GB/T 50081-2019；2026-12-02 用户指令备注补记）",
-    "sort_order": 34,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P15-HRBF335E",
-    "inspection_object_code": "OBJ-SP01-P15",
-    "name": "HRBF335E",
-    "remark": "录入下拉维护面（先于导入链在册，TR 现行值域零引用；对象在册判定标准面：GB/T 50081-2019；2026-12-02 用户指令备注补记）",
-    "sort_order": 35,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P15-HRBF400",
-    "inspection_object_code": "OBJ-SP01-P15",
-    "name": "HRBF400",
-    "remark": "录入下拉维护面（先于导入链在册，TR 现行值域零引用；对象在册判定标准面：GB/T 50081-2019；2026-12-02 用户指令备注补记）",
-    "sort_order": 36,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P15-HRBF400E",
-    "inspection_object_code": "OBJ-SP01-P15",
-    "name": "HRBF400E",
-    "remark": "录入下拉维护面（先于导入链在册，TR 现行值域零引用；对象在册判定标准面：GB/T 50081-2019；2026-12-02 用户指令备注补记）",
-    "sort_order": 37,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P15-HRBF500",
-    "inspection_object_code": "OBJ-SP01-P15",
-    "name": "HRBF500",
-    "remark": "录入下拉维护面（先于导入链在册，TR 现行值域零引用；对象在册判定标准面：GB/T 50081-2019；2026-12-02 用户指令备注补记）",
-    "sort_order": 38,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P15-HRBF500E",
-    "inspection_object_code": "OBJ-SP01-P15",
-    "name": "HRBF500E",
-    "remark": "录入下拉维护面（先于导入链在册，TR 现行值域零引用；对象在册判定标准面：GB/T 50081-2019；2026-12-02 用户指令备注补记）",
-    "sort_order": 39,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P15-Q235A",
-    "inspection_object_code": "OBJ-SP01-P15",
-    "name": "Q235A",
-    "remark": "录入下拉维护面（先于导入链在册，TR 现行值域零引用；对象在册判定标准面：GB/T 50081-2019；2026-12-02 用户指令备注补记）",
-    "sort_order": 40,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P15-Q235B",
-    "inspection_object_code": "OBJ-SP01-P15",
-    "name": "Q235B",
-    "remark": "录入下拉维护面（先于导入链在册，TR 现行值域零引用；对象在册判定标准面：GB/T 50081-2019；2026-12-02 用户指令备注补记）",
-    "sort_order": 41,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P1-auto-1774b972",
-    "inspection_object_code": "OBJ-SP01-P1",
-    "name": "P·I",
-    "remark": "水泥域维度重排批（2026-12-02 用户裁定：代号归牌号轴——原「品种 代号」合并形拆除，品种行归 models，本行=代号注册面）",
-    "sort_order": 98,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P1-auto-d919d6da",
-    "inspection_object_code": "OBJ-SP01-P1",
-    "name": "P·II",
-    "remark": "水泥域维度重排批（2026-12-02 用户裁定：代号归牌号轴——原「品种 代号」合并形拆除，品种行归 models，本行=代号注册面）",
-    "sort_order": 99,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P1-auto-1d6a8765",
-    "inspection_object_code": "OBJ-SP01-P1",
-    "name": "P·O",
-    "remark": "水泥域维度重排批（2026-12-02 用户裁定：代号归牌号轴——原「品种 代号」合并形拆除，品种行归 models，本行=代号注册面）",
-    "sort_order": 100,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P1-auto-3f472ee9",
-    "inspection_object_code": "OBJ-SP01-P1",
-    "name": "P·S·A",
-    "remark": "水泥域维度重排批（2026-12-02 用户裁定：代号归牌号轴——原「品种 代号」合并形拆除，品种行归 models，本行=代号注册面）",
-    "sort_order": 101,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P1-auto-b7734f9b",
-    "inspection_object_code": "OBJ-SP01-P1",
-    "name": "P·S·B",
-    "remark": "水泥域维度重排批（2026-12-02 用户裁定：代号归牌号轴——原「品种 代号」合并形拆除，品种行归 models，本行=代号注册面）",
-    "sort_order": 102,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P1-auto-08317d04",
-    "inspection_object_code": "OBJ-SP01-P1",
-    "name": "P·P",
-    "remark": "水泥域维度重排批（2026-12-02 用户裁定：代号归牌号轴——原「品种 代号」合并形拆除，品种行归 models，本行=代号注册面）",
-    "sort_order": 103,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P1-auto-272a7dbf",
-    "inspection_object_code": "OBJ-SP01-P1",
-    "name": "P·F",
-    "remark": "水泥域维度重排批（2026-12-02 用户裁定：代号归牌号轴——原「品种 代号」合并形拆除，品种行归 models，本行=代号注册面）",
-    "sort_order": 104,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P1-auto-9dd516c3",
-    "inspection_object_code": "OBJ-SP01-P1",
-    "name": "P·C",
-    "remark": "水泥域维度重排批（2026-12-02 用户裁定：代号归牌号轴——原「品种 代号」合并形拆除，品种行归 models，本行=代号注册面）",
-    "sort_order": 105,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P1-auto-d6b56784",
-    "inspection_object_code": "OBJ-SP01-P1",
-    "name": "P·W-1",
-    "remark": "水泥域维度重排批（2026-12-02 用户裁定：代号归牌号轴——原「品种 代号」合并形拆除，品种行归 models，本行=代号注册面）",
-    "sort_order": 106,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P1-auto-506e8a4a",
-    "inspection_object_code": "OBJ-SP01-P1",
-    "name": "P·W-2",
-    "remark": "水泥域维度重排批（2026-12-02 用户裁定：代号归牌号轴——原「品种 代号」合并形拆除，品种行归 models，本行=代号注册面）",
-    "sort_order": 107,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P2-HPB300",
-    "inspection_object_code": "OBJ-SP01-P2",
-    "name": "HPB300",
-    "remark": "牌号注册面，标准面：GB/T 1499.1（热轧光圆钢筋）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
-    "sort_order": 1,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P2-HRB400",
-    "inspection_object_code": "OBJ-SP01-P2",
-    "name": "HRB400",
-    "remark": "牌号注册面，标准面：GB 1499.2-2024（普通热轧带肋钢筋牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
-    "sort_order": 2,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P2-HRB400E",
-    "inspection_object_code": "OBJ-SP01-P2",
-    "name": "HRB400E",
-    "remark": "牌号注册面，标准面：GB 1499.2-2024（普通热轧带肋钢筋牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
-    "sort_order": 3,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P2-HRB500",
-    "inspection_object_code": "OBJ-SP01-P2",
-    "name": "HRB500",
-    "remark": "牌号注册面，标准面：GB 1499.2-2024（普通热轧带肋钢筋牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
-    "sort_order": 4,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P2-HRB500E",
-    "inspection_object_code": "OBJ-SP01-P2",
-    "name": "HRB500E",
-    "remark": "牌号注册面，标准面：GB 1499.2-2024（普通热轧带肋钢筋牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
-    "sort_order": 5,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P2-HRB600",
-    "inspection_object_code": "OBJ-SP01-P2",
-    "name": "HRB600",
-    "remark": "牌号注册面，标准面：GB 1499.2-2024（普通热轧带肋钢筋牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
-    "sort_order": 6,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P2-HRBF400",
-    "inspection_object_code": "OBJ-SP01-P2",
-    "name": "HRBF400",
-    "remark": "牌号注册面，标准面：GB 1499.2-2024（细晶粒热轧带肋钢筋牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
-    "sort_order": 7,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P2-HRBF400E",
-    "inspection_object_code": "OBJ-SP01-P2",
-    "name": "HRBF400E",
-    "remark": "牌号注册面，标准面：GB 1499.2-2024（细晶粒热轧带肋钢筋牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
-    "sort_order": 8,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P2-HRBF500",
-    "inspection_object_code": "OBJ-SP01-P2",
-    "name": "HRBF500",
-    "remark": "牌号注册面，标准面：GB 1499.2-2024（细晶粒热轧带肋钢筋牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
-    "sort_order": 9,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P2-HRBF500E",
-    "inspection_object_code": "OBJ-SP01-P2",
-    "name": "HRBF500E",
-    "remark": "牌号注册面，标准面：GB 1499.2-2024（细晶粒热轧带肋钢筋牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
-    "sort_order": 10,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P2-RRB400",
-    "inspection_object_code": "OBJ-SP01-P2",
-    "name": "RRB400",
-    "remark": "牌号注册面，标准面：GB/T 13014（余热处理带肋钢筋牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
-    "sort_order": 11,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P2-RRB400W",
-    "inspection_object_code": "OBJ-SP01-P2",
-    "name": "RRB400W",
-    "remark": "牌号注册面，标准面：GB/T 13014（余热处理带肋钢筋牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
-    "sort_order": 12,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P2-RRB500",
-    "inspection_object_code": "OBJ-SP01-P2",
-    "name": "RRB500",
-    "remark": "牌号注册面，标准面：GB/T 13014（余热处理带肋钢筋牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
-    "sort_order": 13,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P2-CPB550",
-    "inspection_object_code": "OBJ-SP01-P2",
-    "name": "CPB550",
-    "remark": "牌号注册面，标准面：GB 13788-2024（冷轧带肋钢筋牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
-    "sort_order": 14,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P2-CRB550",
-    "inspection_object_code": "OBJ-SP01-P2",
-    "name": "CRB550",
-    "remark": "牌号注册面，标准面：GB 13788-2024（冷轧带肋钢筋牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
-    "sort_order": 15,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P2-CRB600H",
-    "inspection_object_code": "OBJ-SP01-P2",
-    "name": "CRB600H",
-    "remark": "牌号注册面，标准面：GB 13788-2024（冷轧带肋钢筋牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
-    "sort_order": 16,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P2-CRB650",
-    "inspection_object_code": "OBJ-SP01-P2",
-    "name": "CRB650",
-    "remark": "牌号注册面，标准面：GB 13788-2024（冷轧带肋钢筋牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
-    "sort_order": 17,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P2-CRB800",
-    "inspection_object_code": "OBJ-SP01-P2",
-    "name": "CRB800",
-    "remark": "牌号注册面，标准面：GB 13788-2024（冷轧带肋钢筋牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
-    "sort_order": 18,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P2-CRB800H",
-    "inspection_object_code": "OBJ-SP01-P2",
-    "name": "CRB800H",
-    "remark": "牌号注册面，标准面：GB 13788-2024（冷轧带肋钢筋牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
-    "sort_order": 19,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P2-CRB970",
-    "inspection_object_code": "OBJ-SP01-P2",
-    "name": "CRB970",
-    "remark": "牌号注册面，标准面：GB 13788-2024（冷轧带肋钢筋牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
-    "sort_order": 20,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P2-PSB785",
-    "inspection_object_code": "OBJ-SP01-P2",
-    "name": "PSB785",
-    "remark": "牌号注册面，标准面：GB/T 20065-2016（预应力混凝土用钢棒牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
-    "sort_order": 21,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P2-PSB830",
-    "inspection_object_code": "OBJ-SP01-P2",
-    "name": "PSB830",
-    "remark": "牌号注册面，标准面：GB/T 20065-2016（预应力混凝土用钢棒牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
-    "sort_order": 22,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P2-PSB930",
-    "inspection_object_code": "OBJ-SP01-P2",
-    "name": "PSB930",
-    "remark": "牌号注册面，标准面：GB/T 20065-2016（预应力混凝土用钢棒牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
-    "sort_order": 23,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P2-PSB1080",
-    "inspection_object_code": "OBJ-SP01-P2",
-    "name": "PSB1080",
-    "remark": "牌号注册面，标准面：GB/T 20065-2016（预应力混凝土用钢棒牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
-    "sort_order": 24,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "BR-OBJ-SP01-P2-PSB1200",
-    "inspection_object_code": "OBJ-SP01-P2",
-    "name": "PSB1200",
-    "remark": "牌号注册面，标准面：GB/T 20065-2016（预应力混凝土用钢棒牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
-    "sort_order": 25,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
+ {
+  "code": "BR-OBJ-SP01-P15-HPB235",
+  "inspection_object_code": "OBJ-SP01-P15",
+  "name": "HPB235",
+  "remark": "录入下拉维护面（先于导入链在册，TR 现行值域零引用；对象在册判定标准面：GB/T 50081-2019；2026-12-02 用户指令备注补记）",
+  "sort_order": 26,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "entry dropdown maintenance surface (registered before import chain, TR current value range zero references; object registered Judgment standard surface: GB/T 50081-2019; 2026-12-02 user-instruction remark note)",
+   "zh-TW": "錄入下拉維護面（先於匯入鏈在冊，TR 現行值域零引用；對象在冊判定標準面：GB/T 50081-2019；2026-12-02 使用者指令備註補記）",
+   "ja": "入力ドロップダウン保守画面（取り込みチェーン先行登録，TR 現行値域参照ゼロ；対象登録済み判定基準面：GB/T 50081-2019；2026-12-02 ユーザー指示備考補記）",
+   "de": "Eingabe-Dropdown-Pflegefläche (vor Importkette registriert, TR aktueller Wertebereich ohne Referenzen; Objekt registriert Beurteilungsmaßstab Fläche: GB/T 50081-2019; 2026-12-02 Benutzeranweisungs-Bemerkungsnachtrag)",
+   "es": "superficie de mantenimiento de desplegable de entrada (registrado antes de la cadena de importación, TR rango de valores actual sin referencias; objeto registrado Criterio de evaluación superficie: GB/T 50081-2019; 2026-12-02 nota de observación por instrucción del usuario)"
   }
+ },
+ {
+  "code": "BR-OBJ-SP01-P15-HPB300",
+  "inspection_object_code": "OBJ-SP01-P15",
+  "name": "HPB300",
+  "remark": "录入下拉维护面（先于导入链在册，TR 现行值域零引用；对象在册判定标准面：GB/T 50081-2019；2026-12-02 用户指令备注补记）",
+  "sort_order": 27,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "entry dropdown maintenance surface (registered before import chain, TR current value range zero references; object registered Judgment standard surface: GB/T 50081-2019; 2026-12-02 user-instruction remark note)",
+   "zh-TW": "錄入下拉維護面（先於匯入鏈在冊，TR 現行值域零引用；對象在冊判定標準面：GB/T 50081-2019；2026-12-02 使用者指令備註補記）",
+   "ja": "入力ドロップダウン保守画面（取り込みチェーン先行登録，TR 現行値域参照ゼロ；対象登録済み判定基準面：GB/T 50081-2019；2026-12-02 ユーザー指示備考補記）",
+   "de": "Eingabe-Dropdown-Pflegefläche (vor Importkette registriert, TR aktueller Wertebereich ohne Referenzen; Objekt registriert Beurteilungsmaßstab Fläche: GB/T 50081-2019; 2026-12-02 Benutzeranweisungs-Bemerkungsnachtrag)",
+   "es": "superficie de mantenimiento de desplegable de entrada (registrado antes de la cadena de importación, TR rango de valores actual sin referencias; objeto registrado Criterio de evaluación superficie: GB/T 50081-2019; 2026-12-02 nota de observación por instrucción del usuario)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P15-HRB335",
+  "inspection_object_code": "OBJ-SP01-P15",
+  "name": "HRB335",
+  "remark": "录入下拉维护面（先于导入链在册，TR 现行值域零引用；对象在册判定标准面：GB/T 50081-2019；2026-12-02 用户指令备注补记）",
+  "sort_order": 28,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "entry dropdown maintenance surface (registered before import chain, TR current value range zero references; object registered Judgment standard surface: GB/T 50081-2019; 2026-12-02 user-instruction remark note)",
+   "zh-TW": "錄入下拉維護面（先於匯入鏈在冊，TR 現行值域零引用；對象在冊判定標準面：GB/T 50081-2019；2026-12-02 使用者指令備註補記）",
+   "ja": "入力ドロップダウン保守画面（取り込みチェーン先行登録，TR 現行値域参照ゼロ；対象登録済み判定基準面：GB/T 50081-2019；2026-12-02 ユーザー指示備考補記）",
+   "de": "Eingabe-Dropdown-Pflegefläche (vor Importkette registriert, TR aktueller Wertebereich ohne Referenzen; Objekt registriert Beurteilungsmaßstab Fläche: GB/T 50081-2019; 2026-12-02 Benutzeranweisungs-Bemerkungsnachtrag)",
+   "es": "superficie de mantenimiento de desplegable de entrada (registrado antes de la cadena de importación, TR rango de valores actual sin referencias; objeto registrado Criterio de evaluación superficie: GB/T 50081-2019; 2026-12-02 nota de observación por instrucción del usuario)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P15-HRB335E",
+  "inspection_object_code": "OBJ-SP01-P15",
+  "name": "HRB335E",
+  "remark": "录入下拉维护面（先于导入链在册，TR 现行值域零引用；对象在册判定标准面：GB/T 50081-2019；2026-12-02 用户指令备注补记）",
+  "sort_order": 29,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "entry dropdown maintenance surface (registered before import chain, TR current value range zero references; object registered Judgment standard surface: GB/T 50081-2019; 2026-12-02 user-instruction remark note)",
+   "zh-TW": "錄入下拉維護面（先於匯入鏈在冊，TR 現行值域零引用；對象在冊判定標準面：GB/T 50081-2019；2026-12-02 使用者指令備註補記）",
+   "ja": "入力ドロップダウン保守画面（取り込みチェーン先行登録，TR 現行値域参照ゼロ；対象登録済み判定基準面：GB/T 50081-2019；2026-12-02 ユーザー指示備考補記）",
+   "de": "Eingabe-Dropdown-Pflegefläche (vor Importkette registriert, TR aktueller Wertebereich ohne Referenzen; Objekt registriert Beurteilungsmaßstab Fläche: GB/T 50081-2019; 2026-12-02 Benutzeranweisungs-Bemerkungsnachtrag)",
+   "es": "superficie de mantenimiento de desplegable de entrada (registrado antes de la cadena de importación, TR rango de valores actual sin referencias; objeto registrado Criterio de evaluación superficie: GB/T 50081-2019; 2026-12-02 nota de observación por instrucción del usuario)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P15-HRB400",
+  "inspection_object_code": "OBJ-SP01-P15",
+  "name": "HRB400",
+  "remark": "录入下拉维护面（先于导入链在册，TR 现行值域零引用；对象在册判定标准面：GB/T 50081-2019；2026-12-02 用户指令备注补记）",
+  "sort_order": 30,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "entry dropdown maintenance surface (registered before import chain, TR current value range zero references; object registered Judgment standard surface: GB/T 50081-2019; 2026-12-02 user-instruction remark note)",
+   "zh-TW": "錄入下拉維護面（先於匯入鏈在冊，TR 現行值域零引用；對象在冊判定標準面：GB/T 50081-2019；2026-12-02 使用者指令備註補記）",
+   "ja": "入力ドロップダウン保守画面（取り込みチェーン先行登録，TR 現行値域参照ゼロ；対象登録済み判定基準面：GB/T 50081-2019；2026-12-02 ユーザー指示備考補記）",
+   "de": "Eingabe-Dropdown-Pflegefläche (vor Importkette registriert, TR aktueller Wertebereich ohne Referenzen; Objekt registriert Beurteilungsmaßstab Fläche: GB/T 50081-2019; 2026-12-02 Benutzeranweisungs-Bemerkungsnachtrag)",
+   "es": "superficie de mantenimiento de desplegable de entrada (registrado antes de la cadena de importación, TR rango de valores actual sin referencias; objeto registrado Criterio de evaluación superficie: GB/T 50081-2019; 2026-12-02 nota de observación por instrucción del usuario)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P15-HRB400E",
+  "inspection_object_code": "OBJ-SP01-P15",
+  "name": "HRB400E",
+  "remark": "录入下拉维护面（先于导入链在册，TR 现行值域零引用；对象在册判定标准面：GB/T 50081-2019；2026-12-02 用户指令备注补记）",
+  "sort_order": 31,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "entry dropdown maintenance surface (registered before import chain, TR current value range zero references; object registered Judgment standard surface: GB/T 50081-2019; 2026-12-02 user-instruction remark note)",
+   "zh-TW": "錄入下拉維護面（先於匯入鏈在冊，TR 現行值域零引用；對象在冊判定標準面：GB/T 50081-2019；2026-12-02 使用者指令備註補記）",
+   "ja": "入力ドロップダウン保守画面（取り込みチェーン先行登録，TR 現行値域参照ゼロ；対象登録済み判定基準面：GB/T 50081-2019；2026-12-02 ユーザー指示備考補記）",
+   "de": "Eingabe-Dropdown-Pflegefläche (vor Importkette registriert, TR aktueller Wertebereich ohne Referenzen; Objekt registriert Beurteilungsmaßstab Fläche: GB/T 50081-2019; 2026-12-02 Benutzeranweisungs-Bemerkungsnachtrag)",
+   "es": "superficie de mantenimiento de desplegable de entrada (registrado antes de la cadena de importación, TR rango de valores actual sin referencias; objeto registrado Criterio de evaluación superficie: GB/T 50081-2019; 2026-12-02 nota de observación por instrucción del usuario)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P15-HRB500",
+  "inspection_object_code": "OBJ-SP01-P15",
+  "name": "HRB500",
+  "remark": "录入下拉维护面（先于导入链在册，TR 现行值域零引用；对象在册判定标准面：GB/T 50081-2019；2026-12-02 用户指令备注补记）",
+  "sort_order": 32,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "entry dropdown maintenance surface (registered before import chain, TR current value range zero references; object registered Judgment standard surface: GB/T 50081-2019; 2026-12-02 user-instruction remark note)",
+   "zh-TW": "錄入下拉維護面（先於匯入鏈在冊，TR 現行值域零引用；對象在冊判定標準面：GB/T 50081-2019；2026-12-02 使用者指令備註補記）",
+   "ja": "入力ドロップダウン保守画面（取り込みチェーン先行登録，TR 現行値域参照ゼロ；対象登録済み判定基準面：GB/T 50081-2019；2026-12-02 ユーザー指示備考補記）",
+   "de": "Eingabe-Dropdown-Pflegefläche (vor Importkette registriert, TR aktueller Wertebereich ohne Referenzen; Objekt registriert Beurteilungsmaßstab Fläche: GB/T 50081-2019; 2026-12-02 Benutzeranweisungs-Bemerkungsnachtrag)",
+   "es": "superficie de mantenimiento de desplegable de entrada (registrado antes de la cadena de importación, TR rango de valores actual sin referencias; objeto registrado Criterio de evaluación superficie: GB/T 50081-2019; 2026-12-02 nota de observación por instrucción del usuario)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P15-HRB500E",
+  "inspection_object_code": "OBJ-SP01-P15",
+  "name": "HRB500E",
+  "remark": "录入下拉维护面（先于导入链在册，TR 现行值域零引用；对象在册判定标准面：GB/T 50081-2019；2026-12-02 用户指令备注补记）",
+  "sort_order": 33,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "entry dropdown maintenance surface (registered before import chain, TR current value range zero references; object registered Judgment standard surface: GB/T 50081-2019; 2026-12-02 user-instruction remark note)",
+   "zh-TW": "錄入下拉維護面（先於匯入鏈在冊，TR 現行值域零引用；對象在冊判定標準面：GB/T 50081-2019；2026-12-02 使用者指令備註補記）",
+   "ja": "入力ドロップダウン保守画面（取り込みチェーン先行登録，TR 現行値域参照ゼロ；対象登録済み判定基準面：GB/T 50081-2019；2026-12-02 ユーザー指示備考補記）",
+   "de": "Eingabe-Dropdown-Pflegefläche (vor Importkette registriert, TR aktueller Wertebereich ohne Referenzen; Objekt registriert Beurteilungsmaßstab Fläche: GB/T 50081-2019; 2026-12-02 Benutzeranweisungs-Bemerkungsnachtrag)",
+   "es": "superficie de mantenimiento de desplegable de entrada (registrado antes de la cadena de importación, TR rango de valores actual sin referencias; objeto registrado Criterio de evaluación superficie: GB/T 50081-2019; 2026-12-02 nota de observación por instrucción del usuario)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P15-HRBF335",
+  "inspection_object_code": "OBJ-SP01-P15",
+  "name": "HRBF335",
+  "remark": "录入下拉维护面（先于导入链在册，TR 现行值域零引用；对象在册判定标准面：GB/T 50081-2019；2026-12-02 用户指令备注补记）",
+  "sort_order": 34,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "entry dropdown maintenance surface (registered before import chain, TR current value range zero references; object registered Judgment standard surface: GB/T 50081-2019; 2026-12-02 user-instruction remark note)",
+   "zh-TW": "錄入下拉維護面（先於匯入鏈在冊，TR 現行值域零引用；對象在冊判定標準面：GB/T 50081-2019；2026-12-02 使用者指令備註補記）",
+   "ja": "入力ドロップダウン保守画面（取り込みチェーン先行登録，TR 現行値域参照ゼロ；対象登録済み判定基準面：GB/T 50081-2019；2026-12-02 ユーザー指示備考補記）",
+   "de": "Eingabe-Dropdown-Pflegefläche (vor Importkette registriert, TR aktueller Wertebereich ohne Referenzen; Objekt registriert Beurteilungsmaßstab Fläche: GB/T 50081-2019; 2026-12-02 Benutzeranweisungs-Bemerkungsnachtrag)",
+   "es": "superficie de mantenimiento de desplegable de entrada (registrado antes de la cadena de importación, TR rango de valores actual sin referencias; objeto registrado Criterio de evaluación superficie: GB/T 50081-2019; 2026-12-02 nota de observación por instrucción del usuario)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P15-HRBF335E",
+  "inspection_object_code": "OBJ-SP01-P15",
+  "name": "HRBF335E",
+  "remark": "录入下拉维护面（先于导入链在册，TR 现行值域零引用；对象在册判定标准面：GB/T 50081-2019；2026-12-02 用户指令备注补记）",
+  "sort_order": 35,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "entry dropdown maintenance surface (registered before import chain, TR current value range zero references; object registered Judgment standard surface: GB/T 50081-2019; 2026-12-02 user-instruction remark note)",
+   "zh-TW": "錄入下拉維護面（先於匯入鏈在冊，TR 現行值域零引用；對象在冊判定標準面：GB/T 50081-2019；2026-12-02 使用者指令備註補記）",
+   "ja": "入力ドロップダウン保守画面（取り込みチェーン先行登録，TR 現行値域参照ゼロ；対象登録済み判定基準面：GB/T 50081-2019；2026-12-02 ユーザー指示備考補記）",
+   "de": "Eingabe-Dropdown-Pflegefläche (vor Importkette registriert, TR aktueller Wertebereich ohne Referenzen; Objekt registriert Beurteilungsmaßstab Fläche: GB/T 50081-2019; 2026-12-02 Benutzeranweisungs-Bemerkungsnachtrag)",
+   "es": "superficie de mantenimiento de desplegable de entrada (registrado antes de la cadena de importación, TR rango de valores actual sin referencias; objeto registrado Criterio de evaluación superficie: GB/T 50081-2019; 2026-12-02 nota de observación por instrucción del usuario)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P15-HRBF400",
+  "inspection_object_code": "OBJ-SP01-P15",
+  "name": "HRBF400",
+  "remark": "录入下拉维护面（先于导入链在册，TR 现行值域零引用；对象在册判定标准面：GB/T 50081-2019；2026-12-02 用户指令备注补记）",
+  "sort_order": 36,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "entry dropdown maintenance surface (registered before import chain, TR current value range zero references; object registered Judgment standard surface: GB/T 50081-2019; 2026-12-02 user-instruction remark note)",
+   "zh-TW": "錄入下拉維護面（先於匯入鏈在冊，TR 現行值域零引用；對象在冊判定標準面：GB/T 50081-2019；2026-12-02 使用者指令備註補記）",
+   "ja": "入力ドロップダウン保守画面（取り込みチェーン先行登録，TR 現行値域参照ゼロ；対象登録済み判定基準面：GB/T 50081-2019；2026-12-02 ユーザー指示備考補記）",
+   "de": "Eingabe-Dropdown-Pflegefläche (vor Importkette registriert, TR aktueller Wertebereich ohne Referenzen; Objekt registriert Beurteilungsmaßstab Fläche: GB/T 50081-2019; 2026-12-02 Benutzeranweisungs-Bemerkungsnachtrag)",
+   "es": "superficie de mantenimiento de desplegable de entrada (registrado antes de la cadena de importación, TR rango de valores actual sin referencias; objeto registrado Criterio de evaluación superficie: GB/T 50081-2019; 2026-12-02 nota de observación por instrucción del usuario)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P15-HRBF400E",
+  "inspection_object_code": "OBJ-SP01-P15",
+  "name": "HRBF400E",
+  "remark": "录入下拉维护面（先于导入链在册，TR 现行值域零引用；对象在册判定标准面：GB/T 50081-2019；2026-12-02 用户指令备注补记）",
+  "sort_order": 37,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "entry dropdown maintenance surface (registered before import chain, TR current value range zero references; object registered Judgment standard surface: GB/T 50081-2019; 2026-12-02 user-instruction remark note)",
+   "zh-TW": "錄入下拉維護面（先於匯入鏈在冊，TR 現行值域零引用；對象在冊判定標準面：GB/T 50081-2019；2026-12-02 使用者指令備註補記）",
+   "ja": "入力ドロップダウン保守画面（取り込みチェーン先行登録，TR 現行値域参照ゼロ；対象登録済み判定基準面：GB/T 50081-2019；2026-12-02 ユーザー指示備考補記）",
+   "de": "Eingabe-Dropdown-Pflegefläche (vor Importkette registriert, TR aktueller Wertebereich ohne Referenzen; Objekt registriert Beurteilungsmaßstab Fläche: GB/T 50081-2019; 2026-12-02 Benutzeranweisungs-Bemerkungsnachtrag)",
+   "es": "superficie de mantenimiento de desplegable de entrada (registrado antes de la cadena de importación, TR rango de valores actual sin referencias; objeto registrado Criterio de evaluación superficie: GB/T 50081-2019; 2026-12-02 nota de observación por instrucción del usuario)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P15-HRBF500",
+  "inspection_object_code": "OBJ-SP01-P15",
+  "name": "HRBF500",
+  "remark": "录入下拉维护面（先于导入链在册，TR 现行值域零引用；对象在册判定标准面：GB/T 50081-2019；2026-12-02 用户指令备注补记）",
+  "sort_order": 38,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "entry dropdown maintenance surface (registered before import chain, TR current value range zero references; object registered Judgment standard surface: GB/T 50081-2019; 2026-12-02 user-instruction remark note)",
+   "zh-TW": "錄入下拉維護面（先於匯入鏈在冊，TR 現行值域零引用；對象在冊判定標準面：GB/T 50081-2019；2026-12-02 使用者指令備註補記）",
+   "ja": "入力ドロップダウン保守画面（取り込みチェーン先行登録，TR 現行値域参照ゼロ；対象登録済み判定基準面：GB/T 50081-2019；2026-12-02 ユーザー指示備考補記）",
+   "de": "Eingabe-Dropdown-Pflegefläche (vor Importkette registriert, TR aktueller Wertebereich ohne Referenzen; Objekt registriert Beurteilungsmaßstab Fläche: GB/T 50081-2019; 2026-12-02 Benutzeranweisungs-Bemerkungsnachtrag)",
+   "es": "superficie de mantenimiento de desplegable de entrada (registrado antes de la cadena de importación, TR rango de valores actual sin referencias; objeto registrado Criterio de evaluación superficie: GB/T 50081-2019; 2026-12-02 nota de observación por instrucción del usuario)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P15-HRBF500E",
+  "inspection_object_code": "OBJ-SP01-P15",
+  "name": "HRBF500E",
+  "remark": "录入下拉维护面（先于导入链在册，TR 现行值域零引用；对象在册判定标准面：GB/T 50081-2019；2026-12-02 用户指令备注补记）",
+  "sort_order": 39,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "entry dropdown maintenance surface (registered before import chain, TR current value range zero references; object registered Judgment standard surface: GB/T 50081-2019; 2026-12-02 user-instruction remark note)",
+   "zh-TW": "錄入下拉維護面（先於匯入鏈在冊，TR 現行值域零引用；對象在冊判定標準面：GB/T 50081-2019；2026-12-02 使用者指令備註補記）",
+   "ja": "入力ドロップダウン保守画面（取り込みチェーン先行登録，TR 現行値域参照ゼロ；対象登録済み判定基準面：GB/T 50081-2019；2026-12-02 ユーザー指示備考補記）",
+   "de": "Eingabe-Dropdown-Pflegefläche (vor Importkette registriert, TR aktueller Wertebereich ohne Referenzen; Objekt registriert Beurteilungsmaßstab Fläche: GB/T 50081-2019; 2026-12-02 Benutzeranweisungs-Bemerkungsnachtrag)",
+   "es": "superficie de mantenimiento de desplegable de entrada (registrado antes de la cadena de importación, TR rango de valores actual sin referencias; objeto registrado Criterio de evaluación superficie: GB/T 50081-2019; 2026-12-02 nota de observación por instrucción del usuario)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P15-Q235A",
+  "inspection_object_code": "OBJ-SP01-P15",
+  "name": "Q235A",
+  "remark": "录入下拉维护面（先于导入链在册，TR 现行值域零引用；对象在册判定标准面：GB/T 50081-2019；2026-12-02 用户指令备注补记）",
+  "sort_order": 40,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "entry dropdown maintenance surface (registered before import chain, TR current value range zero references; object registered Judgment standard surface: GB/T 50081-2019; 2026-12-02 user-instruction remark note)",
+   "zh-TW": "錄入下拉維護面（先於匯入鏈在冊，TR 現行值域零引用；對象在冊判定標準面：GB/T 50081-2019；2026-12-02 使用者指令備註補記）",
+   "ja": "入力ドロップダウン保守画面（取り込みチェーン先行登録，TR 現行値域参照ゼロ；対象登録済み判定基準面：GB/T 50081-2019；2026-12-02 ユーザー指示備考補記）",
+   "de": "Eingabe-Dropdown-Pflegefläche (vor Importkette registriert, TR aktueller Wertebereich ohne Referenzen; Objekt registriert Beurteilungsmaßstab Fläche: GB/T 50081-2019; 2026-12-02 Benutzeranweisungs-Bemerkungsnachtrag)",
+   "es": "superficie de mantenimiento de desplegable de entrada (registrado antes de la cadena de importación, TR rango de valores actual sin referencias; objeto registrado Criterio de evaluación superficie: GB/T 50081-2019; 2026-12-02 nota de observación por instrucción del usuario)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P15-Q235B",
+  "inspection_object_code": "OBJ-SP01-P15",
+  "name": "Q235B",
+  "remark": "录入下拉维护面（先于导入链在册，TR 现行值域零引用；对象在册判定标准面：GB/T 50081-2019；2026-12-02 用户指令备注补记）",
+  "sort_order": 41,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "entry dropdown maintenance surface (registered before import chain, TR current value range zero references; object registered Judgment standard surface: GB/T 50081-2019; 2026-12-02 user-instruction remark note)",
+   "zh-TW": "錄入下拉維護面（先於匯入鏈在冊，TR 現行值域零引用；對象在冊判定標準面：GB/T 50081-2019；2026-12-02 使用者指令備註補記）",
+   "ja": "入力ドロップダウン保守画面（取り込みチェーン先行登録，TR 現行値域参照ゼロ；対象登録済み判定基準面：GB/T 50081-2019；2026-12-02 ユーザー指示備考補記）",
+   "de": "Eingabe-Dropdown-Pflegefläche (vor Importkette registriert, TR aktueller Wertebereich ohne Referenzen; Objekt registriert Beurteilungsmaßstab Fläche: GB/T 50081-2019; 2026-12-02 Benutzeranweisungs-Bemerkungsnachtrag)",
+   "es": "superficie de mantenimiento de desplegable de entrada (registrado antes de la cadena de importación, TR rango de valores actual sin referencias; objeto registrado Criterio de evaluación superficie: GB/T 50081-2019; 2026-12-02 nota de observación por instrucción del usuario)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P1-auto-1774b972",
+  "inspection_object_code": "OBJ-SP01-P1",
+  "name": "P·I",
+  "remark": "水泥域维度重排批（2026-12-02 用户裁定：代号归牌号轴——原「品种 代号」合并形拆除，品种行归 models，本行=代号注册面）",
+  "sort_order": 98,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "Cement domain-dimension rearrangement batch (2026-12-02 user ruling: code designation attributed to Designation axis —— original 「 variety code designation 」 merged-form dismantled, variety rows attributed to models, this row = code designation registration surface)",
+   "zh-TW": "水泥域維度重排批（2026-12-02 使用者裁定：代號歸牌號軸——原「品種 代號」合併形拆除，品種行歸 models，本行=代號註冊面）",
+   "ja": "セメントドメイン軸再編バッチ（2026-12-02 ユーザー裁定：記号の帰属呼び番号軸——元「品種 記号」統合形を解体，品種行の帰属 models，本行=記号登録面）",
+   "de": "Zement Domainsch-Umordnungsladung (2026-12-02 Benutzerentscheidung: Kurzzeichen zugeordnet Werkstoffbezeichnung Achse —— Original 「 Sorte Kurzzeichen 」 Zusammengeführte Form abgebaut, Sortenzeilen zugeordnet models, diese Zeile = Kurzzeichen-Registrierungsfläche)",
+   "es": "Cemento lote de reordenamiento por dimensión de dominio (2026-12-02 decisión del usuario: designación atribuida a Designación eje —— original 「 variedad designación 」 forma fusionada desmantelada, filas de variedad atribuidas a models, esta fila = superficie de registro de designación)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P1-auto-d919d6da",
+  "inspection_object_code": "OBJ-SP01-P1",
+  "name": "P·II",
+  "remark": "水泥域维度重排批（2026-12-02 用户裁定：代号归牌号轴——原「品种 代号」合并形拆除，品种行归 models，本行=代号注册面）",
+  "sort_order": 99,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "Cement domain-dimension rearrangement batch (2026-12-02 user ruling: code designation attributed to Designation axis —— original 「 variety code designation 」 merged-form dismantled, variety rows attributed to models, this row = code designation registration surface)",
+   "zh-TW": "水泥域維度重排批（2026-12-02 使用者裁定：代號歸牌號軸——原「品種 代號」合併形拆除，品種行歸 models，本行=代號註冊面）",
+   "ja": "セメントドメイン軸再編バッチ（2026-12-02 ユーザー裁定：記号の帰属呼び番号軸——元「品種 記号」統合形を解体，品種行の帰属 models，本行=記号登録面）",
+   "de": "Zement Domainsch-Umordnungsladung (2026-12-02 Benutzerentscheidung: Kurzzeichen zugeordnet Werkstoffbezeichnung Achse —— Original 「 Sorte Kurzzeichen 」 Zusammengeführte Form abgebaut, Sortenzeilen zugeordnet models, diese Zeile = Kurzzeichen-Registrierungsfläche)",
+   "es": "Cemento lote de reordenamiento por dimensión de dominio (2026-12-02 decisión del usuario: designación atribuida a Designación eje —— original 「 variedad designación 」 forma fusionada desmantelada, filas de variedad atribuidas a models, esta fila = superficie de registro de designación)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P1-auto-1d6a8765",
+  "inspection_object_code": "OBJ-SP01-P1",
+  "name": "P·O",
+  "remark": "水泥域维度重排批（2026-12-02 用户裁定：代号归牌号轴——原「品种 代号」合并形拆除，品种行归 models，本行=代号注册面）",
+  "sort_order": 100,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "Cement domain-dimension rearrangement batch (2026-12-02 user ruling: code designation attributed to Designation axis —— original 「 variety code designation 」 merged-form dismantled, variety rows attributed to models, this row = code designation registration surface)",
+   "zh-TW": "水泥域維度重排批（2026-12-02 使用者裁定：代號歸牌號軸——原「品種 代號」合併形拆除，品種行歸 models，本行=代號註冊面）",
+   "ja": "セメントドメイン軸再編バッチ（2026-12-02 ユーザー裁定：記号の帰属呼び番号軸——元「品種 記号」統合形を解体，品種行の帰属 models，本行=記号登録面）",
+   "de": "Zement Domainsch-Umordnungsladung (2026-12-02 Benutzerentscheidung: Kurzzeichen zugeordnet Werkstoffbezeichnung Achse —— Original 「 Sorte Kurzzeichen 」 Zusammengeführte Form abgebaut, Sortenzeilen zugeordnet models, diese Zeile = Kurzzeichen-Registrierungsfläche)",
+   "es": "Cemento lote de reordenamiento por dimensión de dominio (2026-12-02 decisión del usuario: designación atribuida a Designación eje —— original 「 variedad designación 」 forma fusionada desmantelada, filas de variedad atribuidas a models, esta fila = superficie de registro de designación)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P1-auto-3f472ee9",
+  "inspection_object_code": "OBJ-SP01-P1",
+  "name": "P·S·A",
+  "remark": "水泥域维度重排批（2026-12-02 用户裁定：代号归牌号轴——原「品种 代号」合并形拆除，品种行归 models，本行=代号注册面）",
+  "sort_order": 101,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "Cement domain-dimension rearrangement batch (2026-12-02 user ruling: code designation attributed to Designation axis —— original 「 variety code designation 」 merged-form dismantled, variety rows attributed to models, this row = code designation registration surface)",
+   "zh-TW": "水泥域維度重排批（2026-12-02 使用者裁定：代號歸牌號軸——原「品種 代號」合併形拆除，品種行歸 models，本行=代號註冊面）",
+   "ja": "セメントドメイン軸再編バッチ（2026-12-02 ユーザー裁定：記号の帰属呼び番号軸——元「品種 記号」統合形を解体，品種行の帰属 models，本行=記号登録面）",
+   "de": "Zement Domainsch-Umordnungsladung (2026-12-02 Benutzerentscheidung: Kurzzeichen zugeordnet Werkstoffbezeichnung Achse —— Original 「 Sorte Kurzzeichen 」 Zusammengeführte Form abgebaut, Sortenzeilen zugeordnet models, diese Zeile = Kurzzeichen-Registrierungsfläche)",
+   "es": "Cemento lote de reordenamiento por dimensión de dominio (2026-12-02 decisión del usuario: designación atribuida a Designación eje —— original 「 variedad designación 」 forma fusionada desmantelada, filas de variedad atribuidas a models, esta fila = superficie de registro de designación)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P1-auto-b7734f9b",
+  "inspection_object_code": "OBJ-SP01-P1",
+  "name": "P·S·B",
+  "remark": "水泥域维度重排批（2026-12-02 用户裁定：代号归牌号轴——原「品种 代号」合并形拆除，品种行归 models，本行=代号注册面）",
+  "sort_order": 102,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "Cement domain-dimension rearrangement batch (2026-12-02 user ruling: code designation attributed to Designation axis —— original 「 variety code designation 」 merged-form dismantled, variety rows attributed to models, this row = code designation registration surface)",
+   "zh-TW": "水泥域維度重排批（2026-12-02 使用者裁定：代號歸牌號軸——原「品種 代號」合併形拆除，品種行歸 models，本行=代號註冊面）",
+   "ja": "セメントドメイン軸再編バッチ（2026-12-02 ユーザー裁定：記号の帰属呼び番号軸——元「品種 記号」統合形を解体，品種行の帰属 models，本行=記号登録面）",
+   "de": "Zement Domainsch-Umordnungsladung (2026-12-02 Benutzerentscheidung: Kurzzeichen zugeordnet Werkstoffbezeichnung Achse —— Original 「 Sorte Kurzzeichen 」 Zusammengeführte Form abgebaut, Sortenzeilen zugeordnet models, diese Zeile = Kurzzeichen-Registrierungsfläche)",
+   "es": "Cemento lote de reordenamiento por dimensión de dominio (2026-12-02 decisión del usuario: designación atribuida a Designación eje —— original 「 variedad designación 」 forma fusionada desmantelada, filas de variedad atribuidas a models, esta fila = superficie de registro de designación)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P1-auto-08317d04",
+  "inspection_object_code": "OBJ-SP01-P1",
+  "name": "P·P",
+  "remark": "水泥域维度重排批（2026-12-02 用户裁定：代号归牌号轴——原「品种 代号」合并形拆除，品种行归 models，本行=代号注册面）",
+  "sort_order": 103,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "Cement domain-dimension rearrangement batch (2026-12-02 user ruling: code designation attributed to Designation axis —— original 「 variety code designation 」 merged-form dismantled, variety rows attributed to models, this row = code designation registration surface)",
+   "zh-TW": "水泥域維度重排批（2026-12-02 使用者裁定：代號歸牌號軸——原「品種 代號」合併形拆除，品種行歸 models，本行=代號註冊面）",
+   "ja": "セメントドメイン軸再編バッチ（2026-12-02 ユーザー裁定：記号の帰属呼び番号軸——元「品種 記号」統合形を解体，品種行の帰属 models，本行=記号登録面）",
+   "de": "Zement Domainsch-Umordnungsladung (2026-12-02 Benutzerentscheidung: Kurzzeichen zugeordnet Werkstoffbezeichnung Achse —— Original 「 Sorte Kurzzeichen 」 Zusammengeführte Form abgebaut, Sortenzeilen zugeordnet models, diese Zeile = Kurzzeichen-Registrierungsfläche)",
+   "es": "Cemento lote de reordenamiento por dimensión de dominio (2026-12-02 decisión del usuario: designación atribuida a Designación eje —— original 「 variedad designación 」 forma fusionada desmantelada, filas de variedad atribuidas a models, esta fila = superficie de registro de designación)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P1-auto-272a7dbf",
+  "inspection_object_code": "OBJ-SP01-P1",
+  "name": "P·F",
+  "remark": "水泥域维度重排批（2026-12-02 用户裁定：代号归牌号轴——原「品种 代号」合并形拆除，品种行归 models，本行=代号注册面）",
+  "sort_order": 104,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "Cement domain-dimension rearrangement batch (2026-12-02 user ruling: code designation attributed to Designation axis —— original 「 variety code designation 」 merged-form dismantled, variety rows attributed to models, this row = code designation registration surface)",
+   "zh-TW": "水泥域維度重排批（2026-12-02 使用者裁定：代號歸牌號軸——原「品種 代號」合併形拆除，品種行歸 models，本行=代號註冊面）",
+   "ja": "セメントドメイン軸再編バッチ（2026-12-02 ユーザー裁定：記号の帰属呼び番号軸——元「品種 記号」統合形を解体，品種行の帰属 models，本行=記号登録面）",
+   "de": "Zement Domainsch-Umordnungsladung (2026-12-02 Benutzerentscheidung: Kurzzeichen zugeordnet Werkstoffbezeichnung Achse —— Original 「 Sorte Kurzzeichen 」 Zusammengeführte Form abgebaut, Sortenzeilen zugeordnet models, diese Zeile = Kurzzeichen-Registrierungsfläche)",
+   "es": "Cemento lote de reordenamiento por dimensión de dominio (2026-12-02 decisión del usuario: designación atribuida a Designación eje —— original 「 variedad designación 」 forma fusionada desmantelada, filas de variedad atribuidas a models, esta fila = superficie de registro de designación)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P1-auto-9dd516c3",
+  "inspection_object_code": "OBJ-SP01-P1",
+  "name": "P·C",
+  "remark": "水泥域维度重排批（2026-12-02 用户裁定：代号归牌号轴——原「品种 代号」合并形拆除，品种行归 models，本行=代号注册面）",
+  "sort_order": 105,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "Cement domain-dimension rearrangement batch (2026-12-02 user ruling: code designation attributed to Designation axis —— original 「 variety code designation 」 merged-form dismantled, variety rows attributed to models, this row = code designation registration surface)",
+   "zh-TW": "水泥域維度重排批（2026-12-02 使用者裁定：代號歸牌號軸——原「品種 代號」合併形拆除，品種行歸 models，本行=代號註冊面）",
+   "ja": "セメントドメイン軸再編バッチ（2026-12-02 ユーザー裁定：記号の帰属呼び番号軸——元「品種 記号」統合形を解体，品種行の帰属 models，本行=記号登録面）",
+   "de": "Zement Domainsch-Umordnungsladung (2026-12-02 Benutzerentscheidung: Kurzzeichen zugeordnet Werkstoffbezeichnung Achse —— Original 「 Sorte Kurzzeichen 」 Zusammengeführte Form abgebaut, Sortenzeilen zugeordnet models, diese Zeile = Kurzzeichen-Registrierungsfläche)",
+   "es": "Cemento lote de reordenamiento por dimensión de dominio (2026-12-02 decisión del usuario: designación atribuida a Designación eje —— original 「 variedad designación 」 forma fusionada desmantelada, filas de variedad atribuidas a models, esta fila = superficie de registro de designación)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P1-auto-d6b56784",
+  "inspection_object_code": "OBJ-SP01-P1",
+  "name": "P·W-1",
+  "remark": "水泥域维度重排批（2026-12-02 用户裁定：代号归牌号轴——原「品种 代号」合并形拆除，品种行归 models，本行=代号注册面）",
+  "sort_order": 106,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "Cement domain-dimension rearrangement batch (2026-12-02 user ruling: code designation attributed to Designation axis —— original 「 variety code designation 」 merged-form dismantled, variety rows attributed to models, this row = code designation registration surface)",
+   "zh-TW": "水泥域維度重排批（2026-12-02 使用者裁定：代號歸牌號軸——原「品種 代號」合併形拆除，品種行歸 models，本行=代號註冊面）",
+   "ja": "セメントドメイン軸再編バッチ（2026-12-02 ユーザー裁定：記号の帰属呼び番号軸——元「品種 記号」統合形を解体，品種行の帰属 models，本行=記号登録面）",
+   "de": "Zement Domainsch-Umordnungsladung (2026-12-02 Benutzerentscheidung: Kurzzeichen zugeordnet Werkstoffbezeichnung Achse —— Original 「 Sorte Kurzzeichen 」 Zusammengeführte Form abgebaut, Sortenzeilen zugeordnet models, diese Zeile = Kurzzeichen-Registrierungsfläche)",
+   "es": "Cemento lote de reordenamiento por dimensión de dominio (2026-12-02 decisión del usuario: designación atribuida a Designación eje —— original 「 variedad designación 」 forma fusionada desmantelada, filas de variedad atribuidas a models, esta fila = superficie de registro de designación)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P1-auto-506e8a4a",
+  "inspection_object_code": "OBJ-SP01-P1",
+  "name": "P·W-2",
+  "remark": "水泥域维度重排批（2026-12-02 用户裁定：代号归牌号轴——原「品种 代号」合并形拆除，品种行归 models，本行=代号注册面）",
+  "sort_order": 107,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "Cement domain-dimension rearrangement batch (2026-12-02 user ruling: code designation attributed to Designation axis —— original 「 variety code designation 」 merged-form dismantled, variety rows attributed to models, this row = code designation registration surface)",
+   "zh-TW": "水泥域維度重排批（2026-12-02 使用者裁定：代號歸牌號軸——原「品種 代號」合併形拆除，品種行歸 models，本行=代號註冊面）",
+   "ja": "セメントドメイン軸再編バッチ（2026-12-02 ユーザー裁定：記号の帰属呼び番号軸——元「品種 記号」統合形を解体，品種行の帰属 models，本行=記号登録面）",
+   "de": "Zement Domainsch-Umordnungsladung (2026-12-02 Benutzerentscheidung: Kurzzeichen zugeordnet Werkstoffbezeichnung Achse —— Original 「 Sorte Kurzzeichen 」 Zusammengeführte Form abgebaut, Sortenzeilen zugeordnet models, diese Zeile = Kurzzeichen-Registrierungsfläche)",
+   "es": "Cemento lote de reordenamiento por dimensión de dominio (2026-12-02 decisión del usuario: designación atribuida a Designación eje —— original 「 variedad designación 」 forma fusionada desmantelada, filas de variedad atribuidas a models, esta fila = superficie de registro de designación)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P2-HPB300",
+  "inspection_object_code": "OBJ-SP01-P2",
+  "name": "HPB300",
+  "remark": "牌号注册面，标准面：GB/T 1499.1（热轧光圆钢筋）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
+  "sort_order": 1,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "Designation registration surface, standard surface: GB/T 1499.1 (hot-rolled plain round Rebar) (2026-12-02 Rebar domain-dimension rearrangement batch normalized pure Designation: category-prefix mixed rows with auto duplicate row closure, repealed Designation HPB235/HRB335 family retired with batch)",
+   "zh-TW": "牌號註冊面，標準面：GB/T 1499.1（熱軋光圓鋼筋）（2026-12-02 鋼筋域維度重排批歸一純牌號：類別前綴混寫行與 auto 重複行收口，廢止牌號 HPB235/HRB335 族隨批退役）",
+   "ja": "呼び番号登録面，規格面：GB/T 1499.1（熱間圧延丸鋼鉄筋）（2026-12-02 鉄筋ドメイン軸再編バッチ正規化呼び番号：カテゴリ接頭辞混在行と auto 重複行の収束，廃止呼び番号 HPB235/HRB335 族はバッチと共に退役）",
+   "de": "Werkstoffbezeichnung Registrierungsfläche, Normfläche: GB/T 1499.1 (warmgewalzt glatt rund Bewehrungsstahl) (2026-12-02 Bewehrungsstahl Domainsch-Umordnung normalisiert rein Werkstoffbezeichnung: klassenpräfix-gemischte Zeilen mit auto Duplikatzeilen-Abschluss, aufgehoben Werkstoffbezeichnung HPB235/HRB335 Familie mit Ladung außer Dienst)",
+   "es": "Designación superficie de registro, superficie de norma: GB/T 1499.1 (laminado en caliente liso redondo Acero de refuerzo) (2026-12-02 Acero de refuerzo lote de reordenamiento por dominio normalizado puro Designación: filas mezcladas con prefijo de categoría auto cierre de filas duplicadas, derogado Designación HPB235/HRB335 familia retirada con el lote)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P2-HRB400",
+  "inspection_object_code": "OBJ-SP01-P2",
+  "name": "HRB400",
+  "remark": "牌号注册面，标准面：GB 1499.2-2024（普通热轧带肋钢筋牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
+  "sort_order": 2,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "Designation registration surface, standard surface: GB 1499.2-2024 (ordinary hot-rolled ribbed Rebar Designation) (2026-12-02 Rebar domain-dimension rearrangement batch normalized pure Designation: category-prefix mixed rows with auto duplicate row closure, repealed Designation HPB235/HRB335 family retired with batch)",
+   "zh-TW": "牌號註冊面，標準面：GB 1499.2-2024（普通熱軋帶肋鋼筋牌號）（2026-12-02 鋼筋域維度重排批歸一純牌號：類別前綴混寫行與 auto 重複行收口，廢止牌號 HPB235/HRB335 族隨批退役）",
+   "ja": "呼び番号登録面，規格面：GB 1499.2-2024（普通熱間圧延リブ付き鉄筋呼び番号）（2026-12-02 鉄筋ドメイン軸再編バッチ正規化呼び番号：カテゴリ接頭辞混在行と auto 重複行の収束，廃止呼び番号 HPB235/HRB335 族はバッチと共に退役）",
+   "de": "Werkstoffbezeichnung Registrierungsfläche, Normfläche: GB 1499.2-2024 (normal warmgewalzt gerippt Bewehrungsstahl Werkstoffbezeichnung) (2026-12-02 Bewehrungsstahl Domainsch-Umordnung normalisiert rein Werkstoffbezeichnung: klassenpräfix-gemischte Zeilen mit auto Duplikatzeilen-Abschluss, aufgehoben Werkstoffbezeichnung HPB235/HRB335 Familie mit Ladung außer Dienst)",
+   "es": "Designación superficie de registro, superficie de norma: GB 1499.2-2024 (laminado caliente ordinario con nervaduras Acero de refuerzo Designación) (2026-12-02 Acero de refuerzo lote de reordenamiento por dominio normalizado puro Designación: filas mezcladas con prefijo de categoría auto cierre de filas duplicadas, derogado Designación HPB235/HRB335 familia retirada con el lote)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P2-HRB400E",
+  "inspection_object_code": "OBJ-SP01-P2",
+  "name": "HRB400E",
+  "remark": "牌号注册面，标准面：GB 1499.2-2024（普通热轧带肋钢筋牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
+  "sort_order": 3,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "Designation registration surface, standard surface: GB 1499.2-2024 (ordinary hot-rolled ribbed Rebar Designation) (2026-12-02 Rebar domain-dimension rearrangement batch normalized pure Designation: category-prefix mixed rows with auto duplicate row closure, repealed Designation HPB235/HRB335 family retired with batch)",
+   "zh-TW": "牌號註冊面，標準面：GB 1499.2-2024（普通熱軋帶肋鋼筋牌號）（2026-12-02 鋼筋域維度重排批歸一純牌號：類別前綴混寫行與 auto 重複行收口，廢止牌號 HPB235/HRB335 族隨批退役）",
+   "ja": "呼び番号登録面，規格面：GB 1499.2-2024（普通熱間圧延リブ付き鉄筋呼び番号）（2026-12-02 鉄筋ドメイン軸再編バッチ正規化呼び番号：カテゴリ接頭辞混在行と auto 重複行の収束，廃止呼び番号 HPB235/HRB335 族はバッチと共に退役）",
+   "de": "Werkstoffbezeichnung Registrierungsfläche, Normfläche: GB 1499.2-2024 (normal warmgewalzt gerippt Bewehrungsstahl Werkstoffbezeichnung) (2026-12-02 Bewehrungsstahl Domainsch-Umordnung normalisiert rein Werkstoffbezeichnung: klassenpräfix-gemischte Zeilen mit auto Duplikatzeilen-Abschluss, aufgehoben Werkstoffbezeichnung HPB235/HRB335 Familie mit Ladung außer Dienst)",
+   "es": "Designación superficie de registro, superficie de norma: GB 1499.2-2024 (laminado caliente ordinario con nervaduras Acero de refuerzo Designación) (2026-12-02 Acero de refuerzo lote de reordenamiento por dominio normalizado puro Designación: filas mezcladas con prefijo de categoría auto cierre de filas duplicadas, derogado Designación HPB235/HRB335 familia retirada con el lote)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P2-HRB500",
+  "inspection_object_code": "OBJ-SP01-P2",
+  "name": "HRB500",
+  "remark": "牌号注册面，标准面：GB 1499.2-2024（普通热轧带肋钢筋牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
+  "sort_order": 4,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "Designation registration surface, standard surface: GB 1499.2-2024 (ordinary hot-rolled ribbed Rebar Designation) (2026-12-02 Rebar domain-dimension rearrangement batch normalized pure Designation: category-prefix mixed rows with auto duplicate row closure, repealed Designation HPB235/HRB335 family retired with batch)",
+   "zh-TW": "牌號註冊面，標準面：GB 1499.2-2024（普通熱軋帶肋鋼筋牌號）（2026-12-02 鋼筋域維度重排批歸一純牌號：類別前綴混寫行與 auto 重複行收口，廢止牌號 HPB235/HRB335 族隨批退役）",
+   "ja": "呼び番号登録面，規格面：GB 1499.2-2024（普通熱間圧延リブ付き鉄筋呼び番号）（2026-12-02 鉄筋ドメイン軸再編バッチ正規化呼び番号：カテゴリ接頭辞混在行と auto 重複行の収束，廃止呼び番号 HPB235/HRB335 族はバッチと共に退役）",
+   "de": "Werkstoffbezeichnung Registrierungsfläche, Normfläche: GB 1499.2-2024 (normal warmgewalzt gerippt Bewehrungsstahl Werkstoffbezeichnung) (2026-12-02 Bewehrungsstahl Domainsch-Umordnung normalisiert rein Werkstoffbezeichnung: klassenpräfix-gemischte Zeilen mit auto Duplikatzeilen-Abschluss, aufgehoben Werkstoffbezeichnung HPB235/HRB335 Familie mit Ladung außer Dienst)",
+   "es": "Designación superficie de registro, superficie de norma: GB 1499.2-2024 (laminado caliente ordinario con nervaduras Acero de refuerzo Designación) (2026-12-02 Acero de refuerzo lote de reordenamiento por dominio normalizado puro Designación: filas mezcladas con prefijo de categoría auto cierre de filas duplicadas, derogado Designación HPB235/HRB335 familia retirada con el lote)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P2-HRB500E",
+  "inspection_object_code": "OBJ-SP01-P2",
+  "name": "HRB500E",
+  "remark": "牌号注册面，标准面：GB 1499.2-2024（普通热轧带肋钢筋牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
+  "sort_order": 5,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "Designation registration surface, standard surface: GB 1499.2-2024 (ordinary hot-rolled ribbed Rebar Designation) (2026-12-02 Rebar domain-dimension rearrangement batch normalized pure Designation: category-prefix mixed rows with auto duplicate row closure, repealed Designation HPB235/HRB335 family retired with batch)",
+   "zh-TW": "牌號註冊面，標準面：GB 1499.2-2024（普通熱軋帶肋鋼筋牌號）（2026-12-02 鋼筋域維度重排批歸一純牌號：類別前綴混寫行與 auto 重複行收口，廢止牌號 HPB235/HRB335 族隨批退役）",
+   "ja": "呼び番号登録面，規格面：GB 1499.2-2024（普通熱間圧延リブ付き鉄筋呼び番号）（2026-12-02 鉄筋ドメイン軸再編バッチ正規化呼び番号：カテゴリ接頭辞混在行と auto 重複行の収束，廃止呼び番号 HPB235/HRB335 族はバッチと共に退役）",
+   "de": "Werkstoffbezeichnung Registrierungsfläche, Normfläche: GB 1499.2-2024 (normal warmgewalzt gerippt Bewehrungsstahl Werkstoffbezeichnung) (2026-12-02 Bewehrungsstahl Domainsch-Umordnung normalisiert rein Werkstoffbezeichnung: klassenpräfix-gemischte Zeilen mit auto Duplikatzeilen-Abschluss, aufgehoben Werkstoffbezeichnung HPB235/HRB335 Familie mit Ladung außer Dienst)",
+   "es": "Designación superficie de registro, superficie de norma: GB 1499.2-2024 (laminado caliente ordinario con nervaduras Acero de refuerzo Designación) (2026-12-02 Acero de refuerzo lote de reordenamiento por dominio normalizado puro Designación: filas mezcladas con prefijo de categoría auto cierre de filas duplicadas, derogado Designación HPB235/HRB335 familia retirada con el lote)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P2-HRB600",
+  "inspection_object_code": "OBJ-SP01-P2",
+  "name": "HRB600",
+  "remark": "牌号注册面，标准面：GB 1499.2-2024（普通热轧带肋钢筋牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
+  "sort_order": 6,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "Designation registration surface, standard surface: GB 1499.2-2024 (ordinary hot-rolled ribbed Rebar Designation) (2026-12-02 Rebar domain-dimension rearrangement batch normalized pure Designation: category-prefix mixed rows with auto duplicate row closure, repealed Designation HPB235/HRB335 family retired with batch)",
+   "zh-TW": "牌號註冊面，標準面：GB 1499.2-2024（普通熱軋帶肋鋼筋牌號）（2026-12-02 鋼筋域維度重排批歸一純牌號：類別前綴混寫行與 auto 重複行收口，廢止牌號 HPB235/HRB335 族隨批退役）",
+   "ja": "呼び番号登録面，規格面：GB 1499.2-2024（普通熱間圧延リブ付き鉄筋呼び番号）（2026-12-02 鉄筋ドメイン軸再編バッチ正規化呼び番号：カテゴリ接頭辞混在行と auto 重複行の収束，廃止呼び番号 HPB235/HRB335 族はバッチと共に退役）",
+   "de": "Werkstoffbezeichnung Registrierungsfläche, Normfläche: GB 1499.2-2024 (normal warmgewalzt gerippt Bewehrungsstahl Werkstoffbezeichnung) (2026-12-02 Bewehrungsstahl Domainsch-Umordnung normalisiert rein Werkstoffbezeichnung: klassenpräfix-gemischte Zeilen mit auto Duplikatzeilen-Abschluss, aufgehoben Werkstoffbezeichnung HPB235/HRB335 Familie mit Ladung außer Dienst)",
+   "es": "Designación superficie de registro, superficie de norma: GB 1499.2-2024 (laminado caliente ordinario con nervaduras Acero de refuerzo Designación) (2026-12-02 Acero de refuerzo lote de reordenamiento por dominio normalizado puro Designación: filas mezcladas con prefijo de categoría auto cierre de filas duplicadas, derogado Designación HPB235/HRB335 familia retirada con el lote)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P2-HRBF400",
+  "inspection_object_code": "OBJ-SP01-P2",
+  "name": "HRBF400",
+  "remark": "牌号注册面，标准面：GB 1499.2-2024（细晶粒热轧带肋钢筋牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
+  "sort_order": 7,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "Designation registration surface, standard surface: GB 1499.2-2024 (fine-grain hot-rolled ribbed Rebar Designation) (2026-12-02 Rebar domain-dimension rearrangement batch normalized pure Designation: category-prefix mixed rows with auto duplicate row closure, repealed Designation HPB235/HRB335 family retired with batch)",
+   "zh-TW": "牌號註冊面，標準面：GB 1499.2-2024（細晶粒熱軋帶肋鋼筋牌號）（2026-12-02 鋼筋域維度重排批歸一純牌號：類別前綴混寫行與 auto 重複行收口，廢止牌號 HPB235/HRB335 族隨批退役）",
+   "ja": "呼び番号登録面，規格面：GB 1499.2-2024（細粒熱間圧延リブ付き鉄筋呼び番号）（2026-12-02 鉄筋ドメイン軸再編バッチ正規化呼び番号：カテゴリ接頭辞混在行と auto 重複行の収束，廃止呼び番号 HPB235/HRB335 族はバッチと共に退役）",
+   "de": "Werkstoffbezeichnung Registrierungsfläche, Normfläche: GB 1499.2-2024 (feinkörnig warmgewalzt gerippt Bewehrungsstahl Werkstoffbezeichnung) (2026-12-02 Bewehrungsstahl Domainsch-Umordnung normalisiert rein Werkstoffbezeichnung: klassenpräfix-gemischte Zeilen mit auto Duplikatzeilen-Abschluss, aufgehoben Werkstoffbezeichnung HPB235/HRB335 Familie mit Ladung außer Dienst)",
+   "es": "Designación superficie de registro, superficie de norma: GB 1499.2-2024 (grano fino laminado en caliente con nervaduras Acero de refuerzo Designación) (2026-12-02 Acero de refuerzo lote de reordenamiento por dominio normalizado puro Designación: filas mezcladas con prefijo de categoría auto cierre de filas duplicadas, derogado Designación HPB235/HRB335 familia retirada con el lote)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P2-HRBF400E",
+  "inspection_object_code": "OBJ-SP01-P2",
+  "name": "HRBF400E",
+  "remark": "牌号注册面，标准面：GB 1499.2-2024（细晶粒热轧带肋钢筋牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
+  "sort_order": 8,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "Designation registration surface, standard surface: GB 1499.2-2024 (fine-grain hot-rolled ribbed Rebar Designation) (2026-12-02 Rebar domain-dimension rearrangement batch normalized pure Designation: category-prefix mixed rows with auto duplicate row closure, repealed Designation HPB235/HRB335 family retired with batch)",
+   "zh-TW": "牌號註冊面，標準面：GB 1499.2-2024（細晶粒熱軋帶肋鋼筋牌號）（2026-12-02 鋼筋域維度重排批歸一純牌號：類別前綴混寫行與 auto 重複行收口，廢止牌號 HPB235/HRB335 族隨批退役）",
+   "ja": "呼び番号登録面，規格面：GB 1499.2-2024（細粒熱間圧延リブ付き鉄筋呼び番号）（2026-12-02 鉄筋ドメイン軸再編バッチ正規化呼び番号：カテゴリ接頭辞混在行と auto 重複行の収束，廃止呼び番号 HPB235/HRB335 族はバッチと共に退役）",
+   "de": "Werkstoffbezeichnung Registrierungsfläche, Normfläche: GB 1499.2-2024 (feinkörnig warmgewalzt gerippt Bewehrungsstahl Werkstoffbezeichnung) (2026-12-02 Bewehrungsstahl Domainsch-Umordnung normalisiert rein Werkstoffbezeichnung: klassenpräfix-gemischte Zeilen mit auto Duplikatzeilen-Abschluss, aufgehoben Werkstoffbezeichnung HPB235/HRB335 Familie mit Ladung außer Dienst)",
+   "es": "Designación superficie de registro, superficie de norma: GB 1499.2-2024 (grano fino laminado en caliente con nervaduras Acero de refuerzo Designación) (2026-12-02 Acero de refuerzo lote de reordenamiento por dominio normalizado puro Designación: filas mezcladas con prefijo de categoría auto cierre de filas duplicadas, derogado Designación HPB235/HRB335 familia retirada con el lote)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P2-HRBF500",
+  "inspection_object_code": "OBJ-SP01-P2",
+  "name": "HRBF500",
+  "remark": "牌号注册面，标准面：GB 1499.2-2024（细晶粒热轧带肋钢筋牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
+  "sort_order": 9,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "Designation registration surface, standard surface: GB 1499.2-2024 (fine-grain hot-rolled ribbed Rebar Designation) (2026-12-02 Rebar domain-dimension rearrangement batch normalized pure Designation: category-prefix mixed rows with auto duplicate row closure, repealed Designation HPB235/HRB335 family retired with batch)",
+   "zh-TW": "牌號註冊面，標準面：GB 1499.2-2024（細晶粒熱軋帶肋鋼筋牌號）（2026-12-02 鋼筋域維度重排批歸一純牌號：類別前綴混寫行與 auto 重複行收口，廢止牌號 HPB235/HRB335 族隨批退役）",
+   "ja": "呼び番号登録面，規格面：GB 1499.2-2024（細粒熱間圧延リブ付き鉄筋呼び番号）（2026-12-02 鉄筋ドメイン軸再編バッチ正規化呼び番号：カテゴリ接頭辞混在行と auto 重複行の収束，廃止呼び番号 HPB235/HRB335 族はバッチと共に退役）",
+   "de": "Werkstoffbezeichnung Registrierungsfläche, Normfläche: GB 1499.2-2024 (feinkörnig warmgewalzt gerippt Bewehrungsstahl Werkstoffbezeichnung) (2026-12-02 Bewehrungsstahl Domainsch-Umordnung normalisiert rein Werkstoffbezeichnung: klassenpräfix-gemischte Zeilen mit auto Duplikatzeilen-Abschluss, aufgehoben Werkstoffbezeichnung HPB235/HRB335 Familie mit Ladung außer Dienst)",
+   "es": "Designación superficie de registro, superficie de norma: GB 1499.2-2024 (grano fino laminado en caliente con nervaduras Acero de refuerzo Designación) (2026-12-02 Acero de refuerzo lote de reordenamiento por dominio normalizado puro Designación: filas mezcladas con prefijo de categoría auto cierre de filas duplicadas, derogado Designación HPB235/HRB335 familia retirada con el lote)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P2-HRBF500E",
+  "inspection_object_code": "OBJ-SP01-P2",
+  "name": "HRBF500E",
+  "remark": "牌号注册面，标准面：GB 1499.2-2024（细晶粒热轧带肋钢筋牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
+  "sort_order": 10,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "Designation registration surface, standard surface: GB 1499.2-2024 (fine-grain hot-rolled ribbed Rebar Designation) (2026-12-02 Rebar domain-dimension rearrangement batch normalized pure Designation: category-prefix mixed rows with auto duplicate row closure, repealed Designation HPB235/HRB335 family retired with batch)",
+   "zh-TW": "牌號註冊面，標準面：GB 1499.2-2024（細晶粒熱軋帶肋鋼筋牌號）（2026-12-02 鋼筋域維度重排批歸一純牌號：類別前綴混寫行與 auto 重複行收口，廢止牌號 HPB235/HRB335 族隨批退役）",
+   "ja": "呼び番号登録面，規格面：GB 1499.2-2024（細粒熱間圧延リブ付き鉄筋呼び番号）（2026-12-02 鉄筋ドメイン軸再編バッチ正規化呼び番号：カテゴリ接頭辞混在行と auto 重複行の収束，廃止呼び番号 HPB235/HRB335 族はバッチと共に退役）",
+   "de": "Werkstoffbezeichnung Registrierungsfläche, Normfläche: GB 1499.2-2024 (feinkörnig warmgewalzt gerippt Bewehrungsstahl Werkstoffbezeichnung) (2026-12-02 Bewehrungsstahl Domainsch-Umordnung normalisiert rein Werkstoffbezeichnung: klassenpräfix-gemischte Zeilen mit auto Duplikatzeilen-Abschluss, aufgehoben Werkstoffbezeichnung HPB235/HRB335 Familie mit Ladung außer Dienst)",
+   "es": "Designación superficie de registro, superficie de norma: GB 1499.2-2024 (grano fino laminado en caliente con nervaduras Acero de refuerzo Designación) (2026-12-02 Acero de refuerzo lote de reordenamiento por dominio normalizado puro Designación: filas mezcladas con prefijo de categoría auto cierre de filas duplicadas, derogado Designación HPB235/HRB335 familia retirada con el lote)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P2-RRB400",
+  "inspection_object_code": "OBJ-SP01-P2",
+  "name": "RRB400",
+  "remark": "牌号注册面，标准面：GB/T 13014（余热处理带肋钢筋牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
+  "sort_order": 11,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "Designation registration surface, standard surface: GB/T 13014 (residual-heat-treated ribbed Rebar Designation) (2026-12-02 Rebar domain-dimension rearrangement batch normalized pure Designation: category-prefix mixed rows with auto duplicate row closure, repealed Designation HPB235/HRB335 family retired with batch)",
+   "zh-TW": "牌號註冊面，標準面：GB/T 13014（餘熱處理帶肋鋼筋牌號）（2026-12-02 鋼筋域維度重排批歸一純牌號：類別前綴混寫行與 auto 重複行收口，廢止牌號 HPB235/HRB335 族隨批退役）",
+   "ja": "呼び番号登録面，規格面：GB/T 13014（余熱処理リブ付き鉄筋呼び番号）（2026-12-02 鉄筋ドメイン軸再編バッチ正規化呼び番号：カテゴリ接頭辞混在行と auto 重複行の収束，廃止呼び番号 HPB235/HRB335 族はバッチと共に退役）",
+   "de": "Werkstoffbezeichnung Registrierungsfläche, Normfläche: GB/T 13014 (Restwärme-behandelt gerippt Bewehrungsstahl Werkstoffbezeichnung) (2026-12-02 Bewehrungsstahl Domainsch-Umordnung normalisiert rein Werkstoffbezeichnung: klassenpräfix-gemischte Zeilen mit auto Duplikatzeilen-Abschluss, aufgehoben Werkstoffbezeichnung HPB235/HRB335 Familie mit Ladung außer Dienst)",
+   "es": "Designación superficie de registro, superficie de norma: GB/T 13014 (tratado con calor residual con nervaduras Acero de refuerzo Designación) (2026-12-02 Acero de refuerzo lote de reordenamiento por dominio normalizado puro Designación: filas mezcladas con prefijo de categoría auto cierre de filas duplicadas, derogado Designación HPB235/HRB335 familia retirada con el lote)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P2-RRB400W",
+  "inspection_object_code": "OBJ-SP01-P2",
+  "name": "RRB400W",
+  "remark": "牌号注册面，标准面：GB/T 13014（余热处理带肋钢筋牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
+  "sort_order": 12,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "Designation registration surface, standard surface: GB/T 13014 (residual-heat-treated ribbed Rebar Designation) (2026-12-02 Rebar domain-dimension rearrangement batch normalized pure Designation: category-prefix mixed rows with auto duplicate row closure, repealed Designation HPB235/HRB335 family retired with batch)",
+   "zh-TW": "牌號註冊面，標準面：GB/T 13014（餘熱處理帶肋鋼筋牌號）（2026-12-02 鋼筋域維度重排批歸一純牌號：類別前綴混寫行與 auto 重複行收口，廢止牌號 HPB235/HRB335 族隨批退役）",
+   "ja": "呼び番号登録面，規格面：GB/T 13014（余熱処理リブ付き鉄筋呼び番号）（2026-12-02 鉄筋ドメイン軸再編バッチ正規化呼び番号：カテゴリ接頭辞混在行と auto 重複行の収束，廃止呼び番号 HPB235/HRB335 族はバッチと共に退役）",
+   "de": "Werkstoffbezeichnung Registrierungsfläche, Normfläche: GB/T 13014 (Restwärme-behandelt gerippt Bewehrungsstahl Werkstoffbezeichnung) (2026-12-02 Bewehrungsstahl Domainsch-Umordnung normalisiert rein Werkstoffbezeichnung: klassenpräfix-gemischte Zeilen mit auto Duplikatzeilen-Abschluss, aufgehoben Werkstoffbezeichnung HPB235/HRB335 Familie mit Ladung außer Dienst)",
+   "es": "Designación superficie de registro, superficie de norma: GB/T 13014 (tratado con calor residual con nervaduras Acero de refuerzo Designación) (2026-12-02 Acero de refuerzo lote de reordenamiento por dominio normalizado puro Designación: filas mezcladas con prefijo de categoría auto cierre de filas duplicadas, derogado Designación HPB235/HRB335 familia retirada con el lote)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P2-RRB500",
+  "inspection_object_code": "OBJ-SP01-P2",
+  "name": "RRB500",
+  "remark": "牌号注册面，标准面：GB/T 13014（余热处理带肋钢筋牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
+  "sort_order": 13,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "Designation registration surface, standard surface: GB/T 13014 (residual-heat-treated ribbed Rebar Designation) (2026-12-02 Rebar domain-dimension rearrangement batch normalized pure Designation: category-prefix mixed rows with auto duplicate row closure, repealed Designation HPB235/HRB335 family retired with batch)",
+   "zh-TW": "牌號註冊面，標準面：GB/T 13014（餘熱處理帶肋鋼筋牌號）（2026-12-02 鋼筋域維度重排批歸一純牌號：類別前綴混寫行與 auto 重複行收口，廢止牌號 HPB235/HRB335 族隨批退役）",
+   "ja": "呼び番号登録面，規格面：GB/T 13014（余熱処理リブ付き鉄筋呼び番号）（2026-12-02 鉄筋ドメイン軸再編バッチ正規化呼び番号：カテゴリ接頭辞混在行と auto 重複行の収束，廃止呼び番号 HPB235/HRB335 族はバッチと共に退役）",
+   "de": "Werkstoffbezeichnung Registrierungsfläche, Normfläche: GB/T 13014 (Restwärme-behandelt gerippt Bewehrungsstahl Werkstoffbezeichnung) (2026-12-02 Bewehrungsstahl Domainsch-Umordnung normalisiert rein Werkstoffbezeichnung: klassenpräfix-gemischte Zeilen mit auto Duplikatzeilen-Abschluss, aufgehoben Werkstoffbezeichnung HPB235/HRB335 Familie mit Ladung außer Dienst)",
+   "es": "Designación superficie de registro, superficie de norma: GB/T 13014 (tratado con calor residual con nervaduras Acero de refuerzo Designación) (2026-12-02 Acero de refuerzo lote de reordenamiento por dominio normalizado puro Designación: filas mezcladas con prefijo de categoría auto cierre de filas duplicadas, derogado Designación HPB235/HRB335 familia retirada con el lote)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P2-CPB550",
+  "inspection_object_code": "OBJ-SP01-P2",
+  "name": "CPB550",
+  "remark": "牌号注册面，标准面：GB 13788-2024（冷轧带肋钢筋牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
+  "sort_order": 14,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "Designation registration surface, standard surface: GB 13788-2024 (cold-rolled ribbed Rebar Designation) (2026-12-02 Rebar domain-dimension rearrangement batch normalized pure Designation: category-prefix mixed rows with auto duplicate row closure, repealed Designation HPB235/HRB335 family retired with batch)",
+   "zh-TW": "牌號註冊面，標準面：GB 13788-2024（冷軋帶肋鋼筋牌號）（2026-12-02 鋼筋域維度重排批歸一純牌號：類別前綴混寫行與 auto 重複行收口，廢止牌號 HPB235/HRB335 族隨批退役）",
+   "ja": "呼び番号登録面，規格面：GB 13788-2024（冷間圧延リブ付き鉄筋呼び番号）（2026-12-02 鉄筋ドメイン軸再編バッチ正規化呼び番号：カテゴリ接頭辞混在行と auto 重複行の収束，廃止呼び番号 HPB235/HRB335 族はバッチと共に退役）",
+   "de": "Werkstoffbezeichnung Registrierungsfläche, Normfläche: GB 13788-2024 (kaltgewalzt gerippt Bewehrungsstahl Werkstoffbezeichnung) (2026-12-02 Bewehrungsstahl Domainsch-Umordnung normalisiert rein Werkstoffbezeichnung: klassenpräfix-gemischte Zeilen mit auto Duplikatzeilen-Abschluss, aufgehoben Werkstoffbezeichnung HPB235/HRB335 Familie mit Ladung außer Dienst)",
+   "es": "Designación superficie de registro, superficie de norma: GB 13788-2024 (laminado en frío con nervaduras Acero de refuerzo Designación) (2026-12-02 Acero de refuerzo lote de reordenamiento por dominio normalizado puro Designación: filas mezcladas con prefijo de categoría auto cierre de filas duplicadas, derogado Designación HPB235/HRB335 familia retirada con el lote)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P2-CRB550",
+  "inspection_object_code": "OBJ-SP01-P2",
+  "name": "CRB550",
+  "remark": "牌号注册面，标准面：GB 13788-2024（冷轧带肋钢筋牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
+  "sort_order": 15,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "Designation registration surface, standard surface: GB 13788-2024 (cold-rolled ribbed Rebar Designation) (2026-12-02 Rebar domain-dimension rearrangement batch normalized pure Designation: category-prefix mixed rows with auto duplicate row closure, repealed Designation HPB235/HRB335 family retired with batch)",
+   "zh-TW": "牌號註冊面，標準面：GB 13788-2024（冷軋帶肋鋼筋牌號）（2026-12-02 鋼筋域維度重排批歸一純牌號：類別前綴混寫行與 auto 重複行收口，廢止牌號 HPB235/HRB335 族隨批退役）",
+   "ja": "呼び番号登録面，規格面：GB 13788-2024（冷間圧延リブ付き鉄筋呼び番号）（2026-12-02 鉄筋ドメイン軸再編バッチ正規化呼び番号：カテゴリ接頭辞混在行と auto 重複行の収束，廃止呼び番号 HPB235/HRB335 族はバッチと共に退役）",
+   "de": "Werkstoffbezeichnung Registrierungsfläche, Normfläche: GB 13788-2024 (kaltgewalzt gerippt Bewehrungsstahl Werkstoffbezeichnung) (2026-12-02 Bewehrungsstahl Domainsch-Umordnung normalisiert rein Werkstoffbezeichnung: klassenpräfix-gemischte Zeilen mit auto Duplikatzeilen-Abschluss, aufgehoben Werkstoffbezeichnung HPB235/HRB335 Familie mit Ladung außer Dienst)",
+   "es": "Designación superficie de registro, superficie de norma: GB 13788-2024 (laminado en frío con nervaduras Acero de refuerzo Designación) (2026-12-02 Acero de refuerzo lote de reordenamiento por dominio normalizado puro Designación: filas mezcladas con prefijo de categoría auto cierre de filas duplicadas, derogado Designación HPB235/HRB335 familia retirada con el lote)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P2-CRB600H",
+  "inspection_object_code": "OBJ-SP01-P2",
+  "name": "CRB600H",
+  "remark": "牌号注册面，标准面：GB 13788-2024（冷轧带肋钢筋牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
+  "sort_order": 16,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "Designation registration surface, standard surface: GB 13788-2024 (cold-rolled ribbed Rebar Designation) (2026-12-02 Rebar domain-dimension rearrangement batch normalized pure Designation: category-prefix mixed rows with auto duplicate row closure, repealed Designation HPB235/HRB335 family retired with batch)",
+   "zh-TW": "牌號註冊面，標準面：GB 13788-2024（冷軋帶肋鋼筋牌號）（2026-12-02 鋼筋域維度重排批歸一純牌號：類別前綴混寫行與 auto 重複行收口，廢止牌號 HPB235/HRB335 族隨批退役）",
+   "ja": "呼び番号登録面，規格面：GB 13788-2024（冷間圧延リブ付き鉄筋呼び番号）（2026-12-02 鉄筋ドメイン軸再編バッチ正規化呼び番号：カテゴリ接頭辞混在行と auto 重複行の収束，廃止呼び番号 HPB235/HRB335 族はバッチと共に退役）",
+   "de": "Werkstoffbezeichnung Registrierungsfläche, Normfläche: GB 13788-2024 (kaltgewalzt gerippt Bewehrungsstahl Werkstoffbezeichnung) (2026-12-02 Bewehrungsstahl Domainsch-Umordnung normalisiert rein Werkstoffbezeichnung: klassenpräfix-gemischte Zeilen mit auto Duplikatzeilen-Abschluss, aufgehoben Werkstoffbezeichnung HPB235/HRB335 Familie mit Ladung außer Dienst)",
+   "es": "Designación superficie de registro, superficie de norma: GB 13788-2024 (laminado en frío con nervaduras Acero de refuerzo Designación) (2026-12-02 Acero de refuerzo lote de reordenamiento por dominio normalizado puro Designación: filas mezcladas con prefijo de categoría auto cierre de filas duplicadas, derogado Designación HPB235/HRB335 familia retirada con el lote)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P2-CRB650",
+  "inspection_object_code": "OBJ-SP01-P2",
+  "name": "CRB650",
+  "remark": "牌号注册面，标准面：GB 13788-2024（冷轧带肋钢筋牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
+  "sort_order": 17,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "Designation registration surface, standard surface: GB 13788-2024 (cold-rolled ribbed Rebar Designation) (2026-12-02 Rebar domain-dimension rearrangement batch normalized pure Designation: category-prefix mixed rows with auto duplicate row closure, repealed Designation HPB235/HRB335 family retired with batch)",
+   "zh-TW": "牌號註冊面，標準面：GB 13788-2024（冷軋帶肋鋼筋牌號）（2026-12-02 鋼筋域維度重排批歸一純牌號：類別前綴混寫行與 auto 重複行收口，廢止牌號 HPB235/HRB335 族隨批退役）",
+   "ja": "呼び番号登録面，規格面：GB 13788-2024（冷間圧延リブ付き鉄筋呼び番号）（2026-12-02 鉄筋ドメイン軸再編バッチ正規化呼び番号：カテゴリ接頭辞混在行と auto 重複行の収束，廃止呼び番号 HPB235/HRB335 族はバッチと共に退役）",
+   "de": "Werkstoffbezeichnung Registrierungsfläche, Normfläche: GB 13788-2024 (kaltgewalzt gerippt Bewehrungsstahl Werkstoffbezeichnung) (2026-12-02 Bewehrungsstahl Domainsch-Umordnung normalisiert rein Werkstoffbezeichnung: klassenpräfix-gemischte Zeilen mit auto Duplikatzeilen-Abschluss, aufgehoben Werkstoffbezeichnung HPB235/HRB335 Familie mit Ladung außer Dienst)",
+   "es": "Designación superficie de registro, superficie de norma: GB 13788-2024 (laminado en frío con nervaduras Acero de refuerzo Designación) (2026-12-02 Acero de refuerzo lote de reordenamiento por dominio normalizado puro Designación: filas mezcladas con prefijo de categoría auto cierre de filas duplicadas, derogado Designación HPB235/HRB335 familia retirada con el lote)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P2-CRB800",
+  "inspection_object_code": "OBJ-SP01-P2",
+  "name": "CRB800",
+  "remark": "牌号注册面，标准面：GB 13788-2024（冷轧带肋钢筋牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
+  "sort_order": 18,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "Designation registration surface, standard surface: GB 13788-2024 (cold-rolled ribbed Rebar Designation) (2026-12-02 Rebar domain-dimension rearrangement batch normalized pure Designation: category-prefix mixed rows with auto duplicate row closure, repealed Designation HPB235/HRB335 family retired with batch)",
+   "zh-TW": "牌號註冊面，標準面：GB 13788-2024（冷軋帶肋鋼筋牌號）（2026-12-02 鋼筋域維度重排批歸一純牌號：類別前綴混寫行與 auto 重複行收口，廢止牌號 HPB235/HRB335 族隨批退役）",
+   "ja": "呼び番号登録面，規格面：GB 13788-2024（冷間圧延リブ付き鉄筋呼び番号）（2026-12-02 鉄筋ドメイン軸再編バッチ正規化呼び番号：カテゴリ接頭辞混在行と auto 重複行の収束，廃止呼び番号 HPB235/HRB335 族はバッチと共に退役）",
+   "de": "Werkstoffbezeichnung Registrierungsfläche, Normfläche: GB 13788-2024 (kaltgewalzt gerippt Bewehrungsstahl Werkstoffbezeichnung) (2026-12-02 Bewehrungsstahl Domainsch-Umordnung normalisiert rein Werkstoffbezeichnung: klassenpräfix-gemischte Zeilen mit auto Duplikatzeilen-Abschluss, aufgehoben Werkstoffbezeichnung HPB235/HRB335 Familie mit Ladung außer Dienst)",
+   "es": "Designación superficie de registro, superficie de norma: GB 13788-2024 (laminado en frío con nervaduras Acero de refuerzo Designación) (2026-12-02 Acero de refuerzo lote de reordenamiento por dominio normalizado puro Designación: filas mezcladas con prefijo de categoría auto cierre de filas duplicadas, derogado Designación HPB235/HRB335 familia retirada con el lote)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P2-CRB800H",
+  "inspection_object_code": "OBJ-SP01-P2",
+  "name": "CRB800H",
+  "remark": "牌号注册面，标准面：GB 13788-2024（冷轧带肋钢筋牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
+  "sort_order": 19,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "Designation registration surface, standard surface: GB 13788-2024 (cold-rolled ribbed Rebar Designation) (2026-12-02 Rebar domain-dimension rearrangement batch normalized pure Designation: category-prefix mixed rows with auto duplicate row closure, repealed Designation HPB235/HRB335 family retired with batch)",
+   "zh-TW": "牌號註冊面，標準面：GB 13788-2024（冷軋帶肋鋼筋牌號）（2026-12-02 鋼筋域維度重排批歸一純牌號：類別前綴混寫行與 auto 重複行收口，廢止牌號 HPB235/HRB335 族隨批退役）",
+   "ja": "呼び番号登録面，規格面：GB 13788-2024（冷間圧延リブ付き鉄筋呼び番号）（2026-12-02 鉄筋ドメイン軸再編バッチ正規化呼び番号：カテゴリ接頭辞混在行と auto 重複行の収束，廃止呼び番号 HPB235/HRB335 族はバッチと共に退役）",
+   "de": "Werkstoffbezeichnung Registrierungsfläche, Normfläche: GB 13788-2024 (kaltgewalzt gerippt Bewehrungsstahl Werkstoffbezeichnung) (2026-12-02 Bewehrungsstahl Domainsch-Umordnung normalisiert rein Werkstoffbezeichnung: klassenpräfix-gemischte Zeilen mit auto Duplikatzeilen-Abschluss, aufgehoben Werkstoffbezeichnung HPB235/HRB335 Familie mit Ladung außer Dienst)",
+   "es": "Designación superficie de registro, superficie de norma: GB 13788-2024 (laminado en frío con nervaduras Acero de refuerzo Designación) (2026-12-02 Acero de refuerzo lote de reordenamiento por dominio normalizado puro Designación: filas mezcladas con prefijo de categoría auto cierre de filas duplicadas, derogado Designación HPB235/HRB335 familia retirada con el lote)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P2-CRB970",
+  "inspection_object_code": "OBJ-SP01-P2",
+  "name": "CRB970",
+  "remark": "牌号注册面，标准面：GB 13788-2024（冷轧带肋钢筋牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
+  "sort_order": 20,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "Designation registration surface, standard surface: GB 13788-2024 (cold-rolled ribbed Rebar Designation) (2026-12-02 Rebar domain-dimension rearrangement batch normalized pure Designation: category-prefix mixed rows with auto duplicate row closure, repealed Designation HPB235/HRB335 family retired with batch)",
+   "zh-TW": "牌號註冊面，標準面：GB 13788-2024（冷軋帶肋鋼筋牌號）（2026-12-02 鋼筋域維度重排批歸一純牌號：類別前綴混寫行與 auto 重複行收口，廢止牌號 HPB235/HRB335 族隨批退役）",
+   "ja": "呼び番号登録面，規格面：GB 13788-2024（冷間圧延リブ付き鉄筋呼び番号）（2026-12-02 鉄筋ドメイン軸再編バッチ正規化呼び番号：カテゴリ接頭辞混在行と auto 重複行の収束，廃止呼び番号 HPB235/HRB335 族はバッチと共に退役）",
+   "de": "Werkstoffbezeichnung Registrierungsfläche, Normfläche: GB 13788-2024 (kaltgewalzt gerippt Bewehrungsstahl Werkstoffbezeichnung) (2026-12-02 Bewehrungsstahl Domainsch-Umordnung normalisiert rein Werkstoffbezeichnung: klassenpräfix-gemischte Zeilen mit auto Duplikatzeilen-Abschluss, aufgehoben Werkstoffbezeichnung HPB235/HRB335 Familie mit Ladung außer Dienst)",
+   "es": "Designación superficie de registro, superficie de norma: GB 13788-2024 (laminado en frío con nervaduras Acero de refuerzo Designación) (2026-12-02 Acero de refuerzo lote de reordenamiento por dominio normalizado puro Designación: filas mezcladas con prefijo de categoría auto cierre de filas duplicadas, derogado Designación HPB235/HRB335 familia retirada con el lote)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P2-PSB785",
+  "inspection_object_code": "OBJ-SP01-P2",
+  "name": "PSB785",
+  "remark": "牌号注册面，标准面：GB/T 20065-2016（预应力混凝土用钢棒牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
+  "sort_order": 21,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "Designation registration surface, standard surface: GB/T 20065-2016 (prestressed Concrete steel bars for Designation) (2026-12-02 Rebar domain-dimension rearrangement batch normalized pure Designation: category-prefix mixed rows with auto duplicate row closure, repealed Designation HPB235/HRB335 family retired with batch)",
+   "zh-TW": "牌號註冊面，標準面：GB/T 20065-2016（預應力混凝土用鋼棒牌號）（2026-12-02 鋼筋域維度重排批歸一純牌號：類別前綴混寫行與 auto 重複行收口，廢止牌號 HPB235/HRB335 族隨批退役）",
+   "ja": "呼び番号登録面，規格面：GB/T 20065-2016（プレストレスコンクリート用鋼棒呼び番号）（2026-12-02 鉄筋ドメイン軸再編バッチ正規化呼び番号：カテゴリ接頭辞混在行と auto 重複行の収束，廃止呼び番号 HPB235/HRB335 族はバッチと共に退役）",
+   "de": "Werkstoffbezeichnung Registrierungsfläche, Normfläche: GB/T 20065-2016 (Spannbeton Beton Stahlstäbe für Werkstoffbezeichnung) (2026-12-02 Bewehrungsstahl Domainsch-Umordnung normalisiert rein Werkstoffbezeichnung: klassenpräfix-gemischte Zeilen mit auto Duplikatzeilen-Abschluss, aufgehoben Werkstoffbezeichnung HPB235/HRB335 Familie mit Ladung außer Dienst)",
+   "es": "Designación superficie de registro, superficie de norma: GB/T 20065-2016 (pretensado Hormigón barras de acero para Designación) (2026-12-02 Acero de refuerzo lote de reordenamiento por dominio normalizado puro Designación: filas mezcladas con prefijo de categoría auto cierre de filas duplicadas, derogado Designación HPB235/HRB335 familia retirada con el lote)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P2-PSB830",
+  "inspection_object_code": "OBJ-SP01-P2",
+  "name": "PSB830",
+  "remark": "牌号注册面，标准面：GB/T 20065-2016（预应力混凝土用钢棒牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
+  "sort_order": 22,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "Designation registration surface, standard surface: GB/T 20065-2016 (prestressed Concrete steel bars for Designation) (2026-12-02 Rebar domain-dimension rearrangement batch normalized pure Designation: category-prefix mixed rows with auto duplicate row closure, repealed Designation HPB235/HRB335 family retired with batch)",
+   "zh-TW": "牌號註冊面，標準面：GB/T 20065-2016（預應力混凝土用鋼棒牌號）（2026-12-02 鋼筋域維度重排批歸一純牌號：類別前綴混寫行與 auto 重複行收口，廢止牌號 HPB235/HRB335 族隨批退役）",
+   "ja": "呼び番号登録面，規格面：GB/T 20065-2016（プレストレスコンクリート用鋼棒呼び番号）（2026-12-02 鉄筋ドメイン軸再編バッチ正規化呼び番号：カテゴリ接頭辞混在行と auto 重複行の収束，廃止呼び番号 HPB235/HRB335 族はバッチと共に退役）",
+   "de": "Werkstoffbezeichnung Registrierungsfläche, Normfläche: GB/T 20065-2016 (Spannbeton Beton Stahlstäbe für Werkstoffbezeichnung) (2026-12-02 Bewehrungsstahl Domainsch-Umordnung normalisiert rein Werkstoffbezeichnung: klassenpräfix-gemischte Zeilen mit auto Duplikatzeilen-Abschluss, aufgehoben Werkstoffbezeichnung HPB235/HRB335 Familie mit Ladung außer Dienst)",
+   "es": "Designación superficie de registro, superficie de norma: GB/T 20065-2016 (pretensado Hormigón barras de acero para Designación) (2026-12-02 Acero de refuerzo lote de reordenamiento por dominio normalizado puro Designación: filas mezcladas con prefijo de categoría auto cierre de filas duplicadas, derogado Designación HPB235/HRB335 familia retirada con el lote)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P2-PSB930",
+  "inspection_object_code": "OBJ-SP01-P2",
+  "name": "PSB930",
+  "remark": "牌号注册面，标准面：GB/T 20065-2016（预应力混凝土用钢棒牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
+  "sort_order": 23,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "Designation registration surface, standard surface: GB/T 20065-2016 (prestressed Concrete steel bars for Designation) (2026-12-02 Rebar domain-dimension rearrangement batch normalized pure Designation: category-prefix mixed rows with auto duplicate row closure, repealed Designation HPB235/HRB335 family retired with batch)",
+   "zh-TW": "牌號註冊面，標準面：GB/T 20065-2016（預應力混凝土用鋼棒牌號）（2026-12-02 鋼筋域維度重排批歸一純牌號：類別前綴混寫行與 auto 重複行收口，廢止牌號 HPB235/HRB335 族隨批退役）",
+   "ja": "呼び番号登録面，規格面：GB/T 20065-2016（プレストレスコンクリート用鋼棒呼び番号）（2026-12-02 鉄筋ドメイン軸再編バッチ正規化呼び番号：カテゴリ接頭辞混在行と auto 重複行の収束，廃止呼び番号 HPB235/HRB335 族はバッチと共に退役）",
+   "de": "Werkstoffbezeichnung Registrierungsfläche, Normfläche: GB/T 20065-2016 (Spannbeton Beton Stahlstäbe für Werkstoffbezeichnung) (2026-12-02 Bewehrungsstahl Domainsch-Umordnung normalisiert rein Werkstoffbezeichnung: klassenpräfix-gemischte Zeilen mit auto Duplikatzeilen-Abschluss, aufgehoben Werkstoffbezeichnung HPB235/HRB335 Familie mit Ladung außer Dienst)",
+   "es": "Designación superficie de registro, superficie de norma: GB/T 20065-2016 (pretensado Hormigón barras de acero para Designación) (2026-12-02 Acero de refuerzo lote de reordenamiento por dominio normalizado puro Designación: filas mezcladas con prefijo de categoría auto cierre de filas duplicadas, derogado Designación HPB235/HRB335 familia retirada con el lote)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P2-PSB1080",
+  "inspection_object_code": "OBJ-SP01-P2",
+  "name": "PSB1080",
+  "remark": "牌号注册面，标准面：GB/T 20065-2016（预应力混凝土用钢棒牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
+  "sort_order": 24,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "Designation registration surface, standard surface: GB/T 20065-2016 (prestressed Concrete steel bars for Designation) (2026-12-02 Rebar domain-dimension rearrangement batch normalized pure Designation: category-prefix mixed rows with auto duplicate row closure, repealed Designation HPB235/HRB335 family retired with batch)",
+   "zh-TW": "牌號註冊面，標準面：GB/T 20065-2016（預應力混凝土用鋼棒牌號）（2026-12-02 鋼筋域維度重排批歸一純牌號：類別前綴混寫行與 auto 重複行收口，廢止牌號 HPB235/HRB335 族隨批退役）",
+   "ja": "呼び番号登録面，規格面：GB/T 20065-2016（プレストレスコンクリート用鋼棒呼び番号）（2026-12-02 鉄筋ドメイン軸再編バッチ正規化呼び番号：カテゴリ接頭辞混在行と auto 重複行の収束，廃止呼び番号 HPB235/HRB335 族はバッチと共に退役）",
+   "de": "Werkstoffbezeichnung Registrierungsfläche, Normfläche: GB/T 20065-2016 (Spannbeton Beton Stahlstäbe für Werkstoffbezeichnung) (2026-12-02 Bewehrungsstahl Domainsch-Umordnung normalisiert rein Werkstoffbezeichnung: klassenpräfix-gemischte Zeilen mit auto Duplikatzeilen-Abschluss, aufgehoben Werkstoffbezeichnung HPB235/HRB335 Familie mit Ladung außer Dienst)",
+   "es": "Designación superficie de registro, superficie de norma: GB/T 20065-2016 (pretensado Hormigón barras de acero para Designación) (2026-12-02 Acero de refuerzo lote de reordenamiento por dominio normalizado puro Designación: filas mezcladas con prefijo de categoría auto cierre de filas duplicadas, derogado Designación HPB235/HRB335 familia retirada con el lote)"
+  }
+ },
+ {
+  "code": "BR-OBJ-SP01-P2-PSB1200",
+  "inspection_object_code": "OBJ-SP01-P2",
+  "name": "PSB1200",
+  "remark": "牌号注册面，标准面：GB/T 20065-2016（预应力混凝土用钢棒牌号）（2026-12-02 钢筋域维度重排批归一纯牌号：类别前缀混写行与 auto 重复行收口，废止牌号 HPB235/HRB335 族随批退役）",
+  "sort_order": 25,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "remark_i18n": {
+   "en": "Designation registration surface, standard surface: GB/T 20065-2016 (prestressed Concrete steel bars for Designation) (2026-12-02 Rebar domain-dimension rearrangement batch normalized pure Designation: category-prefix mixed rows with auto duplicate row closure, repealed Designation HPB235/HRB335 family retired with batch)",
+   "zh-TW": "牌號註冊面，標準面：GB/T 20065-2016（預應力混凝土用鋼棒牌號）（2026-12-02 鋼筋域維度重排批歸一純牌號：類別前綴混寫行與 auto 重複行收口，廢止牌號 HPB235/HRB335 族隨批退役）",
+   "ja": "呼び番号登録面，規格面：GB/T 20065-2016（プレストレスコンクリート用鋼棒呼び番号）（2026-12-02 鉄筋ドメイン軸再編バッチ正規化呼び番号：カテゴリ接頭辞混在行と auto 重複行の収束，廃止呼び番号 HPB235/HRB335 族はバッチと共に退役）",
+   "de": "Werkstoffbezeichnung Registrierungsfläche, Normfläche: GB/T 20065-2016 (Spannbeton Beton Stahlstäbe für Werkstoffbezeichnung) (2026-12-02 Bewehrungsstahl Domainsch-Umordnung normalisiert rein Werkstoffbezeichnung: klassenpräfix-gemischte Zeilen mit auto Duplikatzeilen-Abschluss, aufgehoben Werkstoffbezeichnung HPB235/HRB335 Familie mit Ladung außer Dienst)",
+   "es": "Designación superficie de registro, superficie de norma: GB/T 20065-2016 (pretensado Hormigón barras de acero para Designación) (2026-12-02 Acero de refuerzo lote de reordenamiento por dominio normalizado puro Designación: filas mezcladas con prefijo de categoría auto cierre de filas duplicadas, derogado Designación HPB235/HRB335 familia retirada con el lote)"
+  }
+ }
 ]

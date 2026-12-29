@@ -1,332 +1,1172 @@
 [
-  {
-    "code": "RN-101",
-    "name": "水泥",
-    "full_name": "水泥检测报告",
-    "template_path": "101_水泥检测报告.docx",
-    "summary_name": "水泥试验报告汇总表",
-    "description": "通用硅酸盐水泥检测",
-    "sort_order": 101,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
+ {
+  "code": "RN-101",
+  "name": "水泥",
+  "full_name": "水泥检测报告",
+  "template_path": "101_水泥检测报告.docx",
+  "summary_name": "水泥试验报告汇总表",
+  "description": "通用硅酸盐水泥检测",
+  "sort_order": 101,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Cement",
+   "zh-TW": "水泥",
+   "ja": "セメント",
+   "de": "Zement",
+   "es": "Cemento"
   },
-  {
-    "code": "RN-102-1",
-    "name": "钢筋力学性能",
-    "full_name": "钢筋力学性能、工艺性能、重量偏差检测报告",
-    "template_path": "102_钢筋力学性能、工艺性能、重量偏差检测报告.docx",
-    "summary_name": "钢材试验报告汇总表",
-    "description": "钢筋（含焊接与机械连接）力学性能、工艺性能、重量偏差",
-    "sort_order": 1021,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
+  "full_name_i18n": {
+   "en": "Cement Testing Report",
+   "zh-TW": "水泥檢測報告",
+   "ja": "セメント検査報告書",
+   "de": "Zement Prüfung Bericht",
+   "es": "Cemento Ensayo Informe"
   },
-  {
-    "code": "RN-102-2",
-    "name": "钢筋机械连接接头",
-    "full_name": "钢筋机械连接接头检测报告",
-    "template_path": "102_钢筋机械连接接头检测报告.docx",
-    "summary_name": "钢筋机械连接试验报告汇总表",
-    "description": "钢筋机械连接接头抗拉强度",
-    "sort_order": 1022,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
+  "summary_name_i18n": {
+   "en": "Cement test Report summary table",
+   "zh-TW": "水泥試驗報告匯總表",
+   "ja": "セメント試験報告書集計表",
+   "de": "Zement Prüfung Bericht Übersichtstabelle",
+   "es": "Cemento ensayo Informe tabla resumen"
   },
-  {
-    "code": "RN-102-3",
-    "name": "钢筋焊接接头",
-    "full_name": "钢筋焊接接头检测报告",
-    "template_path": "102_钢筋焊接接头检测报告.docx",
-    "summary_name": "钢筋焊接连接试验报告汇总表",
-    "description": "钢筋焊接接头抗拉/弯曲",
-    "sort_order": 1023,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "RN-103-1",
-    "name": "建设用砂",
-    "full_name": "建设用砂检测报告",
-    "template_path": "103_建设用砂检测报告.docx",
-    "summary_name": "砂试验报告汇总表",
-    "description": "建设用砂细度模数/含泥量/泥块含量",
-    "sort_order": 1031,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "RN-103-2",
-    "name": "建设用碎（卵）石",
-    "full_name": "建设用碎（卵）石检测报告",
-    "template_path": "103_建设用碎（卵）石检测报告.docx",
-    "summary_name": "碎（卵）石试验报告汇总表",
-    "description": "建设用碎卵石压碎指标/含泥量/针片状",
-    "sort_order": 1032,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "RN-103-3",
-    "name": "普通混凝土用砂",
-    "full_name": "普通混凝土用砂检测报告",
-    "template_path": "103_普通混凝土用砂检测报告.docx",
-    "summary_name": "砂试验报告汇总表",
-    "description": "普通混凝土用砂检测",
-    "sort_order": 1033,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "RN-103-4",
-    "name": "普通混凝土用碎（卵）石",
-    "full_name": "普通混凝土用碎（卵）石检测报告",
-    "template_path": "103_普通混凝土用碎（卵）石检测报告.docx",
-    "summary_name": "碎（卵）石试验报告汇总表",
-    "description": "普通混凝土用碎卵石检测",
-    "sort_order": 1034,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "RN-103-5",
-    "name": "轻集料",
-    "full_name": "轻集料检测报告",
-    "template_path": "103_轻集料检测报告.docx",
-    "summary_name": "轻集料试验报告汇总表",
-    "description": "轻集料堆积密度/表观密度",
-    "sort_order": 1035,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "RN-104-1",
-    "name": "墙板",
-    "full_name": "墙板检测报告",
-    "template_path": "104_墙板检测报告.docx",
-    "summary_name": "墙板试验报告汇总表",
-    "description": "墙板检测",
-    "sort_order": 1041,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "RN-104-2",
-    "name": "混凝土瓦",
-    "full_name": "混凝土瓦检测报告",
-    "template_path": "104_混凝土瓦检测报告.docx",
-    "summary_name": "混凝土瓦试验报告汇总表",
-    "description": "混凝土瓦检测",
-    "sort_order": 1042,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "RN-104-3",
-    "name": "烧结瓦",
-    "full_name": "烧结瓦检测报告",
-    "template_path": "104_烧结瓦检测报告.docx",
-    "summary_name": "烧结瓦试验报告汇总表",
-    "description": "烧结瓦检测",
-    "sort_order": 1043,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "RN-104-4",
-    "name": "砖",
-    "full_name": "砖检测报告",
-    "template_path": "104_砖检测报告.docx",
-    "summary_name": "砖试验报告汇总表",
-    "description": "砖检测",
-    "sort_order": 1044,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "RN-104-5",
-    "name": "蒸压加气混凝土砌块",
-    "full_name": "蒸压加气混凝土砌块检测报告",
-    "template_path": "104_蒸压加气混凝土砌块检测报告.docx",
-    "summary_name": "蒸压加气混凝土砌块试验报告汇总表",
-    "description": "蒸压加气混凝土砌块检测",
-    "sort_order": 1045,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "RN-105-1",
-    "name": "混凝土抗压强度",
-    "full_name": "混凝土抗压强度检测报告",
-    "template_path": "105_混凝土抗压强度检测报告.docx",
-    "summary_name": "（标准养护）混凝土抗压强度试验报告汇总表",
-    "description": "混凝土抗压强度",
-    "sort_order": 1051,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "RN-105-2",
-    "name": "混凝土抗渗性能",
-    "full_name": "混凝土抗渗性能检测报告",
-    "template_path": "105_混凝土抗渗性能检测报告.docx",
-    "summary_name": "（标准养护）混凝土抗压强度试验报告汇总表",
-    "description": "混凝土抗渗性能",
-    "sort_order": 1052,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "RN-105-3",
-    "name": "混凝土拌合用水",
-    "full_name": "混凝土拌合用水检测报告",
-    "template_path": "105_混凝土拌合用水检测报告.docx",
-    "summary_name": "（标准养护）混凝土抗压强度试验报告汇总表",
-    "description": "混凝土拌合用水检测",
-    "sort_order": 1053,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "RN-106-1",
-    "name": "混凝土外加剂",
-    "full_name": "混凝土外加剂检测报告",
-    "template_path": "106_混凝土外加剂检测报告.docx",
-    "summary_name": "混凝土外加剂试验报告汇总表",
-    "description": "混凝土外加剂坍落度/含气量",
-    "sort_order": 1061,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "RN-106-2",
-    "name": "混凝土膨胀剂",
-    "full_name": "混凝土膨胀剂检测报告",
-    "template_path": "106_混凝土膨胀剂检测报告.docx",
-    "summary_name": "混凝土膨胀剂试验报告汇总表",
-    "description": "混凝土膨胀剂检测",
-    "sort_order": 1062,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "RN-107-1",
-    "name": "矿粉",
-    "full_name": "矿粉检测报告",
-    "template_path": "107_矿粉检测报告.docx",
-    "summary_name": "矿粉试验报告汇总表",
-    "description": "矿粉细度检测",
-    "sort_order": 1071,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "RN-107-2",
-    "name": "粉煤灰",
-    "full_name": "粉煤灰检测报告",
-    "template_path": "107_粉煤灰检测报告.docx",
-    "summary_name": "粉煤灰试验报告汇总表",
-    "description": "粉煤灰细度检测",
-    "sort_order": 1072,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "RN-108-1",
-    "name": "建筑砂浆",
-    "full_name": "建筑砂浆检测报告",
-    "template_path": "108_建筑砂浆检测报告.docx",
-    "summary_name": "建筑砂浆试验报告汇总表",
-    "description": "建筑砂浆抗压强度/稠度",
-    "sort_order": 1081,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "RN-108-2",
-    "name": "砂浆抗压强度",
-    "full_name": "砂浆抗压强度检测报告",
-    "template_path": "108_砂浆抗压强度检测报告.docx",
-    "summary_name": "砂浆抗压强度试验报告汇总表",
-    "description": "砂浆抗压强度",
-    "sort_order": 1082,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "RN-109-1",
-    "name": "土工击实",
-    "full_name": "土工击实检测报告",
-    "template_path": "109_土工击实检测报告.docx",
-    "summary_name": "土工击实试验报告汇总表",
-    "description": "土工击实试验",
-    "sort_order": 1091,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "RN-109-2",
-    "name": "土工压实度（灌砂法）",
-    "full_name": "土工压实度检测报告（灌砂法）",
-    "template_path": "109_土工压实度检测报告（灌砂法）.docx",
-    "summary_name": "土工压实度试验报告汇总表（灌砂法）",
-    "description": "土工压实度灌砂法",
-    "sort_order": 1092,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "RN-109-3",
-    "name": "土工压实度（环刀法）",
-    "full_name": "土工压实度检测报告（环刀法）",
-    "template_path": "109_土工压实度检测报告（环刀法）.docx",
-    "summary_name": "土工压实度试验报告汇总表（环刀法）",
-    "description": "土工压实度环刀法",
-    "sort_order": 1093,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "RN-110-1",
-    "name": "防水卷材",
-    "full_name": "防水卷材检测报告",
-    "template_path": "110_防水卷材检测报告.docx",
-    "summary_name": "防水卷材试验报告汇总表",
-    "description": "防水卷材剥离/不透水",
-    "sort_order": 1101,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "RN-110-2",
-    "name": "防水密封材料",
-    "full_name": "防水密封材料检测报告",
-    "template_path": "110_防水密封材料检测报告.docx",
-    "summary_name": "防水密封材料试验报告汇总表",
-    "description": "防水密封材料检测",
-    "sort_order": 1102,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "RN-110-3",
-    "name": "防水材料",
-    "full_name": "防水材料检测报告",
-    "template_path": "110_防水材料检测报告.docx",
-    "summary_name": "防水材料试验报告汇总表",
-    "description": "防水材料综合检测（卷材/涂料/密封）",
-    "sort_order": 1103,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "RN-110-4",
-    "name": "防水涂料",
-    "full_name": "防水涂料检测报告",
-    "template_path": "110_防水涂料检测报告.docx",
-    "summary_name": "防水涂料试验报告汇总表",
-    "description": "防水涂料检测",
-    "sort_order": 1104,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
+  "description_i18n": {
+   "en": "ordinary Portland Cement Testing",
+   "zh-TW": "通用矽酸鹽水泥檢測",
+   "ja": "普通ポルトランドセメント検査",
+   "de": "Normal-Portland Zement Prüfung",
+   "es": "portland común Cemento Ensayo"
   }
+ },
+ {
+  "code": "RN-102-1",
+  "name": "钢筋力学性能",
+  "full_name": "钢筋力学性能、工艺性能、重量偏差检测报告",
+  "template_path": "102_钢筋力学性能、工艺性能、重量偏差检测报告.docx",
+  "summary_name": "钢材试验报告汇总表",
+  "description": "钢筋（含焊接与机械连接）力学性能、工艺性能、重量偏差",
+  "sort_order": 1021,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Rebar mechanical properties",
+   "zh-TW": "鋼筋力學性能",
+   "ja": "鉄筋機械的性質",
+   "de": "Bewehrungsstahl mechanische Eigenschaften",
+   "es": "Acero de refuerzo propiedades mecánicas"
+  },
+  "full_name_i18n": {
+   "en": "Rebar mechanical properties, process performance, mass deviation Testing Report",
+   "zh-TW": "鋼筋力學性能、工藝性能、重量偏差檢測報告",
+   "ja": "鉄筋機械的性質、加工性能、質量偏差検査報告書",
+   "de": "Bewehrungsstahl mechanische Eigenschaften, Verarbeitungseigenschaften, Massenabweichung Prüfung Bericht",
+   "es": "Acero de refuerzo propiedades mecánicas, desempeño de proceso, desviación de masa Ensayo Informe"
+  },
+  "summary_name_i18n": {
+   "en": "steel test Report summary table",
+   "zh-TW": "鋼材試驗報告匯總表",
+   "ja": "鋼材試験報告書集計表",
+   "de": "Stahlprüfung Bericht Übersichtstabelle",
+   "es": "ensayo de acero Informe tabla resumen"
+  },
+  "description_i18n": {
+   "en": "Rebar (including welding and mechanical splicing) mechanical properties, process performance, mass deviation",
+   "zh-TW": "鋼筋（含焊接與機械連接）力學性能、工藝性能、重量偏差",
+   "ja": "鉄筋（溶接と機械継手を含む）機械的性質、加工性能、質量偏差",
+   "de": "Bewehrungsstahl (einschließlich Schweißen und mechanisches Verbinden) mechanische Eigenschaften, Verarbeitungseigenschaften, Massenabweichung",
+   "es": "Acero de refuerzo (incluye soldadura y unión mecánica) propiedades mecánicas, desempeño de proceso, desviación de masa"
+  }
+ },
+ {
+  "code": "RN-102-2",
+  "name": "钢筋机械连接接头",
+  "full_name": "钢筋机械连接接头检测报告",
+  "template_path": "102_钢筋机械连接接头检测报告.docx",
+  "summary_name": "钢筋机械连接试验报告汇总表",
+  "description": "钢筋机械连接接头抗拉强度",
+  "sort_order": 1022,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Rebar mechanical splice joint",
+   "zh-TW": "鋼筋機械連接接頭",
+   "ja": "鉄筋機械継手",
+   "de": "Bewehrungsstahl mechanische Verbindung",
+   "es": "Acero de refuerzo unión mecánica"
+  },
+  "full_name_i18n": {
+   "en": "Rebar mechanical splice joint Testing Report",
+   "zh-TW": "鋼筋機械連接接頭檢測報告",
+   "ja": "鉄筋機械継手検査報告書",
+   "de": "Bewehrungsstahl mechanische Verbindung Prüfung Bericht",
+   "es": "Acero de refuerzo unión mecánica Ensayo Informe"
+  },
+  "summary_name_i18n": {
+   "en": "Rebar mechanical splice test Report summary table",
+   "zh-TW": "鋼筋機械連接試驗報告匯總表",
+   "ja": "鉄筋機械継手試験報告書集計表",
+   "de": "Bewehrungsstahl Prüfung mechanischer Verbindung Bericht Übersichtstabelle",
+   "es": "Acero de refuerzo ensayo de unión mecánica Informe tabla resumen"
+  },
+  "description_i18n": {
+   "en": "Rebar mechanical splice joint Tensile strength",
+   "zh-TW": "鋼筋機械連接接頭抗拉強度",
+   "ja": "鉄筋機械継手引張強度",
+   "de": "Bewehrungsstahl mechanische Verbindung Zugfestigkeit",
+   "es": "Acero de refuerzo unión mecánica Resistencia a tracción"
+  }
+ },
+ {
+  "code": "RN-102-3",
+  "name": "钢筋焊接接头",
+  "full_name": "钢筋焊接接头检测报告",
+  "template_path": "102_钢筋焊接接头检测报告.docx",
+  "summary_name": "钢筋焊接连接试验报告汇总表",
+  "description": "钢筋焊接接头抗拉/弯曲",
+  "sort_order": 1023,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Rebar welded joint",
+   "zh-TW": "鋼筋焊接接頭",
+   "ja": "鉄筋溶接継手",
+   "de": "Bewehrungsstahl geschweißte Verbindung",
+   "es": "Acero de refuerzo unión soldada"
+  },
+  "full_name_i18n": {
+   "en": "Rebar welded joint Testing Report",
+   "zh-TW": "鋼筋焊接接頭檢測報告",
+   "ja": "鉄筋溶接継手検査報告書",
+   "de": "Bewehrungsstahl geschweißte Verbindung Prüfung Bericht",
+   "es": "Acero de refuerzo unión soldada Ensayo Informe"
+  },
+  "summary_name_i18n": {
+   "en": "Rebar welded connection test Report summary table",
+   "zh-TW": "鋼筋焊接連接試驗報告匯總表",
+   "ja": "鉄筋溶接継手試験報告書集計表",
+   "de": "Bewehrungsstahl Prüfung geschweißter Verbindung Bericht Übersichtstabelle",
+   "es": "Acero de refuerzo ensayo de conexión soldada Informe tabla resumen"
+  },
+  "description_i18n": {
+   "en": "Rebar welded joint tensile / bending",
+   "zh-TW": "鋼筋焊接接頭抗拉/彎曲",
+   "ja": "鉄筋溶接継手引張/曲げ",
+   "de": "Bewehrungsstahl Zugfestigkeit geschweißter Verbindung / Biegung",
+   "es": "Acero de refuerzo tracción de unión soldada / flexión"
+  }
+ },
+ {
+  "code": "RN-103-1",
+  "name": "建设用砂",
+  "full_name": "建设用砂检测报告",
+  "template_path": "103_建设用砂检测报告.docx",
+  "summary_name": "砂试验报告汇总表",
+  "description": "建设用砂细度模数/含泥量/泥块含量",
+  "sort_order": 1031,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "construction sand",
+   "zh-TW": "建設用砂",
+   "ja": "建設用砂",
+   "de": "Bausand",
+   "es": "arena de construcción"
+  },
+  "full_name_i18n": {
+   "en": "construction sand Testing Report",
+   "zh-TW": "建設用砂檢測報告",
+   "ja": "建設用砂検査報告書",
+   "de": "Bausand Prüfung Bericht",
+   "es": "arena de construcción Ensayo Informe"
+  },
+  "summary_name_i18n": {
+   "en": "sand test Report summary table",
+   "zh-TW": "砂試驗報告匯總表",
+   "ja": "砂試験報告書集計表",
+   "de": "Sandprüfung Bericht Übersichtstabelle",
+   "es": "ensayo de arena Informe tabla resumen"
+  },
+  "description_i18n": {
+   "en": "construction sand Fineness modulus / fines content / clay lump content",
+   "zh-TW": "建設用砂細度模數/含泥量/泥塊含量",
+   "ja": "建設用砂粉末度モジュール/泥分含有量/粘土塊含有量",
+   "de": "Bausand Feinheit Modul / Schluffgehalt / Tonenklumpengehalt",
+   "es": "arena de construcción Fineza módulo / contenido de finos / contenido de terrones de arcilla"
+  }
+ },
+ {
+  "code": "RN-103-2",
+  "name": "建设用碎（卵）石",
+  "full_name": "建设用碎（卵）石检测报告",
+  "template_path": "103_建设用碎（卵）石检测报告.docx",
+  "summary_name": "碎（卵）石试验报告汇总表",
+  "description": "建设用碎卵石压碎指标/含泥量/针片状",
+  "sort_order": 1032,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "construction crushed (gravel) stone",
+   "zh-TW": "建設用碎（卵）石",
+   "ja": "建設用砕石（卵石）石",
+   "de": "Bauschotter (Kies) Stein",
+   "es": "triturado de construcción (gravilla) piedra"
+  },
+  "full_name_i18n": {
+   "en": "construction crushed (gravel) stone Testing Report",
+   "zh-TW": "建設用碎（卵）石檢測報告",
+   "ja": "建設用砕石（卵石）石検査報告書",
+   "de": "Bauschotter (Kies) Stein Prüfung Bericht",
+   "es": "triturado de construcción (gravilla) piedra Ensayo Informe"
+  },
+  "summary_name_i18n": {
+   "en": "crushed (gravel) stone test Report summary table",
+   "zh-TW": "碎（卵）石試驗報告匯總表",
+   "ja": "砕石（卵石）石試験報告書集計表",
+   "de": "Schotter (Kies) Steinprüfung Bericht Übersichtstabelle",
+   "es": "triturado (gravilla) ensayo de piedra Informe tabla resumen"
+  },
+  "description_i18n": {
+   "en": "crushing index of construction crushed stone and gravel / fines content / flaky and elongated",
+   "zh-TW": "建設用碎卵石壓碎指標/含泥量/針片狀",
+   "ja": "建設用砕石・玉石圧砕率/泥分含有量/針状・扁平",
+   "de": "Brecherindex von Bauschotter und Kies / Schluffgehalt / nadel- und plattig",
+   "es": "índice de aplastamiento de triturado y gravilla de construcción / contenido de finos / agujado y lajoso"
+  }
+ },
+ {
+  "code": "RN-103-3",
+  "name": "普通混凝土用砂",
+  "full_name": "普通混凝土用砂检测报告",
+  "template_path": "103_普通混凝土用砂检测报告.docx",
+  "summary_name": "砂试验报告汇总表",
+  "description": "普通混凝土用砂检测",
+  "sort_order": 1033,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "ordinary Concrete sand for",
+   "zh-TW": "普通混凝土用砂",
+   "ja": "普通コンクリート用砂",
+   "de": "normal Beton Sand für",
+   "es": "ordinario Hormigón arena para"
+  },
+  "full_name_i18n": {
+   "en": "ordinary Concrete sand for Testing Report",
+   "zh-TW": "普通混凝土用砂檢測報告",
+   "ja": "普通コンクリート用砂検査報告書",
+   "de": "normal Beton Sand für Prüfung Bericht",
+   "es": "ordinario Hormigón arena para Ensayo Informe"
+  },
+  "summary_name_i18n": {
+   "en": "sand test Report summary table",
+   "zh-TW": "砂試驗報告匯總表",
+   "ja": "砂試験報告書集計表",
+   "de": "Sandprüfung Bericht Übersichtstabelle",
+   "es": "ensayo de arena Informe tabla resumen"
+  },
+  "description_i18n": {
+   "en": "ordinary Concrete sand for Testing",
+   "zh-TW": "普通混凝土用砂檢測",
+   "ja": "普通コンクリート用砂検査",
+   "de": "normal Beton Sand für Prüfung",
+   "es": "ordinario Hormigón arena para Ensayo"
+  }
+ },
+ {
+  "code": "RN-103-4",
+  "name": "普通混凝土用碎（卵）石",
+  "full_name": "普通混凝土用碎（卵）石检测报告",
+  "template_path": "103_普通混凝土用碎（卵）石检测报告.docx",
+  "summary_name": "碎（卵）石试验报告汇总表",
+  "description": "普通混凝土用碎卵石检测",
+  "sort_order": 1034,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "ordinary Concrete crushed for (gravel) stone",
+   "zh-TW": "普通混凝土用碎（卵）石",
+   "ja": "普通コンクリート用砕石（卵石）石",
+   "de": "normal Beton Schotter für (Kies) Stein",
+   "es": "ordinario Hormigón triturado para (gravilla) piedra"
+  },
+  "full_name_i18n": {
+   "en": "ordinary Concrete crushed for (gravel) stone Testing Report",
+   "zh-TW": "普通混凝土用碎（卵）石檢測報告",
+   "ja": "普通コンクリート用砕石（卵石）石検査報告書",
+   "de": "normal Beton Schotter für (Kies) Stein Prüfung Bericht",
+   "es": "ordinario Hormigón triturado para (gravilla) piedra Ensayo Informe"
+  },
+  "summary_name_i18n": {
+   "en": "crushed (gravel) stone test Report summary table",
+   "zh-TW": "碎（卵）石試驗報告匯總表",
+   "ja": "砕石（卵石）石試験報告書集計表",
+   "de": "Schotter (Kies) Steinprüfung Bericht Übersichtstabelle",
+   "es": "triturado (gravilla) ensayo de piedra Informe tabla resumen"
+  },
+  "description_i18n": {
+   "en": "ordinary Concrete crushed stone and gravel for Testing",
+   "zh-TW": "普通混凝土用碎卵石檢測",
+   "ja": "普通コンクリート用砕石・玉石検査",
+   "de": "normal Beton Schotter und Kies für Prüfung",
+   "es": "ordinario Hormigón triturado y gravilla para Ensayo"
+  }
+ },
+ {
+  "code": "RN-103-5",
+  "name": "轻集料",
+  "full_name": "轻集料检测报告",
+  "template_path": "103_轻集料检测报告.docx",
+  "summary_name": "轻集料试验报告汇总表",
+  "description": "轻集料堆积密度/表观密度",
+  "sort_order": 1035,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Lightweight aggregate",
+   "zh-TW": "輕集料",
+   "ja": "軽量骨材",
+   "de": "Leichter Zuschlag",
+   "es": "Árido ligero"
+  },
+  "full_name_i18n": {
+   "en": "Lightweight aggregate Testing Report",
+   "zh-TW": "輕集料檢測報告",
+   "ja": "軽量骨材検査報告書",
+   "de": "Leichter Zuschlag Prüfung Bericht",
+   "es": "Árido ligero Ensayo Informe"
+  },
+  "summary_name_i18n": {
+   "en": "Lightweight aggregate test Report summary table",
+   "zh-TW": "輕集料試驗報告匯總表",
+   "ja": "軽量骨材試験報告書集計表",
+   "de": "Leichter Zuschlag Prüfung Bericht Übersichtstabelle",
+   "es": "Árido ligero ensayo Informe tabla resumen"
+  },
+  "description_i18n": {
+   "en": "Lightweight aggregate bulk Density / apparent Density",
+   "zh-TW": "輕集料堆積密度/表觀密度",
+   "ja": "軽量骨材かさ密度密度/見かけ密度",
+   "de": "Leichter Zuschlag Schüttdichte Dichte / scheinbar Dichte",
+   "es": "Árido ligero acumulada Densidad / aparente Densidad"
+  }
+ },
+ {
+  "code": "RN-104-1",
+  "name": "墙板",
+  "full_name": "墙板检测报告",
+  "template_path": "104_墙板检测报告.docx",
+  "summary_name": "墙板试验报告汇总表",
+  "description": "墙板检测",
+  "sort_order": 1041,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "wall panel",
+   "zh-TW": "牆板",
+   "ja": "壁パネル",
+   "de": "Wandplatte",
+   "es": "panel de pared"
+  },
+  "full_name_i18n": {
+   "en": "wall panel Testing Report",
+   "zh-TW": "牆板檢測報告",
+   "ja": "壁パネル検査報告書",
+   "de": "Wandplatte Prüfung Bericht",
+   "es": "panel de pared Ensayo Informe"
+  },
+  "summary_name_i18n": {
+   "en": "wall panel test Report summary table",
+   "zh-TW": "牆板試驗報告匯總表",
+   "ja": "壁パネル試験報告書集計表",
+   "de": "Wandplattenprüfung Bericht Übersichtstabelle",
+   "es": "ensayo de panel de pared Informe tabla resumen"
+  },
+  "description_i18n": {
+   "en": "wall panel Testing",
+   "zh-TW": "牆板檢測",
+   "ja": "壁パネル検査",
+   "de": "Wandplatte Prüfung",
+   "es": "panel de pared Ensayo"
+  }
+ },
+ {
+  "code": "RN-104-2",
+  "name": "混凝土瓦",
+  "full_name": "混凝土瓦检测报告",
+  "template_path": "104_混凝土瓦检测报告.docx",
+  "summary_name": "混凝土瓦试验报告汇总表",
+  "description": "混凝土瓦检测",
+  "sort_order": 1042,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Concrete tile",
+   "zh-TW": "混凝土瓦",
+   "ja": "コンクリート瓦",
+   "de": "Beton Dachziegel",
+   "es": "Hormigón teja"
+  },
+  "full_name_i18n": {
+   "en": "Concrete tile Testing Report",
+   "zh-TW": "混凝土瓦檢測報告",
+   "ja": "コンクリート瓦検査報告書",
+   "de": "Beton Dachziegel Prüfung Bericht",
+   "es": "Hormigón teja Ensayo Informe"
+  },
+  "summary_name_i18n": {
+   "en": "Concrete tile test Report summary table",
+   "zh-TW": "混凝土瓦試驗報告匯總表",
+   "ja": "コンクリート瓦試験報告書集計表",
+   "de": "Beton Dachziegelprüfung Bericht Übersichtstabelle",
+   "es": "Hormigón ensayo de teja Informe tabla resumen"
+  },
+  "description_i18n": {
+   "en": "Concrete tile Testing",
+   "zh-TW": "混凝土瓦檢測",
+   "ja": "コンクリート瓦検査",
+   "de": "Beton Dachziegel Prüfung",
+   "es": "Hormigón teja Ensayo"
+  }
+ },
+ {
+  "code": "RN-104-3",
+  "name": "烧结瓦",
+  "full_name": "烧结瓦检测报告",
+  "template_path": "104_烧结瓦检测报告.docx",
+  "summary_name": "烧结瓦试验报告汇总表",
+  "description": "烧结瓦检测",
+  "sort_order": 1043,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "fired roof tiles",
+   "zh-TW": "燒結瓦",
+   "ja": "焼成屋根瓦",
+   "de": "gebrannte Dachziegel",
+   "es": "tejas cocidas"
+  },
+  "full_name_i18n": {
+   "en": "fired roof tiles Testing Report",
+   "zh-TW": "燒結瓦檢測報告",
+   "ja": "焼成屋根瓦検査報告書",
+   "de": "gebrannte Dachziegel Prüfung Bericht",
+   "es": "tejas cocidas Ensayo Informe"
+  },
+  "summary_name_i18n": {
+   "en": "fired tile test Report summary table",
+   "zh-TW": "燒結瓦試驗報告匯總表",
+   "ja": "焼成瓦試験報告書集計表",
+   "de": "Prüfung gebrannter Dachziegel Bericht Übersichtstabelle",
+   "es": "ensayo de teja cocida Informe tabla resumen"
+  },
+  "description_i18n": {
+   "en": "fired roof tiles Testing",
+   "zh-TW": "燒結瓦檢測",
+   "ja": "焼成屋根瓦検査",
+   "de": "gebrannte Dachziegel Prüfung",
+   "es": "tejas cocidas Ensayo"
+  }
+ },
+ {
+  "code": "RN-104-4",
+  "name": "砖",
+  "full_name": "砖检测报告",
+  "template_path": "104_砖检测报告.docx",
+  "summary_name": "砖试验报告汇总表",
+  "description": "砖检测",
+  "sort_order": 1044,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "brick",
+   "zh-TW": "磚",
+   "ja": "れんが",
+   "de": "Ziegel",
+   "es": "ladrillo"
+  },
+  "full_name_i18n": {
+   "en": "brick Testing Report",
+   "zh-TW": "磚檢測報告",
+   "ja": "れんが検査報告書",
+   "de": "Ziegel Prüfung Bericht",
+   "es": "ladrillo Ensayo Informe"
+  },
+  "summary_name_i18n": {
+   "en": "brick test Report summary table",
+   "zh-TW": "磚試驗報告匯總表",
+   "ja": "れんが試験報告書集計表",
+   "de": "Ziegelprüfung Bericht Übersichtstabelle",
+   "es": "ensayo de ladrillo Informe tabla resumen"
+  },
+  "description_i18n": {
+   "en": "brick Testing",
+   "zh-TW": "磚檢測",
+   "ja": "れんが検査",
+   "de": "Ziegel Prüfung",
+   "es": "ladrillo Ensayo"
+  }
+ },
+ {
+  "code": "RN-104-5",
+  "name": "蒸压加气混凝土砌块",
+  "full_name": "蒸压加气混凝土砌块检测报告",
+  "template_path": "104_蒸压加气混凝土砌块检测报告.docx",
+  "summary_name": "蒸压加气混凝土砌块试验报告汇总表",
+  "description": "蒸压加气混凝土砌块检测",
+  "sort_order": 1045,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "autoclaved aerated Concrete Block",
+   "zh-TW": "蒸壓加氣混凝土砌塊",
+   "ja": "高圧蒸気養生気泡コンクリートブロック",
+   "de": "Dampfhärtungs-porig Beton Block",
+   "es": "curado en autoclave celular Hormigón Bloque"
+  },
+  "full_name_i18n": {
+   "en": "autoclaved aerated Concrete Block Testing Report",
+   "zh-TW": "蒸壓加氣混凝土砌塊檢測報告",
+   "ja": "高圧蒸気養生気泡コンクリートブロック検査報告書",
+   "de": "Dampfhärtungs-porig Beton Block Prüfung Bericht",
+   "es": "curado en autoclave celular Hormigón Bloque Ensayo Informe"
+  },
+  "summary_name_i18n": {
+   "en": "autoclaved aerated Concrete Block test Report summary table",
+   "zh-TW": "蒸壓加氣混凝土砌塊試驗報告匯總表",
+   "ja": "高圧蒸気養生気泡コンクリートブロック試験報告書集計表",
+   "de": "Dampfhärtungs-porig Beton Block Prüfung Bericht Übersichtstabelle",
+   "es": "curado en autoclave celular Hormigón Bloque ensayo Informe tabla resumen"
+  },
+  "description_i18n": {
+   "en": "autoclaved aerated Concrete Block Testing",
+   "zh-TW": "蒸壓加氣混凝土砌塊檢測",
+   "ja": "高圧蒸気養生気泡コンクリートブロック検査",
+   "de": "Dampfhärtungs-porig Beton Block Prüfung",
+   "es": "curado en autoclave celular Hormigón Bloque Ensayo"
+  }
+ },
+ {
+  "code": "RN-105-1",
+  "name": "混凝土抗压强度",
+  "full_name": "混凝土抗压强度检测报告",
+  "template_path": "105_混凝土抗压强度检测报告.docx",
+  "summary_name": "（标准养护）混凝土抗压强度试验报告汇总表",
+  "description": "混凝土抗压强度",
+  "sort_order": 1051,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Concrete Compressive strength",
+   "zh-TW": "混凝土抗壓強度",
+   "ja": "コンクリート圧縮強度",
+   "de": "Beton Druckfestigkeit",
+   "es": "Hormigón Resistencia a compresión"
+  },
+  "full_name_i18n": {
+   "en": "Concrete Compressive strength Testing Report",
+   "zh-TW": "混凝土抗壓強度檢測報告",
+   "ja": "コンクリート圧縮強度検査報告書",
+   "de": "Beton Druckfestigkeit Prüfung Bericht",
+   "es": "Hormigón Resistencia a compresión Ensayo Informe"
+  },
+  "summary_name_i18n": {
+   "en": "(Standard curing) Concrete Compressive strength test Report summary table",
+   "zh-TW": "（標準養護）混凝土抗壓強度試驗報告匯總表",
+   "ja": "（標準養生）コンクリート圧縮強度試験報告書集計表",
+   "de": "(Normale Aushärtung) Beton Druckfestigkeit Prüfung Bericht Übersichtstabelle",
+   "es": "(Curado estándar) Hormigón Resistencia a compresión ensayo Informe tabla resumen"
+  },
+  "description_i18n": {
+   "en": "Concrete Compressive strength",
+   "zh-TW": "混凝土抗壓強度",
+   "ja": "コンクリート圧縮強度",
+   "de": "Beton Druckfestigkeit",
+   "es": "Hormigón Resistencia a compresión"
+  }
+ },
+ {
+  "code": "RN-105-2",
+  "name": "混凝土抗渗性能",
+  "full_name": "混凝土抗渗性能检测报告",
+  "template_path": "105_混凝土抗渗性能检测报告.docx",
+  "summary_name": "（标准养护）混凝土抗压强度试验报告汇总表",
+  "description": "混凝土抗渗性能",
+  "sort_order": 1052,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Concrete Impermeability capability",
+   "zh-TW": "混凝土抗滲性能",
+   "ja": "コンクリート透水抵抗性能力",
+   "de": "Beton Wasserdichtheit Fähigkeit",
+   "es": "Hormigón Impermeabilidad capacidad"
+  },
+  "full_name_i18n": {
+   "en": "Concrete Impermeability capability Testing Report",
+   "zh-TW": "混凝土抗滲性能檢測報告",
+   "ja": "コンクリート透水抵抗性能力検査報告書",
+   "de": "Beton Wasserdichtheit Fähigkeit Prüfung Bericht",
+   "es": "Hormigón Impermeabilidad capacidad Ensayo Informe"
+  },
+  "summary_name_i18n": {
+   "en": "(Standard curing) Concrete Compressive strength test Report summary table",
+   "zh-TW": "（標準養護）混凝土抗壓強度試驗報告匯總表",
+   "ja": "（標準養生）コンクリート圧縮強度試験報告書集計表",
+   "de": "(Normale Aushärtung) Beton Druckfestigkeit Prüfung Bericht Übersichtstabelle",
+   "es": "(Curado estándar) Hormigón Resistencia a compresión ensayo Informe tabla resumen"
+  },
+  "description_i18n": {
+   "en": "Concrete Impermeability capability",
+   "zh-TW": "混凝土抗滲性能",
+   "ja": "コンクリート透水抵抗性能力",
+   "de": "Beton Wasserdichtheit Fähigkeit",
+   "es": "Hormigón Impermeabilidad capacidad"
+  }
+ },
+ {
+  "code": "RN-105-3",
+  "name": "混凝土拌合用水",
+  "full_name": "混凝土拌合用水检测报告",
+  "template_path": "105_混凝土拌合用水检测报告.docx",
+  "summary_name": "（标准养护）混凝土抗压强度试验报告汇总表",
+  "description": "混凝土拌合用水检测",
+  "sort_order": 1053,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Concrete mixing water",
+   "zh-TW": "混凝土拌合用水",
+   "ja": "コンクリート練混ぜ水",
+   "de": "Beton Anmachwasser",
+   "es": "Hormigón agua de amasado"
+  },
+  "full_name_i18n": {
+   "en": "Concrete mixing water Testing Report",
+   "zh-TW": "混凝土拌合用水檢測報告",
+   "ja": "コンクリート練混ぜ水検査報告書",
+   "de": "Beton Anmachwasser Prüfung Bericht",
+   "es": "Hormigón agua de amasado Ensayo Informe"
+  },
+  "summary_name_i18n": {
+   "en": "(Standard curing) Concrete Compressive strength test Report summary table",
+   "zh-TW": "（標準養護）混凝土抗壓強度試驗報告匯總表",
+   "ja": "（標準養生）コンクリート圧縮強度試験報告書集計表",
+   "de": "(Normale Aushärtung) Beton Druckfestigkeit Prüfung Bericht Übersichtstabelle",
+   "es": "(Curado estándar) Hormigón Resistencia a compresión ensayo Informe tabla resumen"
+  },
+  "description_i18n": {
+   "en": "Concrete mixing water Testing",
+   "zh-TW": "混凝土拌合用水檢測",
+   "ja": "コンクリート練混ぜ水検査",
+   "de": "Beton Anmachwasser Prüfung",
+   "es": "Hormigón agua de amasado Ensayo"
+  }
+ },
+ {
+  "code": "RN-106-1",
+  "name": "混凝土外加剂",
+  "full_name": "混凝土外加剂检测报告",
+  "template_path": "106_混凝土外加剂检测报告.docx",
+  "summary_name": "混凝土外加剂试验报告汇总表",
+  "description": "混凝土外加剂坍落度/含气量",
+  "sort_order": 1061,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Concrete Admixture",
+   "zh-TW": "混凝土外加劑",
+   "ja": "コンクリート混和剤",
+   "de": "Beton Betonzusatzmittel",
+   "es": "Hormigón Aditivo"
+  },
+  "full_name_i18n": {
+   "en": "Concrete Admixture Testing Report",
+   "zh-TW": "混凝土外加劑檢測報告",
+   "ja": "コンクリート混和剤検査報告書",
+   "de": "Beton Betonzusatzmittel Prüfung Bericht",
+   "es": "Hormigón Aditivo Ensayo Informe"
+  },
+  "summary_name_i18n": {
+   "en": "Concrete Admixture test Report summary table",
+   "zh-TW": "混凝土外加劑試驗報告匯總表",
+   "ja": "コンクリート混和剤試験報告書集計表",
+   "de": "Beton Betonzusatzmittel Prüfung Bericht Übersichtstabelle",
+   "es": "Hormigón Aditivo ensayo Informe tabla resumen"
+  },
+  "description_i18n": {
+   "en": "Concrete Admixture slump / air content",
+   "zh-TW": "混凝土外加劑坍落度/含氣量",
+   "ja": "コンクリート混和剤スランプ/空気量",
+   "de": "Beton Betonzusatzmittel Ausbreitmaß / Luftporeengehalt",
+   "es": "Hormigón Aditivo asentamiento / contenido de aire"
+  }
+ },
+ {
+  "code": "RN-106-2",
+  "name": "混凝土膨胀剂",
+  "full_name": "混凝土膨胀剂检测报告",
+  "template_path": "106_混凝土膨胀剂检测报告.docx",
+  "summary_name": "混凝土膨胀剂试验报告汇总表",
+  "description": "混凝土膨胀剂检测",
+  "sort_order": 1062,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Concrete expansion agent",
+   "zh-TW": "混凝土膨脹劑",
+   "ja": "コンクリート膨張剤",
+   "de": "Beton Treibmittel",
+   "es": "Hormigón agente expansor"
+  },
+  "full_name_i18n": {
+   "en": "Concrete expansion agent Testing Report",
+   "zh-TW": "混凝土膨脹劑檢測報告",
+   "ja": "コンクリート膨張剤検査報告書",
+   "de": "Beton Treibmittel Prüfung Bericht",
+   "es": "Hormigón agente expansor Ensayo Informe"
+  },
+  "summary_name_i18n": {
+   "en": "Concrete expansion agent test Report summary table",
+   "zh-TW": "混凝土膨脹劑試驗報告匯總表",
+   "ja": "コンクリート膨張剤試験報告書集計表",
+   "de": "Beton Treibmittelprüfung Bericht Übersichtstabelle",
+   "es": "Hormigón ensayo de agente expansor Informe tabla resumen"
+  },
+  "description_i18n": {
+   "en": "Concrete expansion agent Testing",
+   "zh-TW": "混凝土膨脹劑檢測",
+   "ja": "コンクリート膨張剤検査",
+   "de": "Beton Treibmittel Prüfung",
+   "es": "Hormigón agente expansor Ensayo"
+  }
+ },
+ {
+  "code": "RN-107-1",
+  "name": "矿粉",
+  "full_name": "矿粉检测报告",
+  "template_path": "107_矿粉检测报告.docx",
+  "summary_name": "矿粉试验报告汇总表",
+  "description": "矿粉细度检测",
+  "sort_order": 1071,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "mineral powder",
+   "zh-TW": "礦粉",
+   "ja": "鉱物粉",
+   "de": "Mineralpulver",
+   "es": "polvo mineral"
+  },
+  "full_name_i18n": {
+   "en": "mineral powder Testing Report",
+   "zh-TW": "礦粉檢測報告",
+   "ja": "鉱物粉検査報告書",
+   "de": "Mineralpulver Prüfung Bericht",
+   "es": "polvo mineral Ensayo Informe"
+  },
+  "summary_name_i18n": {
+   "en": "mineral powder test Report summary table",
+   "zh-TW": "礦粉試驗報告匯總表",
+   "ja": "鉱物粉試験報告書集計表",
+   "de": "Mineralpulverprüfung Bericht Übersichtstabelle",
+   "es": "ensayo de polvo mineral Informe tabla resumen"
+  },
+  "description_i18n": {
+   "en": "mineral powder Fineness Testing",
+   "zh-TW": "礦粉細度檢測",
+   "ja": "鉱物粉粉末度検査",
+   "de": "Mineralpulver Feinheit Prüfung",
+   "es": "polvo mineral Fineza Ensayo"
+  }
+ },
+ {
+  "code": "RN-107-2",
+  "name": "粉煤灰",
+  "full_name": "粉煤灰检测报告",
+  "template_path": "107_粉煤灰检测报告.docx",
+  "summary_name": "粉煤灰试验报告汇总表",
+  "description": "粉煤灰细度检测",
+  "sort_order": 1072,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "fly ash",
+   "zh-TW": "粉煤灰",
+   "ja": "フライアッシュ",
+   "de": "Flugasche",
+   "es": "ceniza volante"
+  },
+  "full_name_i18n": {
+   "en": "fly ash Testing Report",
+   "zh-TW": "粉煤灰檢測報告",
+   "ja": "フライアッシュ検査報告書",
+   "de": "Flugasche Prüfung Bericht",
+   "es": "ceniza volante Ensayo Informe"
+  },
+  "summary_name_i18n": {
+   "en": "fly ash test Report summary table",
+   "zh-TW": "粉煤灰試驗報告匯總表",
+   "ja": "フライアッシュ試験報告書集計表",
+   "de": "Flugascheprüfung Bericht Übersichtstabelle",
+   "es": "ensayo de ceniza volante Informe tabla resumen"
+  },
+  "description_i18n": {
+   "en": "fly ash Fineness Testing",
+   "zh-TW": "粉煤灰細度檢測",
+   "ja": "フライアッシュ粉末度検査",
+   "de": "Flugasche Feinheit Prüfung",
+   "es": "ceniza volante Fineza Ensayo"
+  }
+ },
+ {
+  "code": "RN-108-1",
+  "name": "建筑砂浆",
+  "full_name": "建筑砂浆检测报告",
+  "template_path": "108_建筑砂浆检测报告.docx",
+  "summary_name": "建筑砂浆试验报告汇总表",
+  "description": "建筑砂浆抗压强度/稠度",
+  "sort_order": 1081,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "building Mortar",
+   "zh-TW": "建築砂漿",
+   "ja": "建築モルタル",
+   "de": "Bau Mörtel",
+   "es": "edificación Mortero"
+  },
+  "full_name_i18n": {
+   "en": "building Mortar Testing Report",
+   "zh-TW": "建築砂漿檢測報告",
+   "ja": "建築モルタル検査報告書",
+   "de": "Bau Mörtel Prüfung Bericht",
+   "es": "edificación Mortero Ensayo Informe"
+  },
+  "summary_name_i18n": {
+   "en": "building Mortar test Report summary table",
+   "zh-TW": "建築砂漿試驗報告匯總表",
+   "ja": "建築モルタル試験報告書集計表",
+   "de": "Bau Mörtel Prüfung Bericht Übersichtstabelle",
+   "es": "edificación Mortero ensayo Informe tabla resumen"
+  },
+  "description_i18n": {
+   "en": "building Mortar Compressive strength / consistency",
+   "zh-TW": "建築砂漿抗壓強度/稠度",
+   "ja": "建築モルタル圧縮強度/コンシステンシー",
+   "de": "Bau Mörtel Druckfestigkeit / Konsistenz",
+   "es": "edificación Mortero Resistencia a compresión / consistencia"
+  }
+ },
+ {
+  "code": "RN-108-2",
+  "name": "砂浆抗压强度",
+  "full_name": "砂浆抗压强度检测报告",
+  "template_path": "108_砂浆抗压强度检测报告.docx",
+  "summary_name": "砂浆抗压强度试验报告汇总表",
+  "description": "砂浆抗压强度",
+  "sort_order": 1082,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Mortar Compressive strength",
+   "zh-TW": "砂漿抗壓強度",
+   "ja": "モルタル圧縮強度",
+   "de": "Mörtel Druckfestigkeit",
+   "es": "Mortero Resistencia a compresión"
+  },
+  "full_name_i18n": {
+   "en": "Mortar Compressive strength Testing Report",
+   "zh-TW": "砂漿抗壓強度檢測報告",
+   "ja": "モルタル圧縮強度検査報告書",
+   "de": "Mörtel Druckfestigkeit Prüfung Bericht",
+   "es": "Mortero Resistencia a compresión Ensayo Informe"
+  },
+  "summary_name_i18n": {
+   "en": "Mortar Compressive strength test Report summary table",
+   "zh-TW": "砂漿抗壓強度試驗報告匯總表",
+   "ja": "モルタル圧縮強度試験報告書集計表",
+   "de": "Mörtel Druckfestigkeit Prüfung Bericht Übersichtstabelle",
+   "es": "Mortero Resistencia a compresión ensayo Informe tabla resumen"
+  },
+  "description_i18n": {
+   "en": "Mortar Compressive strength",
+   "zh-TW": "砂漿抗壓強度",
+   "ja": "モルタル圧縮強度",
+   "de": "Mörtel Druckfestigkeit",
+   "es": "Mortero Resistencia a compresión"
+  }
+ },
+ {
+  "code": "RN-109-1",
+  "name": "土工击实",
+  "full_name": "土工击实检测报告",
+  "template_path": "109_土工击实检测报告.docx",
+  "summary_name": "土工击实试验报告汇总表",
+  "description": "土工击实试验",
+  "sort_order": 1091,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "soil compaction",
+   "zh-TW": "土工擊實",
+   "ja": "土工締固め",
+   "de": "Bodenverdichtung",
+   "es": "compactación de suelo"
+  },
+  "full_name_i18n": {
+   "en": "soil compaction Testing Report",
+   "zh-TW": "土工擊實檢測報告",
+   "ja": "土工締固め検査報告書",
+   "de": "Bodenverdichtung Prüfung Bericht",
+   "es": "compactación de suelo Ensayo Informe"
+  },
+  "summary_name_i18n": {
+   "en": "soil compaction test Report summary table",
+   "zh-TW": "土工擊實試驗報告匯總表",
+   "ja": "土工締固め試験報告書集計表",
+   "de": "Procterversuch Bericht Übersichtstabelle",
+   "es": "ensayo de compactación Proctor Informe tabla resumen"
+  },
+  "description_i18n": {
+   "en": "soil compaction test",
+   "zh-TW": "土工擊實試驗",
+   "ja": "土工締固め試験",
+   "de": "Procterversuch",
+   "es": "ensayo de compactación Proctor"
+  }
+ },
+ {
+  "code": "RN-109-2",
+  "name": "土工压实度（灌砂法）",
+  "full_name": "土工压实度检测报告（灌砂法）",
+  "template_path": "109_土工压实度检测报告（灌砂法）.docx",
+  "summary_name": "土工压实度试验报告汇总表（灌砂法）",
+  "description": "土工压实度灌砂法",
+  "sort_order": 1092,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "soil compaction degree (sand-cone method)",
+   "zh-TW": "土工壓實度（灌砂法）",
+   "ja": "土工締固め度（砂置換法）",
+   "de": "Bodenverdichtungsgrad (Sandkegelverfahren)",
+   "es": "grado de compactación de suelo (método de cono de arena)"
+  },
+  "full_name_i18n": {
+   "en": "soil compaction degree Testing Report (sand-cone method)",
+   "zh-TW": "土工壓實度檢測報告（灌砂法）",
+   "ja": "土工締固め度検査報告書（砂置換法）",
+   "de": "Bodenverdichtungsgrad Prüfung Bericht (Sandkegelverfahren)",
+   "es": "grado de compactación de suelo Ensayo Informe (método de cono de arena)"
+  },
+  "summary_name_i18n": {
+   "en": "soil compaction degree test Report summary table (sand-cone method)",
+   "zh-TW": "土工壓實度試驗報告匯總表（灌砂法）",
+   "ja": "土工締固め度試験報告書集計表（砂置換法）",
+   "de": "Bodenverdichtungsgradprüfung Bericht Übersichtstabelle (Sandkegelverfahren)",
+   "es": "ensayo de grado de compactación de suelo Informe tabla resumen (método de cono de arena)"
+  },
+  "description_i18n": {
+   "en": "soil compaction sand-cone method",
+   "zh-TW": "土工壓實度灌砂法",
+   "ja": "土工締固め度砂置換法",
+   "de": "Bodenverdichtung Sandkegelverfahren",
+   "es": "compactación de suelo método de cono de arena"
+  }
+ },
+ {
+  "code": "RN-109-3",
+  "name": "土工压实度（环刀法）",
+  "full_name": "土工压实度检测报告（环刀法）",
+  "template_path": "109_土工压实度检测报告（环刀法）.docx",
+  "summary_name": "土工压实度试验报告汇总表（环刀法）",
+  "description": "土工压实度环刀法",
+  "sort_order": 1093,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "soil compaction degree (ring-cutting method)",
+   "zh-TW": "土工壓實度（環刀法）",
+   "ja": "土工締固め度（リングカッター法）",
+   "de": "Bodenverdichtungsgrad (Ringstanzverfahren)",
+   "es": "grado de compactación de suelo (método de anillo cortante)"
+  },
+  "full_name_i18n": {
+   "en": "soil compaction degree Testing Report (ring-cutting method)",
+   "zh-TW": "土工壓實度檢測報告（環刀法）",
+   "ja": "土工締固め度検査報告書（リングカッター法）",
+   "de": "Bodenverdichtungsgrad Prüfung Bericht (Ringstanzverfahren)",
+   "es": "grado de compactación de suelo Ensayo Informe (método de anillo cortante)"
+  },
+  "summary_name_i18n": {
+   "en": "soil compaction degree test Report summary table (ring-cutting method)",
+   "zh-TW": "土工壓實度試驗報告匯總表（環刀法）",
+   "ja": "土工締固め度試験報告書集計表（リングカッター法）",
+   "de": "Bodenverdichtungsgradprüfung Bericht Übersichtstabelle (Ringstanzverfahren)",
+   "es": "ensayo de grado de compactación de suelo Informe tabla resumen (método de anillo cortante)"
+  },
+  "description_i18n": {
+   "en": "soil compaction ring-cutting method",
+   "zh-TW": "土工壓實度環刀法",
+   "ja": "土工締固め度リングカッター法",
+   "de": "Bodenverdichtung Ringstanzverfahren",
+   "es": "compactación de suelo método de anillo cortante"
+  }
+ },
+ {
+  "code": "RN-110-1",
+  "name": "防水卷材",
+  "full_name": "防水卷材检测报告",
+  "template_path": "110_防水卷材检测报告.docx",
+  "summary_name": "防水卷材试验报告汇总表",
+  "description": "防水卷材剥离/不透水",
+  "sort_order": 1101,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Waterproof membrane",
+   "zh-TW": "防水捲材",
+   "ja": "防水シート",
+   "de": "Abdichtungsbahn",
+   "es": "Lámina impermeable"
+  },
+  "full_name_i18n": {
+   "en": "Waterproof membrane Testing Report",
+   "zh-TW": "防水捲材檢測報告",
+   "ja": "防水シート検査報告書",
+   "de": "Abdichtungsbahn Prüfung Bericht",
+   "es": "Lámina impermeable Ensayo Informe"
+  },
+  "summary_name_i18n": {
+   "en": "Waterproof membrane test Report summary table",
+   "zh-TW": "防水捲材試驗報告匯總表",
+   "ja": "防水シート試験報告書集計表",
+   "de": "Abdichtungsbahn Prüfung Bericht Übersichtstabelle",
+   "es": "Lámina impermeable ensayo Informe tabla resumen"
+  },
+  "description_i18n": {
+   "en": "Waterproof membrane peeling / impermeability",
+   "zh-TW": "防水捲材剝離/不透水",
+   "ja": "防水シートはく離/不透水",
+   "de": "Abdichtungsbahn Schälen / Undurchlässigkeit",
+   "es": "Lámina impermeable pelado / impermeabilidad"
+  }
+ },
+ {
+  "code": "RN-110-2",
+  "name": "防水密封材料",
+  "full_name": "防水密封材料检测报告",
+  "template_path": "110_防水密封材料检测报告.docx",
+  "summary_name": "防水密封材料试验报告汇总表",
+  "description": "防水密封材料检测",
+  "sort_order": 1102,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Sealing material",
+   "zh-TW": "防水密封材料",
+   "ja": "シーリング材",
+   "de": "Dichtungsmaterial",
+   "es": "Material de sellado"
+  },
+  "full_name_i18n": {
+   "en": "Sealing material Testing Report",
+   "zh-TW": "防水密封材料檢測報告",
+   "ja": "シーリング材検査報告書",
+   "de": "Dichtungsmaterial Prüfung Bericht",
+   "es": "Material de sellado Ensayo Informe"
+  },
+  "summary_name_i18n": {
+   "en": "Sealing material test Report summary table",
+   "zh-TW": "防水密封材料試驗報告匯總表",
+   "ja": "シーリング材試験報告書集計表",
+   "de": "Dichtungsmaterial Prüfung Bericht Übersichtstabelle",
+   "es": "Material de sellado ensayo Informe tabla resumen"
+  },
+  "description_i18n": {
+   "en": "Sealing material Testing",
+   "zh-TW": "防水密封材料檢測",
+   "ja": "シーリング材検査",
+   "de": "Dichtungsmaterial Prüfung",
+   "es": "Material de sellado Ensayo"
+  }
+ },
+ {
+  "code": "RN-110-3",
+  "name": "防水材料",
+  "full_name": "防水材料检测报告",
+  "template_path": "110_防水材料检测报告.docx",
+  "summary_name": "防水材料试验报告汇总表",
+  "description": "防水材料综合检测（卷材/涂料/密封）",
+  "sort_order": 1103,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Waterproofing material",
+   "zh-TW": "防水材料",
+   "ja": "防水材料",
+   "de": "Abdichtungsmaterial",
+   "es": "Material impermeabilizante"
+  },
+  "full_name_i18n": {
+   "en": "Waterproofing material Testing Report",
+   "zh-TW": "防水材料檢測報告",
+   "ja": "防水材料検査報告書",
+   "de": "Abdichtungsmaterial Prüfung Bericht",
+   "es": "Material impermeabilizante Ensayo Informe"
+  },
+  "summary_name_i18n": {
+   "en": "Waterproofing material test Report summary table",
+   "zh-TW": "防水材料試驗報告匯總表",
+   "ja": "防水材料試験報告書集計表",
+   "de": "Abdichtungsmaterial Prüfung Bericht Übersichtstabelle",
+   "es": "Material impermeabilizante ensayo Informe tabla resumen"
+  },
+  "description_i18n": {
+   "en": "Waterproofing material comprehensive Testing (membrane sheet / Paint / sealing)",
+   "zh-TW": "防水材料綜合檢測（捲材/塗料/密封）",
+   "ja": "防水材料総合検査（シート材/塗料/密封）",
+   "de": "Abdichtungsmaterial umfassend Prüfung (Dichtungsbahn / Beschichtungsstoff / Abdichtung)",
+   "es": "Material impermeabilizante integral Ensayo (lámina / Pintura / sellado)"
+  }
+ },
+ {
+  "code": "RN-110-4",
+  "name": "防水涂料",
+  "full_name": "防水涂料检测报告",
+  "template_path": "110_防水涂料检测报告.docx",
+  "summary_name": "防水涂料试验报告汇总表",
+  "description": "防水涂料检测",
+  "sort_order": 1104,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Waterproof coating",
+   "zh-TW": "防水塗料",
+   "ja": "防水塗料",
+   "de": "Abdichtungsbeschichtung",
+   "es": "Revestimiento impermeable"
+  },
+  "full_name_i18n": {
+   "en": "Waterproof coating Testing Report",
+   "zh-TW": "防水塗料檢測報告",
+   "ja": "防水塗料検査報告書",
+   "de": "Abdichtungsbeschichtung Prüfung Bericht",
+   "es": "Revestimiento impermeable Ensayo Informe"
+  },
+  "summary_name_i18n": {
+   "en": "Waterproof coating test Report summary table",
+   "zh-TW": "防水塗料試驗報告匯總表",
+   "ja": "防水塗料試験報告書集計表",
+   "de": "Abdichtungsbeschichtung Prüfung Bericht Übersichtstabelle",
+   "es": "Revestimiento impermeable ensayo Informe tabla resumen"
+  },
+  "description_i18n": {
+   "en": "Waterproof coating Testing",
+   "zh-TW": "防水塗料檢測",
+   "ja": "防水塗料検査",
+   "de": "Abdichtungsbeschichtung Prüfung",
+   "es": "Revestimiento impermeable Ensayo"
+  }
+ }
 ]

@@ -1,1223 +1,1979 @@
 [
-  {
-    "code": "GB 13788-2024",
-    "name": "冷轧带肋钢筋",
-    "version": "2024",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 24,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB 1499.1-2024",
-    "name": "钢筋混凝土用钢 第1部分：热轧光圆钢筋",
-    "version": "2024",
-    "status": "active",
-    "source_document_id": "raw/standards/pdf/GB 1499.1-2024.pdf",
-    "source_hash": null,
-    "sort_order": 4,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 20065-2016",
-    "name": "预应力混凝土用螺纹钢筋",
-    "version": "2016",
-    "status": "active",
-    "source_document_id": "raw/standards/pdf/GB_T 20065-2016.pdf",
-    "source_hash": null,
-    "sort_order": 11,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB 1499.2-2024",
-    "name": "钢筋混凝土用钢 第2部分：热轧带肋钢筋",
-    "version": "2024",
-    "status": "active",
-    "source_document_id": "raw/standards/pdf/GB 1499.2-2024.pdf",
-    "source_hash": null,
-    "sort_order": 3,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB 175-2023",
-    "name": "通用硅酸盐水泥",
-    "version": "2023",
-    "status": "active",
-    "source_document_id": "raw/standards/pdf/GB 175-2023.pdf",
-    "source_hash": null,
-    "sort_order": 1,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB 18173.4-2010",
-    "name": "高分子防水材料 第4部分：盾构法隧道管片用橡胶密封垫",
-    "version": "2010",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 121,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB18242-2008",
-    "name": "弹性体改性沥青防水卷材",
-    "version": "2008",
-    "status": "superseded",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 112,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-11-21T00:00:00Z"
-  },
-  {
-    "code": "GB18243-2008",
-    "name": "塑性体改性沥青防水卷材",
-    "version": "2008",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 113,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB 18967-2009",
-    "name": "改性沥青聚乙烯胎防水卷材",
-    "version": "2009",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 99,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 23439-2017",
-    "name": "混凝土膨胀剂",
-    "version": "2017",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 136,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-11-30T00:00:00Z"
-  },
-  {
-    "code": "GB 50119-2013",
-    "name": "混凝土外加剂应用技术规范",
-    "version": "2013",
-    "status": "active",
-    "source_document_id": "raw/standards/pdf/GB_50119-2013.pdf",
-    "source_hash": null,
-    "sort_order": 147,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB 50204-2015",
-    "name": "混凝土结构工程施工质量验收规范",
-    "version": "2015",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 25,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB 50208-2011",
-    "name": "地下防水工程质量验收规范",
-    "version": "2011",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 100,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB 55008-2021",
-    "name": "混凝土结构通用规范",
-    "version": "2021",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 41,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB 55030-2022",
-    "name": "建筑与市政工程防水通用规范",
-    "version": "2022",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 101,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB 6566-2010",
-    "name": "建筑材料放射性核素限量",
-    "version": "2010",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 71,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB 8076-2008",
-    "name": "混凝土外加剂",
-    "version": "2008",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 135,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 10294-2008",
-    "name": "绝热材料稳态热阻及有关特性的测定 防护热板法",
-    "version": "2008",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 146,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 11945-2019",
-    "name": "蒸压灰砂实心砖和实心砌块",
-    "version": "2019",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 79,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 11968-2020",
-    "name": "蒸压加气混凝土砌块",
-    "version": "2020",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 96,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 11969-2020",
-    "name": "蒸压加气混凝土性能试验方法",
-    "version": "2020",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 94,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 1345-2026",
-    "name": "水泥细度检验方法 筛析法",
-    "version": "2026",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 51,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 1346-2024",
-    "name": "水泥标准稠度用水量、凝结时间、安定性检验方法",
-    "version": "2024",
-    "status": "active",
-    "source_document_id": "raw/standards/pdf/GB_T 1346-2024.pdf",
-    "source_hash": null,
-    "sort_order": 5,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 13544-2011",
-    "name": "烧结多孔砖和多孔砌块",
-    "version": "2011",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 80,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 13545 - 2014",
-    "name": "烧结空心砖和空心砌块",
-    "version": "2014",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 81,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 14684-2022",
-    "name": "建设用砂",
-    "version": "2022",
-    "status": "active",
-    "source_document_id": "raw/standards/pdf/GB_T 14684-2022.pdf",
-    "source_hash": null,
-    "sort_order": 7,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 14685-2022",
-    "name": "建设用卵石和碎石",
-    "version": "2022",
-    "status": "active",
-    "source_document_id": "raw/standards/pdf/GB_T 14685-2022.pdf",
-    "source_hash": null,
-    "sort_order": 8,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 15762-2020",
-    "name": "蒸压加气混凝土板",
-    "version": "2020",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 98,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 1596-2017",
-    "name": "用于水泥和混凝土中的粉煤灰",
-    "version": "2017",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 144,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 16777-2008",
-    "name": "建筑防水涂料试验方法",
-    "version": "2008",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 115,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 176-2025",
-    "name": "水泥化学分析方法",
-    "version": "2025",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 54,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 17671-2021",
-    "name": "水泥胶砂强度检验方法(ISO法)",
-    "version": "2021",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 56,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 18046-2017",
-    "name": "用于水泥、砂浆和混凝土中的粒化高炉矿渣粉",
-    "version": "2017",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 139,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 18173.2-2014",
-    "name": "高分子防水材料 第二部分 止水带",
-    "version": "2014",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 122,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 18173.3-2014",
-    "name": "高分子防水材料 第3部分：遇水膨胀橡胶",
-    "version": "2014",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 123,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 18242-2025",
-    "name": "弹性体/塑性体改性沥青防水卷材",
-    "version": "2025",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 102,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 200-2025",
-    "name": "中热硅酸盐水泥、低热硅酸盐水泥",
-    "version": "2025",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 57,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 2015-2017",
-    "name": "白色硅酸盐水泥",
-    "version": "2017",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 59,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 208-2014",
-    "name": "水泥密度测定方法",
-    "version": "2014",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 60,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 21144-2023",
-    "name": "混凝土实心砖",
-    "version": "2023",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 83,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 21372-2024",
-    "name": "硅酸盐水泥熟料",
-    "version": "2024",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 62,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 21839-2019",
-    "name": "预应力混凝土用钢材试验方法",
-    "version": "2019",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 32,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 228.1-2021",
-    "name": "金属材料 拉伸试验 第1部分：室温试验方法",
-    "version": "2021",
-    "status": "active",
-    "source_document_id": "raw/standards/pdf/GB_T 228.1-2021.pdf",
-    "source_hash": null,
-    "sort_order": 2,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 232-2024",
-    "name": "金属材料 弯曲试验方法",
-    "version": "2024",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 36,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 2419-2005",
-    "name": "水泥胶砂流动度测定方法",
-    "version": "2005",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 63,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 24492-2009",
-    "name": "非承重混凝土空心砖",
-    "version": "2009",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 84,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 25181-2019",
-    "name": "预拌砂浆",
-    "version": "2019",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 22,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 2542-2012",
-    "name": "砌墙砖试验方法",
-    "version": "2012",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 85,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 25779 - 2010",
-    "name": "承重混凝土多孔砖",
-    "version": "2010",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 86,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 2651-2023",
-    "name": "金属材料焊缝破坏性试验 横向拉伸试验",
-    "version": "2023",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 46,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 2653-2026",
-    "name": "焊接接头弯曲试验方法",
-    "version": "2026",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 47,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 26538-2011",
-    "name": "烧结保温砖和保温砌块",
-    "version": "2011",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 87,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 28900",
-    "name": "GB/T 28900",
-    "version": null,
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 9999,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 28900-2022",
-    "name": "钢筋混凝土用钢材试验方法",
-    "version": "2022",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 38,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 31061-2014",
-    "name": "盾构法隧道管片用软木橡胶衬垫",
-    "version": "2014",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 124,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 3183-2025",
-    "name": "砌筑水泥",
-    "version": "2025",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 65,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 326-2007",
-    "name": "石油沥青纸胎油毡",
-    "version": "2007",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 103,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 328.10-2007",
-    "name": "建筑防水卷材试验方法 第10部分:沥青和高分子防水卷材 不透水性",
-    "version": "2007",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 104,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 328.11-2007",
-    "name": "建筑防水卷材试验方法 第11部分：防水卷材 耐热性",
-    "version": "2007",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 105,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 328.14-2007",
-    "name": "建筑防水卷材试验方法 第14部分:沥青防水卷材 低温柔性",
-    "version": "2007",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 106,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 328.18-2007",
-    "name": "建筑防水卷材试验方法 第18部分：沥青防水卷材 撕裂性能（钉杆法）",
-    "version": "2007",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 107,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 328.20-2007",
-    "name": "建筑防水卷材试验方法 第20部分：沥青防水卷材 接缝剥离性能",
-    "version": "2007",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 108,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 328.26-2007",
-    "name": "建筑防水卷材试验方法 第26部分:沥青防水卷材 可溶物含量(浸涂材料含量)",
-    "version": "2007",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 109,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 328.4-2007",
-    "name": "建筑防水卷材试验方法 第4部分:沥青防水卷材 厚度、单位面积质量",
-    "version": "2007",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 110,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 328.8-2007",
-    "name": "建筑防水卷材试验方法 第8部分:沥青防水卷材 拉伸性能",
-    "version": "2007",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 111,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 39693.4-2025",
-    "name": "硫化橡胶或热塑性橡胶 硬度的测定 第4部分:用邵氏硬度计法(邵尔硬度)测定压入硬度",
-    "version": "2025",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 125,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 4111-2013",
-    "name": "混凝土砌块和砖试验方法",
-    "version": "2013",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 88,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 42901-2023",
-    "name": "钢筋机械连接件试验方法",
-    "version": "2023",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 42,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 50081-2019",
-    "name": "混凝土物理力学性能试验方法标准",
-    "version": "2019",
-    "status": "active",
-    "source_document_id": "raw/standards/pdf/GB_T 50081-2019.pdf",
-    "source_hash": null,
-    "sort_order": 6,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 50082-2009",
-    "name": "GB/T 50082-2009",
-    "version": null,
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 9999,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 50082-2024",
-    "name": "混凝土长期性能和耐久性能试验方法标准",
-    "version": "2024",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 17,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 50123-2019",
-    "name": "土工试验方法标准",
-    "version": "2019",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 130,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 51003-2014",
-    "name": "矿物掺合料应用技术规范",
-    "version": "2014",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 145,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 5101-2017",
-    "name": "烧结普通砖",
-    "version": "2017",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 90,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 528-2009",
-    "name": "硫化橡胶或热塑性橡胶 拉伸应力应变性能的测定",
-    "version": "2009",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 126,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB/T 8074-2008",
-    "name": "水泥比表面积测定方法 勃氏法",
-    "version": "2008",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 66,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "JC/T 408-2005",
-    "name": "水乳型沥青防水涂料",
-    "version": "2005",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 117,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "JC/T 600-2010",
-    "name": "石灰石硅酸盐水泥",
-    "version": "2010",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 67,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "JC/T 864-2023",
-    "name": "聚合物乳液建筑防水涂料",
-    "version": "2023",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 119,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "JGJ 107-2016",
-    "name": "钢筋机械连接技术规程",
-    "version": "2016",
-    "status": "active",
-    "source_document_id": "raw/standards/pdf/JGJ 107-2016.pdf",
-    "source_hash": null,
-    "sort_order": 9,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "JGJ 18-2012",
-    "name": "钢筋焊接及验收规程",
-    "version": "2012",
-    "status": "active",
-    "source_document_id": "raw/standards/pdf/JGJ 18-2012.pdf",
-    "source_hash": null,
-    "sort_order": 10,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "JGJ 52",
-    "name": "JGJ 52",
-    "version": null,
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 9999,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "JGJ 52-2006",
-    "name": "普通混凝土用砂、石质量及检验方法标准",
-    "version": "2006",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 74,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "JGJ/T 27-2014",
-    "name": "钢筋焊接接头试验方法标准",
-    "version": "2014",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 49,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "JGJ/T 70-2009",
-    "name": "建筑砂浆基本性能试验方法标准",
-    "version": "2009",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 19,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "JG/T 163-2013",
-    "name": "钢筋机械连接用套筒",
-    "version": "2013",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 43,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "JG/T 494-2016",
-    "name": "建筑及市政工程用净化海砂",
-    "version": "2016",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 73,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "JTG 3420-2020",
-    "name": "公路工程水泥及水泥混凝土试验规程",
-    "version": "2020",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 12,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "JTG 3430-2020",
-    "name": "公路土工试验规程",
-    "version": "2020",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 131,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "JTG 3432-2024",
-    "name": "公路工程集料试验规程",
-    "version": "2024",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 140,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "JTG 3441-2024",
-    "name": "公路工程无机结合料稳定材料试验规程",
-    "version": "2024",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 132,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "JTG F40-2004",
-    "name": "公路沥青路面施工技术规范",
-    "version": "2004",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 142,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "NY/T 671-2025",
-    "name": "混凝土普通砖和装饰砖",
-    "version": "2025",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 93,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "SL/T 352-2020",
-    "name": "水工混凝土试验规程",
-    "version": "2020",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 14,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "TB 10424-2018",
-    "name": "铁路混凝土工程施工质量验收标准",
-    "version": "2018",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 68,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "TB∕T 3275-2018",
-    "name": "铁路混凝土",
-    "version": "2018",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 69,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "GB 12952-2011",
-    "name": "聚氯乙烯防水卷材",
-    "version": "2011",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 148,
-    "created_at": "2026-11-28T00:00:00Z",
-    "updated_at": "2026-11-28T00:00:00Z"
-  },
-  {
-    "code": "GB 18173.1-2012",
-    "name": "高分子防水材料 第1部分：片材",
-    "version": "2012",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 149,
-    "created_at": "2026-11-28T00:00:00Z",
-    "updated_at": "2026-11-28T00:00:00Z"
-  },
-  {
-    "code": "GB 18445-2012",
-    "name": "水泥基渗透结晶型防水材料",
-    "version": "2012",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 150,
-    "created_at": "2026-11-28T00:00:00Z",
-    "updated_at": "2026-11-28T00:00:00Z"
-  },
-  {
-    "code": "GB/T 19250-2013",
-    "name": "聚氨酯防水涂料",
-    "version": "2013",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 151,
-    "created_at": "2026-11-28T00:00:00Z",
-    "updated_at": "2026-11-28T00:00:00Z"
-  },
-  {
-    "code": "GB/T 23445-2009",
-    "name": "聚合物水泥防水涂料",
-    "version": "2009",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 152,
-    "created_at": "2026-11-28T00:00:00Z",
-    "updated_at": "2026-11-28T00:00:00Z"
-  },
-  {
-    "code": "GB/T 23457-2017",
-    "name": "预铺防水卷材",
-    "version": "2017",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 153,
-    "created_at": "2026-11-29T00:00:00Z",
-    "updated_at": "2026-11-29T00:00:00Z"
-  },
-  {
-    "code": "GB/T 23457-2025",
-    "name": "预铺防水卷材",
-    "version": "2025",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 154,
-    "created_at": "2026-11-29T00:00:00Z",
-    "updated_at": "2026-11-29T00:00:00Z"
-  },
-  {
-    "code": "JC/T 984-2011",
-    "name": "聚合物水泥防水砂浆",
-    "version": "2011",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 155,
-    "created_at": "2026-11-29T00:00:00Z",
-    "updated_at": "2026-11-29T00:00:00Z"
-  },
-  {
-    "code": "GB 18242-2008",
-    "name": "弹性体改性沥青防水卷材",
-    "version": "2008",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 156,
-    "created_at": "2026-11-29T00:00:00Z",
-    "updated_at": "2026-11-29T00:00:00Z"
-  },
-  {
-    "code": "GB/T 17431.1-2010",
-    "name": "轻集料及其试验方法 第1部分：轻集料",
-    "version": "2010",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 10,
-    "created_at": "2026-11-29T00:00:00Z",
-    "updated_at": "2026-11-29T00:00:00Z"
-  },
-  {
-    "code": "GB/T 21149-2019",
-    "name": "烧结瓦",
-    "version": "2019",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 19,
-    "created_at": "2026-11-29T00:00:00Z",
-    "updated_at": "2026-11-29T00:00:00Z"
-  },
-  {
-    "code": "JGJ 63-2006",
-    "name": "混凝土用水标准",
-    "version": "2006",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 6,
-    "created_at": "2026-11-29T00:00:00Z",
-    "updated_at": "2026-11-29T00:00:00Z"
-  },
-  {
-    "code": "JC/T 746-2023",
-    "name": "混凝土瓦",
-    "version": "2023",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 82,
-    "created_at": "2026-12-01T00:00:00Z",
-    "updated_at": "2026-12-01T00:00:00Z"
-  },
-  {
-    "code": "JC/T 483-2022",
-    "name": "聚硫建筑密封胶",
-    "version": "2022",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 124,
-    "created_at": "2026-12-01T00:00:00Z",
-    "updated_at": "2026-12-01T00:00:00Z"
-  },
-  {
-    "code": "JG/T 169-2016",
-    "name": "建筑隔墙用轻质条板",
-    "version": "2016",
-    "status": "active",
-    "source_document_id": null,
-    "source_hash": null,
-    "sort_order": 99,
-    "created_at": "2026-12-01T00:00:00Z",
-    "updated_at": "2026-12-01T00:00:00Z"
+ {
+  "code": "GB 13788-2024",
+  "name": "冷轧带肋钢筋",
+  "version": "2024",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 24,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "cold-rolled ribbed Rebar",
+   "zh-TW": "冷軋帶肋鋼筋",
+   "ja": "冷間圧延リブ付き鉄筋",
+   "de": "kaltgewalzt gerippt Bewehrungsstahl",
+   "es": "laminado en frío con nervaduras Acero de refuerzo"
   }
+ },
+ {
+  "code": "GB 1499.1-2024",
+  "name": "钢筋混凝土用钢 第1部分：热轧光圆钢筋",
+  "version": "2024",
+  "status": "active",
+  "source_document_id": "raw/standards/pdf/GB 1499.1-2024.pdf",
+  "source_hash": null,
+  "sort_order": 4,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Rebar Concrete steel for No. 1 part: hot-rolled plain round Rebar",
+   "zh-TW": "鋼筋混凝土用鋼 第1部分：熱軋光圓鋼筋",
+   "ja": "鉄筋コンクリート用鋼材 第1部分：熱間圧延丸鋼鉄筋",
+   "de": "Bewehrungsstahl Beton Stahl für Nr. 1 Teil: warmgewalzt glatt rund Bewehrungsstahl",
+   "es": "Acero de refuerzo Hormigón acero para n.º 1 parte: laminado en caliente liso redondo Acero de refuerzo"
+  }
+ },
+ {
+  "code": "GB/T 20065-2016",
+  "name": "预应力混凝土用螺纹钢筋",
+  "version": "2016",
+  "status": "active",
+  "source_document_id": "raw/standards/pdf/GB_T 20065-2016.pdf",
+  "source_hash": null,
+  "sort_order": 11,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "prestressed Concrete threaded bar for Rebar",
+   "zh-TW": "預應力混凝土用螺紋鋼筋",
+   "ja": "プレストレスコンクリート用ねじ鉄筋鉄筋",
+   "de": "Spannbeton Beton Gewindestab für Bewehrungsstahl",
+   "es": "pretensado Hormigón barra roscada para Acero de refuerzo"
+  }
+ },
+ {
+  "code": "GB 1499.2-2024",
+  "name": "钢筋混凝土用钢 第2部分：热轧带肋钢筋",
+  "version": "2024",
+  "status": "active",
+  "source_document_id": "raw/standards/pdf/GB 1499.2-2024.pdf",
+  "source_hash": null,
+  "sort_order": 3,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Rebar Concrete steel for No. 2 part: hot-rolled ribbed Rebar",
+   "zh-TW": "鋼筋混凝土用鋼 第2部分：熱軋帶肋鋼筋",
+   "ja": "鉄筋コンクリート用鋼材 第2部分：熱間圧延リブ付き鉄筋",
+   "de": "Bewehrungsstahl Beton Stahl für Nr. 2 Teil: warmgewalzt gerippt Bewehrungsstahl",
+   "es": "Acero de refuerzo Hormigón acero para n.º 2 parte: laminado en caliente con nervaduras Acero de refuerzo"
+  }
+ },
+ {
+  "code": "GB 175-2023",
+  "name": "通用硅酸盐水泥",
+  "version": "2023",
+  "status": "active",
+  "source_document_id": "raw/standards/pdf/GB 175-2023.pdf",
+  "source_hash": null,
+  "sort_order": 1,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "ordinary Portland Cement",
+   "zh-TW": "通用矽酸鹽水泥",
+   "ja": "普通ポルトランドセメント",
+   "de": "Normal-Portland Zement",
+   "es": "portland común Cemento"
+  }
+ },
+ {
+  "code": "GB 18173.4-2010",
+  "name": "高分子防水材料 第4部分：盾构法隧道管片用橡胶密封垫",
+  "version": "2010",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 121,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "polymer Waterproofing material No. 4 part: rubber gaskets for shield tunnel segments",
+   "zh-TW": "高分子防水材料 第4部分：盾構法隧道管片用橡膠密封墊",
+   "ja": "高分子防水材料 第4部分：シールドトンネルセグメント用ゴムガスケット",
+   "de": "Polymer Abdichtungsmaterial Nr. 4 Teil: Gummidichtungen für Schildtunnel-Tübbing",
+   "es": "polímero Material impermeabilizante n.º 4 parte: juntas de caucho para dovelas de túnel escudo"
+  }
+ },
+ {
+  "code": "GB18242-2008",
+  "name": "弹性体改性沥青防水卷材",
+  "version": "2008",
+  "status": "superseded",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 112,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-11-21T00:00:00Z",
+  "name_i18n": {
+   "en": "elastomer-modified asphalt Waterproof membrane",
+   "zh-TW": "彈性體改性瀝青防水捲材",
+   "ja": "弾性体改質アスファルト防水シート",
+   "de": "Elastomer-modifiziertes Bitumen Abdichtungsbahn",
+   "es": "asfalto modificado con elastómero Lámina impermeable"
+  }
+ },
+ {
+  "code": "GB18243-2008",
+  "name": "塑性体改性沥青防水卷材",
+  "version": "2008",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 113,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "plastomer-modified asphalt Waterproof membrane",
+   "zh-TW": "塑性體改性瀝青防水捲材",
+   "ja": "塑性体改質アスファルト防水シート",
+   "de": "Plastomer-modifiziertes Bitumen Abdichtungsbahn",
+   "es": "asfalto modificado con plastómero Lámina impermeable"
+  }
+ },
+ {
+  "code": "GB 18967-2009",
+  "name": "改性沥青聚乙烯胎防水卷材",
+  "version": "2009",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 99,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "modified asphalt PE waterproofing membrane profile",
+   "zh-TW": "改性瀝青聚乙烯胎防水捲材",
+   "ja": "改質アスファルトポリエチレン防水シート材",
+   "de": "modifiziertes Bitumen-PE-Dichtungsbahn Profil",
+   "es": "lámina impermeable de asfalto modificado PE perfil"
+  }
+ },
+ {
+  "code": "GB/T 23439-2017",
+  "name": "混凝土膨胀剂",
+  "version": "2017",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 136,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "name_i18n": {
+   "en": "Concrete expansion agent",
+   "zh-TW": "混凝土膨脹劑",
+   "ja": "コンクリート膨張剤",
+   "de": "Beton Treibmittel",
+   "es": "Hormigón agente expansor"
+  }
+ },
+ {
+  "code": "GB 50119-2013",
+  "name": "混凝土外加剂应用技术规范",
+  "version": "2013",
+  "status": "active",
+  "source_document_id": "raw/standards/pdf/GB_50119-2013.pdf",
+  "source_hash": null,
+  "sort_order": 147,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Concrete Admixture application technical code",
+   "zh-TW": "混凝土外加劑應用技術規範",
+   "ja": "コンクリート混和剤適用技術規範",
+   "de": "Beton Betonzusatzmittel Anwendungstechnische Norm",
+   "es": "Hormigón Aditivo código técnico de aplicación"
+  }
+ },
+ {
+  "code": "GB 50204-2015",
+  "name": "混凝土结构工程施工质量验收规范",
+  "version": "2015",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 25,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Concrete structural construction acceptance code",
+   "zh-TW": "混凝土結構工程施工質量驗收規範",
+   "ja": "コンクリート構造工事施工品質検収規範",
+   "de": "Beton Abnahmekodex für Tragwerksbauausführung",
+   "es": "Hormigón código de aceptación de calidad de ejecución estructural"
+  }
+ },
+ {
+  "code": "GB 50208-2011",
+  "name": "地下防水工程质量验收规范",
+  "version": "2011",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 100,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "underground waterproofing acceptance code",
+   "zh-TW": "地下防水工程質量驗收規範",
+   "ja": "地下防水工事品質検収規範",
+   "de": "Abnahmekodex für Untergrundabdichtung",
+   "es": "código de aceptación de impermeabilización subterránea"
+  }
+ },
+ {
+  "code": "GB 55008-2021",
+  "name": "混凝土结构通用规范",
+  "version": "2021",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 41,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Concrete general structural code",
+   "zh-TW": "混凝土結構通用規範",
+   "ja": "コンクリート構造汎用規範",
+   "de": "Beton Allgemeiner Tragwerkskodex",
+   "es": "Hormigón código general de estructuras"
+  }
+ },
+ {
+  "code": "GB 55030-2022",
+  "name": "建筑与市政工程防水通用规范",
+  "version": "2022",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 101,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "building and municipal waterproofing general code",
+   "zh-TW": "建築與市政工程防水通用規範",
+   "ja": "建築・土木防水汎用規範",
+   "de": "Allgemeiner Bau- und Tiefbauabdichtungskodex",
+   "es": "código general de impermeabilización para edificación y obra municipal"
+  }
+ },
+ {
+  "code": "GB 6566-2010",
+  "name": "建筑材料放射性核素限量",
+  "version": "2010",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 71,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "building materials Radioactivity nuclide limits",
+   "zh-TW": "建築材料放射性核素限量",
+   "ja": "建築材料放射性核種限度",
+   "de": "Baustoffe Radioaktivität Nuklidgrenzwerte",
+   "es": "materiales de construcción Radioactividad límites de nucleidos"
+  }
+ },
+ {
+  "code": "GB 8076-2008",
+  "name": "混凝土外加剂",
+  "version": "2008",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 135,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Concrete Admixture",
+   "zh-TW": "混凝土外加劑",
+   "ja": "コンクリート混和剤",
+   "de": "Beton Betonzusatzmittel",
+   "es": "Hormigón Aditivo"
+  }
+ },
+ {
+  "code": "GB/T 10294-2008",
+  "name": "绝热材料稳态热阻及有关特性的测定 防护热板法",
+  "version": "2008",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 146,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Thermal insulation material steady-state thermal resistance determination guarded hot plate method",
+   "zh-TW": "絕熱材料穩態熱阻及有關特性的測定 防護熱板法",
+   "ja": "断熱材定常熱抵抗及び関連特性の測定 保護熱板法",
+   "de": "Wärmedämmmaterial Bestimmung des stationären Wärmewiderstands Schutzplattenverfahren",
+   "es": "Material aislante térmico determinación de resistencia térmica en régimen estacionario método de placa caliente protegida"
+  }
+ },
+ {
+  "code": "GB/T 11945-2019",
+  "name": "蒸压灰砂实心砖和实心砌块",
+  "version": "2019",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 79,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "autoclaved lime-sand solid bricks and solid Block",
+   "zh-TW": "蒸壓灰砂實心磚和實心砌塊",
+   "ja": "高圧蒸気養生灰砂れんが及び実ブロック",
+   "de": "Dampfhärtende Kalksand-Vollziegel und Voll- Block",
+   "es": "ladrillos macizos de cal y arena autoclavados y macizos Bloque"
+  }
+ },
+ {
+  "code": "GB/T 11968-2020",
+  "name": "蒸压加气混凝土砌块",
+  "version": "2020",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 96,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "autoclaved aerated Concrete Block",
+   "zh-TW": "蒸壓加氣混凝土砌塊",
+   "ja": "高圧蒸気養生気泡コンクリートブロック",
+   "de": "Dampfhärtungs-porig Beton Block",
+   "es": "curado en autoclave celular Hormigón Bloque"
+  }
+ },
+ {
+  "code": "GB/T 11969-2020",
+  "name": "蒸压加气混凝土性能试验方法",
+  "version": "2020",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 94,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "autoclaved aerated Concrete performance capability test method",
+   "zh-TW": "蒸壓加氣混凝土性能試驗方法",
+   "ja": "高圧蒸気養生気泡コンクリート性能能力試験方法",
+   "de": "Dampfhärtungs-porig Beton Eigenschaft Fähigkeit Prüfverfahren",
+   "es": "curado en autoclave celular Hormigón desempeño capacidad método de ensayo"
+  }
+ },
+ {
+  "code": "GB/T 1345-2026",
+  "name": "水泥细度检验方法 筛析法",
+  "version": "2026",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 51,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Cement Fineness Inspection method Sieve analysis method",
+   "zh-TW": "水泥細度檢驗方法 篩析法",
+   "ja": "セメント粉末度検査方法 ふるい分け法",
+   "de": "Zement Feinheit Inspektion Verfahren Siebanalyse Verfahren",
+   "es": "Cemento Fineza Inspección método Análisis granulométrico método"
+  }
+ },
+ {
+  "code": "GB/T 1346-2024",
+  "name": "水泥标准稠度用水量、凝结时间、安定性检验方法",
+  "version": "2024",
+  "status": "active",
+  "source_document_id": "raw/standards/pdf/GB_T 1346-2024.pdf",
+  "source_hash": null,
+  "sort_order": 5,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Cement standard consistency for water amount, Setting time, Soundness Inspection method",
+   "zh-TW": "水泥標準稠度用水量、凝結時間、安定性檢驗方法",
+   "ja": "セメント規格コンシステンシー用水量、凝結時間、安定性検査方法",
+   "de": "Zement Norm Konsistenz für Wassermenge, Erstarungszeit, Raumbeständigkeit Inspektion Verfahren",
+   "es": "Cemento norma consistencia para cantidad de agua, Tiempo de fraguado, Estabilidad de volumen Inspección método"
+  }
+ },
+ {
+  "code": "GB/T 13544-2011",
+  "name": "烧结多孔砖和多孔砌块",
+  "version": "2011",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 80,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "sintered perforated brick and perforated Block",
+   "zh-TW": "燒結多孔磚和多孔砌塊",
+   "ja": "焼成多孔れんがおよび多孔ブロック",
+   "de": "gesintert lochporig Ziegel und lochporig Block",
+   "es": "sinterizado perforado ladrillo y perforado Bloque"
+  }
+ },
+ {
+  "code": "GB/T 13545 - 2014",
+  "name": "烧结空心砖和空心砌块",
+  "version": "2014",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 81,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "sintered hollow brick and hollow Block",
+   "zh-TW": "燒結空心磚和空心砌塊",
+   "ja": "焼成中空れんがおよび中空ブロック",
+   "de": "gesintert hohl Ziegel und hohl Block",
+   "es": "sinterizado hueco ladrillo y hueco Bloque"
+  }
+ },
+ {
+  "code": "GB/T 14684-2022",
+  "name": "建设用砂",
+  "version": "2022",
+  "status": "active",
+  "source_document_id": "raw/standards/pdf/GB_T 14684-2022.pdf",
+  "source_hash": null,
+  "sort_order": 7,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "construction sand",
+   "zh-TW": "建設用砂",
+   "ja": "建設用砂",
+   "de": "Bausand",
+   "es": "arena de construcción"
+  }
+ },
+ {
+  "code": "GB/T 14685-2022",
+  "name": "建设用卵石和碎石",
+  "version": "2022",
+  "status": "active",
+  "source_document_id": "raw/standards/pdf/GB_T 14685-2022.pdf",
+  "source_hash": null,
+  "sort_order": 8,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "construction for gravel stone and crushed stone",
+   "zh-TW": "建設用卵石和碎石",
+   "ja": "建設用卵石石および砕石石",
+   "de": "Bau für Kies Stein und Schotter Stein",
+   "es": "construcción para gravilla piedra y triturado piedra"
+  }
+ },
+ {
+  "code": "GB/T 15762-2020",
+  "name": "蒸压加气混凝土板",
+  "version": "2020",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 98,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "autoclaved aerated Concrete panel",
+   "zh-TW": "蒸壓加氣混凝土板",
+   "ja": "高圧蒸気養生気泡コンクリートパネル",
+   "de": "Dampfhärtungs-porig Beton Platte",
+   "es": "curado en autoclave celular Hormigón panel"
+  }
+ },
+ {
+  "code": "GB/T 1596-2017",
+  "name": "用于水泥和混凝土中的粉煤灰",
+  "version": "2017",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 144,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "used for Cement and Concrete in the fly ash",
+   "zh-TW": "用於水泥和混凝土中的粉煤灰",
+   "ja": "用セメントおよびコンクリートの中のフライアッシュ",
+   "de": "verwendet für Zement und Beton im Flugasche",
+   "es": "usado para Cemento y Hormigón en el ceniza volante"
+  }
+ },
+ {
+  "code": "GB/T 16777-2008",
+  "name": "建筑防水涂料试验方法",
+  "version": "2008",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 115,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "building Waterproof coating test method",
+   "zh-TW": "建築防水塗料試驗方法",
+   "ja": "建築防水塗料試験方法",
+   "de": "Bau Abdichtungsbeschichtung Prüfverfahren",
+   "es": "edificación Revestimiento impermeable método de ensayo"
+  }
+ },
+ {
+  "code": "GB/T 176-2025",
+  "name": "水泥化学分析方法",
+  "version": "2025",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 54,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Cement chemical fraction analysis method",
+   "zh-TW": "水泥化學分析方法",
+   "ja": "セメント化学分分析方法",
+   "de": "Zement chemisch Fraktion Analyse Verfahren",
+   "es": "Cemento químico fracción análisis método"
+  }
+ },
+ {
+  "code": "GB/T 17671-2021",
+  "name": "水泥胶砂强度检验方法(ISO法)",
+  "version": "2021",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 56,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Cement Cement mortar strength Inspection method (ISO method)",
+   "zh-TW": "水泥膠砂強度檢驗方法(ISO法)",
+   "ja": "セメントセメントマルタル強度検査方法(ISO法)",
+   "de": "Zement Zementmörtelfestigkeit Inspektion Verfahren (ISO Verfahren)",
+   "es": "Cemento Resistencia de mortero de cemento Inspección método (ISO método)"
+  }
+ },
+ {
+  "code": "GB/T 18046-2017",
+  "name": "用于水泥、砂浆和混凝土中的粒化高炉矿渣粉",
+  "version": "2017",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 139,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "used for Cement, Mortar and Concrete in the ground granulated blast furnace slag powder",
+   "zh-TW": "用於水泥、砂漿和混凝土中的粒化高爐礦渣粉",
+   "ja": "用セメント、モルタルおよびコンクリートの中の高炉スラグ微粉末",
+   "de": "verwendet für Zement, Mörtel und Beton im Hochofenhüttensandmehl",
+   "es": "usado para Cemento, Mortero y Hormigón en el polvo de escoria granulada de alto horno"
+  }
+ },
+ {
+  "code": "GB/T 18173.2-2014",
+  "name": "高分子防水材料 第二部分 止水带",
+  "version": "2014",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 122,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "polymer Waterproofing material No. part 2 part waterstop",
+   "zh-TW": "高分子防水材料 第二部分 止水帶",
+   "ja": "高分子防水材料 第第2部部分 止水帯",
+   "de": "Polymer Abdichtungsmaterial Nr. Teil 2 Teil Dichtband",
+   "es": "polímero Material impermeabilizante n.º parte 2 parte banda de agua"
+  }
+ },
+ {
+  "code": "GB/T 18173.3-2014",
+  "name": "高分子防水材料 第3部分：遇水膨胀橡胶",
+  "version": "2014",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 123,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "polymer Waterproofing material No. 3 part: encounter water expansive rubber",
+   "zh-TW": "高分子防水材料 第3部分：遇水膨脹橡膠",
+   "ja": "高分子防水材料 第3部分：遭遇水膨張ゴム",
+   "de": "Polymer Abdichtungsmaterial Nr. 3 Teil: auftreffen auf Wasser quellender Gummi",
+   "es": "polímero Material impermeabilizante n.º 3 parte: encontrar agua caucho expansivo"
+  }
+ },
+ {
+  "code": "GB/T 18242-2025",
+  "name": "弹性体/塑性体改性沥青防水卷材",
+  "version": "2025",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 102,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "elastomer / plastomer-modified asphalt Waterproof membrane",
+   "zh-TW": "彈性體/塑性體改性瀝青防水捲材",
+   "ja": "エラストマー/塑性体改質アスファルト防水シート",
+   "de": "Elastomer / Plastomer-modifiziertes Bitumen Abdichtungsbahn",
+   "es": "elastómero / asfalto modificado con plastómero Lámina impermeable"
+  }
+ },
+ {
+  "code": "GB/T 200-2025",
+  "name": "中热硅酸盐水泥、低热硅酸盐水泥",
+  "version": "2025",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 57,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "moderate heat silicate Cement, low heat silicate Cement",
+   "zh-TW": "中熱矽酸鹽水泥、低熱矽酸鹽水泥",
+   "ja": "中発熱ケイ酸塩セメント、低発熱ケイ酸塩セメント",
+   "de": "moderate Hydratationswärme Silikat Zement, niedrige Hydratationswärme Silikat Zement",
+   "es": "calor moderado silicato Cemento, bajo calor silicato Cemento"
+  }
+ },
+ {
+  "code": "GB/T 2015-2017",
+  "name": "白色硅酸盐水泥",
+  "version": "2017",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 59,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "white silicate Cement",
+   "zh-TW": "白色矽酸鹽水泥",
+   "ja": "白色ケイ酸塩セメント",
+   "de": "weiß Silikat Zement",
+   "es": "blanco silicato Cemento"
+  }
+ },
+ {
+  "code": "GB/T 208-2014",
+  "name": "水泥密度测定方法",
+  "version": "2014",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 60,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Cement Density determination method",
+   "zh-TW": "水泥密度測定方法",
+   "ja": "セメント密度測定方法",
+   "de": "Zement Dichte Bestimmungsverfahren",
+   "es": "Cemento Densidad método de determinación"
+  }
+ },
+ {
+  "code": "GB/T 21144-2023",
+  "name": "混凝土实心砖",
+  "version": "2023",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 83,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Concrete solid brick",
+   "zh-TW": "混凝土實心磚",
+   "ja": "コンクリート無孔れんが",
+   "de": "Beton Voll- Ziegel",
+   "es": "Hormigón macizo ladrillo"
+  }
+ },
+ {
+  "code": "GB/T 21372-2024",
+  "name": "硅酸盐水泥熟料",
+  "version": "2024",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 62,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "silicate Cement clinker",
+   "zh-TW": "矽酸鹽水泥熟料",
+   "ja": "ケイ酸塩セメントクリンカー",
+   "de": "Silikat Zement Klinker",
+   "es": "silicato Cemento clinker"
+  }
+ },
+ {
+  "code": "GB/T 21839-2019",
+  "name": "预应力混凝土用钢材试验方法",
+  "version": "2019",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 32,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "prestressed Concrete steel test methods for",
+   "zh-TW": "預應力混凝土用鋼材試驗方法",
+   "ja": "プレストレスコンクリート用鋼材試験方法",
+   "de": "Spannbeton Beton Stahlprüfverfahren für",
+   "es": "pretensado Hormigón métodos de ensayo de acero para"
+  }
+ },
+ {
+  "code": "GB/T 228.1-2021",
+  "name": "金属材料 拉伸试验 第1部分：室温试验方法",
+  "version": "2021",
+  "status": "active",
+  "source_document_id": "raw/standards/pdf/GB_T 228.1-2021.pdf",
+  "source_hash": null,
+  "sort_order": 2,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "metallic materials tensile test No. 1 part: room temperature test method",
+   "zh-TW": "金屬材料 拉伸試驗 第1部分：室溫試驗方法",
+   "ja": "金属材料 引張試験 第1部分：室温試験方法",
+   "de": "metallische Werkstoffe Zug Prüfung Nr. 1 Teil: Raumtemperatur Prüfverfahren",
+   "es": "materiales metálicos tracción ensayo n.º 1 parte: temperatura ambiente método de ensayo"
+  }
+ },
+ {
+  "code": "GB/T 232-2024",
+  "name": "金属材料 弯曲试验方法",
+  "version": "2024",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 36,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "metallic materials bending test method",
+   "zh-TW": "金屬材料 彎曲試驗方法",
+   "ja": "金属材料 曲げ試験方法",
+   "de": "metallische Werkstoffe Biegung Prüfverfahren",
+   "es": "materiales metálicos flexión método de ensayo"
+  }
+ },
+ {
+  "code": "GB/T 2419-2005",
+  "name": "水泥胶砂流动度测定方法",
+  "version": "2005",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 63,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Cement mortar Flowability determination method",
+   "zh-TW": "水泥膠砂流動度測定方法",
+   "ja": "セメントモルタルフロー値測定方法",
+   "de": "Zement Mörtel Fließmaß Bestimmungsverfahren",
+   "es": "Cemento mortero Fluidez método de determinación"
+  }
+ },
+ {
+  "code": "GB/T 24492-2009",
+  "name": "非承重混凝土空心砖",
+  "version": "2009",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 84,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "non-load-bearing Concrete hollow brick",
+   "zh-TW": "非承重混凝土空心磚",
+   "ja": "非耐力コンクリート中空れんが",
+   "de": "nicht tragend Beton hohl Ziegel",
+   "es": "no portante Hormigón hueco ladrillo"
+  }
+ },
+ {
+  "code": "GB/T 25181-2019",
+  "name": "预拌砂浆",
+  "version": "2019",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 22,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "ready-mixed Mortar",
+   "zh-TW": "預拌砂漿",
+   "ja": "練混ぜ済みモルタル",
+   "de": "Fertigmörtel Mörtel",
+   "es": "premezclado Mortero"
+  }
+ },
+ {
+  "code": "GB/T 2542-2012",
+  "name": "砌墙砖试验方法",
+  "version": "2012",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 85,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "masonry wall brick test method",
+   "zh-TW": "砌牆磚試驗方法",
+   "ja": "壁組れんが試験方法",
+   "de": "Mauerwerk Ziegelprüfung Verfahren",
+   "es": "muro de mampostería ensayo de ladrillo método"
+  }
+ },
+ {
+  "code": "GB/T 25779 - 2010",
+  "name": "承重混凝土多孔砖",
+  "version": "2010",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 86,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "load-bearing Concrete perforated brick",
+   "zh-TW": "承重混凝土多孔磚",
+   "ja": "耐力コンクリート多孔れんが",
+   "de": "tragend Beton lochporig Ziegel",
+   "es": "portante Hormigón perforado ladrillo"
+  }
+ },
+ {
+  "code": "GB/T 2651-2023",
+  "name": "金属材料焊缝破坏性试验 横向拉伸试验",
+  "version": "2023",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 46,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "metallic materials Weld seam destructive test transverse direction tensile test",
+   "zh-TW": "金屬材料焊縫破壞性試驗 橫向拉伸試驗",
+   "ja": "金属材料溶接部破壊性試験 横方向引張試験",
+   "de": "metallische Werkstoffe Schweißnaht zerstörend Prüfung quer Richtung Zug Prüfung",
+   "es": "materiales metálicos Cordón de soldadura destructivo ensayo transversal dirección tracción ensayo"
+  }
+ },
+ {
+  "code": "GB/T 2653-2026",
+  "name": "焊接接头弯曲试验方法",
+  "version": "2026",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 47,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "welded joint bending test method",
+   "zh-TW": "焊接接頭彎曲試驗方法",
+   "ja": "溶接継手曲げ試験方法",
+   "de": "geschweißte Verbindung Biegung Prüfverfahren",
+   "es": "unión soldada flexión método de ensayo"
+  }
+ },
+ {
+  "code": "GB/T 26538-2011",
+  "name": "烧结保温砖和保温砌块",
+  "version": "2011",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 87,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "sintered thermal insulation brick and thermal insulation Block",
+   "zh-TW": "燒結保溫磚和保溫砌塊",
+   "ja": "焼成断熱れんがおよび断熱ブロック",
+   "de": "gesintert Wärmedämmung Ziegel und Wärmedämmung Block",
+   "es": "sinterizado aislamiento térmico ladrillo y aislamiento térmico Bloque"
+  }
+ },
+ {
+  "code": "GB/T 28900",
+  "name": "GB/T 28900",
+  "version": null,
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 9999,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z"
+ },
+ {
+  "code": "GB/T 28900-2022",
+  "name": "钢筋混凝土用钢材试验方法",
+  "version": "2022",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 38,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Rebar Concrete steel test methods for",
+   "zh-TW": "鋼筋混凝土用鋼材試驗方法",
+   "ja": "鉄筋コンクリート用鋼材試験方法",
+   "de": "Bewehrungsstahl Beton Stahlprüfverfahren für",
+   "es": "Acero de refuerzo Hormigón métodos de ensayo de acero para"
+  }
+ },
+ {
+  "code": "GB/T 31061-2014",
+  "name": "盾构法隧道管片用软木橡胶衬垫",
+  "version": "2014",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 124,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "shield tunneling method tunnel segment for cork rubber pad",
+   "zh-TW": "盾構法隧道管片用軟木橡膠襯墊",
+   "ja": "シールド工法法トンネルセグメント用コルクゴムパッド",
+   "de": "Schildvortrieb Verfahren Tunnelsegment für Korkgummiauflage",
+   "es": "túnel con escudo método dovela de túnel para almohadilla de corcho-caucho"
+  }
+ },
+ {
+  "code": "GB/T 3183-2025",
+  "name": "砌筑水泥",
+  "version": "2025",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 65,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "masonry Cement",
+   "zh-TW": "砌築水泥",
+   "ja": "積造セメント",
+   "de": "Mauerwerk Zement",
+   "es": "albañilería Cemento"
+  }
+ },
+ {
+  "code": "GB/T 326-2007",
+  "name": "石油沥青纸胎油毡",
+  "version": "2007",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 103,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "paper-base petroleum asphalt felt",
+   "zh-TW": "石油瀝青紙胎油氈",
+   "ja": "紙台石油アスファルトルーフィング",
+   "de": "Papierträger-Bitumenpappe",
+   "es": "fieltro de asfalto petrolero con base de papel"
+  }
+ },
+ {
+  "code": "GB/T 328.10-2007",
+  "name": "建筑防水卷材试验方法 第10部分:沥青和高分子防水卷材 不透水性",
+  "version": "2007",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 104,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "building Waterproof membrane test method No. 10 part: asphalt and polymer Waterproof membrane impermeability performance",
+   "zh-TW": "建築防水捲材試驗方法 第10部分:瀝青和高分子防水捲材 不透水性",
+   "ja": "建築防水シート試験方法 第10部分:アスファルトおよび高分子防水シート 不透水性能",
+   "de": "Bau Abdichtungsbahn Prüfverfahren Nr. 10 Teil: Bitumen und Polymer Abdichtungsbahn Undurchlässigkeit Eigenschaft",
+   "es": "edificación Lámina impermeable método de ensayo n.º 10 parte: asfalto y polímero Lámina impermeable impermeabilidad desempeño"
+  }
+ },
+ {
+  "code": "GB/T 328.11-2007",
+  "name": "建筑防水卷材试验方法 第11部分：防水卷材 耐热性",
+  "version": "2007",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 105,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "building Waterproof membrane test method No. 11 part: Waterproof membrane heat resistance",
+   "zh-TW": "建築防水捲材試驗方法 第11部分：防水捲材 耐熱性",
+   "ja": "建築防水シート試験方法 第11部分：防水シート 耐熱性",
+   "de": "Bau Abdichtungsbahn Prüfverfahren Nr. 11 Teil: Abdichtungsbahn Hitzewiderstand",
+   "es": "edificación Lámina impermeable método de ensayo n.º 11 parte: Lámina impermeable resistencia al calor"
+  }
+ },
+ {
+  "code": "GB/T 328.14-2007",
+  "name": "建筑防水卷材试验方法 第14部分:沥青防水卷材 低温柔性",
+  "version": "2007",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 106,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "building Waterproof membrane test method No. 14 part: asphalt Waterproof membrane low temperature flexible performance",
+   "zh-TW": "建築防水捲材試驗方法 第14部分:瀝青防水捲材 低溫柔性",
+   "ja": "建築防水シート試験方法 第14部分:アスファルト防水シート 低温柔軟性能",
+   "de": "Bau Abdichtungsbahn Prüfverfahren Nr. 14 Teil: Bitumen Abdichtungsbahn Tieftemperatur flexibel Eigenschaft",
+   "es": "edificación Lámina impermeable método de ensayo n.º 14 parte: asfalto Lámina impermeable baja temperatura flexible desempeño"
+  }
+ },
+ {
+  "code": "GB/T 328.18-2007",
+  "name": "建筑防水卷材试验方法 第18部分：沥青防水卷材 撕裂性能（钉杆法）",
+  "version": "2007",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 107,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "building Waterproof membrane test method No. 18 part: asphalt Waterproof membrane tearability capability (nail shank method)",
+   "zh-TW": "建築防水捲材試驗方法 第18部分：瀝青防水捲材 撕裂性能（釘桿法）",
+   "ja": "建築防水シート試験方法 第18部分：アスファルト防水シート 引裂性能力（釘軸法）",
+   "de": "Bau Abdichtungsbahn Prüfverfahren Nr. 18 Teil: Bitumen Abdichtungsbahn Weiterreißverhalten Fähigkeit (Nagelschaft Verfahren)",
+   "es": "edificación Lámina impermeable método de ensayo n.º 18 parte: asfalto Lámina impermeable desgarrabilidad capacidad (vástago de clavo método)"
+  }
+ },
+ {
+  "code": "GB/T 328.20-2007",
+  "name": "建筑防水卷材试验方法 第20部分：沥青防水卷材 接缝剥离性能",
+  "version": "2007",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 108,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "building Waterproof membrane test method No. 20 part: asphalt Waterproof membrane seam peel performance",
+   "zh-TW": "建築防水捲材試驗方法 第20部分：瀝青防水捲材 接縫剝離性能",
+   "ja": "建築防水シート試験方法 第20部分：アスファルト防水シート 継目はく離性能",
+   "de": "Bau Abdichtungsbahn Prüfverfahren Nr. 20 Teil: Bitumen Abdichtungsbahn Fuge Schäleigenschaften",
+   "es": "edificación Lámina impermeable método de ensayo n.º 20 parte: asfalto Lámina impermeable junta desempeño de pelado"
+  }
+ },
+ {
+  "code": "GB/T 328.26-2007",
+  "name": "建筑防水卷材试验方法 第26部分:沥青防水卷材 可溶物含量(浸涂材料含量)",
+  "version": "2007",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 109,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "building Waterproof membrane test method No. 26 part: asphalt Waterproof membrane soluble matter content (dip coating material content)",
+   "zh-TW": "建築防水捲材試驗方法 第26部分:瀝青防水捲材 可溶物含量(浸塗材料含量)",
+   "ja": "建築防水シート試験方法 第26部分:アスファルト防水シート 可溶物含有量(浸漬塗布材料含有量)",
+   "de": "Bau Abdichtungsbahn Prüfverfahren Nr. 26 Teil: Bitumen Abdichtungsbahn löslicher Stoffgehalt (Tauchbeschichtung Material Gehalt)",
+   "es": "edificación Lámina impermeable método de ensayo n.º 26 parte: asfalto Lámina impermeable contenido de materia soluble (recubrimiento por inmersión material contenido)"
+  }
+ },
+ {
+  "code": "GB/T 328.4-2007",
+  "name": "建筑防水卷材试验方法 第4部分:沥青防水卷材 厚度、单位面积质量",
+  "version": "2007",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 110,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "building Waterproof membrane test method No. 4 part: asphalt Waterproof membrane thickness, Unit area mass",
+   "zh-TW": "建築防水捲材試驗方法 第4部分:瀝青防水捲材 厚度、單位面積質量",
+   "ja": "建築防水シート試験方法 第4部分:アスファルト防水シート 厚さ、単位面積あたり質量",
+   "de": "Bau Abdichtungsbahn Prüfverfahren Nr. 4 Teil: Bitumen Abdichtungsbahn Dicke, Einheit Flächenmasse",
+   "es": "edificación Lámina impermeable método de ensayo n.º 4 parte: asfalto Lámina impermeable espesor, Unidad masa por área"
+  }
+ },
+ {
+  "code": "GB/T 328.8-2007",
+  "name": "建筑防水卷材试验方法 第8部分:沥青防水卷材 拉伸性能",
+  "version": "2007",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 111,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "building Waterproof membrane test method No. 8 part: asphalt Waterproof membrane stretchability capability",
+   "zh-TW": "建築防水捲材試驗方法 第8部分:瀝青防水捲材 拉伸性能",
+   "ja": "建築防水シート試験方法 第8部分:アスファルト防水シート 伸び性能力",
+   "de": "Bau Abdichtungsbahn Prüfverfahren Nr. 8 Teil: Bitumen Abdichtungsbahn Dehnbarkeit Fähigkeit",
+   "es": "edificación Lámina impermeable método de ensayo n.º 8 parte: asfalto Lámina impermeable extensibilidad capacidad"
+  }
+ },
+ {
+  "code": "GB/T 39693.4-2025",
+  "name": "硫化橡胶或热塑性橡胶 硬度的测定 第4部分:用邵氏硬度计法(邵尔硬度)测定压入硬度",
+  "version": "2025",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 125,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "vulcanized or thermoplastic rubber hardness determination of No. 4 part: for Shore hardness counted method (Shore hardness) determination crushing entered hardness",
+   "zh-TW": "硫化橡膠或熱塑性橡膠 硬度的測定 第4部分:用邵氏硬度計法(邵爾硬度)測定壓入硬度",
+   "ja": "加硫ゴム又は熱可塑性ゴム 硬さの測定 第4部分:用ショア硬さ計上法(ショア硬さ)測定圧縮入力硬さ",
+   "de": "vulkanisierter oder thermoplastischer Kautschuk Härte Bestimmung von Nr. 4 Teil: für Shore Härte gezählt Verfahren (Shore Härte) Bestimmung Druck eingegeben Härte",
+   "es": "caucho vulcanizado o termoplástico dureza determinación de n.º 4 parte: para Shore dureza contado método (Shore dureza) determinación aplastamiento ingresado dureza"
+  }
+ },
+ {
+  "code": "GB/T 4111-2013",
+  "name": "混凝土砌块和砖试验方法",
+  "version": "2013",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 88,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Concrete Block and brick test method",
+   "zh-TW": "混凝土砌塊和磚試驗方法",
+   "ja": "コンクリートブロックおよびれんが試験方法",
+   "de": "Beton Block und Ziegelprüfung Verfahren",
+   "es": "Hormigón Bloque y ensayo de ladrillo método"
+  }
+ },
+ {
+  "code": "GB/T 42901-2023",
+  "name": "钢筋机械连接件试验方法",
+  "version": "2023",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 42,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Rebar mechanical splicing module test method",
+   "zh-TW": "鋼筋機械連接件試驗方法",
+   "ja": "鉄筋機械継手モジュール試験方法",
+   "de": "Bewehrungsstahl mechanische Verbindung Modul Prüfverfahren",
+   "es": "Acero de refuerzo unión mecánica módulo método de ensayo"
+  }
+ },
+ {
+  "code": "GB/T 50081-2019",
+  "name": "混凝土物理力学性能试验方法标准",
+  "version": "2019",
+  "status": "active",
+  "source_document_id": "raw/standards/pdf/GB_T 50081-2019.pdf",
+  "source_hash": null,
+  "sort_order": 6,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Concrete physical mechanical properties test method standard",
+   "zh-TW": "混凝土物理力學性能試驗方法標準",
+   "ja": "コンクリート物理機械的性質試験方法規格",
+   "de": "Beton physikalisch mechanische Eigenschaften Prüfverfahren Norm",
+   "es": "Hormigón físico propiedades mecánicas método de ensayo norma"
+  }
+ },
+ {
+  "code": "GB/T 50082-2009",
+  "name": "GB/T 50082-2009",
+  "version": null,
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 9999,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z"
+ },
+ {
+  "code": "GB/T 50082-2024",
+  "name": "混凝土长期性能和耐久性能试验方法标准",
+  "version": "2024",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 17,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Concrete long-term property capability and Durability capability test method standard",
+   "zh-TW": "混凝土長期性能和耐久性能試驗方法標準",
+   "ja": "コンクリート長期特性能力および耐久性能力試験方法規格",
+   "de": "Beton Langzeiteigenschaft Fähigkeit und Dauerhaftigkeit Fähigkeit Prüfverfahren Norm",
+   "es": "Hormigón propiedad a largo plazo capacidad y Durabilidad capacidad método de ensayo norma"
+  }
+ },
+ {
+  "code": "GB/T 50123-2019",
+  "name": "土工试验方法标准",
+  "version": "2019",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 130,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "soil geotechnical test method standard",
+   "zh-TW": "土工試驗方法標準",
+   "ja": "土土工試験方法規格",
+   "de": "Boden Bodenmechanik Prüfverfahren Norm",
+   "es": "suelo geotécnico método de ensayo norma"
+  }
+ },
+ {
+  "code": "GB/T 51003-2014",
+  "name": "矿物掺合料应用技术规范",
+  "version": "2014",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 145,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "mineral Mineral admixture application technical code",
+   "zh-TW": "礦物摻合料應用技術規範",
+   "ja": "鉱物混和材料適用技術規範",
+   "de": "Mineral Zusatzstoff Anwendungstechnische Norm",
+   "es": "mineral Adición código técnico de aplicación"
+  }
+ },
+ {
+  "code": "GB/T 5101-2017",
+  "name": "烧结普通砖",
+  "version": "2017",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 90,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Fired common brick",
+   "zh-TW": "燒結普通磚",
+   "ja": "焼結普通れんが",
+   "de": "Gebrannter Normalziegel",
+   "es": "Ladrillo común cocido"
+  }
+ },
+ {
+  "code": "GB/T 528-2009",
+  "name": "硫化橡胶或热塑性橡胶 拉伸应力应变性能的测定",
+  "version": "2009",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 126,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "vulcanized or thermoplastic rubber tensile stress strain performance capability determination of",
+   "zh-TW": "硫化橡膠或熱塑性橡膠 拉伸應力應變性能的測定",
+   "ja": "加硫ゴム又は熱可塑性ゴム 引張応力ひずみ性能能力の測定",
+   "de": "vulkanisierter oder thermoplastischer Kautschuk Zug Spannung Dehnung Eigenschaft Fähigkeit Bestimmung von",
+   "es": "caucho vulcanizado o termoplástico tracción tensión deformación desempeño capacidad determinación de"
+  }
+ },
+ {
+  "code": "GB/T 8074-2008",
+  "name": "水泥比表面积测定方法 勃氏法",
+  "version": "2008",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 66,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Cement Specific surface area determination method Blaine method",
+   "zh-TW": "水泥比表面積測定方法 勃氏法",
+   "ja": "セメント比表面積測定方法 ブレーン法",
+   "de": "Zement Spezifische Oberfläche Bestimmungsverfahren Blaine Verfahren",
+   "es": "Cemento Superficie específica método de determinación Blaine método"
+  }
+ },
+ {
+  "code": "JC/T 408-2005",
+  "name": "水乳型沥青防水涂料",
+  "version": "2005",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 117,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "water-emulsion type asphalt Waterproof coating",
+   "zh-TW": "水乳型瀝青防水塗料",
+   "ja": "水系エマルジョン型アスファルト防水塗料",
+   "de": "Wasseremulsion Typ Bitumen Abdichtungsbeschichtung",
+   "es": "emulsión acuosa tipo asfalto Revestimiento impermeable"
+  }
+ },
+ {
+  "code": "JC/T 600-2010",
+  "name": "石灰石硅酸盐水泥",
+  "version": "2010",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 67,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "stone lime stone silicate Cement",
+   "zh-TW": "石灰石矽酸鹽水泥",
+   "ja": "石石灰石ケイ酸塩セメント",
+   "de": "Stein Kalk Stein Silikat Zement",
+   "es": "piedra cal piedra silicato Cemento"
+  }
+ },
+ {
+  "code": "JC/T 864-2023",
+  "name": "聚合物乳液建筑防水涂料",
+  "version": "2023",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 119,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "polymer emulsion building Waterproof coating",
+   "zh-TW": "聚合物乳液建築防水塗料",
+   "ja": "ポリマーエマルジョン建築防水塗料",
+   "de": "Polymeremulsions-Bau Abdichtungsbeschichtung",
+   "es": "emulsión de polímero para construcción Revestimiento impermeable"
+  }
+ },
+ {
+  "code": "JGJ 107-2016",
+  "name": "钢筋机械连接技术规程",
+  "version": "2016",
+  "status": "active",
+  "source_document_id": "raw/standards/pdf/JGJ 107-2016.pdf",
+  "source_hash": null,
+  "sort_order": 9,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Rebar mechanical splicing technical procedure",
+   "zh-TW": "鋼筋機械連接技術規程",
+   "ja": "鉄筋機械継手技術規程",
+   "de": "Bewehrungsstahl mechanische Verbindung technische Verfahrensvorschrift",
+   "es": "Acero de refuerzo unión mecánica procedimiento técnico"
+  }
+ },
+ {
+  "code": "JGJ 18-2012",
+  "name": "钢筋焊接及验收规程",
+  "version": "2012",
+  "status": "active",
+  "source_document_id": "raw/standards/pdf/JGJ 18-2012.pdf",
+  "source_hash": null,
+  "sort_order": 10,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Rebar welding and acceptance procedure",
+   "zh-TW": "鋼筋焊接及驗收規程",
+   "ja": "鉄筋溶接及び検収規程",
+   "de": "Bewehrungsstahl Schweißen und Abnahmevorschrift",
+   "es": "Acero de refuerzo soldadura y procedimiento de aceptación"
+  }
+ },
+ {
+  "code": "JGJ 52",
+  "name": "JGJ 52",
+  "version": null,
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 9999,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z"
+ },
+ {
+  "code": "JGJ 52-2006",
+  "name": "普通混凝土用砂、石质量及检验方法标准",
+  "version": "2006",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 74,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "ordinary Concrete sand for, stone mass and Inspection method standard",
+   "zh-TW": "普通混凝土用砂、石質量及檢驗方法標準",
+   "ja": "普通コンクリート用砂、石質量及び検査方法規格",
+   "de": "normal Beton Sand für, Stein Masse und Inspektion Verfahren Norm",
+   "es": "ordinario Hormigón arena para, piedra masa y Inspección método norma"
+  }
+ },
+ {
+  "code": "JGJ/T 27-2014",
+  "name": "钢筋焊接接头试验方法标准",
+  "version": "2014",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 49,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Rebar welded joint test method standard",
+   "zh-TW": "鋼筋焊接接頭試驗方法標準",
+   "ja": "鉄筋溶接継手試験方法規格",
+   "de": "Bewehrungsstahl geschweißte Verbindung Prüfverfahren Norm",
+   "es": "Acero de refuerzo unión soldada método de ensayo norma"
+  }
+ },
+ {
+  "code": "JGJ/T 70-2009",
+  "name": "建筑砂浆基本性能试验方法标准",
+  "version": "2009",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 19,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "building Mortar basic property capability test method standard",
+   "zh-TW": "建築砂漿基本性能試驗方法標準",
+   "ja": "建築モルタル基本特性能力試験方法規格",
+   "de": "Bau Mörtel Grundeigenschaft Fähigkeit Prüfverfahren Norm",
+   "es": "edificación Mortero propiedad básica capacidad método de ensayo norma"
+  }
+ },
+ {
+  "code": "JG/T 163-2013",
+  "name": "钢筋机械连接用套筒",
+  "version": "2013",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 43,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Rebar mechanical splicing for coupler sleeve",
+   "zh-TW": "鋼筋機械連接用套筒",
+   "ja": "鉄筋機械継手用カプラー",
+   "de": "Bewehrungsstahl mechanische Verbindung für Muffe",
+   "es": "Acero de refuerzo unión mecánica para manguito"
+  }
+ },
+ {
+  "code": "JG/T 494-2016",
+  "name": "建筑及市政工程用净化海砂",
+  "version": "2016",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 73,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "building and municipal engineering for purification sea sand",
+   "zh-TW": "建築及市政工程用淨化海砂",
+   "ja": "建築及び土木工事用浄化海砂",
+   "de": "Bau und kommunal Bauwesen für Reinigung Meeressand",
+   "es": "edificación y municipal ingeniería para purificación arena de mar"
+  }
+ },
+ {
+  "code": "JTG 3420-2020",
+  "name": "公路工程水泥及水泥混凝土试验规程",
+  "version": "2020",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 12,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "highway engineering Cement and Cement Concrete test specification",
+   "zh-TW": "公路工程水泥及水泥混凝土試驗規程",
+   "ja": "道路工事セメント及びセメントコンクリート試験規程",
+   "de": "Straße Bauwesen Zement und Zement Beton Prüfvorschrift",
+   "es": "carretera ingeniería Cemento y Cemento Hormigón reglamento de ensayo"
+  }
+ },
+ {
+  "code": "JTG 3430-2020",
+  "name": "公路土工试验规程",
+  "version": "2020",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 131,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "highway soil geotechnical test specification",
+   "zh-TW": "公路土工試驗規程",
+   "ja": "道路土土工試験規程",
+   "de": "Straße Boden Bodenmechanik Prüfvorschrift",
+   "es": "carretera suelo geotécnico reglamento de ensayo"
+  }
+ },
+ {
+  "code": "JTG 3432-2024",
+  "name": "公路工程集料试验规程",
+  "version": "2024",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 140,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "highway engineering aggregate test specification",
+   "zh-TW": "公路工程集料試驗規程",
+   "ja": "道路工事骨材試験規程",
+   "de": "Straße Bauwesen Zuschlag Prüfvorschrift",
+   "es": "carretera ingeniería árido reglamento de ensayo"
+  }
+ },
+ {
+  "code": "JTG 3441-2024",
+  "name": "公路工程无机结合料稳定材料试验规程",
+  "version": "2024",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 132,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "highway engineering none hydraulically bound stabilizing material test specification",
+   "zh-TW": "公路工程無機結合料穩定材料試驗規程",
+   "ja": "道路工事無し無機結合材安定材料試験規程",
+   "de": "Straße Bauwesen keine hydraulisch gebunden Material Prüfvorschrift",
+   "es": "carretera ingeniería ninguno estabilización con ligantes hidráulicos material reglamento de ensayo"
+  }
+ },
+ {
+  "code": "JTG F40-2004",
+  "name": "公路沥青路面施工技术规范",
+  "version": "2004",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 142,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "highway asphalt pavement surface apply geotechnical technical specification",
+   "zh-TW": "公路瀝青路面施工技術規範",
+   "ja": "道路アスファルト路面面施工土工技術規範",
+   "de": "Straße Bitumen Straßenbau Fläche anwenden Bodenmechanik technische Spezifikation",
+   "es": "carretera asfalto pavimento superficie aplicar geotécnico especificación técnica"
+  }
+ },
+ {
+  "code": "NY/T 671-2025",
+  "name": "混凝土普通砖和装饰砖",
+  "version": "2025",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 93,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Concrete ordinary brick and decorative brick",
+   "zh-TW": "混凝土普通磚和裝飾磚",
+   "ja": "コンクリート普通れんがおよび装飾れんが",
+   "de": "Beton normal Ziegel und dekorativ Ziegel",
+   "es": "Hormigón ordinario ladrillo y decorativo ladrillo"
+  }
+ },
+ {
+  "code": "SL/T 352-2020",
+  "name": "水工混凝土试验规程",
+  "version": "2020",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 14,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "hydraulic Concrete test specification",
+   "zh-TW": "水工混凝土試驗規程",
+   "ja": "水工コンクリート試験規程",
+   "de": "Wasserbau Beton Prüfvorschrift",
+   "es": "hidráulico Hormigón reglamento de ensayo"
+  }
+ },
+ {
+  "code": "TB 10424-2018",
+  "name": "铁路混凝土工程施工质量验收标准",
+  "version": "2018",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 68,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "railway Concrete engineering apply geotechnical mass acceptance standard",
+   "zh-TW": "鐵路混凝土工程施工質量驗收標準",
+   "ja": "鉄道コンクリート工事施工土工質量検収規格",
+   "de": "Eisenbahn Beton Bauwesen anwenden Bodenmechanik Masse Abnahme Norm",
+   "es": "ferrocarril Hormigón ingeniería aplicar geotécnico masa aceptación norma"
+  }
+ },
+ {
+  "code": "TB∕T 3275-2018",
+  "name": "铁路混凝土",
+  "version": "2018",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 69,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "railway Concrete",
+   "zh-TW": "鐵路混凝土",
+   "ja": "鉄道コンクリート",
+   "de": "Eisenbahn Beton",
+   "es": "ferrocarril Hormigón"
+  }
+ },
+ {
+  "code": "GB 12952-2011",
+  "name": "聚氯乙烯防水卷材",
+  "version": "2011",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 148,
+  "created_at": "2026-11-28T00:00:00Z",
+  "updated_at": "2026-11-28T00:00:00Z",
+  "name_i18n": {
+   "en": "polyvinyl chloride Waterproof membrane",
+   "zh-TW": "聚氯乙烯防水捲材",
+   "ja": "塩化ビニル防水シート",
+   "de": "Polyvinylchlorid Abdichtungsbahn",
+   "es": "cloruro de polivinilo Lámina impermeable"
+  }
+ },
+ {
+  "code": "GB 18173.1-2012",
+  "name": "高分子防水材料 第1部分：片材",
+  "version": "2012",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 149,
+  "created_at": "2026-11-28T00:00:00Z",
+  "updated_at": "2026-11-28T00:00:00Z",
+  "name_i18n": {
+   "en": "polymer Waterproofing material No. 1 part: sheet material",
+   "zh-TW": "高分子防水材料 第1部分：片材",
+   "ja": "高分子防水材料 第1部分：シート材",
+   "de": "Polymer Abdichtungsmaterial Nr. 1 Teil: Bahn",
+   "es": "polímero Material impermeabilizante n.º 1 parte: lámina"
+  }
+ },
+ {
+  "code": "GB 18445-2012",
+  "name": "水泥基渗透结晶型防水材料",
+  "version": "2012",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 150,
+  "created_at": "2026-11-28T00:00:00Z",
+  "updated_at": "2026-11-28T00:00:00Z",
+  "name_i18n": {
+   "en": "Cement cementitious capillary crystalline type Waterproofing material",
+   "zh-TW": "水泥基滲透結晶型防水材料",
+   "ja": "セメント浸透結晶型防水材料",
+   "de": "Zement Kapillarkristallisation Typ Abdichtungsmaterial",
+   "es": "Cemento cristalización capilar tipo Material impermeabilizante"
+  }
+ },
+ {
+  "code": "GB/T 19250-2013",
+  "name": "聚氨酯防水涂料",
+  "version": "2013",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 151,
+  "created_at": "2026-11-28T00:00:00Z",
+  "updated_at": "2026-11-28T00:00:00Z",
+  "name_i18n": {
+   "en": "polyurethane Waterproof coating",
+   "zh-TW": "聚氨酯防水塗料",
+   "ja": "ポリウレタン防水塗料",
+   "de": "Polyurethan Abdichtungsbeschichtung",
+   "es": "poliuretano Revestimiento impermeable"
+  }
+ },
+ {
+  "code": "GB/T 23445-2009",
+  "name": "聚合物水泥防水涂料",
+  "version": "2009",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 152,
+  "created_at": "2026-11-28T00:00:00Z",
+  "updated_at": "2026-11-28T00:00:00Z",
+  "name_i18n": {
+   "en": "polymer Cement Waterproof coating",
+   "zh-TW": "聚合物水泥防水塗料",
+   "ja": "ポリマーセメント防水塗料",
+   "de": "Polymer Zement Abdichtungsbeschichtung",
+   "es": "polímero Cemento Revestimiento impermeable"
+  }
+ },
+ {
+  "code": "GB/T 23457-2017",
+  "name": "预铺防水卷材",
+  "version": "2017",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 153,
+  "created_at": "2026-11-29T00:00:00Z",
+  "updated_at": "2026-11-29T00:00:00Z",
+  "name_i18n": {
+   "en": "pre-laid Waterproof membrane",
+   "zh-TW": "預鋪防水捲材",
+   "ja": "予備敷設防水シート",
+   "de": "vorgelegt Abdichtungsbahn",
+   "es": "precolocado Lámina impermeable"
+  }
+ },
+ {
+  "code": "GB/T 23457-2025",
+  "name": "预铺防水卷材",
+  "version": "2025",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 154,
+  "created_at": "2026-11-29T00:00:00Z",
+  "updated_at": "2026-11-29T00:00:00Z",
+  "name_i18n": {
+   "en": "pre-laid Waterproof membrane",
+   "zh-TW": "預鋪防水捲材",
+   "ja": "予備敷設防水シート",
+   "de": "vorgelegt Abdichtungsbahn",
+   "es": "precolocado Lámina impermeable"
+  }
+ },
+ {
+  "code": "JC/T 984-2011",
+  "name": "聚合物水泥防水砂浆",
+  "version": "2011",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 155,
+  "created_at": "2026-11-29T00:00:00Z",
+  "updated_at": "2026-11-29T00:00:00Z",
+  "name_i18n": {
+   "en": "polymer Cement waterproof Mortar",
+   "zh-TW": "聚合物水泥防水砂漿",
+   "ja": "ポリマーセメント防水モルタル",
+   "de": "Polymer Zement wasserdicht Mörtel",
+   "es": "polímero Cemento impermeable Mortero"
+  }
+ },
+ {
+  "code": "GB 18242-2008",
+  "name": "弹性体改性沥青防水卷材",
+  "version": "2008",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 156,
+  "created_at": "2026-11-29T00:00:00Z",
+  "updated_at": "2026-11-29T00:00:00Z",
+  "name_i18n": {
+   "en": "elastomer-modified asphalt Waterproof membrane",
+   "zh-TW": "彈性體改性瀝青防水捲材",
+   "ja": "弾性体改質アスファルト防水シート",
+   "de": "Elastomer-modifiziertes Bitumen Abdichtungsbahn",
+   "es": "asfalto modificado con elastómero Lámina impermeable"
+  }
+ },
+ {
+  "code": "GB/T 17431.1-2010",
+  "name": "轻集料及其试验方法 第1部分：轻集料",
+  "version": "2010",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 10,
+  "created_at": "2026-11-29T00:00:00Z",
+  "updated_at": "2026-11-29T00:00:00Z",
+  "name_i18n": {
+   "en": "Lightweight aggregate and and its test method No. 1 part: Lightweight aggregate",
+   "zh-TW": "輕集料及其試驗方法 第1部分：輕集料",
+   "ja": "軽量骨材及びおよびその試験方法 第1部分：軽量骨材",
+   "de": "Leichter Zuschlag und und deren Prüfverfahren Nr. 1 Teil: Leichter Zuschlag",
+   "es": "Árido ligero y y sus método de ensayo n.º 1 parte: Árido ligero"
+  }
+ },
+ {
+  "code": "GB/T 21149-2019",
+  "name": "烧结瓦",
+  "version": "2019",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 19,
+  "created_at": "2026-11-29T00:00:00Z",
+  "updated_at": "2026-11-29T00:00:00Z",
+  "name_i18n": {
+   "en": "fired roof tiles",
+   "zh-TW": "燒結瓦",
+   "ja": "焼成屋根瓦",
+   "de": "gebrannte Dachziegel",
+   "es": "tejas cocidas"
+  }
+ },
+ {
+  "code": "JGJ 63-2006",
+  "name": "混凝土用水标准",
+  "version": "2006",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 6,
+  "created_at": "2026-11-29T00:00:00Z",
+  "updated_at": "2026-11-29T00:00:00Z",
+  "name_i18n": {
+   "en": "Concrete for water standard",
+   "zh-TW": "混凝土用水標準",
+   "ja": "コンクリート用水規格",
+   "de": "Beton für Wassernorm",
+   "es": "Hormigón para norma de agua"
+  }
+ },
+ {
+  "code": "JC/T 746-2023",
+  "name": "混凝土瓦",
+  "version": "2023",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 82,
+  "created_at": "2026-12-01T00:00:00Z",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Concrete tile",
+   "zh-TW": "混凝土瓦",
+   "ja": "コンクリート瓦",
+   "de": "Beton Dachziegel",
+   "es": "Hormigón teja"
+  }
+ },
+ {
+  "code": "JC/T 483-2022",
+  "name": "聚硫建筑密封胶",
+  "version": "2022",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 124,
+  "created_at": "2026-12-01T00:00:00Z",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "name_i18n": {
+   "en": "polysulfide building sealant",
+   "zh-TW": "聚硫建築密封膠",
+   "ja": "ポリサルファイド建築シーリング材",
+   "de": "Polysulfid Bau Dichtungsmasse",
+   "es": "polisulfuro edificación sellador"
+  }
+ },
+ {
+  "code": "JG/T 169-2016",
+  "name": "建筑隔墙用轻质条板",
+  "version": "2016",
+  "status": "active",
+  "source_document_id": null,
+  "source_hash": null,
+  "sort_order": 99,
+  "created_at": "2026-12-01T00:00:00Z",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "name_i18n": {
+   "en": "building partition wall for lightweight item panel",
+   "zh-TW": "建築隔牆用輕質條板",
+   "ja": "建築間仕切り壁用軽量条パネル",
+   "de": "Bau Trennwand für leicht Posten Platte",
+   "es": "edificación tabique para ligero ítem panel"
+  }
+ }
 ]

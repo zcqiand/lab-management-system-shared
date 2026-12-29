@@ -1,1334 +1,2888 @@
 [
-  {
-    "code": "OBJ-SP01-P1",
-    "source_project_no": "1",
-    "source_project_name": "水泥",
-    "name": "水泥",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 1,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP01-P10-waterproof-membrane",
-    "source_project_no": "10",
-    "source_project_name": "防水材料及防水密封材料",
-    "name": "防水卷材",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 12,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
-    "source_project_no": "10",
-    "source_project_name": "防水材料及防水密封材料",
-    "name": "防水密封材料及其他防水材料",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 14,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP01-P10-waterproof-coating",
-    "source_project_no": "10",
-    "source_project_name": "防水材料及防水密封材料",
-    "name": "防水涂料",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 13,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP01-P11",
-    "source_project_no": "11",
-    "source_project_name": "瓷砖及石材",
-    "name": "瓷砖及石材",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 15,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP01-P12-plastic-pipe",
-    "source_project_no": "12",
-    "source_project_name": "塑料及金属管材",
-    "name": "塑料管材",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 16,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP01-P12-metal-pipe",
-    "source_project_no": "12",
-    "source_project_name": "塑料及金属管材",
-    "name": "金属管材",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 17,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP01-P13",
-    "source_project_no": "13",
-    "source_project_name": "预制混凝土构件",
-    "name": "预制混凝土构件",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 18,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP01-P14",
-    "source_project_no": "14",
-    "source_project_name": "预应力钢绞线",
-    "name": "预应力钢绞线",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 19,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP01-P15",
-    "source_project_no": "15",
-    "source_project_name": "预应力混凝土用锚具夹具及连接器",
-    "name": "预应力混凝土用锚具夹具及连接器",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 20,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP01-P16-plastic-corrugated-pipe",
-    "source_project_no": "16",
-    "source_project_name": "预应力混凝土用波纹管",
-    "name": "塑料波纹管",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 22,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP01-P16-metal-corrugated-pipe",
-    "source_project_no": "16",
-    "source_project_name": "预应力混凝土用波纹管",
-    "name": "金属波纹管",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 21,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP01-P17",
-    "source_project_no": "17",
-    "source_project_name": "材料中有害物质",
-    "name": "材料中有害物质",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 23,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP01-P18-displacement-dependent-damper",
-    "source_project_no": "18",
-    "source_project_name": "建筑消能减震装置",
-    "name": "位移相关型阻尼器",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 24,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP01-P18-velocity-dependent-damper",
-    "source_project_no": "18",
-    "source_project_name": "建筑消能减震装置",
-    "name": "速度相关型阻尼器",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 25,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP01-P19-laminated-rubber-seismic-isolator",
-    "source_project_no": "19",
-    "source_project_name": "建筑隔震装置",
-    "name": "叠层橡胶隔震支座",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 26,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP01-P19-friction-pendulum-seismic-isolator",
-    "source_project_no": "19",
-    "source_project_name": "建筑隔震装置",
-    "name": "建筑摩擦摆隔震支座",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 27,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP01-P2",
-    "source_project_no": "2",
-    "source_project_name": "钢筋（含焊接与机械连接）",
-    "name": "钢筋（含焊接与机械连接）",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 2,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP01-P20",
-    "source_project_no": "20",
-    "source_project_name": "铝塑复合板",
-    "name": "铝塑复合板",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 28,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP01-P21",
-    "source_project_no": "21",
-    "source_project_name": "木材料及构配件",
-    "name": "木材料及构配件",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 29,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP01-P22",
-    "source_project_no": "22",
-    "source_project_name": "加固材料",
-    "name": "加固材料",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 30,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP01-P23",
-    "source_project_no": "23",
-    "source_project_name": "焊接材料",
-    "name": "焊接材料",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 31,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP01-P3-coarse-aggregate",
-    "source_project_no": "3",
-    "source_project_name": "骨料、集料",
-    "name": "粗骨料",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 4,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP01-P3-fine-aggregate",
-    "source_project_no": "3",
-    "source_project_name": "骨料、集料",
-    "name": "细骨料",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 3,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP01-P3-lightweight-aggregate",
-    "source_project_no": "3",
-    "source_project_name": "骨料、集料",
-    "name": "轻集料",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 5,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP01-P4",
-    "source_project_no": "4",
-    "source_project_name": "砖、砌块、瓦、墙板",
-    "name": "砖、砌块、瓦、墙板",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 6,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP01-P5",
-    "source_project_no": "5",
-    "source_project_name": "混凝土及拌合用水",
-    "name": "混凝土及拌合用水",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 7,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP01-P6",
-    "source_project_no": "6",
-    "source_project_name": "混凝土外加剂",
-    "name": "混凝土外加剂",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 8,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP01-P7",
-    "source_project_no": "7",
-    "source_project_name": "混凝土掺合料",
-    "name": "混凝土掺合料",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 9,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP01-P8",
-    "source_project_no": "8",
-    "source_project_name": "砂浆",
-    "name": "砂浆",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 10,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP01-P9",
-    "source_project_no": "9",
-    "source_project_name": "土",
-    "name": "土",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 11,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP02-P1",
-    "source_project_no": "1",
-    "source_project_name": "混凝土结构构件强度、砌体结构构件强度",
-    "name": "混凝土结构构件强度、砌体结构构件强度",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 32,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP02-P2",
-    "source_project_no": "2",
-    "source_project_name": "钢筋及保护层厚度",
-    "name": "钢筋及保护层厚度",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 33,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP02-P3",
-    "source_project_no": "3",
-    "source_project_name": "植筋锚固力",
-    "name": "植筋锚固力",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 34,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP02-P4",
-    "source_project_no": "4",
-    "source_project_name": "构件位置和尺寸（涵盖砌体、混凝土、木结构）",
-    "name": "构件位置和尺寸（涵盖砌体、混凝土、木结构）",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 35,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP02-P5",
-    "source_project_no": "5",
-    "source_project_name": "外观质量及内部缺陷",
-    "name": "外观质量及内部缺陷",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 36,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP02-P6",
-    "source_project_no": "6",
-    "source_project_name": "装配式混凝土结构节点",
-    "name": "装配式混凝土结构节点",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 37,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP02-P7",
-    "source_project_no": "7",
-    "source_project_name": "结构构件性能（涵盖砌体、混凝土、木结构）",
-    "name": "结构构件性能（涵盖砌体、混凝土、木结构）",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 38,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP02-P8",
-    "source_project_no": "8",
-    "source_project_name": "装饰装修工程",
-    "name": "装饰装修工程",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 39,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP02-P9",
-    "source_project_no": "9",
-    "source_project_name": "室内环境污染物",
-    "name": "室内环境污染物",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 40,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP03-P1",
-    "source_project_no": "1",
-    "source_project_name": "钢材及焊接材料",
-    "name": "钢材及焊接材料",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 41,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP03-P2",
-    "source_project_no": "2",
-    "source_project_name": "焊缝",
-    "name": "焊缝",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 42,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP03-P3",
-    "source_project_no": "3",
-    "source_project_name": "钢结构防腐及防火涂装",
-    "name": "钢结构防腐及防火涂装",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 43,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP03-P4",
-    "source_project_no": "4",
-    "source_project_name": "高强度螺栓及普通紧固件",
-    "name": "高强度螺栓及普通紧固件",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 44,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP03-P5",
-    "source_project_no": "5",
-    "source_project_name": "构件位置与尺寸",
-    "name": "构件位置与尺寸",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 45,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP03-P6",
-    "source_project_no": "6",
-    "source_project_name": "结构构件性能",
-    "name": "结构构件性能",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 46,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP03-P7",
-    "source_project_no": "7",
-    "source_project_name": "金属屋面",
-    "name": "金属屋面",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 47,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP04-P1",
-    "source_project_no": "1",
-    "source_project_name": "地基及复合地基",
-    "name": "地基及复合地基",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 48,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP04-P2",
-    "source_project_no": "2",
-    "source_project_name": "桩的承载力",
-    "name": "桩的承载力",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 49,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP04-P3",
-    "source_project_no": "3",
-    "source_project_name": "桩身完整性",
-    "name": "桩身完整性",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 50,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP04-P4",
-    "source_project_no": "4",
-    "source_project_name": "锚杆抗拔承载力",
-    "name": "锚杆抗拔承载力",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 51,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP04-P5",
-    "source_project_no": "5",
-    "source_project_name": "地下连续墙",
-    "name": "地下连续墙",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 52,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP05-P1",
-    "source_project_no": "1",
-    "source_project_name": "保温、绝热材料",
-    "name": "保温、绝热材料",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 53,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP05-P10",
-    "source_project_no": "10",
-    "source_project_name": "反射隔热材料",
-    "name": "反射隔热材料",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 62,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP05-P11-thermal-insulation-material",
-    "source_project_no": "11",
-    "source_project_name": "供暖通风空调节能工程用材料、构件和设备",
-    "name": "绝热材料",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 65,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP05-P11-radiator",
-    "source_project_no": "11",
-    "source_project_name": "供暖通风空调节能工程用材料、构件和设备",
-    "name": "采暖散热器",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 64,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP05-P11-fan-coil-unit",
-    "source_project_no": "11",
-    "source_project_name": "供暖通风空调节能工程用材料、构件和设备",
-    "name": "风机盘管机组",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 63,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP05-P12-luminaire",
-    "source_project_no": "12",
-    "source_project_name": "配电与照明节能工程用材料、构件和设备",
-    "name": "灯具",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 67,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP05-P12-lighting-source",
-    "source_project_no": "12",
-    "source_project_name": "配电与照明节能工程用材料、构件和设备",
-    "name": "照明光源",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 66,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP05-P12-equipment",
-    "source_project_no": "12",
-    "source_project_name": "配电与照明节能工程用材料、构件和设备",
-    "name": "设备",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 68,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP05-P13-solar-photovoltaic-power-system",
-    "source_project_no": "13",
-    "source_project_name": "可再生能源应用系统",
-    "name": "太阳能光伏发电系统",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 72,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP05-P13-solar-photovoltaic-module",
-    "source_project_no": "13",
-    "source_project_name": "可再生能源应用系统",
-    "name": "太阳能光伏组件",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 71,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP05-P13-solar-collecting-system",
-    "source_project_no": "13",
-    "source_project_name": "可再生能源应用系统",
-    "name": "太阳能热利用系统的太阳能集热系统",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 70,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP05-P13-solar-collector",
-    "source_project_no": "13",
-    "source_project_name": "可再生能源应用系统",
-    "name": "太阳能集热器",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 69,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP05-P2",
-    "source_project_no": "2",
-    "source_project_name": "粘接材料",
-    "name": "粘接材料",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 54,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP05-P3",
-    "source_project_no": "3",
-    "source_project_name": "增强加固材料",
-    "name": "增强加固材料",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 55,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP05-P4",
-    "source_project_no": "4",
-    "source_project_name": "保温砂浆",
-    "name": "保温砂浆",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 56,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP05-P5",
-    "source_project_no": "5",
-    "source_project_name": "抹面材料",
-    "name": "抹面材料",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 57,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP05-P6",
-    "source_project_no": "6",
-    "source_project_name": "隔热型材",
-    "name": "隔热型材",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 58,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP05-P7",
-    "source_project_no": "7",
-    "source_project_name": "建筑外窗",
-    "name": "建筑外窗",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 59,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP05-P8",
-    "source_project_no": "8",
-    "source_project_name": "节能工程",
-    "name": "节能工程",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 60,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP05-P9",
-    "source_project_no": "9",
-    "source_project_name": "电线电缆",
-    "name": "电线电缆",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 61,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP06-P1",
-    "source_project_no": "1",
-    "source_project_name": "密封胶",
-    "name": "密封胶",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 73,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP06-P2",
-    "source_project_no": "2",
-    "source_project_name": "幕墙玻璃",
-    "name": "幕墙玻璃",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 74,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP06-P3",
-    "source_project_no": "3",
-    "source_project_name": "幕墙",
-    "name": "幕墙",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 75,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP07-P1",
-    "source_project_no": "1",
-    "source_project_name": "土、无机结合稳定材料",
-    "name": "土、无机结合稳定材料",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 76,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP07-P10",
-    "source_project_no": "10",
-    "source_project_name": "骨料、集料",
-    "name": "骨料、集料",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 88,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP07-P11",
-    "source_project_no": "11",
-    "source_project_name": "钢筋（含焊接与机械连接）",
-    "name": "钢筋（含焊接与机械连接）",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 89,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP07-P12",
-    "source_project_no": "12",
-    "source_project_name": "外加剂",
-    "name": "外加剂",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 90,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP07-P13",
-    "source_project_no": "13",
-    "source_project_name": "砂浆",
-    "name": "砂浆",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 91,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP07-P14",
-    "source_project_no": "14",
-    "source_project_name": "混凝土",
-    "name": "混凝土",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 92,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP07-P15",
-    "source_project_no": "15",
-    "source_project_name": "防水材料及防水密封材料",
-    "name": "防水材料及防水密封材料",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 93,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP07-P16",
-    "source_project_no": "16",
-    "source_project_name": "水",
-    "name": "水",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 94,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP07-P17",
-    "source_project_no": "17",
-    "source_project_name": "石灰",
-    "name": "石灰",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 95,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP07-P18",
-    "source_project_no": "18",
-    "source_project_name": "石材",
-    "name": "石材",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 96,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP07-P19",
-    "source_project_no": "19",
-    "source_project_name": "螺栓、锚具夹具及连接器",
-    "name": "螺栓、锚具夹具及连接器",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 97,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP07-P2",
-    "source_project_no": "2",
-    "source_project_name": "土工合成材料",
-    "name": "土工合成材料",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 77,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP07-P3",
-    "source_project_no": "3",
-    "source_project_name": "掺合料（粉煤灰、钢渣）",
-    "name": "掺合料（粉煤灰、钢渣）",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 78,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP07-P4",
-    "source_project_no": "4",
-    "source_project_name": "沥青及乳化沥青",
-    "name": "沥青及乳化沥青",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 79,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP07-P5-lignin-fiber",
-    "source_project_no": "5",
-    "source_project_name": "沥青混合料用粗集料、细集料、矿粉、木质素纤维",
-    "name": "木质素纤维",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 83,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP07-P5-mineral-powder",
-    "source_project_no": "5",
-    "source_project_name": "沥青混合料用粗集料、细集料、矿粉、木质素纤维",
-    "name": "矿粉",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 82,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP07-P5-coarse-aggregate",
-    "source_project_no": "5",
-    "source_project_name": "沥青混合料用粗集料、细集料、矿粉、木质素纤维",
-    "name": "粗集料",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 80,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP07-P5-fine-aggregate",
-    "source_project_no": "5",
-    "source_project_name": "沥青混合料用粗集料、细集料、矿粉、木质素纤维",
-    "name": "细集料",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 81,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP07-P6",
-    "source_project_no": "6",
-    "source_project_name": "沥青混合料",
-    "name": "沥青混合料",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 84,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP07-P7",
-    "source_project_no": "7",
-    "source_project_name": "路面砖及路缘石",
-    "name": "路面砖及路缘石",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 85,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP07-P8",
-    "source_project_no": "8",
-    "source_project_name": "检查井盖、水篦、混凝土模块、防撞墩、隔离墩",
-    "name": "检查井盖、水篦、混凝土模块、防撞墩、隔离墩",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 86,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP07-P9",
-    "source_project_no": "9",
-    "source_project_name": "水泥",
-    "name": "水泥",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 87,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP08-P1",
-    "source_project_no": "1",
-    "source_project_name": "沥青混合料路面",
-    "name": "沥青混合料路面",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 98,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP08-P2",
-    "source_project_no": "2",
-    "source_project_name": "基层及底基层",
-    "name": "基层及底基层",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 99,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP08-P3",
-    "source_project_no": "3",
-    "source_project_name": "土路基",
-    "name": "土路基",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 100,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP08-P4",
-    "source_project_no": "4",
-    "source_project_name": "排水管道工程",
-    "name": "排水管道工程",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 101,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP08-P5",
-    "source_project_no": "5",
-    "source_project_name": "水泥混凝土路面",
-    "name": "水泥混凝土路面",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 102,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP09-P1",
-    "source_project_no": "1",
-    "source_project_name": "桥梁结构与构件",
-    "name": "桥梁结构与构件",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 103,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP09-P2",
-    "source_project_no": "2",
-    "source_project_name": "隧道主体结构",
-    "name": "隧道主体结构",
-    "is_optional_for_qualification": false,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 104,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP09-P3",
-    "source_project_no": "3",
-    "source_project_name": "桥梁及附属物",
-    "name": "桥梁及附属物",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 105,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP09-P4",
-    "source_project_no": "4",
-    "source_project_name": "桥梁支座",
-    "name": "桥梁支座",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 106,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP09-P5",
-    "source_project_no": "5",
-    "source_project_name": "桥梁伸缩装置",
-    "name": "桥梁伸缩装置",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 107,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP09-P6",
-    "source_project_no": "6",
-    "source_project_name": "隧道环境",
-    "name": "隧道环境",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 108,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP09-P7",
-    "source_project_no": "7",
-    "source_project_name": "人行天桥及地下通道",
-    "name": "人行天桥及地下通道",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 109,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP09-P8",
-    "source_project_no": "8",
-    "source_project_name": "综合管廊主体结构",
-    "name": "综合管廊主体结构",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 110,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
-  },
-  {
-    "code": "OBJ-SP09-P9",
-    "source_project_no": "9",
-    "source_project_name": "涵洞主体结构",
-    "name": "涵洞主体结构",
-    "is_optional_for_qualification": true,
-    "is_official": true,
-    "enabled": true,
-    "sort_order": 111,
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z"
+ {
+  "code": "OBJ-SP01-P1",
+  "source_project_no": "1",
+  "source_project_name": "水泥",
+  "name": "水泥",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 1,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Cement",
+   "zh-TW": "水泥",
+   "ja": "セメント",
+   "de": "Zement",
+   "es": "Cemento"
+  },
+  "source_project_name_i18n": {
+   "en": "Cement",
+   "zh-TW": "水泥",
+   "ja": "セメント",
+   "de": "Zement",
+   "es": "Cemento"
   }
+ },
+ {
+  "code": "OBJ-SP01-P10-waterproof-membrane",
+  "source_project_no": "10",
+  "source_project_name": "防水材料及防水密封材料",
+  "name": "防水卷材",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 12,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Waterproof membrane",
+   "zh-TW": "防水捲材",
+   "ja": "防水シート",
+   "de": "Abdichtungsbahn",
+   "es": "Lámina impermeable"
+  },
+  "source_project_name_i18n": {
+   "en": "Waterproofing material and Sealing material",
+   "zh-TW": "防水材料及防水密封材料",
+   "ja": "防水材料及びシーリング材",
+   "de": "Abdichtungsmaterial und Dichtungsmaterial",
+   "es": "Material impermeabilizante y Material de sellado"
+  }
+ },
+ {
+  "code": "OBJ-SP01-P10-sealing-and-other-waterproofing-materials",
+  "source_project_no": "10",
+  "source_project_name": "防水材料及防水密封材料",
+  "name": "防水密封材料及其他防水材料",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 14,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Sealing material and others Waterproofing material",
+   "zh-TW": "防水密封材料及其他防水材料",
+   "ja": "シーリング材その他防水材料",
+   "de": "Dichtungsmaterial und andere Abdichtungsmaterial",
+   "es": "Material de sellado y otros Material impermeabilizante"
+  },
+  "source_project_name_i18n": {
+   "en": "Waterproofing material and Sealing material",
+   "zh-TW": "防水材料及防水密封材料",
+   "ja": "防水材料及びシーリング材",
+   "de": "Abdichtungsmaterial und Dichtungsmaterial",
+   "es": "Material impermeabilizante y Material de sellado"
+  }
+ },
+ {
+  "code": "OBJ-SP01-P10-waterproof-coating",
+  "source_project_no": "10",
+  "source_project_name": "防水材料及防水密封材料",
+  "name": "防水涂料",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 13,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Waterproof coating",
+   "zh-TW": "防水塗料",
+   "ja": "防水塗料",
+   "de": "Abdichtungsbeschichtung",
+   "es": "Revestimiento impermeable"
+  },
+  "source_project_name_i18n": {
+   "en": "Waterproofing material and Sealing material",
+   "zh-TW": "防水材料及防水密封材料",
+   "ja": "防水材料及びシーリング材",
+   "de": "Abdichtungsmaterial und Dichtungsmaterial",
+   "es": "Material impermeabilizante y Material de sellado"
+  }
+ },
+ {
+  "code": "OBJ-SP01-P11",
+  "source_project_no": "11",
+  "source_project_name": "瓷砖及石材",
+  "name": "瓷砖及石材",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 15,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "ceramic tiles and Stone",
+   "zh-TW": "瓷磚及石材",
+   "ja": "セラミックタイル及び石材",
+   "de": "Fliesen und Naturstein",
+   "es": "azulejos y Piedra natural"
+  },
+  "source_project_name_i18n": {
+   "en": "ceramic tiles and Stone",
+   "zh-TW": "瓷磚及石材",
+   "ja": "セラミックタイル及び石材",
+   "de": "Fliesen und Naturstein",
+   "es": "azulejos y Piedra natural"
+  }
+ },
+ {
+  "code": "OBJ-SP01-P12-plastic-pipe",
+  "source_project_no": "12",
+  "source_project_name": "塑料及金属管材",
+  "name": "塑料管材",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 16,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Plastic pipe",
+   "zh-TW": "塑膠管材",
+   "ja": "プラスチック管",
+   "de": "Kunststoffrohr",
+   "es": "Tubo de plástico"
+  },
+  "source_project_name_i18n": {
+   "en": "Plastic and Metal pipe",
+   "zh-TW": "塑膠及金屬管材",
+   "ja": "プラスチック及び金属管",
+   "de": "Kunststoff und Metallrohr",
+   "es": "Plástico y Tubo metálico"
+  }
+ },
+ {
+  "code": "OBJ-SP01-P12-metal-pipe",
+  "source_project_no": "12",
+  "source_project_name": "塑料及金属管材",
+  "name": "金属管材",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 17,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Metal pipe",
+   "zh-TW": "金屬管材",
+   "ja": "金属管",
+   "de": "Metallrohr",
+   "es": "Tubo metálico"
+  },
+  "source_project_name_i18n": {
+   "en": "Plastic and Metal pipe",
+   "zh-TW": "塑膠及金屬管材",
+   "ja": "プラスチック及び金属管",
+   "de": "Kunststoff und Metallrohr",
+   "es": "Plástico y Tubo metálico"
+  }
+ },
+ {
+  "code": "OBJ-SP01-P13",
+  "source_project_no": "13",
+  "source_project_name": "预制混凝土构件",
+  "name": "预制混凝土构件",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 18,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "precast Concrete member",
+   "zh-TW": "預製混凝土構件",
+   "ja": "プレキャストコンクリート部材",
+   "de": "Fertigteil Beton Bauteil",
+   "es": "prefabricado Hormigón elemento"
+  },
+  "source_project_name_i18n": {
+   "en": "precast Concrete member",
+   "zh-TW": "預製混凝土構件",
+   "ja": "プレキャストコンクリート部材",
+   "de": "Fertigteil Beton Bauteil",
+   "es": "prefabricado Hormigón elemento"
+  }
+ },
+ {
+  "code": "OBJ-SP01-P14",
+  "source_project_no": "14",
+  "source_project_name": "预应力钢绞线",
+  "name": "预应力钢绞线",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 19,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "prestressed steel strand",
+   "zh-TW": "預應力鋼絞線",
+   "ja": "プレストレスト鋼より線",
+   "de": "Spannstahllitze",
+   "es": "cable de acero pretensado"
+  },
+  "source_project_name_i18n": {
+   "en": "prestressed steel strand",
+   "zh-TW": "預應力鋼絞線",
+   "ja": "プレストレスト鋼より線",
+   "de": "Spannstahllitze",
+   "es": "cable de acero pretensado"
+  }
+ },
+ {
+  "code": "OBJ-SP01-P15",
+  "source_project_no": "15",
+  "source_project_name": "预应力混凝土用锚具夹具及连接器",
+  "name": "预应力混凝土用锚具夹具及连接器",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 20,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "prestressed Concrete anchorage grips and couplers for",
+   "zh-TW": "預應力混凝土用錨具夾具及連接器",
+   "ja": "プレストレスコンクリート用アンカー・チャック及びカプラー",
+   "de": "Spannbeton Beton Anker, Klemmen und Muffen für",
+   "es": "pretensado Hormigón anclajes, mordazas y acopladores para"
+  },
+  "source_project_name_i18n": {
+   "en": "prestressed Concrete anchorage grips and couplers for",
+   "zh-TW": "預應力混凝土用錨具夾具及連接器",
+   "ja": "プレストレスコンクリート用アンカー・チャック及びカプラー",
+   "de": "Spannbeton Beton Anker, Klemmen und Muffen für",
+   "es": "pretensado Hormigón anclajes, mordazas y acopladores para"
+  }
+ },
+ {
+  "code": "OBJ-SP01-P16-plastic-corrugated-pipe",
+  "source_project_no": "16",
+  "source_project_name": "预应力混凝土用波纹管",
+  "name": "塑料波纹管",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 22,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Plastic corrugated duct",
+   "zh-TW": "塑膠波紋管",
+   "ja": "プラスチック波筒",
+   "de": "Kunststoff Wellrohr",
+   "es": "Plástico tubo corrugado"
+  },
+  "source_project_name_i18n": {
+   "en": "prestressed Concrete corrugated duct for",
+   "zh-TW": "預應力混凝土用波紋管",
+   "ja": "プレストレスコンクリート用波筒",
+   "de": "Spannbeton Beton Wellrohr für",
+   "es": "pretensado Hormigón tubo corrugado para"
+  }
+ },
+ {
+  "code": "OBJ-SP01-P16-metal-corrugated-pipe",
+  "source_project_no": "16",
+  "source_project_name": "预应力混凝土用波纹管",
+  "name": "金属波纹管",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 21,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "metal corrugated duct",
+   "zh-TW": "金屬波紋管",
+   "ja": "金属波筒",
+   "de": "Metallwellrohr",
+   "es": "tubo corrugado metálico"
+  },
+  "source_project_name_i18n": {
+   "en": "prestressed Concrete corrugated duct for",
+   "zh-TW": "預應力混凝土用波紋管",
+   "ja": "プレストレスコンクリート用波筒",
+   "de": "Spannbeton Beton Wellrohr für",
+   "es": "pretensado Hormigón tubo corrugado para"
+  }
+ },
+ {
+  "code": "OBJ-SP01-P17",
+  "source_project_no": "17",
+  "source_project_name": "材料中有害物质",
+  "name": "材料中有害物质",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 23,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "materials Harmful substance",
+   "zh-TW": "材料中有害物質",
+   "ja": "材料有害物質",
+   "de": "Werkstoffe Schadstoff",
+   "es": "materiales Sustancia nociva"
+  },
+  "source_project_name_i18n": {
+   "en": "materials Harmful substance",
+   "zh-TW": "材料中有害物質",
+   "ja": "材料有害物質",
+   "de": "Werkstoffe Schadstoff",
+   "es": "materiales Sustancia nociva"
+  }
+ },
+ {
+  "code": "OBJ-SP01-P18-displacement-dependent-damper",
+  "source_project_no": "18",
+  "source_project_name": "建筑消能减震装置",
+  "name": "位移相关型阻尼器",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 24,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "displacement-dependent damper",
+   "zh-TW": "位移相關型阻尼器",
+   "ja": "変位依存型ダンパー",
+   "de": "wegabhängiger Dämpfer",
+   "es": "amortiguador dependiente de desplazamiento"
+  },
+  "source_project_name_i18n": {
+   "en": "energy dissipation damper devices",
+   "zh-TW": "建築消能減震裝置",
+   "ja": "建築エネルギー吸収制振装置",
+   "de": "Energiedissipations-Dämpfungsvorrichtungen",
+   "es": "dispositivos de disipación de energía"
+  }
+ },
+ {
+  "code": "OBJ-SP01-P18-velocity-dependent-damper",
+  "source_project_no": "18",
+  "source_project_name": "建筑消能减震装置",
+  "name": "速度相关型阻尼器",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 25,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "velocity-dependent damper",
+   "zh-TW": "速度相關型阻尼器",
+   "ja": "速度依存型ダンパー",
+   "de": "geschwindigkeitsabhängiger Dämpfer",
+   "es": "amortiguador dependiente de velocidad"
+  },
+  "source_project_name_i18n": {
+   "en": "energy dissipation damper devices",
+   "zh-TW": "建築消能減震裝置",
+   "ja": "建築エネルギー吸収制振装置",
+   "de": "Energiedissipations-Dämpfungsvorrichtungen",
+   "es": "dispositivos de disipación de energía"
+  }
+ },
+ {
+  "code": "OBJ-SP01-P19-laminated-rubber-seismic-isolator",
+  "source_project_no": "19",
+  "source_project_name": "建筑隔震装置",
+  "name": "叠层橡胶隔震支座",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 26,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "laminated rubber isolation bearing",
+   "zh-TW": "疊層橡膠隔震支座",
+   "ja": "積層ゴム免震支承",
+   "de": "Elastomer-Isolator aus Lamellen",
+   "es": "aislador de caucho laminado"
+  },
+  "source_project_name_i18n": {
+   "en": "seismic isolation devices",
+   "zh-TW": "建築隔震裝置",
+   "ja": "建築免震装置",
+   "de": "Bauwerksisolationsvorrichtungen",
+   "es": "dispositivos de aislamiento sísmico"
+  }
+ },
+ {
+  "code": "OBJ-SP01-P19-friction-pendulum-seismic-isolator",
+  "source_project_no": "19",
+  "source_project_name": "建筑隔震装置",
+  "name": "建筑摩擦摆隔震支座",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 27,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "friction pendulum isolation bearing",
+   "zh-TW": "建築摩擦擺隔震支座",
+   "ja": "摩擦振り子免震支承",
+   "de": "Reibungspendel-Isolator",
+   "es": "aislador de péndulo de fricción"
+  },
+  "source_project_name_i18n": {
+   "en": "seismic isolation devices",
+   "zh-TW": "建築隔震裝置",
+   "ja": "建築免震装置",
+   "de": "Bauwerksisolationsvorrichtungen",
+   "es": "dispositivos de aislamiento sísmico"
+  }
+ },
+ {
+  "code": "OBJ-SP01-P2",
+  "source_project_no": "2",
+  "source_project_name": "钢筋（含焊接与机械连接）",
+  "name": "钢筋（含焊接与机械连接）",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 2,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Rebar (including welding and mechanical splicing)",
+   "zh-TW": "鋼筋（含焊接與機械連接）",
+   "ja": "鉄筋（溶接と機械継手を含む）",
+   "de": "Bewehrungsstahl (einschließlich Schweißen und mechanisches Verbinden)",
+   "es": "Acero de refuerzo (incluye soldadura y unión mecánica)"
+  },
+  "source_project_name_i18n": {
+   "en": "Rebar (including welding and mechanical splicing)",
+   "zh-TW": "鋼筋（含焊接與機械連接）",
+   "ja": "鉄筋（溶接と機械継手を含む）",
+   "de": "Bewehrungsstahl (einschließlich Schweißen und mechanisches Verbinden)",
+   "es": "Acero de refuerzo (incluye soldadura y unión mecánica)"
+  }
+ },
+ {
+  "code": "OBJ-SP01-P20",
+  "source_project_no": "20",
+  "source_project_name": "铝塑复合板",
+  "name": "铝塑复合板",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 28,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "aluminum-plastic composite panel",
+   "zh-TW": "鋁塑複合板",
+   "ja": "アルミ複合パネル",
+   "de": "Aluminium-Kunststoff-Verbundplatte",
+   "es": "panel compuesto de aluminio y plástico"
+  },
+  "source_project_name_i18n": {
+   "en": "aluminum-plastic composite panel",
+   "zh-TW": "鋁塑複合板",
+   "ja": "アルミ複合パネル",
+   "de": "Aluminium-Kunststoff-Verbundplatte",
+   "es": "panel compuesto de aluminio y plástico"
+  }
+ },
+ {
+  "code": "OBJ-SP01-P21",
+  "source_project_no": "21",
+  "source_project_name": "木材料及构配件",
+  "name": "木材料及构配件",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 29,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Wood materials and components",
+   "zh-TW": "木材料及構配件",
+   "ja": "木材材料及び部品",
+   "de": "Holz Materialien und Bauteile",
+   "es": "Madera materiales y componentes"
+  },
+  "source_project_name_i18n": {
+   "en": "Wood materials and components",
+   "zh-TW": "木材料及構配件",
+   "ja": "木材材料及び部品",
+   "de": "Holz Materialien und Bauteile",
+   "es": "Madera materiales y componentes"
+  }
+ },
+ {
+  "code": "OBJ-SP01-P22",
+  "source_project_no": "22",
+  "source_project_name": "加固材料",
+  "name": "加固材料",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 30,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "reinforcement materials",
+   "zh-TW": "加固材料",
+   "ja": "補強材料",
+   "de": "Verstärkungsmaterialien",
+   "es": "materiales de refuerzo"
+  },
+  "source_project_name_i18n": {
+   "en": "reinforcement materials",
+   "zh-TW": "加固材料",
+   "ja": "補強材料",
+   "de": "Verstärkungsmaterialien",
+   "es": "materiales de refuerzo"
+  }
+ },
+ {
+  "code": "OBJ-SP01-P23",
+  "source_project_no": "23",
+  "source_project_name": "焊接材料",
+  "name": "焊接材料",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 31,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "welding materials",
+   "zh-TW": "焊接材料",
+   "ja": "溶接材料",
+   "de": "Schweißwerkstoffe",
+   "es": "materiales de soldadura"
+  },
+  "source_project_name_i18n": {
+   "en": "welding materials",
+   "zh-TW": "焊接材料",
+   "ja": "溶接材料",
+   "de": "Schweißwerkstoffe",
+   "es": "materiales de soldadura"
+  }
+ },
+ {
+  "code": "OBJ-SP01-P3-coarse-aggregate",
+  "source_project_no": "3",
+  "source_project_name": "骨料、集料",
+  "name": "粗骨料",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 4,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Coarse aggregate",
+   "zh-TW": "粗骨料",
+   "ja": "粗骨材",
+   "de": "Grobzuschlag",
+   "es": "Árido grueso"
+  },
+  "source_project_name_i18n": {
+   "en": "Aggregate, aggregate",
+   "zh-TW": "骨料、集料",
+   "ja": "骨材、骨材",
+   "de": "Gesteinskörnung, Zuschlag",
+   "es": "Árido, árido"
+  }
+ },
+ {
+  "code": "OBJ-SP01-P3-fine-aggregate",
+  "source_project_no": "3",
+  "source_project_name": "骨料、集料",
+  "name": "细骨料",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 3,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Fine aggregate",
+   "zh-TW": "細骨料",
+   "ja": "細骨材",
+   "de": "Feinzuschlag",
+   "es": "Árido fino"
+  },
+  "source_project_name_i18n": {
+   "en": "Aggregate, aggregate",
+   "zh-TW": "骨料、集料",
+   "ja": "骨材、骨材",
+   "de": "Gesteinskörnung, Zuschlag",
+   "es": "Árido, árido"
+  }
+ },
+ {
+  "code": "OBJ-SP01-P3-lightweight-aggregate",
+  "source_project_no": "3",
+  "source_project_name": "骨料、集料",
+  "name": "轻集料",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 5,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Lightweight aggregate",
+   "zh-TW": "輕集料",
+   "ja": "軽量骨材",
+   "de": "Leichter Zuschlag",
+   "es": "Árido ligero"
+  },
+  "source_project_name_i18n": {
+   "en": "Aggregate, aggregate",
+   "zh-TW": "骨料、集料",
+   "ja": "骨材、骨材",
+   "de": "Gesteinskörnung, Zuschlag",
+   "es": "Árido, árido"
+  }
+ },
+ {
+  "code": "OBJ-SP01-P4",
+  "source_project_no": "4",
+  "source_project_name": "砖、砌块、瓦、墙板",
+  "name": "砖、砌块、瓦、墙板",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 6,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "brick, Block, tile, wall panel",
+   "zh-TW": "磚、砌塊、瓦、牆板",
+   "ja": "れんが、ブロック、瓦、壁パネル",
+   "de": "Ziegel, Block, Dachziegel, Wandplatte",
+   "es": "ladrillo, Bloque, teja, panel de pared"
+  },
+  "source_project_name_i18n": {
+   "en": "brick, Block, tile, wall panel",
+   "zh-TW": "磚、砌塊、瓦、牆板",
+   "ja": "れんが、ブロック、瓦、壁パネル",
+   "de": "Ziegel, Block, Dachziegel, Wandplatte",
+   "es": "ladrillo, Bloque, teja, panel de pared"
+  }
+ },
+ {
+  "code": "OBJ-SP01-P5",
+  "source_project_no": "5",
+  "source_project_name": "混凝土及拌合用水",
+  "name": "混凝土及拌合用水",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 7,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Concrete and mixing water",
+   "zh-TW": "混凝土及拌合用水",
+   "ja": "コンクリート及び練混ぜ水",
+   "de": "Beton und Anmachwasser",
+   "es": "Hormigón y agua de amasado"
+  },
+  "source_project_name_i18n": {
+   "en": "Concrete and mixing water",
+   "zh-TW": "混凝土及拌合用水",
+   "ja": "コンクリート及び練混ぜ水",
+   "de": "Beton und Anmachwasser",
+   "es": "Hormigón y agua de amasado"
+  }
+ },
+ {
+  "code": "OBJ-SP01-P6",
+  "source_project_no": "6",
+  "source_project_name": "混凝土外加剂",
+  "name": "混凝土外加剂",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 8,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Concrete Admixture",
+   "zh-TW": "混凝土外加劑",
+   "ja": "コンクリート混和剤",
+   "de": "Beton Betonzusatzmittel",
+   "es": "Hormigón Aditivo"
+  },
+  "source_project_name_i18n": {
+   "en": "Concrete Admixture",
+   "zh-TW": "混凝土外加劑",
+   "ja": "コンクリート混和剤",
+   "de": "Beton Betonzusatzmittel",
+   "es": "Hormigón Aditivo"
+  }
+ },
+ {
+  "code": "OBJ-SP01-P7",
+  "source_project_no": "7",
+  "source_project_name": "混凝土掺合料",
+  "name": "混凝土掺合料",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 9,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Concrete Mineral admixture",
+   "zh-TW": "混凝土摻合料",
+   "ja": "コンクリート混和材料",
+   "de": "Beton Zusatzstoff",
+   "es": "Hormigón Adición"
+  },
+  "source_project_name_i18n": {
+   "en": "Concrete Mineral admixture",
+   "zh-TW": "混凝土摻合料",
+   "ja": "コンクリート混和材料",
+   "de": "Beton Zusatzstoff",
+   "es": "Hormigón Adición"
+  }
+ },
+ {
+  "code": "OBJ-SP01-P8",
+  "source_project_no": "8",
+  "source_project_name": "砂浆",
+  "name": "砂浆",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 10,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Mortar",
+   "zh-TW": "砂漿",
+   "ja": "モルタル",
+   "de": "Mörtel",
+   "es": "Mortero"
+  },
+  "source_project_name_i18n": {
+   "en": "Mortar",
+   "zh-TW": "砂漿",
+   "ja": "モルタル",
+   "de": "Mörtel",
+   "es": "Mortero"
+  }
+ },
+ {
+  "code": "OBJ-SP01-P9",
+  "source_project_no": "9",
+  "source_project_name": "土",
+  "name": "土",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 11,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "soil",
+   "zh-TW": "土",
+   "ja": "土",
+   "de": "Boden",
+   "es": "suelo"
+  },
+  "source_project_name_i18n": {
+   "en": "soil",
+   "zh-TW": "土",
+   "ja": "土",
+   "de": "Boden",
+   "es": "suelo"
+  }
+ },
+ {
+  "code": "OBJ-SP02-P1",
+  "source_project_no": "1",
+  "source_project_name": "混凝土结构构件强度、砌体结构构件强度",
+  "name": "混凝土结构构件强度、砌体结构构件强度",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 32,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Concrete structural member strength, masonry structural member strength",
+   "zh-TW": "混凝土結構構件強度、砌體結構構件強度",
+   "ja": "コンクリート構造部材強度、組積造構造部材強度",
+   "de": "Beton Tragwerksbauteil-Festigkeit, Mauerwerksbauteil-Festigkeit",
+   "es": "Hormigón resistencia de elementos estructurales, resistencia de elementos de albañilería"
+  },
+  "source_project_name_i18n": {
+   "en": "Concrete structural member strength, masonry structural member strength",
+   "zh-TW": "混凝土結構構件強度、砌體結構構件強度",
+   "ja": "コンクリート構造部材強度、組積造構造部材強度",
+   "de": "Beton Tragwerksbauteil-Festigkeit, Mauerwerksbauteil-Festigkeit",
+   "es": "Hormigón resistencia de elementos estructurales, resistencia de elementos de albañilería"
+  }
+ },
+ {
+  "code": "OBJ-SP02-P2",
+  "source_project_no": "2",
+  "source_project_name": "钢筋及保护层厚度",
+  "name": "钢筋及保护层厚度",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 33,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Rebar and cover thickness",
+   "zh-TW": "鋼筋及保護層厚度",
+   "ja": "鉄筋及びかぶり厚",
+   "de": "Bewehrungsstahl und Überdeckungsdicke",
+   "es": "Acero de refuerzo y espesor de recubrimiento"
+  },
+  "source_project_name_i18n": {
+   "en": "Rebar and cover thickness",
+   "zh-TW": "鋼筋及保護層厚度",
+   "ja": "鉄筋及びかぶり厚",
+   "de": "Bewehrungsstahl und Überdeckungsdicke",
+   "es": "Acero de refuerzo y espesor de recubrimiento"
+  }
+ },
+ {
+  "code": "OBJ-SP02-P3",
+  "source_project_no": "3",
+  "source_project_name": "植筋锚固力",
+  "name": "植筋锚固力",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 34,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "rebar anchoring force",
+   "zh-TW": "植筋錨固力",
+   "ja": "鉄筋定着力",
+   "de": "Ankerkraft des einbetonierten Bewehrungsstabs",
+   "es": "fuerza de anclaje de barra plantada"
+  },
+  "source_project_name_i18n": {
+   "en": "rebar anchoring force",
+   "zh-TW": "植筋錨固力",
+   "ja": "鉄筋定着力",
+   "de": "Ankerkraft des einbetonierten Bewehrungsstabs",
+   "es": "fuerza de anclaje de barra plantada"
+  }
+ },
+ {
+  "code": "OBJ-SP02-P4",
+  "source_project_no": "4",
+  "source_project_name": "构件位置和尺寸（涵盖砌体、混凝土、木结构）",
+  "name": "构件位置和尺寸（涵盖砌体、混凝土、木结构）",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 35,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "member position and dimensions (covering masonry, Concrete, timber structure)",
+   "zh-TW": "構件位置和尺寸（涵蓋砌體、混凝土、木結構）",
+   "ja": "部材位置と寸法（組積造を含む、コンクリート、木構造）",
+   "de": "Bauteilposition und Maße (Mauerwerk einschließend, Beton, Holzbau)",
+   "es": "posición y dimensiones del elemento (incluye albañilería, Hormigón, estructura de madera)"
+  },
+  "source_project_name_i18n": {
+   "en": "member position and dimensions (covering masonry, Concrete, timber structure)",
+   "zh-TW": "構件位置和尺寸（涵蓋砌體、混凝土、木結構）",
+   "ja": "部材位置と寸法（組積造を含む、コンクリート、木構造）",
+   "de": "Bauteilposition und Maße (Mauerwerk einschließend, Beton, Holzbau)",
+   "es": "posición y dimensiones del elemento (incluye albañilería, Hormigón, estructura de madera)"
+  }
+ },
+ {
+  "code": "OBJ-SP02-P5",
+  "source_project_no": "5",
+  "source_project_name": "外观质量及内部缺陷",
+  "name": "外观质量及内部缺陷",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 36,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "appearance quality and internal defects",
+   "zh-TW": "外觀質量及內部缺陷",
+   "ja": "外観品質及び内部欠陥",
+   "de": "Aussehenqualität und innere Fehler",
+   "es": "calidad de apariencia y defectos internos"
+  },
+  "source_project_name_i18n": {
+   "en": "appearance quality and internal defects",
+   "zh-TW": "外觀質量及內部缺陷",
+   "ja": "外観品質及び内部欠陥",
+   "de": "Aussehenqualität und innere Fehler",
+   "es": "calidad de apariencia y defectos internos"
+  }
+ },
+ {
+  "code": "OBJ-SP02-P6",
+  "source_project_no": "6",
+  "source_project_name": "装配式混凝土结构节点",
+  "name": "装配式混凝土结构节点",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 37,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "prefabricated Concrete structural joints",
+   "zh-TW": "裝配式混凝土結構節點",
+   "ja": "プレハブコンクリート構造節点",
+   "de": "Fertigteil Beton Anschlussknoten",
+   "es": "prefabricado Hormigón nodos estructurales"
+  },
+  "source_project_name_i18n": {
+   "en": "prefabricated Concrete structural joints",
+   "zh-TW": "裝配式混凝土結構節點",
+   "ja": "プレハブコンクリート構造節点",
+   "de": "Fertigteil Beton Anschlussknoten",
+   "es": "prefabricado Hormigón nodos estructurales"
+  }
+ },
+ {
+  "code": "OBJ-SP02-P7",
+  "source_project_no": "7",
+  "source_project_name": "结构构件性能（涵盖砌体、混凝土、木结构）",
+  "name": "结构构件性能（涵盖砌体、混凝土、木结构）",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 38,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "structural member performance (covering masonry, Concrete, timber structure)",
+   "zh-TW": "結構構件性能（涵蓋砌體、混凝土、木結構）",
+   "ja": "構造部材性能（組積造を含む、コンクリート、木構造）",
+   "de": "Tragwerksbauteil-Leistung (Mauerwerk einschließend, Beton, Holzbau)",
+   "es": "desempeño de elementos estructurales (incluye albañilería, Hormigón, estructura de madera)"
+  },
+  "source_project_name_i18n": {
+   "en": "structural member performance (covering masonry, Concrete, timber structure)",
+   "zh-TW": "結構構件性能（涵蓋砌體、混凝土、木結構）",
+   "ja": "構造部材性能（組積造を含む、コンクリート、木構造）",
+   "de": "Tragwerksbauteil-Leistung (Mauerwerk einschließend, Beton, Holzbau)",
+   "es": "desempeño de elementos estructurales (incluye albañilería, Hormigón, estructura de madera)"
+  }
+ },
+ {
+  "code": "OBJ-SP02-P8",
+  "source_project_no": "8",
+  "source_project_name": "装饰装修工程",
+  "name": "装饰装修工程",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 39,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "decoration works",
+   "zh-TW": "裝飾裝修工程",
+   "ja": "仕上げ工事",
+   "de": "Ausbauarbeiten",
+   "es": "obras de acabado"
+  },
+  "source_project_name_i18n": {
+   "en": "decoration works",
+   "zh-TW": "裝飾裝修工程",
+   "ja": "仕上げ工事",
+   "de": "Ausbauarbeiten",
+   "es": "obras de acabado"
+  }
+ },
+ {
+  "code": "OBJ-SP02-P9",
+  "source_project_no": "9",
+  "source_project_name": "室内环境污染物",
+  "name": "室内环境污染物",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 40,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "indoor environmental pollutants",
+   "zh-TW": "室內環境污染物",
+   "ja": "室内環境汚染物質",
+   "de": "Innenraumschadstoffe",
+   "es": "contaminantes del ambiente interior"
+  },
+  "source_project_name_i18n": {
+   "en": "indoor environmental pollutants",
+   "zh-TW": "室內環境污染物",
+   "ja": "室内環境汚染物質",
+   "de": "Innenraumschadstoffe",
+   "es": "contaminantes del ambiente interior"
+  }
+ },
+ {
+  "code": "OBJ-SP03-P1",
+  "source_project_no": "1",
+  "source_project_name": "钢材及焊接材料",
+  "name": "钢材及焊接材料",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 41,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "steel and welding materials",
+   "zh-TW": "鋼材及焊接材料",
+   "ja": "鋼材及び溶接材料",
+   "de": "Stahl und Schweißwerkstoffe",
+   "es": "acero y materiales de soldadura"
+  },
+  "source_project_name_i18n": {
+   "en": "steel and welding materials",
+   "zh-TW": "鋼材及焊接材料",
+   "ja": "鋼材及び溶接材料",
+   "de": "Stahl und Schweißwerkstoffe",
+   "es": "acero y materiales de soldadura"
+  }
+ },
+ {
+  "code": "OBJ-SP03-P2",
+  "source_project_no": "2",
+  "source_project_name": "焊缝",
+  "name": "焊缝",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 42,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Weld seam",
+   "zh-TW": "焊縫",
+   "ja": "溶接部",
+   "de": "Schweißnaht",
+   "es": "Cordón de soldadura"
+  },
+  "source_project_name_i18n": {
+   "en": "Weld seam",
+   "zh-TW": "焊縫",
+   "ja": "溶接部",
+   "de": "Schweißnaht",
+   "es": "Cordón de soldadura"
+  }
+ },
+ {
+  "code": "OBJ-SP03-P3",
+  "source_project_no": "3",
+  "source_project_name": "钢结构防腐及防火涂装",
+  "name": "钢结构防腐及防火涂装",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 43,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Steel structure anticorrosion and fireproof coating",
+   "zh-TW": "鋼結構防腐及防火塗裝",
+   "ja": "鉄骨構造防錆及び耐火塗装",
+   "de": "Stahlbau Korrosions- und Brandschutzbeschichtung",
+   "es": "Estructura de acero recubrimiento anticorrosivo y ignífugo"
+  },
+  "source_project_name_i18n": {
+   "en": "Steel structure anticorrosion and fireproof coating",
+   "zh-TW": "鋼結構防腐及防火塗裝",
+   "ja": "鉄骨構造防錆及び耐火塗装",
+   "de": "Stahlbau Korrosions- und Brandschutzbeschichtung",
+   "es": "Estructura de acero recubrimiento anticorrosivo y ignífugo"
+  }
+ },
+ {
+  "code": "OBJ-SP03-P4",
+  "source_project_no": "4",
+  "source_project_name": "高强度螺栓及普通紧固件",
+  "name": "高强度螺栓及普通紧固件",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 44,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "high-strength Bolt and ordinary fastener",
+   "zh-TW": "高強度螺栓及普通緊固件",
+   "ja": "高強度ボルト及び普通締結部材",
+   "de": "hochfest Schraube und normal Befestigungselement",
+   "es": "alta resistencia Perno y ordinario elemento de fijación"
+  },
+  "source_project_name_i18n": {
+   "en": "high-strength Bolt and ordinary fastener",
+   "zh-TW": "高強度螺栓及普通緊固件",
+   "ja": "高強度ボルト及び普通締結部材",
+   "de": "hochfest Schraube und normal Befestigungselement",
+   "es": "alta resistencia Perno y ordinario elemento de fijación"
+  }
+ },
+ {
+  "code": "OBJ-SP03-P5",
+  "source_project_no": "5",
+  "source_project_name": "构件位置与尺寸",
+  "name": "构件位置与尺寸",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 45,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "member position and dimensions",
+   "zh-TW": "構件位置與尺寸",
+   "ja": "部材位置と寸法",
+   "de": "Bauteil Position und Abmessungen",
+   "es": "elemento posición y dimensiones"
+  },
+  "source_project_name_i18n": {
+   "en": "member position and dimensions",
+   "zh-TW": "構件位置與尺寸",
+   "ja": "部材位置と寸法",
+   "de": "Bauteil Position und Abmessungen",
+   "es": "elemento posición y dimensiones"
+  }
+ },
+ {
+  "code": "OBJ-SP03-P6",
+  "source_project_no": "6",
+  "source_project_name": "结构构件性能",
+  "name": "结构构件性能",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 46,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "structural member performance",
+   "zh-TW": "結構構件性能",
+   "ja": "構造部材性能",
+   "de": "Tragwerksbauteil-Leistung",
+   "es": "desempeño de elementos estructurales"
+  },
+  "source_project_name_i18n": {
+   "en": "structural member performance",
+   "zh-TW": "結構構件性能",
+   "ja": "構造部材性能",
+   "de": "Tragwerksbauteil-Leistung",
+   "es": "desempeño de elementos estructurales"
+  }
+ },
+ {
+  "code": "OBJ-SP03-P7",
+  "source_project_no": "7",
+  "source_project_name": "金属屋面",
+  "name": "金属屋面",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 47,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "metal roof surface",
+   "zh-TW": "金屬屋面",
+   "ja": "金属屋根面",
+   "de": "Metaldach Fläche",
+   "es": "techo metálico superficie"
+  },
+  "source_project_name_i18n": {
+   "en": "metal roof surface",
+   "zh-TW": "金屬屋面",
+   "ja": "金属屋根面",
+   "de": "Metaldach Fläche",
+   "es": "techo metálico superficie"
+  }
+ },
+ {
+  "code": "OBJ-SP04-P1",
+  "source_project_no": "1",
+  "source_project_name": "地基及复合地基",
+  "name": "地基及复合地基",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 48,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "foundation soil and composite foundation soil",
+   "zh-TW": "地基及複合地基",
+   "ja": "地盤及び複合地盤",
+   "de": "Baugrund und Verbund- Baugrund",
+   "es": "terreno de cimentación y compuesto terreno de cimentación"
+  },
+  "source_project_name_i18n": {
+   "en": "foundation soil and composite foundation soil",
+   "zh-TW": "地基及複合地基",
+   "ja": "地盤及び複合地盤",
+   "de": "Baugrund und Verbund- Baugrund",
+   "es": "terreno de cimentación y compuesto terreno de cimentación"
+  }
+ },
+ {
+  "code": "OBJ-SP04-P2",
+  "source_project_no": "2",
+  "source_project_name": "桩的承载力",
+  "name": "桩的承载力",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 49,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "of pile bearing capacity",
+   "zh-TW": "樁的承載力",
+   "ja": "杭の支持力",
+   "de": "des Pfahls Tragfähigkeit",
+   "es": "del pilote capacidad portante"
+  },
+  "source_project_name_i18n": {
+   "en": "of pile bearing capacity",
+   "zh-TW": "樁的承載力",
+   "ja": "杭の支持力",
+   "de": "des Pfahls Tragfähigkeit",
+   "es": "del pilote capacidad portante"
+  }
+ },
+ {
+  "code": "OBJ-SP04-P3",
+  "source_project_no": "3",
+  "source_project_name": "桩身完整性",
+  "name": "桩身完整性",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 50,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "pile integrity performance",
+   "zh-TW": "樁身完整性",
+   "ja": "杭体完全性性能",
+   "de": "Pfahlintegrität Eigenschaft",
+   "es": "integridad del pilote desempeño"
+  },
+  "source_project_name_i18n": {
+   "en": "pile integrity performance",
+   "zh-TW": "樁身完整性",
+   "ja": "杭体完全性性能",
+   "de": "Pfahlintegrität Eigenschaft",
+   "es": "integridad del pilote desempeño"
+  }
+ },
+ {
+  "code": "OBJ-SP04-P4",
+  "source_project_no": "4",
+  "source_project_name": "锚杆抗拔承载力",
+  "name": "锚杆抗拔承载力",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 51,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "anchor rod pull-out resistance bearing capacity",
+   "zh-TW": "錨桿抗拔承載力",
+   "ja": "アンカーボルト引抜抵抗支持力",
+   "de": "Ankerstab Herausziehwiderstand Tragfähigkeit",
+   "es": "barra de anclaje resistencia a arrancamiento capacidad portante"
+  },
+  "source_project_name_i18n": {
+   "en": "anchor rod pull-out resistance bearing capacity",
+   "zh-TW": "錨桿抗拔承載力",
+   "ja": "アンカーボルト引抜抵抗支持力",
+   "de": "Ankerstab Herausziehwiderstand Tragfähigkeit",
+   "es": "barra de anclaje resistencia a arrancamiento capacidad portante"
+  }
+ },
+ {
+  "code": "OBJ-SP04-P5",
+  "source_project_no": "5",
+  "source_project_name": "地下连续墙",
+  "name": "地下连续墙",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 52,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "underground continuous continued wall",
+   "zh-TW": "地下連續牆",
+   "ja": "地下連続壁",
+   "de": "Untergrund fortlaufend fortgesetzt Wand",
+   "es": "subterráneo continuo continuación pared"
+  },
+  "source_project_name_i18n": {
+   "en": "underground continuous continued wall",
+   "zh-TW": "地下連續牆",
+   "ja": "地下連続壁",
+   "de": "Untergrund fortlaufend fortgesetzt Wand",
+   "es": "subterráneo continuo continuación pared"
+  }
+ },
+ {
+  "code": "OBJ-SP05-P1",
+  "source_project_no": "1",
+  "source_project_name": "保温、绝热材料",
+  "name": "保温、绝热材料",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 53,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "thermal insulation, Thermal insulation material",
+   "zh-TW": "保溫、絕熱材料",
+   "ja": "断熱、断熱材",
+   "de": "Wärmedämmung, Wärmedämmmaterial",
+   "es": "aislamiento térmico, Material aislante térmico"
+  },
+  "source_project_name_i18n": {
+   "en": "thermal insulation, Thermal insulation material",
+   "zh-TW": "保溫、絕熱材料",
+   "ja": "断熱、断熱材",
+   "de": "Wärmedämmung, Wärmedämmmaterial",
+   "es": "aislamiento térmico, Material aislante térmico"
+  }
+ },
+ {
+  "code": "OBJ-SP05-P10",
+  "source_project_no": "10",
+  "source_project_name": "反射隔热材料",
+  "name": "反射隔热材料",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 62,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "reflection thermal insulation material",
+   "zh-TW": "反射隔熱材料",
+   "ja": "反射断熱材料",
+   "de": "Reflexion Wärmedämmung Material",
+   "es": "reflexión aislamiento térmico material"
+  },
+  "source_project_name_i18n": {
+   "en": "reflection thermal insulation material",
+   "zh-TW": "反射隔熱材料",
+   "ja": "反射断熱材料",
+   "de": "Reflexion Wärmedämmung Material",
+   "es": "reflexión aislamiento térmico material"
+  }
+ },
+ {
+  "code": "OBJ-SP05-P11-thermal-insulation-material",
+  "source_project_no": "11",
+  "source_project_name": "供暖通风空调节能工程用材料、构件和设备",
+  "name": "绝热材料",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 65,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Thermal insulation material",
+   "zh-TW": "絕熱材料",
+   "ja": "断熱材",
+   "de": "Wärmedämmmaterial",
+   "es": "Material aislante térmico"
+  },
+  "source_project_name_i18n": {
+   "en": "heating general-purpose air-dried air adjusted to energy-saving capability engineering for material, members and equipment",
+   "zh-TW": "供暖通風空調節能工程用材料、構件和設備",
+   "ja": "暖房汎用風乾空気調整省エネ能力工事用材料、部材と設備",
+   "de": "Heizung Allgemein- luftgetrocknet Luft eingestellt auf Energieeinsparung Fähigkeit Bauwesen für Material, Bauteile und Ausrüstung",
+   "es": "calefacción de propósito general secado al aire aire ajustado a ahorro de energía capacidad ingeniería para material, elementos y equipos"
+  }
+ },
+ {
+  "code": "OBJ-SP05-P11-radiator",
+  "source_project_no": "11",
+  "source_project_name": "供暖通风空调节能工程用材料、构件和设备",
+  "name": "采暖散热器",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 64,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "adopted heating radiator",
+   "zh-TW": "採暖散熱器",
+   "ja": "採用暖房放熱器",
+   "de": "angenommen Heizkörper",
+   "es": "adoptado radiador de calefacción"
+  },
+  "source_project_name_i18n": {
+   "en": "heating general-purpose air-dried air adjusted to energy-saving capability engineering for material, members and equipment",
+   "zh-TW": "供暖通風空調節能工程用材料、構件和設備",
+   "ja": "暖房汎用風乾空気調整省エネ能力工事用材料、部材と設備",
+   "de": "Heizung Allgemein- luftgetrocknet Luft eingestellt auf Energieeinsparung Fähigkeit Bauwesen für Material, Bauteile und Ausrüstung",
+   "es": "calefacción de propósito general secado al aire aire ajustado a ahorro de energía capacidad ingeniería para material, elementos y equipos"
+  }
+ },
+ {
+  "code": "OBJ-SP05-P11-fan-coil-unit",
+  "source_project_no": "11",
+  "source_project_name": "供暖通风空调节能工程用材料、构件和设备",
+  "name": "风机盘管机组",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 63,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "air-dried fan coil unit set",
+   "zh-TW": "風機盤管機組",
+   "ja": "風乾ファンコイルユニット組",
+   "de": "luftgetrocknet Fan-Coil-Gerät Satz",
+   "es": "secado al aire unidad de fan coil serie"
+  },
+  "source_project_name_i18n": {
+   "en": "heating general-purpose air-dried air adjusted to energy-saving capability engineering for material, members and equipment",
+   "zh-TW": "供暖通風空調節能工程用材料、構件和設備",
+   "ja": "暖房汎用風乾空気調整省エネ能力工事用材料、部材と設備",
+   "de": "Heizung Allgemein- luftgetrocknet Luft eingestellt auf Energieeinsparung Fähigkeit Bauwesen für Material, Bauteile und Ausrüstung",
+   "es": "calefacción de propósito general secado al aire aire ajustado a ahorro de energía capacidad ingeniería para material, elementos y equipos"
+  }
+ },
+ {
+  "code": "OBJ-SP05-P12-luminaire",
+  "source_project_no": "12",
+  "source_project_name": "配电与照明节能工程用材料、构件和设备",
+  "name": "灯具",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 67,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "luminaire",
+   "zh-TW": "燈具",
+   "ja": "照明器具",
+   "de": "Leuchte",
+   "es": "lumbrera"
+  },
+  "source_project_name_i18n": {
+   "en": "grading electric with lighting energy-saving capability engineering for material, members and equipment",
+   "zh-TW": "配電與照明節能工程用材料、構件和設備",
+   "ja": "級配電気と照明省エネ能力工事用材料、部材と設備",
+   "de": "Kornverteilung elektrisch mit Beleuchtung Energieeinsparung Fähigkeit Bauwesen für Material, Bauteile und Ausrüstung",
+   "es": "granulometría eléctrico con iluminación ahorro de energía capacidad ingeniería para material, elementos y equipos"
+  }
+ },
+ {
+  "code": "OBJ-SP05-P12-lighting-source",
+  "source_project_no": "12",
+  "source_project_name": "配电与照明节能工程用材料、构件和设备",
+  "name": "照明光源",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 66,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "lighting source",
+   "zh-TW": "照明光源",
+   "ja": "照明光源",
+   "de": "Beleuchtungsquelle",
+   "es": "fuente de iluminación"
+  },
+  "source_project_name_i18n": {
+   "en": "grading electric with lighting energy-saving capability engineering for material, members and equipment",
+   "zh-TW": "配電與照明節能工程用材料、構件和設備",
+   "ja": "級配電気と照明省エネ能力工事用材料、部材と設備",
+   "de": "Kornverteilung elektrisch mit Beleuchtung Energieeinsparung Fähigkeit Bauwesen für Material, Bauteile und Ausrüstung",
+   "es": "granulometría eléctrico con iluminación ahorro de energía capacidad ingeniería para material, elementos y equipos"
+  }
+ },
+ {
+  "code": "OBJ-SP05-P12-equipment",
+  "source_project_no": "12",
+  "source_project_name": "配电与照明节能工程用材料、构件和设备",
+  "name": "设备",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 68,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "equipment",
+   "zh-TW": "設備",
+   "ja": "設備",
+   "de": "Ausrüstung",
+   "es": "equipo"
+  },
+  "source_project_name_i18n": {
+   "en": "grading electric with lighting energy-saving capability engineering for material, members and equipment",
+   "zh-TW": "配電與照明節能工程用材料、構件和設備",
+   "ja": "級配電気と照明省エネ能力工事用材料、部材と設備",
+   "de": "Kornverteilung elektrisch mit Beleuchtung Energieeinsparung Fähigkeit Bauwesen für Material, Bauteile und Ausrüstung",
+   "es": "granulometría eléctrico con iluminación ahorro de energía capacidad ingeniería para material, elementos y equipos"
+  }
+ },
+ {
+  "code": "OBJ-SP05-P13-solar-photovoltaic-power-system",
+  "source_project_no": "13",
+  "source_project_name": "可再生能源应用系统",
+  "name": "太阳能光伏发电系统",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 72,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "solar capability photovoltaic power generation system",
+   "zh-TW": "太陽能光伏發電系統",
+   "ja": "太陽能力太陽光発電発電システム",
+   "de": "Solar- Fähigkeit Photovoltaik Stromerzeugung System",
+   "es": "solar capacidad fotovoltaico generación eléctrica sistema"
+  },
+  "source_project_name_i18n": {
+   "en": "renewable capability source shall for system",
+   "zh-TW": "可再生能源應用系統",
+   "ja": "再生可能能力源はべき用システム",
+   "de": "erneuerbar Fähigkeit Quelle soll für System",
+   "es": "renovable capacidad fuente deberá para sistema"
+  }
+ },
+ {
+  "code": "OBJ-SP05-P13-solar-photovoltaic-module",
+  "source_project_no": "13",
+  "source_project_name": "可再生能源应用系统",
+  "name": "太阳能光伏组件",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 71,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "solar capability photovoltaic set module",
+   "zh-TW": "太陽能光伏組件",
+   "ja": "太陽能力太陽光発電組モジュール",
+   "de": "Solar- Fähigkeit Photovoltaik Satz Modul",
+   "es": "solar capacidad fotovoltaico serie módulo"
+  },
+  "source_project_name_i18n": {
+   "en": "renewable capability source shall for system",
+   "zh-TW": "可再生能源應用系統",
+   "ja": "再生可能能力源はべき用システム",
+   "de": "erneuerbar Fähigkeit Quelle soll für System",
+   "es": "renovable capacidad fuente deberá para sistema"
+  }
+ },
+ {
+  "code": "OBJ-SP05-P13-solar-collecting-system",
+  "source_project_no": "13",
+  "source_project_name": "可再生能源应用系统",
+  "name": "太阳能热利用系统的太阳能集热系统",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 70,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "solar capability heat utilization for system of solar capability heat collection system",
+   "zh-TW": "太陽能熱利用系統的太陽能集熱系統",
+   "ja": "太陽能力熱利用用システムの太陽能力集熱システム",
+   "de": "Solar- Fähigkeit Wärmenutzung für System des Solar- Fähigkeit Wärmeenergiesammlung System",
+   "es": "solar capacidad aprovechamiento térmico para sistema de solar capacidad captación de calor sistema"
+  },
+  "source_project_name_i18n": {
+   "en": "renewable capability source shall for system",
+   "zh-TW": "可再生能源應用系統",
+   "ja": "再生可能能力源はべき用システム",
+   "de": "erneuerbar Fähigkeit Quelle soll für System",
+   "es": "renovable capacidad fuente deberá para sistema"
+  }
+ },
+ {
+  "code": "OBJ-SP05-P13-solar-collector",
+  "source_project_no": "13",
+  "source_project_name": "可再生能源应用系统",
+  "name": "太阳能集热器",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 69,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "solar capability solar collector",
+   "zh-TW": "太陽能集熱器",
+   "ja": "太陽能力集熱器",
+   "de": "Solar- Fähigkeit Kollektor",
+   "es": "solar capacidad colector solar"
+  },
+  "source_project_name_i18n": {
+   "en": "renewable capability source shall for system",
+   "zh-TW": "可再生能源應用系統",
+   "ja": "再生可能能力源はべき用システム",
+   "de": "erneuerbar Fähigkeit Quelle soll für System",
+   "es": "renovable capacidad fuente deberá para sistema"
+  }
+ },
+ {
+  "code": "OBJ-SP05-P2",
+  "source_project_no": "2",
+  "source_project_name": "粘接材料",
+  "name": "粘接材料",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 54,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "bonding material",
+   "zh-TW": "粘接材料",
+   "ja": "接着材料",
+   "de": "Kleben Material",
+   "es": "adhesión material"
+  },
+  "source_project_name_i18n": {
+   "en": "bonding material",
+   "zh-TW": "粘接材料",
+   "ja": "接着材料",
+   "de": "Kleben Material",
+   "es": "adhesión material"
+  }
+ },
+ {
+  "code": "OBJ-SP05-P3",
+  "source_project_no": "3",
+  "source_project_name": "增强加固材料",
+  "name": "增强加固材料",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 55,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "reinforced reinforcement materials",
+   "zh-TW": "增強加固材料",
+   "ja": "増強補強材料",
+   "de": "verstärkt Verstärkungsmaterialien",
+   "es": "reforzado materiales de refuerzo"
+  },
+  "source_project_name_i18n": {
+   "en": "reinforced reinforcement materials",
+   "zh-TW": "增強加固材料",
+   "ja": "増強補強材料",
+   "de": "verstärkt Verstärkungsmaterialien",
+   "es": "reforzado materiales de refuerzo"
+  }
+ },
+ {
+  "code": "OBJ-SP05-P4",
+  "source_project_no": "4",
+  "source_project_name": "保温砂浆",
+  "name": "保温砂浆",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 56,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "thermal insulation Mortar",
+   "zh-TW": "保溫砂漿",
+   "ja": "断熱モルタル",
+   "de": "Wärmedämmung Mörtel",
+   "es": "aislamiento térmico Mortero"
+  },
+  "source_project_name_i18n": {
+   "en": "thermal insulation Mortar",
+   "zh-TW": "保溫砂漿",
+   "ja": "断熱モルタル",
+   "de": "Wärmedämmung Mörtel",
+   "es": "aislamiento térmico Mortero"
+  }
+ },
+ {
+  "code": "OBJ-SP05-P5",
+  "source_project_no": "5",
+  "source_project_name": "抹面材料",
+  "name": "抹面材料",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 57,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "skim coating material",
+   "zh-TW": "抹面材料",
+   "ja": "仕上げ塗り材料",
+   "de": "Schlussverputz Material",
+   "es": "acabado superficial material"
+  },
+  "source_project_name_i18n": {
+   "en": "skim coating material",
+   "zh-TW": "抹面材料",
+   "ja": "仕上げ塗り材料",
+   "de": "Schlussverputz Material",
+   "es": "acabado superficial material"
+  }
+ },
+ {
+  "code": "OBJ-SP05-P6",
+  "source_project_no": "6",
+  "source_project_name": "隔热型材",
+  "name": "隔热型材",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 58,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "thermal insulation type profile",
+   "zh-TW": "隔熱型材",
+   "ja": "断熱型材",
+   "de": "Wärmedämmung Typ Profil",
+   "es": "aislamiento térmico tipo perfil"
+  },
+  "source_project_name_i18n": {
+   "en": "thermal insulation type profile",
+   "zh-TW": "隔熱型材",
+   "ja": "断熱型材",
+   "de": "Wärmedämmung Typ Profil",
+   "es": "aislamiento térmico tipo perfil"
+  }
+ },
+ {
+  "code": "OBJ-SP05-P7",
+  "source_project_no": "7",
+  "source_project_name": "建筑外窗",
+  "name": "建筑外窗",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 59,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "building exterior window",
+   "zh-TW": "建築外窗",
+   "ja": "建築外窓",
+   "de": "Bau Außenfenster",
+   "es": "edificación ventana exterior"
+  },
+  "source_project_name_i18n": {
+   "en": "building exterior window",
+   "zh-TW": "建築外窗",
+   "ja": "建築外窓",
+   "de": "Bau Außenfenster",
+   "es": "edificación ventana exterior"
+  }
+ },
+ {
+  "code": "OBJ-SP05-P8",
+  "source_project_no": "8",
+  "source_project_name": "节能工程",
+  "name": "节能工程",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 60,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "energy-saving capability engineering",
+   "zh-TW": "節能工程",
+   "ja": "省エネ能力工事",
+   "de": "Energieeinsparung Fähigkeit Bauwesen",
+   "es": "ahorro de energía capacidad ingeniería"
+  },
+  "source_project_name_i18n": {
+   "en": "energy-saving capability engineering",
+   "zh-TW": "節能工程",
+   "ja": "省エネ能力工事",
+   "de": "Energieeinsparung Fähigkeit Bauwesen",
+   "es": "ahorro de energía capacidad ingeniería"
+  }
+ },
+ {
+  "code": "OBJ-SP05-P9",
+  "source_project_no": "9",
+  "source_project_name": "电线电缆",
+  "name": "电线电缆",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 61,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "wire and cable",
+   "zh-TW": "電線電纜",
+   "ja": "電線ケーブル",
+   "de": "Leitungen und Kabel",
+   "es": "cables y conductores"
+  },
+  "source_project_name_i18n": {
+   "en": "wire and cable",
+   "zh-TW": "電線電纜",
+   "ja": "電線ケーブル",
+   "de": "Leitungen und Kabel",
+   "es": "cables y conductores"
+  }
+ },
+ {
+  "code": "OBJ-SP06-P1",
+  "source_project_no": "1",
+  "source_project_name": "密封胶",
+  "name": "密封胶",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 73,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "sealant",
+   "zh-TW": "密封膠",
+   "ja": "シーリング材",
+   "de": "Dichtungsmasse",
+   "es": "sellador"
+  },
+  "source_project_name_i18n": {
+   "en": "sealant",
+   "zh-TW": "密封膠",
+   "ja": "シーリング材",
+   "de": "Dichtungsmasse",
+   "es": "sellador"
+  }
+ },
+ {
+  "code": "OBJ-SP06-P2",
+  "source_project_no": "2",
+  "source_project_name": "幕墙玻璃",
+  "name": "幕墙玻璃",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 74,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Curtain wall Glass",
+   "zh-TW": "幕牆玻璃",
+   "ja": "カーテンウォールガラス",
+   "de": "Vorhangfassade Glas",
+   "es": "Muro cortina Vidrio"
+  },
+  "source_project_name_i18n": {
+   "en": "Curtain wall Glass",
+   "zh-TW": "幕牆玻璃",
+   "ja": "カーテンウォールガラス",
+   "de": "Vorhangfassade Glas",
+   "es": "Muro cortina Vidrio"
+  }
+ },
+ {
+  "code": "OBJ-SP06-P3",
+  "source_project_no": "3",
+  "source_project_name": "幕墙",
+  "name": "幕墙",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 75,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Curtain wall",
+   "zh-TW": "幕牆",
+   "ja": "カーテンウォール",
+   "de": "Vorhangfassade",
+   "es": "Muro cortina"
+  },
+  "source_project_name_i18n": {
+   "en": "Curtain wall",
+   "zh-TW": "幕牆",
+   "ja": "カーテンウォール",
+   "de": "Vorhangfassade",
+   "es": "Muro cortina"
+  }
+ },
+ {
+  "code": "OBJ-SP07-P1",
+  "source_project_no": "1",
+  "source_project_name": "土、无机结合稳定材料",
+  "name": "土、无机结合稳定材料",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 76,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "soil, none hydraulically bound stabilized material",
+   "zh-TW": "土、無機結合穩定材料",
+   "ja": "土、無し無機結合安定材料",
+   "de": "Boden, keine hydraulisch gebunden stabilisiert Material",
+   "es": "suelo, ninguno estabilizado con ligantes hidráulicos material"
+  },
+  "source_project_name_i18n": {
+   "en": "soil, none hydraulically bound stabilized material",
+   "zh-TW": "土、無機結合穩定材料",
+   "ja": "土、無し無機結合安定材料",
+   "de": "Boden, keine hydraulisch gebunden stabilisiert Material",
+   "es": "suelo, ninguno estabilizado con ligantes hidráulicos material"
+  }
+ },
+ {
+  "code": "OBJ-SP07-P10",
+  "source_project_no": "10",
+  "source_project_name": "骨料、集料",
+  "name": "骨料、集料",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 88,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Aggregate, aggregate",
+   "zh-TW": "骨料、集料",
+   "ja": "骨材、骨材",
+   "de": "Gesteinskörnung, Zuschlag",
+   "es": "Árido, árido"
+  },
+  "source_project_name_i18n": {
+   "en": "Aggregate, aggregate",
+   "zh-TW": "骨料、集料",
+   "ja": "骨材、骨材",
+   "de": "Gesteinskörnung, Zuschlag",
+   "es": "Árido, árido"
+  }
+ },
+ {
+  "code": "OBJ-SP07-P11",
+  "source_project_no": "11",
+  "source_project_name": "钢筋（含焊接与机械连接）",
+  "name": "钢筋（含焊接与机械连接）",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 89,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Rebar (including welding and mechanical splicing)",
+   "zh-TW": "鋼筋（含焊接與機械連接）",
+   "ja": "鉄筋（溶接と機械継手を含む）",
+   "de": "Bewehrungsstahl (einschließlich Schweißen und mechanisches Verbinden)",
+   "es": "Acero de refuerzo (incluye soldadura y unión mecánica)"
+  },
+  "source_project_name_i18n": {
+   "en": "Rebar (including welding and mechanical splicing)",
+   "zh-TW": "鋼筋（含焊接與機械連接）",
+   "ja": "鉄筋（溶接と機械継手を含む）",
+   "de": "Bewehrungsstahl (einschließlich Schweißen und mechanisches Verbinden)",
+   "es": "Acero de refuerzo (incluye soldadura y unión mecánica)"
+  }
+ },
+ {
+  "code": "OBJ-SP07-P12",
+  "source_project_no": "12",
+  "source_project_name": "外加剂",
+  "name": "外加剂",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 90,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Admixture",
+   "zh-TW": "外加劑",
+   "ja": "混和剤",
+   "de": "Betonzusatzmittel",
+   "es": "Aditivo"
+  },
+  "source_project_name_i18n": {
+   "en": "Admixture",
+   "zh-TW": "外加劑",
+   "ja": "混和剤",
+   "de": "Betonzusatzmittel",
+   "es": "Aditivo"
+  }
+ },
+ {
+  "code": "OBJ-SP07-P13",
+  "source_project_no": "13",
+  "source_project_name": "砂浆",
+  "name": "砂浆",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 91,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Mortar",
+   "zh-TW": "砂漿",
+   "ja": "モルタル",
+   "de": "Mörtel",
+   "es": "Mortero"
+  },
+  "source_project_name_i18n": {
+   "en": "Mortar",
+   "zh-TW": "砂漿",
+   "ja": "モルタル",
+   "de": "Mörtel",
+   "es": "Mortero"
+  }
+ },
+ {
+  "code": "OBJ-SP07-P14",
+  "source_project_no": "14",
+  "source_project_name": "混凝土",
+  "name": "混凝土",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 92,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Concrete",
+   "zh-TW": "混凝土",
+   "ja": "コンクリート",
+   "de": "Beton",
+   "es": "Hormigón"
+  },
+  "source_project_name_i18n": {
+   "en": "Concrete",
+   "zh-TW": "混凝土",
+   "ja": "コンクリート",
+   "de": "Beton",
+   "es": "Hormigón"
+  }
+ },
+ {
+  "code": "OBJ-SP07-P15",
+  "source_project_no": "15",
+  "source_project_name": "防水材料及防水密封材料",
+  "name": "防水材料及防水密封材料",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 93,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Waterproofing material and Sealing material",
+   "zh-TW": "防水材料及防水密封材料",
+   "ja": "防水材料及びシーリング材",
+   "de": "Abdichtungsmaterial und Dichtungsmaterial",
+   "es": "Material impermeabilizante y Material de sellado"
+  },
+  "source_project_name_i18n": {
+   "en": "Waterproofing material and Sealing material",
+   "zh-TW": "防水材料及防水密封材料",
+   "ja": "防水材料及びシーリング材",
+   "de": "Abdichtungsmaterial und Dichtungsmaterial",
+   "es": "Material impermeabilizante y Material de sellado"
+  }
+ },
+ {
+  "code": "OBJ-SP07-P16",
+  "source_project_no": "16",
+  "source_project_name": "水",
+  "name": "水",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 94,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "water",
+   "zh-TW": "水",
+   "ja": "水",
+   "de": "Wasser",
+   "es": "agua"
+  },
+  "source_project_name_i18n": {
+   "en": "water",
+   "zh-TW": "水",
+   "ja": "水",
+   "de": "Wasser",
+   "es": "agua"
+  }
+ },
+ {
+  "code": "OBJ-SP07-P17",
+  "source_project_no": "17",
+  "source_project_name": "石灰",
+  "name": "石灰",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 95,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "stone lime",
+   "zh-TW": "石灰",
+   "ja": "石石灰",
+   "de": "Stein Kalk",
+   "es": "piedra cal"
+  },
+  "source_project_name_i18n": {
+   "en": "stone lime",
+   "zh-TW": "石灰",
+   "ja": "石石灰",
+   "de": "Stein Kalk",
+   "es": "piedra cal"
+  }
+ },
+ {
+  "code": "OBJ-SP07-P18",
+  "source_project_no": "18",
+  "source_project_name": "石材",
+  "name": "石材",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 96,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Stone",
+   "zh-TW": "石材",
+   "ja": "石材",
+   "de": "Naturstein",
+   "es": "Piedra natural"
+  },
+  "source_project_name_i18n": {
+   "en": "Stone",
+   "zh-TW": "石材",
+   "ja": "石材",
+   "de": "Naturstein",
+   "es": "Piedra natural"
+  }
+ },
+ {
+  "code": "OBJ-SP07-P19",
+  "source_project_no": "19",
+  "source_project_name": "螺栓、锚具夹具及连接器",
+  "name": "螺栓、锚具夹具及连接器",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 97,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Bolt, anchorage and grip and coupler",
+   "zh-TW": "螺栓、錨具夾具及連接器",
+   "ja": "ボルト、定着具・夹具及び連結器",
+   "de": "Schraube, Verankerung und Klemme und Verbindungselement",
+   "es": "Perno, anclaje y mordaza y conector"
+  },
+  "source_project_name_i18n": {
+   "en": "Bolt, anchorage and grip and coupler",
+   "zh-TW": "螺栓、錨具夾具及連接器",
+   "ja": "ボルト、定着具・夹具及び連結器",
+   "de": "Schraube, Verankerung und Klemme und Verbindungselement",
+   "es": "Perno, anclaje y mordaza y conector"
+  }
+ },
+ {
+  "code": "OBJ-SP07-P2",
+  "source_project_no": "2",
+  "source_project_name": "土工合成材料",
+  "name": "土工合成材料",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 77,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "soil geotechnical synthetic material",
+   "zh-TW": "土工合成材料",
+   "ja": "土土工合成材料",
+   "de": "Boden Bodenmechanik synthetisch Material",
+   "es": "suelo geotécnico sintético material"
+  },
+  "source_project_name_i18n": {
+   "en": "soil geotechnical synthetic material",
+   "zh-TW": "土工合成材料",
+   "ja": "土土工合成材料",
+   "de": "Boden Bodenmechanik synthetisch Material",
+   "es": "suelo geotécnico sintético material"
+  }
+ },
+ {
+  "code": "OBJ-SP07-P3",
+  "source_project_no": "3",
+  "source_project_name": "掺合料（粉煤灰、钢渣）",
+  "name": "掺合料（粉煤灰、钢渣）",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 78,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Mineral admixture (fly ash, steel slag)",
+   "zh-TW": "摻合料（粉煤灰、鋼渣）",
+   "ja": "混和材料（フライアッシュ、製鋼スラグ）",
+   "de": "Zusatzstoff (Flugasche, Stahl Schlacke)",
+   "es": "Adición (ceniza volante, escoria de acero)"
+  },
+  "source_project_name_i18n": {
+   "en": "Mineral admixture (fly ash, steel slag)",
+   "zh-TW": "摻合料（粉煤灰、鋼渣）",
+   "ja": "混和材料（フライアッシュ、製鋼スラグ）",
+   "de": "Zusatzstoff (Flugasche, Stahl Schlacke)",
+   "es": "Adición (ceniza volante, escoria de acero)"
+  }
+ },
+ {
+  "code": "OBJ-SP07-P4",
+  "source_project_no": "4",
+  "source_project_name": "沥青及乳化沥青",
+  "name": "沥青及乳化沥青",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 79,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "asphalt and emulsified asphalt",
+   "zh-TW": "瀝青及乳化瀝青",
+   "ja": "アスファルト及び乳化アスファルト",
+   "de": "Bitumen und emulgiert Bitumen",
+   "es": "asfalto y emulsionado asfalto"
+  },
+  "source_project_name_i18n": {
+   "en": "asphalt and emulsified asphalt",
+   "zh-TW": "瀝青及乳化瀝青",
+   "ja": "アスファルト及び乳化アスファルト",
+   "de": "Bitumen und emulgiert Bitumen",
+   "es": "asfalto y emulsionado asfalto"
+  }
+ },
+ {
+  "code": "OBJ-SP07-P5-lignin-fiber",
+  "source_project_no": "5",
+  "source_project_name": "沥青混合料用粗集料、细集料、矿粉、木质素纤维",
+  "name": "木质素纤维",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 83,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "wood plain fiber",
+   "zh-TW": "木質素纖維",
+   "ja": "木質無加工繊維",
+   "de": "Holz einfach Faser",
+   "es": "madera sin tratar fibra"
+  },
+  "source_project_name_i18n": {
+   "en": "asphalt mixture for coarse aggregate, fine aggregate, mineral powder, wood plain fiber",
+   "zh-TW": "瀝青混合料用粗集料、細集料、礦粉、木質素纖維",
+   "ja": "アスファルト混合材用粗粒骨材、細粒骨材、鉱物粉、木質無加工繊維",
+   "de": "Bitumen Gemisch für grob Zuschlag, fein Zuschlag, Mineralpulver, Holz einfach Faser",
+   "es": "asfalto mezcla para grueso árido, fino árido, polvo mineral, madera sin tratar fibra"
+  }
+ },
+ {
+  "code": "OBJ-SP07-P5-mineral-powder",
+  "source_project_no": "5",
+  "source_project_name": "沥青混合料用粗集料、细集料、矿粉、木质素纤维",
+  "name": "矿粉",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 82,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "mineral powder",
+   "zh-TW": "礦粉",
+   "ja": "鉱物粉",
+   "de": "Mineralpulver",
+   "es": "polvo mineral"
+  },
+  "source_project_name_i18n": {
+   "en": "asphalt mixture for coarse aggregate, fine aggregate, mineral powder, wood plain fiber",
+   "zh-TW": "瀝青混合料用粗集料、細集料、礦粉、木質素纖維",
+   "ja": "アスファルト混合材用粗粒骨材、細粒骨材、鉱物粉、木質無加工繊維",
+   "de": "Bitumen Gemisch für grob Zuschlag, fein Zuschlag, Mineralpulver, Holz einfach Faser",
+   "es": "asfalto mezcla para grueso árido, fino árido, polvo mineral, madera sin tratar fibra"
+  }
+ },
+ {
+  "code": "OBJ-SP07-P5-coarse-aggregate",
+  "source_project_no": "5",
+  "source_project_name": "沥青混合料用粗集料、细集料、矿粉、木质素纤维",
+  "name": "粗集料",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 80,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "coarse aggregate",
+   "zh-TW": "粗集料",
+   "ja": "粗粒骨材",
+   "de": "grob Zuschlag",
+   "es": "grueso árido"
+  },
+  "source_project_name_i18n": {
+   "en": "asphalt mixture for coarse aggregate, fine aggregate, mineral powder, wood plain fiber",
+   "zh-TW": "瀝青混合料用粗集料、細集料、礦粉、木質素纖維",
+   "ja": "アスファルト混合材用粗粒骨材、細粒骨材、鉱物粉、木質無加工繊維",
+   "de": "Bitumen Gemisch für grob Zuschlag, fein Zuschlag, Mineralpulver, Holz einfach Faser",
+   "es": "asfalto mezcla para grueso árido, fino árido, polvo mineral, madera sin tratar fibra"
+  }
+ },
+ {
+  "code": "OBJ-SP07-P5-fine-aggregate",
+  "source_project_no": "5",
+  "source_project_name": "沥青混合料用粗集料、细集料、矿粉、木质素纤维",
+  "name": "细集料",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 81,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "fine aggregate",
+   "zh-TW": "細集料",
+   "ja": "細粒骨材",
+   "de": "fein Zuschlag",
+   "es": "fino árido"
+  },
+  "source_project_name_i18n": {
+   "en": "asphalt mixture for coarse aggregate, fine aggregate, mineral powder, wood plain fiber",
+   "zh-TW": "瀝青混合料用粗集料、細集料、礦粉、木質素纖維",
+   "ja": "アスファルト混合材用粗粒骨材、細粒骨材、鉱物粉、木質無加工繊維",
+   "de": "Bitumen Gemisch für grob Zuschlag, fein Zuschlag, Mineralpulver, Holz einfach Faser",
+   "es": "asfalto mezcla para grueso árido, fino árido, polvo mineral, madera sin tratar fibra"
+  }
+ },
+ {
+  "code": "OBJ-SP07-P6",
+  "source_project_no": "6",
+  "source_project_name": "沥青混合料",
+  "name": "沥青混合料",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 84,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "asphalt mixture",
+   "zh-TW": "瀝青混合料",
+   "ja": "アスファルト混合材",
+   "de": "Bitumen Gemisch",
+   "es": "asfalto mezcla"
+  },
+  "source_project_name_i18n": {
+   "en": "asphalt mixture",
+   "zh-TW": "瀝青混合料",
+   "ja": "アスファルト混合材",
+   "de": "Bitumen Gemisch",
+   "es": "asfalto mezcla"
+  }
+ },
+ {
+  "code": "OBJ-SP07-P7",
+  "source_project_no": "7",
+  "source_project_name": "路面砖及路缘石",
+  "name": "路面砖及路缘石",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 85,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "pavement surface brick and curb stone",
+   "zh-TW": "路面磚及路緣石",
+   "ja": "路面面れんが及び縁石石",
+   "de": "Straßenbau Fläche Ziegel und Bordstein Stein",
+   "es": "pavimento superficie ladrillo y bordillo piedra"
+  },
+  "source_project_name_i18n": {
+   "en": "pavement surface brick and curb stone",
+   "zh-TW": "路面磚及路緣石",
+   "ja": "路面面れんが及び縁石石",
+   "de": "Straßenbau Fläche Ziegel und Bordstein Stein",
+   "es": "pavimento superficie ladrillo y bordillo piedra"
+  }
+ },
+ {
+  "code": "OBJ-SP07-P8",
+  "source_project_no": "8",
+  "source_project_name": "检查井盖、水篦、混凝土模块、防撞墩、隔离墩",
+  "name": "检查井盖、水篦、混凝土模块、防撞墩、隔离墩",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 86,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "manhole cover, water grate, Concrete module, crash barrier pier, isolation pier",
+   "zh-TW": "檢查井蓋、水篦、混凝土模塊、防撞墩、隔離墩",
+   "ja": "マンホール蓋、水桝、コンクリートモジュール、防護桁、分離帯",
+   "de": "Schachtdeckel, Gullyrost, Beton Modul, Schutzpfeiler, Trennpfeiler",
+   "es": "tapa de registro, rejilla de agua, Hormigón módulo, pilote antichoque, isla separadora"
+  },
+  "source_project_name_i18n": {
+   "en": "manhole cover, water grate, Concrete module, crash barrier pier, isolation pier",
+   "zh-TW": "檢查井蓋、水篦、混凝土模塊、防撞墩、隔離墩",
+   "ja": "マンホール蓋、水桝、コンクリートモジュール、防護桁、分離帯",
+   "de": "Schachtdeckel, Gullyrost, Beton Modul, Schutzpfeiler, Trennpfeiler",
+   "es": "tapa de registro, rejilla de agua, Hormigón módulo, pilote antichoque, isla separadora"
+  }
+ },
+ {
+  "code": "OBJ-SP07-P9",
+  "source_project_no": "9",
+  "source_project_name": "水泥",
+  "name": "水泥",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 87,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Cement",
+   "zh-TW": "水泥",
+   "ja": "セメント",
+   "de": "Zement",
+   "es": "Cemento"
+  },
+  "source_project_name_i18n": {
+   "en": "Cement",
+   "zh-TW": "水泥",
+   "ja": "セメント",
+   "de": "Zement",
+   "es": "Cemento"
+  }
+ },
+ {
+  "code": "OBJ-SP08-P1",
+  "source_project_no": "1",
+  "source_project_name": "沥青混合料路面",
+  "name": "沥青混合料路面",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 98,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "asphalt mixture pavement surface",
+   "zh-TW": "瀝青混合料路面",
+   "ja": "アスファルト混合材路面面",
+   "de": "Bitumen Gemisch Straßenbau Fläche",
+   "es": "asfalto mezcla pavimento superficie"
+  },
+  "source_project_name_i18n": {
+   "en": "asphalt mixture pavement surface",
+   "zh-TW": "瀝青混合料路面",
+   "ja": "アスファルト混合材路面面",
+   "de": "Bitumen Gemisch Straßenbau Fläche",
+   "es": "asfalto mezcla pavimento superficie"
+  }
+ },
+ {
+  "code": "OBJ-SP08-P2",
+  "source_project_no": "2",
+  "source_project_name": "基层及底基层",
+  "name": "基层及底基层",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 99,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "base course and subbase",
+   "zh-TW": "基層及底基層",
+   "ja": "基層及び路盤下層",
+   "de": "Tragschicht und Tragschicht unten",
+   "es": "capa base y subbase"
+  },
+  "source_project_name_i18n": {
+   "en": "base course and subbase",
+   "zh-TW": "基層及底基層",
+   "ja": "基層及び路盤下層",
+   "de": "Tragschicht und Tragschicht unten",
+   "es": "capa base y subbase"
+  }
+ },
+ {
+  "code": "OBJ-SP08-P3",
+  "source_project_no": "3",
+  "source_project_name": "土路基",
+  "name": "土路基",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 100,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "soil subgrade",
+   "zh-TW": "土路基",
+   "ja": "土路床",
+   "de": "Boden Untergrund",
+   "es": "suelo subrasante"
+  },
+  "source_project_name_i18n": {
+   "en": "soil subgrade",
+   "zh-TW": "土路基",
+   "ja": "土路床",
+   "de": "Boden Untergrund",
+   "es": "suelo subrasante"
+  }
+ },
+ {
+  "code": "OBJ-SP08-P4",
+  "source_project_no": "4",
+  "source_project_name": "排水管道工程",
+  "name": "排水管道工程",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 101,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "row water pipeline engineering",
+   "zh-TW": "排水管道工程",
+   "ja": "列水管路工事",
+   "de": "Reihe Wasser Rohrleitung Bauwesen",
+   "es": "fila agua tubería ingeniería"
+  },
+  "source_project_name_i18n": {
+   "en": "row water pipeline engineering",
+   "zh-TW": "排水管道工程",
+   "ja": "列水管路工事",
+   "de": "Reihe Wasser Rohrleitung Bauwesen",
+   "es": "fila agua tubería ingeniería"
+  }
+ },
+ {
+  "code": "OBJ-SP08-P5",
+  "source_project_no": "5",
+  "source_project_name": "水泥混凝土路面",
+  "name": "水泥混凝土路面",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 102,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "Cement Concrete pavement surface",
+   "zh-TW": "水泥混凝土路面",
+   "ja": "セメントコンクリート路面面",
+   "de": "Zement Beton Straßenbau Fläche",
+   "es": "Cemento Hormigón pavimento superficie"
+  },
+  "source_project_name_i18n": {
+   "en": "Cement Concrete pavement surface",
+   "zh-TW": "水泥混凝土路面",
+   "ja": "セメントコンクリート路面面",
+   "de": "Zement Beton Straßenbau Fläche",
+   "es": "Cemento Hormigón pavimento superficie"
+  }
+ },
+ {
+  "code": "OBJ-SP09-P1",
+  "source_project_no": "1",
+  "source_project_name": "桥梁结构与构件",
+  "name": "桥梁结构与构件",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 103,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "bridge structure with member",
+   "zh-TW": "橋梁結構與構件",
+   "ja": "橋梁構造と部材",
+   "de": "Brücke Struktur mit Bauteil",
+   "es": "puente estructura con elemento"
+  },
+  "source_project_name_i18n": {
+   "en": "bridge structure with member",
+   "zh-TW": "橋梁結構與構件",
+   "ja": "橋梁構造と部材",
+   "de": "Brücke Struktur mit Bauteil",
+   "es": "puente estructura con elemento"
+  }
+ },
+ {
+  "code": "OBJ-SP09-P2",
+  "source_project_no": "2",
+  "source_project_name": "隧道主体结构",
+  "name": "隧道主体结构",
+  "is_optional_for_qualification": false,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 104,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "tunnel main body structure",
+   "zh-TW": "隧道主體結構",
+   "ja": "トンネル主本体構造",
+   "de": "Tunnel Haupt- Körper Struktur",
+   "es": "túnel principal cuerpo estructura"
+  },
+  "source_project_name_i18n": {
+   "en": "tunnel main body structure",
+   "zh-TW": "隧道主體結構",
+   "ja": "トンネル主本体構造",
+   "de": "Tunnel Haupt- Körper Struktur",
+   "es": "túnel principal cuerpo estructura"
+  }
+ },
+ {
+  "code": "OBJ-SP09-P3",
+  "source_project_no": "3",
+  "source_project_name": "桥梁及附属物",
+  "name": "桥梁及附属物",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 105,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "bridge and accessory",
+   "zh-TW": "橋梁及附屬物",
+   "ja": "橋梁及び附属物",
+   "de": "Brücke und Zubehör",
+   "es": "puente y accesorio"
+  },
+  "source_project_name_i18n": {
+   "en": "bridge and accessory",
+   "zh-TW": "橋梁及附屬物",
+   "ja": "橋梁及び附属物",
+   "de": "Brücke und Zubehör",
+   "es": "puente y accesorio"
+  }
+ },
+ {
+  "code": "OBJ-SP09-P4",
+  "source_project_no": "4",
+  "source_project_name": "桥梁支座",
+  "name": "桥梁支座",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 106,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "bridge bearing",
+   "zh-TW": "橋梁支座",
+   "ja": "橋梁支承",
+   "de": "Brücke Lager",
+   "es": "puente apoyo"
+  },
+  "source_project_name_i18n": {
+   "en": "bridge bearing",
+   "zh-TW": "橋梁支座",
+   "ja": "橋梁支承",
+   "de": "Brücke Lager",
+   "es": "puente apoyo"
+  }
+ },
+ {
+  "code": "OBJ-SP09-P5",
+  "source_project_no": "5",
+  "source_project_name": "桥梁伸缩装置",
+  "name": "桥梁伸缩装置",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 107,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "bridge expansion joint device",
+   "zh-TW": "橋梁伸縮裝置",
+   "ja": "橋梁伸縮装置",
+   "de": "Brücke Dehnfuge",
+   "es": "puente dispositivo de dilatación"
+  },
+  "source_project_name_i18n": {
+   "en": "bridge expansion joint device",
+   "zh-TW": "橋梁伸縮裝置",
+   "ja": "橋梁伸縮装置",
+   "de": "Brücke Dehnfuge",
+   "es": "puente dispositivo de dilatación"
+  }
+ },
+ {
+  "code": "OBJ-SP09-P6",
+  "source_project_no": "6",
+  "source_project_name": "隧道环境",
+  "name": "隧道环境",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 108,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "tunnel environment",
+   "zh-TW": "隧道環境",
+   "ja": "トンネル環境",
+   "de": "Tunnel Umwelt",
+   "es": "túnel ambiente"
+  },
+  "source_project_name_i18n": {
+   "en": "tunnel environment",
+   "zh-TW": "隧道環境",
+   "ja": "トンネル環境",
+   "de": "Tunnel Umwelt",
+   "es": "túnel ambiente"
+  }
+ },
+ {
+  "code": "OBJ-SP09-P7",
+  "source_project_no": "7",
+  "source_project_name": "人行天桥及地下通道",
+  "name": "人行天桥及地下通道",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 109,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "pedestrian row day bridge and underground general-purpose path",
+   "zh-TW": "人行天橋及地下通道",
+   "ja": "歩行者行日橋及び地下汎用道",
+   "de": "Fußgänger Zeile Tag Brücke und Untergrund Allgemein- Weg",
+   "es": "peatonal fila día puente y subterráneo de propósito general vía"
+  },
+  "source_project_name_i18n": {
+   "en": "pedestrian row day bridge and underground general-purpose path",
+   "zh-TW": "人行天橋及地下通道",
+   "ja": "歩行者行日橋及び地下汎用道",
+   "de": "Fußgänger Zeile Tag Brücke und Untergrund Allgemein- Weg",
+   "es": "peatonal fila día puente y subterráneo de propósito general vía"
+  }
+ },
+ {
+  "code": "OBJ-SP09-P8",
+  "source_project_no": "8",
+  "source_project_name": "综合管廊主体结构",
+  "name": "综合管廊主体结构",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 110,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "comprehensive utility tunnel main body structure",
+   "zh-TW": "綜合管廊主體結構",
+   "ja": "総合共同溝主本体構造",
+   "de": "umfassend Versorgungskanal Haupt- Körper Struktur",
+   "es": "integral galería de servicios principal cuerpo estructura"
+  },
+  "source_project_name_i18n": {
+   "en": "comprehensive utility tunnel main body structure",
+   "zh-TW": "綜合管廊主體結構",
+   "ja": "総合共同溝主本体構造",
+   "de": "umfassend Versorgungskanal Haupt- Körper Struktur",
+   "es": "integral galería de servicios principal cuerpo estructura"
+  }
+ },
+ {
+  "code": "OBJ-SP09-P9",
+  "source_project_no": "9",
+  "source_project_name": "涵洞主体结构",
+  "name": "涵洞主体结构",
+  "is_optional_for_qualification": true,
+  "is_official": true,
+  "enabled": true,
+  "sort_order": 111,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name_i18n": {
+   "en": "culvert main body structure",
+   "zh-TW": "涵洞主體結構",
+   "ja": "暗渠主本体構造",
+   "de": "Durchlass Haupt- Körper Struktur",
+   "es": "alcantarilla principal cuerpo estructura"
+  },
+  "source_project_name_i18n": {
+   "en": "culvert main body structure",
+   "zh-TW": "涵洞主體結構",
+   "ja": "暗渠主本体構造",
+   "de": "Durchlass Haupt- Körper Struktur",
+   "es": "alcantarilla principal cuerpo estructura"
+  }
+ }
 ]
