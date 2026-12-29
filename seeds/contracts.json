@@ -1,71 +1,281 @@
 [
-  {
-    "id": "CONTRACT-001",
-    "contract_code": "HT-2026-001",
-    "client_unit": "市住建工程质量检测中心",
-    "project_name": "城东综合体一期主体结构检测",
-    "project_location": "城东开发区科创路 1 号",
-    "construction_unit": "中建八局城东项目部",
-    "inspection_specialty_code": null,
-    "building_unit": "城东置业发展有限公司",
-    "supervisor_unit": "市建设监理有限公司",
-    "inspection_person": "李工",
-    "inspection_phone": "13800000001",
-    "witness_unit": "城东置业发展有限公司",
-    "witness": "王见证",
-    "witness_phone": "13800000002",
-    "contact_person": "张联系",
-    "contact_phone": "13800000003",
-    "entrusted_date": "2026-06-01",
-    "status": "active",
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z",
-    "tenant_id": "acme"
+ {
+  "id": "CONTRACT-001",
+  "contract_code": "HT-2026-001",
+  "client_unit": "市住建工程质量检测中心",
+  "project_name": "城东综合体一期主体结构检测",
+  "project_location": "城东开发区科创路 1 号",
+  "construction_unit": "中建八局城东项目部",
+  "inspection_specialty_code": null,
+  "building_unit": "城东置业发展有限公司",
+  "supervisor_unit": "市建设监理有限公司",
+  "inspection_person": "李工",
+  "inspection_phone": "13800000001",
+  "witness_unit": "城东置业发展有限公司",
+  "witness": "王见证",
+  "witness_phone": "13800000002",
+  "contact_person": "张联系",
+  "contact_phone": "13800000003",
+  "entrusted_date": "2026-06-01",
+  "status": "active",
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "tenant_id": "acme",
+  "client_unit_i18n": {
+   "en": "Municipal Housing and Construction Engineering Quality Testing Center",
+   "zh-TW": "市住建工程質量檢測中心",
+   "ja": "市住宅建設工程品質検査センター",
+   "de": "Kommunales Zentrum für Prüftechnik des Bauwesens",
+   "es": "Centro municipal de control de calidad de ingeniería de vivienda y construcción"
   },
-  {
-    "id": "CONTRACT-002",
-    "contract_code": "HT-2026-002",
-    "client_unit": "市政工程质量监督站",
-    "project_name": "城南高架桥桥梁工程检测",
-    "project_location": "城南大道跨河段",
-    "construction_unit": "中铁大桥局城南分部",
-    "inspection_specialty_code": null,
-    "building_unit": "市交通投资集团",
-    "supervisor_unit": "交通工程监理公司",
-    "inspection_person": "刘工",
-    "inspection_phone": "13900000001",
-    "witness_unit": "市交通投资集团",
-    "witness": "赵见证",
-    "witness_phone": "13900000002",
-    "contact_person": "钱联系",
-    "contact_phone": "13900000003",
-    "entrusted_date": "2026-06-15",
-    "status": "active",
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z",
-    "tenant_id": "acme"
+  "project_name_i18n": {
+   "en": "Chengdong Complex Phase 1 main structure inspection",
+   "zh-TW": "城東綜合體一期主體結構檢測",
+   "ja": "城東複合体一期主体構造検査",
+   "de": "Chengdong-Complex Bauabschnitt 1 Haupttragwerk-Prüfung",
+   "es": "Inspección de estructura principal del Chengdong Complex fase 1"
   },
-  {
-    "id": "CONTRACT-003",
-    "contract_code": "HT-2025-098",
-    "client_unit": "市住建工程质量检测中心",
-    "project_name": "已归档-旧厂房改造检测",
-    "project_location": "工业一路 12 号",
-    "construction_unit": "本地建工集团",
-    "inspection_specialty_code": null,
-    "building_unit": "工业地产公司",
-    "supervisor_unit": "建设监理有限公司",
-    "inspection_person": "李工",
-    "inspection_phone": "13800000001",
-    "witness_unit": "工业地产公司",
-    "witness": "孙见证",
-    "witness_phone": "13700000002",
-    "contact_person": "周联系",
-    "contact_phone": "13700000003",
-    "entrusted_date": "2025-11-10",
-    "status": "archived",
-    "created_at": "2026-01-01T00:00:00Z",
-    "updated_at": "2026-01-01T00:00:00Z",
-    "tenant_id": "acme"
+  "project_location_i18n": {
+   "en": "No. 1 Kechuang Road, Chengdong Development Zone",
+   "zh-TW": "城東開發區科創路 1 號",
+   "ja": "城東開発区科創路 1 号",
+   "de": "Kechuang-Straße 1, Chengdong-Entwicklungszone",
+   "es": "Calle Kechuang 1, zona de desarrollo de Chengdong"
+  },
+  "construction_unit_i18n": {
+   "en": "China Construction Eighth Bureau Chengdong project department",
+   "zh-TW": "中建八局城東項目部",
+   "ja": "中建八局城東プロジェクト部",
+   "de": "China Construction Nr. 8 Chengdong-Projektabteilung",
+   "es": "Departamento de proyecto Chengdong de China Construction Eighth Bureau"
+  },
+  "building_unit_i18n": {
+   "en": "Chengdong Property Development Co., Ltd.",
+   "zh-TW": "城東置業發展有限公司",
+   "ja": "城東置業発展有限公司",
+   "de": "Chengdong Immobilienentwicklung GmbH",
+   "es": "Chengdong Desarrollo Inmobiliario S.A."
+  },
+  "supervisor_unit_i18n": {
+   "en": "Municipal Construction Supervision Co., Ltd.",
+   "zh-TW": "市建設監理有限公司",
+   "ja": "市建設監理有限公司",
+   "de": "Kommunale Bauüberwachung GmbH",
+   "es": "Supervisión Municipal de Construcción S.A."
+  },
+  "inspection_person_i18n": {
+   "en": "Li Gong",
+   "zh-TW": "李工",
+   "ja": "李工",
+   "de": "Li Gong",
+   "es": "Li Gong"
+  },
+  "witness_unit_i18n": {
+   "en": "Chengdong Property Development Co., Ltd.",
+   "zh-TW": "城東置業發展有限公司",
+   "ja": "城東置業発展有限公司",
+   "de": "Chengdong Immobilienentwicklung GmbH",
+   "es": "Chengdong Desarrollo Inmobiliario S.A."
+  },
+  "witness_i18n": {
+   "en": "Wang Jianzheng",
+   "zh-TW": "王見證",
+   "ja": "王見証",
+   "de": "Wang Jianzheng",
+   "es": "Wang Jianzheng"
+  },
+  "contact_person_i18n": {
+   "en": "Zhang Lianxi",
+   "zh-TW": "張聯繫",
+   "ja": "張聯繫",
+   "de": "Zhang Lianxi",
+   "es": "Zhang Lianxi"
   }
+ },
+ {
+  "id": "CONTRACT-002",
+  "contract_code": "HT-2026-002",
+  "client_unit": "市政工程质量监督站",
+  "project_name": "城南高架桥桥梁工程检测",
+  "project_location": "城南大道跨河段",
+  "construction_unit": "中铁大桥局城南分部",
+  "inspection_specialty_code": null,
+  "building_unit": "市交通投资集团",
+  "supervisor_unit": "交通工程监理公司",
+  "inspection_person": "刘工",
+  "inspection_phone": "13900000001",
+  "witness_unit": "市交通投资集团",
+  "witness": "赵见证",
+  "witness_phone": "13900000002",
+  "contact_person": "钱联系",
+  "contact_phone": "13900000003",
+  "entrusted_date": "2026-06-15",
+  "status": "active",
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "tenant_id": "acme",
+  "client_unit_i18n": {
+   "en": "Municipal Engineering Quality Supervision Station",
+   "zh-TW": "市政工程質量監督站",
+   "ja": "市政工程品質監督ステーション",
+   "de": "Qualitätsüberwachungsstelle für kommunale Ingenieurbauwerke",
+   "es": "Estación de supervisión de calidad de ingeniería municipal"
+  },
+  "project_name_i18n": {
+   "en": "Chengnan Viaduct bridge works inspection",
+   "zh-TW": "城南高架橋橋梁工程檢測",
+   "ja": "城南高架橋橋梁工事検査",
+   "de": "Chengnan-Viadukt Brückenbauwerk-Prüfung",
+   "es": "Inspección de obras de puente del viaducto de Chengnan"
+  },
+  "project_location_i18n": {
+   "en": "Chengnan Avenue river-crossing section",
+   "zh-TW": "城南大道跨河段",
+   "ja": "城南大道跨河区間",
+   "de": "Abschnitt Chengnan-Allee Flussquerung",
+   "es": "Tramo de cruce del río de la avenida Chengnan"
+  },
+  "construction_unit_i18n": {
+   "en": "China Railway Major Bridge Group Chengnan branch",
+   "zh-TW": "中鐵大橋局城南分部",
+   "ja": "中铁大橋局城南支部",
+   "de": "China Railway Brückengruppe Zweigstelle Chengnan",
+   "es": "Sucursal Chengnan de China Railway Major Bridge Group"
+  },
+  "building_unit_i18n": {
+   "en": "Municipal Transportation Investment Group",
+   "zh-TW": "市交通投資集團",
+   "ja": "市交通投資グループ",
+   "de": "Kommunale Verkehrsinvestmentgruppe",
+   "es": "Grupo municipal de inversión en transporte"
+  },
+  "supervisor_unit_i18n": {
+   "en": "Traffic Engineering Supervision Company",
+   "zh-TW": "交通工程監理公司",
+   "ja": "交通工程監理会社",
+   "de": "Verkehrsbau-Überwachungsgesellschaft",
+   "es": "Empresa de supervisión de ingeniería de tráfico"
+  },
+  "inspection_person_i18n": {
+   "en": "Liu Gong",
+   "zh-TW": "劉工",
+   "ja": "劉工",
+   "de": "Liu Gong",
+   "es": "Liu Gong"
+  },
+  "witness_unit_i18n": {
+   "en": "Municipal Transportation Investment Group",
+   "zh-TW": "市交通投資集團",
+   "ja": "市交通投資グループ",
+   "de": "Kommunale Verkehrsinvestmentgruppe",
+   "es": "Grupo municipal de inversión en transporte"
+  },
+  "witness_i18n": {
+   "en": "Zhao Jianzheng",
+   "zh-TW": "趙見證",
+   "ja": "趙見証",
+   "de": "Zhao Jianzheng",
+   "es": "Zhao Jianzheng"
+  },
+  "contact_person_i18n": {
+   "en": "Qian Lianxi",
+   "zh-TW": "錢聯繫",
+   "ja": "錢聯繫",
+   "de": "Qian Lianxi",
+   "es": "Qian Lianxi"
+  }
+ },
+ {
+  "id": "CONTRACT-003",
+  "contract_code": "HT-2025-098",
+  "client_unit": "市住建工程质量检测中心",
+  "project_name": "已归档-旧厂房改造检测",
+  "project_location": "工业一路 12 号",
+  "construction_unit": "本地建工集团",
+  "inspection_specialty_code": null,
+  "building_unit": "工业地产公司",
+  "supervisor_unit": "建设监理有限公司",
+  "inspection_person": "李工",
+  "inspection_phone": "13800000001",
+  "witness_unit": "工业地产公司",
+  "witness": "孙见证",
+  "witness_phone": "13700000002",
+  "contact_person": "周联系",
+  "contact_phone": "13700000003",
+  "entrusted_date": "2025-11-10",
+  "status": "archived",
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "tenant_id": "acme",
+  "client_unit_i18n": {
+   "en": "Municipal Housing and Construction Engineering Quality Testing Center",
+   "zh-TW": "市住建工程質量檢測中心",
+   "ja": "市住宅建設工程品質検査センター",
+   "de": "Kommunales Zentrum für Prüftechnik des Bauwesens",
+   "es": "Centro municipal de control de calidad de ingeniería de vivienda y construcción"
+  },
+  "project_name_i18n": {
+   "en": "Archived - old factory renovation inspection",
+   "zh-TW": "已歸檔-舊廠房改造檢測",
+   "ja": "アーカイブ済-旧工場改修検査",
+   "de": "Archiviert - Prüfung Umbau Altfabrik",
+   "es": "Archivado - inspección de reforma de fábrica antigua"
+  },
+  "project_location_i18n": {
+   "en": "No. 12 Gongye 1st Road",
+   "zh-TW": "工業一路 12 號",
+   "ja": "工業一路 12 号",
+   "de": "Gongye-Straße 1 Nr. 12",
+   "es": "Calle Gongye 1, n.º 12"
+  },
+  "construction_unit_i18n": {
+   "en": "Local Construction Engineering Group",
+   "zh-TW": "本地建工集團",
+   "ja": "地元建工グループ",
+   "de": "Lokale Baugruppe",
+   "es": "Grupo local de construcción"
+  },
+  "building_unit_i18n": {
+   "en": "Industrial Real Estate Company",
+   "zh-TW": "工業地產公司",
+   "ja": "工業不動産会社",
+   "de": "Industrielle Immobilien Gesellschaft",
+   "es": "Empresa inmobiliaria industrial"
+  },
+  "supervisor_unit_i18n": {
+   "en": "Construction Supervision Co., Ltd.",
+   "zh-TW": "建設監理有限公司",
+   "ja": "建設監理有限公司",
+   "de": "Bauüberwachung GmbH",
+   "es": "Supervisión de Construcción S.A."
+  },
+  "inspection_person_i18n": {
+   "en": "Li Gong",
+   "zh-TW": "李工",
+   "ja": "李工",
+   "de": "Li Gong",
+   "es": "Li Gong"
+  },
+  "witness_unit_i18n": {
+   "en": "Industrial Real Estate Company",
+   "zh-TW": "工業地產公司",
+   "ja": "工業不動産会社",
+   "de": "Industrielle Immobilien Gesellschaft",
+   "es": "Empresa inmobiliaria industrial"
+  },
+  "witness_i18n": {
+   "en": "Sun Jianzheng",
+   "zh-TW": "孫見證",
+   "ja": "孫見証",
+   "de": "Sun Jianzheng",
+   "es": "Sun Jianzheng"
+  },
+  "contact_person_i18n": {
+   "en": "Zhou Lianxi",
+   "zh-TW": "周聯繫",
+   "ja": "周聯繫",
+   "de": "Zhou Lianxi",
+   "es": "Zhou Lianxi"
+  }
+ }
 ]
