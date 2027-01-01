@@ -9,7 +9,7 @@ namespace Lab.Management.Shared.Catalog {
   // M04.F09.I01 牌号列表
   @get
   @route("/brands")
-  @doc("分页：当前实现仅回显不切片，参照实现返回全量，无分页语义（pageSize 同）。")
+  @doc("分页 1 基切片：page 缺省 1；pageSize 缺省=total（缺省返回全量不切片），显式传入正整数才按页切片。")
   op listBrands(
     @query page?: int32,
     @query pageSize?: int32,
@@ -36,7 +36,7 @@ namespace Lab.Management.Shared.Catalog {
   // M04.F06.I01 型号列表
   @get
   @route("/models")
-  @doc("分页：当前实现仅回显不切片，参照实现返回全量，无分页语义（pageSize 同）。")
+  @doc("分页 1 基切片：page 缺省 1；pageSize 缺省=total（缺省返回全量不切片），显式传入正整数才按页切片。")
   op listModels(
     @query page?: int32,
     @query pageSize?: int32,
@@ -63,7 +63,7 @@ namespace Lab.Management.Shared.Catalog {
   // M04.F07.I01 规格列表
   @get
   @route("/specs")
-  @doc("分页：当前实现仅回显不切片，参照实现返回全量，无分页语义（pageSize 同）。")
+  @doc("分页 1 基切片：page 缺省 1；pageSize 缺省=total（缺省返回全量不切片），显式传入正整数才按页切片。")
   op listSpecs(
     @query page?: int32,
     @query pageSize?: int32,
@@ -90,7 +90,7 @@ namespace Lab.Management.Shared.Catalog {
   // M04.F08.I01 等级列表
   @get
   @route("/grades")
-  @doc("分页：当前实现仅回显不切片，参照实现返回全量，无分页语义（pageSize 同）。")
+  @doc("分页 1 基切片：page 缺省 1；pageSize 缺省=total（缺省返回全量不切片），显式传入正整数才按页切片。")
   op listGrades(
     @query page?: int32,
     @query pageSize?: int32,

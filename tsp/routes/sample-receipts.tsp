@@ -16,7 +16,7 @@ namespace Lab.Management.Shared.Receipts {
   //                ≠ 本环节）；无 flowStatus 时 = 有流转记录且 last_submitted_by 非空
   // 其余值不参与过滤（等同不传）。
   @get
-  @doc("分页：当前实现仅回显不切片，参照实现返回全量，无分页语义（pageSize 同）。")
+  @doc("分页 1 基切片：page 缺省 1，pageSize 缺省 20，返回对应页 items 与 total。")
   op listReceipts(
     @query page?: int32,
     @query pageSize?: int32,
