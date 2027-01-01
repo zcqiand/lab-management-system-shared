@@ -4,6 +4,19 @@
 
 ## [Unreleased]
 
+- **5.147 分页 @doc 事实校准（2027-01-01 人裁窗口，commit 0888649）**：通用 `Page<T>`
+  page/pageSize @doc 中性化（「具体语义以各 op 级 @doc 为准」，2026-11-01 人裁文案）；
+  切片域 8 op @doc 改 1 基切片语义（旧文案「回显不切片」已与实现事实相反）——
+  contracts/samples/test-records/sample-receipts（nextjs oracle：page 缺省 1、pageSize 缺省 20）、
+  inspection-catalog 四码表（rules oracle：page 缺省 1、pageSize 缺省=total，显式传正整数才切片）；
+  回显域 7 op（dictionary ×4 / param-interfaces / report-names / report-name-interfaces）
+  现文案与实现一致不动。纯描述零线格式漂移。tracker 5.147 勘误记 Ruling：旧定稿表
+  （2026-11-01，24 op）写于 M06 摘面波前，现契约 15 op。兄弟仓同步清单：17 消费仓 regen
+  镜像（nextjs/react/vue/react-native/rules/springboot/aspnetcore/kotlin/go/django/rails/
+  fastapi/flutter/harmonyos/android/laravel/swift；nextjs/vue/django/harmonyos 生成面零
+  diff 仅 marker 推进）。
+
+
 - feat(seeds): **refdata-i18n 批 Task 10——①参考数据译文全量落库：12 表 2789 行 `<col>_i18n` 五语孪生值（术语表组合引擎管线）**：12 域 24 ①类列（objects name+source_project_name / standards+brands+models+specs+grades name+remark / param_interfaces+report_name_interfaces name+description / report_names name+full_name+summary_name+description / calc_methods remark+rounding_rule / parameters name+unit / tech_req clause）经 `_work/i18n-refdata/` 管线产出——term-glossary.json **2087 词条五语术语表**（多字碎片全收+整句词条逃生舱+单字上下文定译，13 批 gloss 文件合并，24 列贪心分解缺口=0）→ p2-build.mjs 贪心分解组合（en/de/es 空格 join+全角标点归一、ja/zh-TW 直连）→ validateTranslations **ALL-GREEN**（keyCountOk/CJK 残留/术语一致性三查零缺）→ p2-apply.mjs 查表写入 2789 行（brands 51+calc_methods 120+grades 386+models 98+objects 111+param_interfaces 76+parameters 725+report_name_interfaces 5+report_names 30+specs 125+standards 108+tech_req 954；纯 ASCII cell 不补丁自然回退基列）。无 code/id 复合键表（calc_methods/technical_requirements）行定位=键函数（自然键+被补丁列基值，build/validate/apply 三方同一函数）。lab_dev 重灌后 live 探针 8 域 `Accept-Language: ja` 全见日文（parameters 725/objects 111/standards 108/tech_req 954 clause/calc_methods 118 remark/param_interfaces 76/report_names 30/catalog specs+grades+brands remark）。en 长句为逐词组合机械味=方案 A 案设计内取舍。门禁全绿（rules）。兄弟仓同步清单：无代码面改动（消费仓 Task 7 已接 i18n 字段，本批纯种子数据）。
 
 - feat(contract): **refdata-i18n 批 Task 7——①孪生字段全量进契约（66 字段，只加不改）**：`tsp/models/` 10 文件实体 DTO 加 `*I18n?: Record<string>`（objects 2+parameters 2+standards 1+junction remark 2+catalog 四码表 8+report_names 4+report_name_standards 1+report_name_interfaces 2+param_interfaces 2+calc_methods 2+tech_req 3+contracts 10+sample_receipts 19+samples 7+test_records 1；+Task 4 specialties 1=67 面对齐 schema 67 列）；Create/Update 请求模型不加（翻译走种子管线非写端点，Task 4 先例）；`npm run emit:openapi` generated/openapi.yaml 67 I18n 落面。消费仓 regen 同批：rules（api-types 30 处 I18n）/react/vue/angular/react-native orval（nextjs 生成面不入库零 diff）/kotlin jvm-ktor/android/harmonyos/swift/flutter 四栈。**伴生真缺陷（rules 实付 TDD 红先修）**：rules objects list 漏包 toDto——`*_i18n` null 直出违 optional 语义，修复在 rules 仓。CT 四域断言（objects/parameters/grades/tech_req 存在形状）同批。门禁全绿（shared）。兄弟仓同步清单：rules/contract-test/react/vue/angular/react-native/nextjs/kotlin/android/harmonyos/swift/flutter（codegen+断言各归本仓）。
