@@ -2325,7 +2325,7 @@
       "flows": [],
       "designs": [],
       "tests": [
-        "output\\lab-management-system-contract-test\\tests\\print.test.ts:5690 (annot)"
+        "output\\lab-management-system-contract-test\\tests\\print.test.ts:6619 (annot)"
       ],
       "entry": []
     },
@@ -2337,7 +2337,7 @@
       "flows": [],
       "designs": [],
       "tests": [
-        "output\\lab-management-system-contract-test\\tests\\print.test.ts:6727 (annot)"
+        "output\\lab-management-system-contract-test\\tests\\print.test.ts:7656 (annot)"
       ],
       "entry": []
     }
